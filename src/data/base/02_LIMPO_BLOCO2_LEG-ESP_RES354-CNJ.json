@@ -1,0 +1,123 @@
+{
+  "norma_id": "RES_CNJ_354_2020",
+  "titulo": "Resolução CNJ nº 354/2020 — Cumprimento Digital de Ato Processual (Recorte Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco II",
+  "disciplina": "Legislação Especial",
+  "professor_titular": "Prof. de Legislação Especial",
+  "fonte_arquivo": "resolucao-354-2020-cnj.pdf",
+  "sha256_fonte": "aa27ed176f5b35b4629d3881b0dae40a6213d21c2a86fee19e52ceab7c79d1b9",
+  "total_artigos": 4,
+  "artigos": [
+    {
+      "artigo_id": "RES_CNJ_354_2020_1",
+      "norma_id": "RES_CNJ_354_2020",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [
+        2
+      ],
+      "hierarquia": "",
+      "caput": "Esta Resolução regulamenta a realização de audiências e sessões por videoconferência e telepresenciais e a comunicação de atos processuais por meio eletrônico nas unidades jurisdicionais de primeira e segunda instâncias da Justiça dos Estados, Federal, Trabalhista, Militar e Eleitoral, bem como nos Tribunais Superiores, à exceção do Supremo Tribunal Federal.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 1º. Esta Resolução regulamenta a realização de audiências e sessões por videoconferência e telepresenciais e a comunicação de atos processuais por meio eletrônico nas unidades jurisdicionais de primeira e segunda instâncias da Justiça dos Estados, Federal, Trabalhista, Militar e Eleitoral, bem como nos Tribunais Superiores, à exceção do Supremo Tribunal Federal."
+      ]
+    },
+    {
+      "artigo_id": "RES_CNJ_354_2020_8",
+      "norma_id": "RES_CNJ_354_2020",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "8",
+      "rotulo": "Art. 8º",
+      "paginas_pdf": [
+        7
+      ],
+      "hierarquia": "",
+      "caput": "Nos casos em que cabível a citação e a intimação pelo correio, por oficial de justiça ou pelo escrivão ou chefe de secretaria, o ato poderá ser cumprido por meio eletrônico que assegure ter o destinatário do ato tomado conhecimento do seu conteúdo.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "As citações e intimações por meio eletrônico serão realizadas na forma da lei (art. 246, V, do CPC, comb inado com art. 6º e 9o da Lei no 11.419/2006), não se lhes aplicando o disposto nesta Resolução.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 8º. Nos casos em que cabível a citação e a intimação pelo correio, por oficial de justiça ou pelo escrivão ou chefe de secretaria, o ato poderá ser cumprido por meio eletrônico que assegure ter o destinatário do ato tomado conhecimento do seu conteúdo.",
+        "Parágrafo único. As citações e intimações por meio eletrônico serão realizadas na forma da lei (art. 246, V, do CPC, comb inado com art. 6º e 9o da Lei no 11.419/2006), não se lhes aplicando o disposto nesta Resolução."
+      ]
+    },
+    {
+      "artigo_id": "RES_CNJ_354_2020_9",
+      "norma_id": "RES_CNJ_354_2020",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "9",
+      "rotulo": "Art. 9º",
+      "paginas_pdf": [
+        7
+      ],
+      "hierarquia": "",
+      "caput": "As partes e os terceiros interessados informarão, por ocasião da primeira intervenção nos autos, endereços eletrônicos para receber notificações e intimações, mantendo-os atualizados durante todo o processo.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Aquele que requerer a citação ou intimação deverá fornecer, além dos dados de qualificação, os dados necessários para comunicação eletrônica por aplicativos de mensagens, redes sociais e correspondência eletrônica ( email), salvo impossibilidade de fazê-lo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 9º. As partes e os terceiros interessados informarão, por ocasião da primeira intervenção nos autos, endereços eletrônicos para receber notificações e intimações, mantendo-os atualizados durante todo o processo.",
+        "Parágrafo único. Aquele que requerer a citação ou intimação deverá fornecer, além dos dados de qualificação, os dados necessários para comunicação eletrônica por aplicativos de mensagens, redes sociais e correspondência eletrônica ( email), salvo impossibilidade de fazê-lo."
+      ]
+    },
+    {
+      "artigo_id": "RES_CNJ_354_2020_10",
+      "norma_id": "RES_CNJ_354_2020",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "10",
+      "rotulo": "Art. 10",
+      "paginas_pdf": [
+        7
+      ],
+      "hierarquia": "",
+      "caput": "O cumprimento da citação e da intimação por meio eletrônico será documentado por:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "comprovante do envio e do recebimento da comunicação processual, com os respectivos dia e hora de ocorrência; ou II – certidão detalhada de como o destinatário foi identificado e tomou conhecimento do teor da comunicação.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O cumprimento das citações e das intimações por meio eletrônico poderá ser realizado pela secretaria do juízo ou pelos oficiais de justiça.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Salvo ocultação, é vedado o cumprimento eletrônico de atos processuais por meio de mensagens públicas.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 10. O cumprimento da citação e da intimação por meio eletrônico será documentado por:",
+        "I – comprovante do envio e do recebimento da comunicação processual, com os respectivos dia e hora de ocorrência; ou II – certidão detalhada de como o destinatário foi identificado e tomou conhecimento do teor da comunicação.",
+        "§ 1º O cumprimento das citações e das intimações por meio eletrônico poderá ser realizado pela secretaria do juízo ou pelos oficiais de justiça.",
+        "§ 2º Salvo ocultação, é vedado o cumprimento eletrônico de atos processuais por meio de mensagens públicas."
+      ]
+    }
+  ]
+}

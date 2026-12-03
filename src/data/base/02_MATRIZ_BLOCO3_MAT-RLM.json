@@ -1,0 +1,347 @@
+{
+  "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+  "tipo_base": "matriz_nao_normativa",
+  "titulo": "Matemática e Raciocínio Lógico — Conteúdo Programático Estruturado (Anexo VIII — Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco III",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "professor_titular": "Prof. de RLM/Matemática",
+  "questoes_prova": 7,
+  "distribuicao_questoes": {
+    "matematica": 3,
+    "raciocinio_logico": 4
+  },
+  "regras_eliminatorias": [
+    "Compõe o Bloco III (15 questões totais); não pode zerar o bloco.",
+    "Vantagem assimétrica da candidata (formação em Química USP): meta de gabaritar (6 a 7 acertos em 7)."
+  ],
+  "fonte_arquivo": "01_ORIGINAL_TJSP_EDITAL_01_2026_ANEXO_VIII_PAG30_31.pdf",
+  "sha256_fonte": "9537e50e6ab2ac5bf84eb3b6a55a2468ccd8a5bdf547cb4a41bc0cf92d10e0b4",
+  "total_topicos": 14,
+  "topicos": [
+    {
+      "topico_id": "BLOCO3_MATRLM_01",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "1",
+      "titulo_topico": "Operações com números reais.",
+      "subtopicos": [
+        "Frações, decimais, potenciação e radiciação",
+        "Expressões numéricas e propriedades operatórias"
+      ],
+      "peso_estrategico_vunesp": "medio",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Aplicado de forma transversal dentro de problemas contextualizados com frações sucessivas ('gastou 2/5 e depois 1/3 do restante').",
+      "pegadinhas_classicas": [
+        "Calcular a segunda fração sobre o total inicial em vez do restante."
+      ],
+      "checklist_dominio": [
+        "Trabalhar com complemento fracionário (1 - f) em gastos sucessivos."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_02",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "2",
+      "titulo_topico": "Mínimo múltiplo comum e máximo divisor comum.",
+      "subtopicos": [
+        "Decomposição em fatores primos",
+        "Problemas de encontros periódicos (MMC) e divisão em grupos máximos iguais (MDC)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Enunciados clássicos de plantões, rotas ou eventos simultâneos (MMC) e divisão de lotes sem sobra (MDC).",
+      "pegadinhas_classicas": [
+        "Esquecer de somar o resto quando o problema diz 'sempre sobram X unidades'."
+      ],
+      "checklist_dominio": [
+        "Identificar palavra-chave: simultaneidade/encontro = MMC; maior tamanho igual/repartir = MDC."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_03",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "3",
+      "titulo_topico": "Razão e proporção.",
+      "subtopicos": [
+        "Razão entre grandezas e escalas",
+        "Divisão diretamente e inversamente proporcional",
+        "Constante de proporcionalidade k"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Problemas de repartição de mandados, verbas ou horas em partes proporcionais.",
+      "pegadinhas_classicas": [
+        "Confundir divisão diretamente proporcional com inversamente proporcional."
+      ],
+      "checklist_dominio": [
+        "Usar método da constante k (A = 3k, B = 5k...) para resolução rápida."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_04",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "4",
+      "titulo_topico": "Porcentagem.",
+      "subtopicos": [
+        "Aumentos e descontos sucessivos",
+        "Cálculo de valor original (reversão percentual)",
+        "Variação percentual entre períodos"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Tema mais recorrente da Matemática VUNESP: aumentos/descontos em cascata e comparação de metas.",
+      "pegadinhas_classicas": [
+        "Somar porcentagens sucessivas (ex.: +10% e +10% não é +20%, é 1,10 x 1,10 = 1,21 -> +21%).",
+        "Aplicar o desconto de volta sobre o valor já majorado achando que volta ao valor inicial."
+      ],
+      "checklist_dominio": [
+        "Usar fatores multiplicativos (1 + i) e (1 - i)."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_05",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "5",
+      "titulo_topico": "Regra de três simples e composta.",
+      "subtopicos": [
+        "Grandezas diretamente e inversamente proporcionais",
+        "Método Processo x Produto (isolando o resultado/tarefa)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Problemas envolvendo número de servidores, dias, horas/dia e quantidade de processos/mandados cumpridos.",
+      "pegadinhas_classicas": [
+        "Inverter a coluna errada na regra de três composta."
+      ],
+      "checklist_dominio": [
+        "Separar causas (agentes, tempo, horas/dia) de efeito/produto (processos, área, peças) e cruzar apenas no produto."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_06",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "6",
+      "titulo_topico": "Média aritmética simples e ponderada.",
+      "subtopicos": [
+        "Soma total = Média x Quantidade",
+        "Média ponderada com pesos ou frequências",
+        "Impacto da entrada/saída de elementos na média"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Descobrir o valor de um elemento ausente dada a nova média após inclusão ou exclusão.",
+      "pegadinhas_classicas": [
+        "Fazer média simples das médias de dois grupos com tamanhos diferentes."
+      ],
+      "checklist_dominio": [
+        "Converter toda média imediatamente em Soma Total (S = M * n)."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_07",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "7",
+      "titulo_topico": "Juros simples.",
+      "subtopicos": [
+        "Fórmulas J = C · i · t e M = C · (1 + i · t)",
+        "Compatibilização entre unidade da taxa (a.m., a.a.) e do tempo (meses, dias, anos)"
+      ],
+      "peso_estrategico_vunesp": "medio",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Cálculo de montante, taxa ou prazo em aplicações/empréstimos com taxas mensais ou anuais.",
+      "pegadinhas_classicas": [
+        "Taxa ao ano com prazo em meses sem converter previamente.",
+        "Enunciado pedir os Juros (J) e o candidato marcar o Montante (M)."
+      ],
+      "checklist_dominio": [
+        "Alinhar unidades de i e t antes de substituir na fórmula."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_08",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "8",
+      "titulo_topico": "Equação do 1.º e 2.º graus.",
+      "subtopicos": [
+        "Modelagem algébrica de problemas verbais",
+        "Fórmula de Bhaskara, soma e produto das raízes"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Tradução de enunciados com idades, quantidades ou dimensões de terrenos retangulares (gerando equação do 2º grau).",
+      "pegadinhas_classicas": [
+        "Aceitar raiz negativa para medida geométrica ou idade."
+      ],
+      "checklist_dominio": [
+        "Verificar o que o enunciado pede ao final (ex.: 'o maior lado', 'a soma das idades') após achar x."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_09",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "9",
+      "titulo_topico": "Sistema de equações do 1.º grau.",
+      "subtopicos": [
+        "Sistemas 2x2 e 3x3 por adição e substituição",
+        "Problemas clássicos de contagem de itens com dois atributos"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Um dos temas favoritos da VUNESP: 2 equações montadas a partir de quantidades e valores totais.",
+      "pegadinhas_classicas": [
+        "Trocar os valores de x e y na resposta final."
+      ],
+      "checklist_dominio": [
+        "Nomear variáveis pela letra inicial do objeto (c = carros, m = motos) para evitar troca."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_10",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "10",
+      "titulo_topico": "Relação entre grandezas: tabelas e gráficos.",
+      "subtopicos": [
+        "Leitura e cruzamento de dados em tabelas de dupla entrada",
+        "Gráficos de barras, linhas e setores (pizza)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Extração de variação percentual ou média a partir de gráfico ou tabela.",
+      "pegadinhas_classicas": [
+        "Ler escala em milhares/milhões e esquecer os zeros."
+      ],
+      "checklist_dominio": [
+        "Conferir legenda e unidade dos eixos antes de calcular."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_11",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "11",
+      "titulo_topico": "Sistemas de medidas usuais.",
+      "subtopicos": [
+        "Comprimento (km, m, cm, mm), massa (t, kg, g), capacidade (L, mL)",
+        "Área (m², cm², km²) e volume (m³, dm³ = 1 L, cm³ = 1 mL)",
+        "Tempo (horas, minutos, segundos no sistema sexagesimal)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Conversão de unidades dentro de problemas de geometria ou velocidade/tempo.",
+      "pegadinhas_classicas": [
+        "Confundir 1,5 hora com 1 hora e 50 minutos (1,5 h = 1h30min).",
+        "Converter m² para cm² multiplicando por 100 em vez de 10.000."
+      ],
+      "checklist_dominio": [
+        "Memorizar: 1 m³ = 1.000 L; 1 dm³ = 1 L; 1 h = 60 min = 3.600 s."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_12",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "12",
+      "titulo_topico": "Noções de geometria: forma, perímetro, área, volume, ângulo, teorema de Pitágoras.",
+      "subtopicos": [
+        "Perímetro e área de retângulo, quadrado, triângulo, trapézio e círculo",
+        "Volume de paralelepípedo reto-retângulo, cubo e cilindro",
+        "Soma dos ângulos internos, ângulos complementares/suplementares e Teorema de Pitágoras (triângulos 3-4-5 e 5-12-13)"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Quase toda prova VUNESP traz 1 questão de área/perímetro de figuras compostas ou volume de caixa/reservatório combinada com Pitágoras.",
+      "pegadinhas_classicas": [
+        "Calcular o perímetro quando o enunciado pede área (ou vice-versa).",
+        "Usar diâmetro no lugar do raio na fórmula da área do círculo (π·r²)."
+      ],
+      "checklist_dominio": [
+        "Desenhar a figura com cotas e verificar se todas as medidas estão na mesma unidade."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_13",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "13",
+      "titulo_topico": "Resolução de situações-problema.",
+      "subtopicos": [
+        "Integração de múltiplos conceitos aritméticos e algébricos em enunciados cotidianos"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Problemas de contagem, intervalos, calendário e aritmética básica.",
+      "pegadinhas_classicas": [
+        "Erro de contagem de extremidades (ex.: postes em uma rua: intervalos + 1)."
+      ],
+      "checklist_dominio": [
+        "Testar a lógica com números pequenos (ex.: 2 ou 3 elementos) antes de generalizar."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_MATRLM_14",
+      "matriz_id": "MATRIZ_BLOCO3_MAT_RLM",
+      "bloco": "Bloco III",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "professor": "Prof. de RLM/Matemática",
+      "item_edital": "14",
+      "titulo_topico": "Raciocínio Lógico: estruturas lógicas, lógicas de argumentação, diagramas lógicos, sequências.",
+      "subtopicos": [
+        "Proposições simples e compostas, conectivos (¬, ∧, ∨, ⊻, →, ↔) e tabelas-verdade",
+        "Equivalências lógicas da condicional (Contrapositiva: P → Q ≡ ~Q → ~P; Disjuntiva: P → Q ≡ ~P ∨ Q)",
+        "Negações lógicas (Leis de De Morgan, negação do 'Se... então' = P ∧ ~Q, negação de Todo/Algum/Nenhum)",
+        "Lógica de argumentação (validade de argumentos) e Diagramas Lógicos (conjuntos categóricos)",
+        "Sequências numéricas, alfabéticas e figurais (identificação de padrão e termo de posição n)",
+        "Associação lógica (tabelas de verdade cruzada entre pessoas, profissões e cidades)"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Responde por 4 questões inteiras da prova! Foco absoluto em equivalência/negação da condicional, negação de quantificadores, diagramas lógicos e sequências periódicas.",
+      "pegadinhas_classicas": [
+        "Negar 'Se P, então Q' usando outro 'Se... então' (errado: negação de condicional não usa 'se... então', usa 'P e não Q' — regra do MANÉ).",
+        "Negar 'Todo A é B' dizendo 'Nenhum A é B' (errado: a negação é 'Algum A não é B' — regra do PEA).",
+        "Confundir verdade material com validade lógica de um argumento."
+      ],
+      "checklist_dominio": [
+        "Dominar as 2 equivalências do 'Se... então' (Contrapositiva e Regra do Neymar).",
+        "Dominar as negações de TODOS os conectivos e quantificadores.",
+        "Em sequências repetitivas, dividir a posição pedida pelo tamanho do ciclo e olhar o resto."
+      ]
+    }
+  ]
+}

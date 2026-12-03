@@ -1,0 +1,165 @@
+{
+  "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+  "tipo_base": "matriz_nao_normativa",
+  "titulo": "Noções de Informática — Conteúdo Programático Estruturado (Anexo VIII — Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco III",
+  "disciplina": "Informática",
+  "professor_titular": "Prof. Tiago",
+  "questoes_prova": 5,
+  "regras_eliminatorias": [
+    "Compõe o Bloco III (15 questões totais); não pode zerar o bloco.",
+    "Meta estratégica: 4 a 5 acertos em 5 (questões técnicas objetivas sobre recursos atuais do Windows 10/11 e Microsoft 365)."
+  ],
+  "fonte_arquivo": "01_ORIGINAL_TJSP_EDITAL_01_2026_ANEXO_VIII_PAG30_31.pdf",
+  "sha256_fonte": "9537e50e6ab2ac5bf84eb3b6a55a2468ccd8a5bdf547cb4a41bc0cf92d10e0b4",
+  "total_topicos": 6,
+  "topicos": [
+    {
+      "topico_id": "BLOCO3_INFO_01",
+      "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+      "bloco": "Bloco III",
+      "disciplina": "Informática",
+      "professor": "Prof. Tiago",
+      "item_edital": "1",
+      "titulo_topico": "MS-Windows 10 ou superior: conceito de pastas, diretórios, arquivos e atalhos, área de trabalho, área de transferência, manipulação de arquivos e pastas, uso dos menus, programas e aplicativos, interação com o conjunto de aplicativos do Microsoft-365.",
+      "subtopicos": [
+        "Explorador de Arquivos: copiar vs. mover (mesma unidade vs. unidades diferentes), atalhos (.lnk) e exclusão (Lixeira vs. Shift+Del)",
+        "Área de Transferência (Win + V — histórico da área de transferência e sincronização)",
+        "Atalhos essenciais do Windows 10/11 (Win+E, Win+D, Win+L, Win+Shift+S, Alt+Tab, Ctrl+Shift+Esc)",
+        "Integração nativa com Microsoft 365 e salvamento automático"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Comportamento ao arrastar arquivo com o mouse (mesmo drive = move; drives diferentes = copia), exclusão de atalho vs. arquivo original e atalhos de teclado.",
+      "pegadinhas_classicas": [
+        "Afirmar que excluir um atalho apaga o arquivo de destino.",
+        "Afirmar que Shift+Del envia o arquivo para a Lixeira."
+      ],
+      "checklist_dominio": [
+        "Diferenciar arrastar na mesma unidade (Mover) vs. unidades distintas (Copiar) e modificadores Ctrl/Shift/Alt."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_INFO_02",
+      "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+      "bloco": "Bloco III",
+      "disciplina": "Informática",
+      "professor": "Prof. Tiago",
+      "item_edital": "2",
+      "titulo_topico": "MS-Word: estrutura básica dos documentos, edição e formatação de textos, cabeçalhos, parágrafos, fontes, colunas, marcadores simbólicos e numéricos, uso de fórmulas.",
+      "subtopicos": [
+        "Guias e grupos da Faixa de Opções (Página Inicial, Inserir, Layout, Referências, Revisão)",
+        "Formatação de fonte vs. parágrafo (recuos, espaçamento, alinhamento, quebras de página e de seção)",
+        "Cabeçalhos e rodapés (Primeira Página Diferente, Páginas Ímpares e Pares Diferentes, vinculação entre seções)",
+        "Colunas jornalísticas, marcadores e numeração multinível",
+        "Uso de fórmulas em tabelas do Word (Layout da Tabela > Dados > Fórmula: =SUM(ABOVE), =AVERAGE(LEFT), etc.)"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "A VUNESP cobra especificamente caminhos de guias/grupos, quebras de seção para cabeçalhos diferentes e fórmulas dentro de células de tabela do Word!",
+      "pegadinhas_classicas": [
+        "Confundir Quebra de Página (Ctrl+Enter) com Quebra de Seção (necessária para mudar orientação de uma página ou ter cabeçalhos independentes).",
+        "Achar que o Word não possui recurso de fórmulas em tabelas (ele usa =SUM(ABOVE/LEFT/BELOW/RIGHT))."
+      ],
+      "checklist_dominio": [
+        "Mapear as guias exatas do Microsoft 365 Word para Colunas (Layout), Cabeçalho (Inserir) e Fórmula em Tabela (Layout contextual)."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_INFO_03",
+      "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+      "bloco": "Bloco III",
+      "disciplina": "Informática",
+      "professor": "Prof. Tiago",
+      "item_edital": "3",
+      "titulo_topico": "MS-Teams: chats, chamadas de áudio e vídeo, criação de grupos, trabalho em equipe: Word, Excel, PowerPoint, SharePoint e OneNote, agendamento de reuniões e gravação.",
+      "subtopicos": [
+        "Estrutura de Equipes (Teams) e Canais (Padrão, Privado, Compartilhado) vs. Chats individuais/em grupo",
+        "Coautoria em tempo real de Word, Excel e PowerPoint dentro do Teams",
+        "Integração nativa: arquivos de canais ficam no SharePoint; arquivos de chat ficam no OneDrive",
+        "Agendamento de reuniões (Calendário, link de convite, lobby) e gravação (armazenada no OneDrive/SharePoint)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Onde ficam salvos os arquivos compartilhados no chat vs. no canal de equipe, permissões de gravação e recursos durante reuniões.",
+      "pegadinhas_classicas": [
+        "Confundir onde são armazenados arquivos de Chat (OneDrive) vs. arquivos de Canal de Equipe (SharePoint)."
+      ],
+      "checklist_dominio": [
+        "Memorizar a regra de armazenamento: Chat = OneDrive; Canal de Equipe = SharePoint."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_INFO_04",
+      "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+      "bloco": "Bloco III",
+      "disciplina": "Informática",
+      "professor": "Prof. Tiago",
+      "item_edital": "4",
+      "titulo_topico": "OneDrive: armazenamento e compartilhamento de arquivos.",
+      "subtopicos": [
+        "Sincronização na nuvem, Arquivos sob Demanda (ícones de status: nuvem azul, círculo verde, círculo verde sólido)",
+        "Opções de compartilhamento (Qualquer pessoa com o link, Pessoas da organização, Pessoas específicas; permissões Pode editar vs. Pode exibir)",
+        "Histórico de versões e Lixeira do OneDrive"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Níveis de permissão de compartilhamento, recuperação de versões anteriores e status de sincronização local.",
+      "pegadinhas_classicas": [
+        "Afirmar que apagar um arquivo sincronizado na pasta local do OneDrive não o remove da nuvem."
+      ],
+      "checklist_dominio": [
+        "Identificar os 3 ícones de status do OneDrive no Explorador de Arquivos."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_INFO_05",
+      "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+      "bloco": "Bloco III",
+      "disciplina": "Informática",
+      "professor": "Prof. Tiago",
+      "item_edital": "5",
+      "titulo_topico": "Correio Eletrônico: uso de correio eletrônico, preparo e envio de mensagens, anexação de arquivos.",
+      "subtopicos": [
+        "Campos de endereçamento: Para (To), Cc (Cópia Carbono) e Cco (Cópia Carbono Oculta)",
+        "Responder vs. Responder a Todos vs. Encaminhar (comportamento dos destinatários e dos anexos)",
+        "Limites de anexo, envio de link do OneDrive e pastas padrão (Caixa de Entrada, Rascunhos, Itens Enviados, Lixo Eletrônico)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Questão clássica sobre quem enxerga quem quando há destinatários em Para, Cc e Cco e alguém clica em 'Responder a Todos'.",
+      "pegadinhas_classicas": [
+        "Achar que 'Responder a Todos' envia resposta também para quem estava em Cco.",
+        "Achar que 'Responder' mantém os anexos originais (apenas 'Encaminhar' mantém os anexos)."
+      ],
+      "checklist_dominio": [
+        "Aplicar matriz de visibilidade Para / Cc / Cco em exercícios de simulação."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_INFO_06",
+      "matriz_id": "MATRIZ_BLOCO3_INFORMATICA",
+      "bloco": "Bloco III",
+      "disciplina": "Informática",
+      "professor": "Prof. Tiago",
+      "item_edital": "6",
+      "titulo_topico": "Internet: navegação internet, conceitos de URL, links, sites, busca e impressão de páginas.",
+      "subtopicos": [
+        "Anatomia da URL (protocolo http/https, domínio, subdomínio, caminho, parâmetros)",
+        "Navegação anônima/InPrivate (o que não salva localmente vs. o que continua visível ao provedor/rede)",
+        "Operadores de busca (aspas exatas \"\", sinal de menos -, site:, filetype:) e atalhos de navegador (Ctrl+T, Ctrl+Shift+T, Ctrl+D, Ctrl+H, Ctrl+J, Ctrl+P)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Limites da navegação anônima, estrutura de URL e atalhos de teclado dos navegadores modernos (Edge/Chrome).",
+      "pegadinhas_classicas": [
+        "Afirmar que o modo anônimo oculta a navegação do provedor de internet ou do administrador da rede corporativa.",
+        "Afirmar que downloads feitos na janela anônima são apagados do computador ao fechar o navegador (apenas o registro do histórico de downloads some)."
+      ],
+      "checklist_dominio": [
+        "Memorizar atalhos universais de navegador (Ctrl+Shift+T reabre aba fechada; Ctrl+H histórico; Ctrl+J downloads)."
+      ]
+    }
+  ]
+}

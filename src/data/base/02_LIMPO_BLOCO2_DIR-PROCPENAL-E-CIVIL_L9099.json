@@ -1,0 +1,385 @@
+{
+  "norma_id": "LEI_9099_1995",
+  "titulo": "Lei nº 9.099/1995 — Juizados Especiais Cíveis e Criminais (Recortes Blocos II.2 e II.3)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco II",
+  "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+  "professor_titular": "Prof. Dr. Henrique / Prof. de Processo Penal",
+  "fonte_arquivo": "01_ORIGINAL_TJSP_DIR-PROCPENAL_L9099.pdf",
+  "sha256_fonte": "23220973109ea5f9a015d7dc7f0a17ca7cb5b3b2bbffcd87cb6dbb8344c214f7",
+  "total_artigos": 12,
+  "artigos": [
+    {
+      "artigo_id": "LEI_9099_1995_1",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [
+        1
+      ],
+      "hierarquia": "CAPÍTULO I - Disposições Gerais",
+      "caput": "Os Juizados Especiais Cíveis e Criminais, órgãos da Justiça Ordinária, serão criados pela União, no Distrito Federal e nos Territórios, e pelos Estados, para conciliação, processo, julgamento e execução, nas causas de sua competência.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 1º. Os Juizados Especiais Cíveis e Criminais, órgãos da Justiça Ordinária, serão criados pela União, no Distrito Federal e nos Territórios, e pelos Estados, para conciliação, processo, julgamento e execução, nas causas de sua competência."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_2",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "2",
+      "rotulo": "Art. 2º",
+      "paginas_pdf": [
+        1
+      ],
+      "hierarquia": "CAPÍTULO I - Disposições Gerais",
+      "caput": "O processo orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, buscando, sempre que possível, a conciliação ou a transação.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 2º. O processo orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, buscando, sempre que possível, a conciliação ou a transação."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_8",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "8",
+      "rotulo": "Art. 8º",
+      "paginas_pdf": [
+        2
+      ],
+      "hierarquia": "Capítulo II - Dos Juizados Especiais Cíveis / Seção III - Das Partes",
+      "caput": "Não poderão ser partes, no processo instituído por esta Lei, o incapaz, o preso, as pessoas jurídicas de direito público, as empresas públicas da União, a massa falida e o insolvente civil.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Somente serão admitidas a propor ação perante o Juizado Especial: (Redação dada pela Lei nº 12.126, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "as pessoas físicas capazes, excluídos os cessionários de direito de pessoas jurídicas; (Incluído pela Lei nº 12.126, de 2009)",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "as pessoas enquadradas como microempreendedores individuais, microempresas e empresas de pequeno porte na forma da Lei Complementar no 123, de 14 de dezembro de 2006; (Redação dada pela Lei Complementar nº 147, de 2014)",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "as pessoas jurídicas qualificadas como Organização da Sociedade Civil de Interesse Público, nos termos da Lei no 9.790, de 23 de março de 1999; (Incluído pela Lei nº 12.126, de 2009)",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "as sociedades de crédito ao microempreendedor, nos termos do art. 1º da Lei no 10.194, de 14 de fevereiro de 2001. (Incluído pela Lei nº 12.126, de 2009)",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O maior de dezoito anos poderá ser autor, independentemente de assistência, inclusive para fins de conciliação.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 8º. Não poderão ser partes, no processo instituído por esta Lei, o incapaz, o preso, as pessoas jurídicas de direito público, as empresas públicas da União, a massa falida e o insolvente civil.",
+        "§ 1º Somente serão admitidas a propor ação perante o Juizado Especial: (Redação dada pela Lei nº 12.126, de 2009)",
+        "I – as pessoas físicas capazes, excluídos os cessionários de direito de pessoas jurídicas; (Incluído pela Lei nº 12.126, de 2009)",
+        "II – as pessoas enquadradas como microempreendedores individuais, microempresas e empresas de pequeno porte na forma da Lei Complementar no 123, de 14 de dezembro de 2006; (Redação dada pela Lei Complementar nº 147, de 2014)",
+        "III – as pessoas jurídicas qualificadas como Organização da Sociedade Civil de Interesse Público, nos termos da Lei no 9.790, de 23 de março de 1999; (Incluído pela Lei nº 12.126, de 2009)",
+        "IV – as sociedades de crédito ao microempreendedor, nos termos do art. 1º da Lei no 10.194, de 14 de fevereiro de 2001. (Incluído pela Lei nº 12.126, de 2009)",
+        "§ 2º O maior de dezoito anos poderá ser autor, independentemente de assistência, inclusive para fins de conciliação."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_9",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "9",
+      "rotulo": "Art. 9º",
+      "paginas_pdf": [
+        2
+      ],
+      "hierarquia": "Capítulo II - Dos Juizados Especiais Cíveis / Seção III - Das Partes",
+      "caput": "Nas causas de valor até vinte salários mínimos, as partes comparecerão pessoalmente, podendo ser assistidas por advogado; nas de valor superior, a assistência é obrigatória.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Sendo facultativa a assistência, se uma das partes comparecer assistida por advogado, ou se o réu for pessoa jurídica ou firma individual, terá a outra parte, se quiser, assistência judiciária prestada por órgão instituído junto ao Juizado Especial, na forma da lei local.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O Juiz alertará as partes da conveniência do patrocínio por advogado, quando a causa o recomendar.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O mandato ao advogado poderá ser verbal, salvo quanto aos poderes especiais.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "O réu, sendo pessoa jurídica ou titular de firma individual, poderá ser representado por preposto credenciado, munido de carta de preposição com poderes para transigir, sem haver necessidade de vínculo empregatício. (Redação dada pela Lei nº 12.137, de 2009)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 9º. Nas causas de valor até vinte salários mínimos, as partes comparecerão pessoalmente, podendo ser assistidas por advogado; nas de valor superior, a assistência é obrigatória.",
+        "§ 1º Sendo facultativa a assistência, se uma das partes comparecer assistida por advogado, ou se o réu for pessoa jurídica ou firma individual, terá a outra parte, se quiser, assistência judiciária prestada por órgão instituído junto ao Juizado Especial, na forma da lei local.",
+        "§ 2º O Juiz alertará as partes da conveniência do patrocínio por advogado, quando a causa o recomendar.",
+        "§ 3º O mandato ao advogado poderá ser verbal, salvo quanto aos poderes especiais.",
+        "§ 4º O réu, sendo pessoa jurídica ou titular de firma individual, poderá ser representado por preposto credenciado, munido de carta de preposição com poderes para transigir, sem haver necessidade de vínculo empregatício. (Redação dada pela Lei nº 12.137, de 2009)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_18",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "18",
+      "rotulo": "Art. 18",
+      "paginas_pdf": [
+        3,
+        4
+      ],
+      "hierarquia": "Capítulo II - Dos Juizados Especiais Cíveis / Seção VI - Das Citações e Intimações",
+      "caput": "A citação far-se-á:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "por correspondência, com aviso de recebimento em mão própria;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "A citação conterá cópia do pedido inicial, dia e hora para comparecimento do citando e advertência de que, não comparecendo este, considerar-se-ão verdadeiras as alegações iniciais, e será proferido julgamento, de plano.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Não se fará citação por edital.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O comparecimento espontâneo suprirá a falta ou nulidade da citação.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 18. A citação far-se-á:",
+        "I – por correspondência, com aviso de recebimento em mão própria;",
+        "II – tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado;",
+        "III – sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória.",
+        "§ 1º A citação conterá cópia do pedido inicial, dia e hora para comparecimento do citando e advertência de que, não comparecendo este, considerar-se-ão verdadeiras as alegações iniciais, e será proferido julgamento, de plano.",
+        "§ 2º Não se fará citação por edital.",
+        "§ 3º O comparecimento espontâneo suprirá a falta ou nulidade da citação."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_19",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "19",
+      "rotulo": "Art. 19",
+      "paginas_pdf": [
+        4
+      ],
+      "hierarquia": "Capítulo II - Dos Juizados Especiais Cíveis / Seção VI - Das Citações e Intimações",
+      "caput": "As intimações serão feitas na forma prevista para citação, ou por qualquer outro meio idôneo de comunicação.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Dos atos praticados na audiência, considerar-se-ão desde logo cientes as partes.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "As partes comunicarão ao juízo as mudanças de endereço ocorridas no curso do processo, reputando-se eficazes as intimações enviadas ao local anteriormente indicado, na ausência da comunicação.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 19. As intimações serão feitas na forma prevista para citação, ou por qualquer outro meio idôneo de comunicação.",
+        "§ 1º Dos atos praticados na audiência, considerar-se-ão desde logo cientes as partes.",
+        "§ 2º As partes comunicarão ao juízo as mudanças de endereço ocorridas no curso do processo, reputando-se eficazes as intimações enviadas ao local anteriormente indicado, na ausência da comunicação."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_60",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "60",
+      "rotulo": "Art. 60",
+      "paginas_pdf": [
+        8,
+        9
+      ],
+      "hierarquia": "Capítulo III - Dos Juizados Especiais Criminais",
+      "caput": "O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência. (Redação dada pela Lei nº 11.313, de 2006)",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Na reunião de processos, perante o juízo comum ou o tribunal do júri, decorrentes da aplicação das regras de conexão e continência, observar-se-ão os institutos da transação penal e da composição dos danos civis. (Incluído pela Lei nº 11.313, de 2006)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 60. O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência. (Redação dada pela Lei nº 11.313, de 2006)",
+        "Parágrafo único. Na reunião de processos, perante o juízo comum ou o tribunal do júri, decorrentes da aplicação das regras de conexão e continência, observar-se-ão os institutos da transação penal e da composição dos danos civis. (Incluído pela Lei nº 11.313, de 2006)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_61",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "61",
+      "rotulo": "Art. 61",
+      "paginas_pdf": [
+        9
+      ],
+      "hierarquia": "Capítulo III - Dos Juizados Especiais Criminais",
+      "caput": "Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 (dois) anos, cumulada ou não com multa. (Redação dada pela Lei nº 11.313, de 2006)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 61. Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 (dois) anos, cumulada ou não com multa. (Redação dada pela Lei nº 11.313, de 2006)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_62",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "62",
+      "rotulo": "Art. 62",
+      "paginas_pdf": [
+        9
+      ],
+      "hierarquia": "Capítulo III - Dos Juizados Especiais Criminais",
+      "caput": "O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade. (Redação dada pela Lei nº 13.603, de 2018)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 62. O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade. (Redação dada pela Lei nº 13.603, de 2018)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_66",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "66",
+      "rotulo": "Art. 66",
+      "paginas_pdf": [
+        9
+      ],
+      "hierarquia": "Capítulo III - Dos Juizados Especiais Criminais / Seção I - Da Competência e dos Atos Processuais",
+      "caput": "A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo comum para adoção do procedimento previsto em lei.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 66. A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado.",
+        "Parágrafo único. Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo comum para adoção do procedimento previsto em lei."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_67",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "67",
+      "rotulo": "Art. 67",
+      "paginas_pdf": [
+        9
+      ],
+      "hierarquia": "Capítulo III - Dos Juizados Especiais Criminais / Seção I - Da Competência e dos Atos Processuais",
+      "caput": "A intimação far-se-á por correspondência, com aviso de recebimento pessoal ou, tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado, ou, sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória, ou ainda por qualquer meio idôneo de comunicação.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Dos atos praticados em audiência considerar-se-ão desde logo cientes as partes, os interessados e defensores.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 67. A intimação far-se-á por correspondência, com aviso de recebimento pessoal ou, tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado, ou, sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória, ou ainda por qualquer meio idôneo de comunicação.",
+        "Parágrafo único. Dos atos praticados em audiência considerar-se-ão desde logo cientes as partes, os interessados e defensores."
+      ]
+    },
+    {
+      "artigo_id": "LEI_9099_1995_68",
+      "norma_id": "LEI_9099_1995",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil e Penal (Juizados Especiais)",
+      "professor": "Prof. Dr. Henrique / Prof. de Processo Penal",
+      "artigo": "68",
+      "rotulo": "Art. 68",
+      "paginas_pdf": [
+        9
+      ],
+      "hierarquia": "Capítulo III - Dos Juizados Especiais Criminais / Seção I - Da Competência e dos Atos Processuais",
+      "caput": "Do ato de intimação do autor do fato e do mandado de citação do acusado, constará a necessidade de seu comparecimento acompanhado de advogado, com a advertência de que, na sua falta, ser-lhe-á designado defensor público.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 68. Do ato de intimação do autor do fato e do mandado de citação do acusado, constará a necessidade de seu comparecimento acompanhado de advogado, com a advertência de que, na sua falta, ser-lhe-á designado defensor público."
+      ]
+    }
+  ]
+}

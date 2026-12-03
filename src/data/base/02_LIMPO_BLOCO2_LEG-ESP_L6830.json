@@ -1,0 +1,352 @@
+{
+  "norma_id": "LEI_6830_1980",
+  "titulo": "Lei de Execução Fiscal — Lei nº 6.830/1980 (Recorte Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco II",
+  "disciplina": "Legislação Especial",
+  "professor_titular": "Prof. de Legislação Especial",
+  "fonte_arquivo": "lei-6830-22-setembro-1980-366127-normaatualizada-pl.doc",
+  "sha256_fonte": "9a9a96858f0ebae5d6b4d6c8fbe5277f5681550b1f5ca86bca61f8b13581a970",
+  "total_artigos": 6,
+  "artigos": [
+    {
+      "artigo_id": "LEI_6830_1980_1",
+      "norma_id": "LEI_6830_1980",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [],
+      "hierarquia": "",
+      "caput": "A execução judicial para cobrança da Dívida Ativa da União, dos Estados, do Distrito Federal, dos Municípios e respectivas autarquias será regida por esta Lei e, subsidiariamente, pelo Código de Processo Civil.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 1º. A execução judicial para cobrança da Dívida Ativa da União, dos Estados, do Distrito Federal, dos Municípios e respectivas autarquias será regida por esta Lei e, subsidiariamente, pelo Código de Processo Civil."
+      ]
+    },
+    {
+      "artigo_id": "LEI_6830_1980_2",
+      "norma_id": "LEI_6830_1980",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "2",
+      "rotulo": "Art. 2º",
+      "paginas_pdf": [],
+      "hierarquia": "",
+      "caput": "Constitui Dívida Ativa da Fazenda Pública aquela definida como tributária ou não tributária na Lei nº 4.320, de 17 de março de 1964, com as alterações posteriores, que estatui normas gerais de direito financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Qualquer valor, cuja cobrança seja atribuída por lei às entidades de que trata o art. 1º, será considerado Dívida Ativa da Fazenda Pública.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "A Dívida Ativa da Fazenda Pública, compreendendo a tributária e a não tributária, abrange atualização monetária, juros e multa de mora e demais encargos previstos em lei ou contrato.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "A inscrição, que se constitui no ato de controle administrativo da legalidade, será feita pelo órgão competente para apurar a liquidez e certeza do crédito e suspenderá a prescrição, para todos os efeitos de direito, por 180 dias, ou até a distribuição da execução fiscal, se esta ocorrer antes de findo aquele prazo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "A Dívida Ativa da União será a apurada e inscrita na Procuradoria da Fazenda Nacional.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "O Termo de Inscrição de Dívida Ativa deverá conter:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "o nome do devedor, dos co-responsáveis e, sempre que conhecido, o domicílio ou residência de um e de outros;",
+          "vinculado_a": "§ 5º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "o valor originário da dívida, bem como o termo inicial e a forma de calcular os juros de mora e demais encargos previstos em lei ou contrato;",
+          "vinculado_a": "§ 5º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "a origem, a natureza e o fundamento legal ou contratual da dívida;",
+          "vinculado_a": "§ 5º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "a indicação, se for o caso, de estar a dívida sujeita à atualização monetária, bem como o respectivo fundamento legal e o termo inicial para o cálculo;",
+          "vinculado_a": "§ 5º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "a data e o número da inscrição, no Registro de Dívida Ativa; e VI - o número do processo administrativo ou do auto de infração, se neles estiver apurado o valor da dívida.",
+          "vinculado_a": "§ 5º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 6º",
+          "texto": "A Certidão de Dívida Ativa conterá os mesmos elementos do Termo de Inscrição e será autenticada pela autoridade competente.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 7º",
+          "texto": "O Termo de Inscrição e a Certidão de Dívida Ativa poderão ser preparados e numerados por processo manual, mecânico ou eletrônico.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 8º",
+          "texto": "Até a decisão de primeira instância, a Certidão de Dívida Ativa poderá ser emendada ou substituída, assegurada ao executado a devolução do prazo para embargos.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 9º",
+          "texto": "O prazo para a cobrança das contribuições previdenciárias continua a ser o estabelecido no art. 144 da Lei nº 3.807, de 26 de agosto de 1960.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 2º. Constitui Dívida Ativa da Fazenda Pública aquela definida como tributária ou não tributária na Lei nº 4.320, de 17 de março de 1964, com as alterações posteriores, que estatui normas gerais de direito financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal.",
+        "§ 1º Qualquer valor, cuja cobrança seja atribuída por lei às entidades de que trata o art. 1º, será considerado Dívida Ativa da Fazenda Pública.",
+        "§ 2º A Dívida Ativa da Fazenda Pública, compreendendo a tributária e a não tributária, abrange atualização monetária, juros e multa de mora e demais encargos previstos em lei ou contrato.",
+        "§ 3º A inscrição, que se constitui no ato de controle administrativo da legalidade, será feita pelo órgão competente para apurar a liquidez e certeza do crédito e suspenderá a prescrição, para todos os efeitos de direito, por 180 dias, ou até a distribuição da execução fiscal, se esta ocorrer antes de findo aquele prazo.",
+        "§ 4º A Dívida Ativa da União será a apurada e inscrita na Procuradoria da Fazenda Nacional.",
+        "§ 5º O Termo de Inscrição de Dívida Ativa deverá conter:",
+        "I – o nome do devedor, dos co-responsáveis e, sempre que conhecido, o domicílio ou residência de um e de outros;",
+        "II – o valor originário da dívida, bem como o termo inicial e a forma de calcular os juros de mora e demais encargos previstos em lei ou contrato;",
+        "III – a origem, a natureza e o fundamento legal ou contratual da dívida;",
+        "IV – a indicação, se for o caso, de estar a dívida sujeita à atualização monetária, bem como o respectivo fundamento legal e o termo inicial para o cálculo;",
+        "V – a data e o número da inscrição, no Registro de Dívida Ativa; e VI - o número do processo administrativo ou do auto de infração, se neles estiver apurado o valor da dívida.",
+        "§ 6º A Certidão de Dívida Ativa conterá os mesmos elementos do Termo de Inscrição e será autenticada pela autoridade competente.",
+        "§ 7º O Termo de Inscrição e a Certidão de Dívida Ativa poderão ser preparados e numerados por processo manual, mecânico ou eletrônico.",
+        "§ 8º Até a decisão de primeira instância, a Certidão de Dívida Ativa poderá ser emendada ou substituída, assegurada ao executado a devolução do prazo para embargos.",
+        "§ 9º O prazo para a cobrança das contribuições previdenciárias continua a ser o estabelecido no art. 144 da Lei nº 3.807, de 26 de agosto de 1960."
+      ]
+    },
+    {
+      "artigo_id": "LEI_6830_1980_7",
+      "norma_id": "LEI_6830_1980",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "7",
+      "rotulo": "Art. 7º",
+      "paginas_pdf": [],
+      "hierarquia": "",
+      "caput": "O despacho do Juiz que deferir a inicial importa em ordem para:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "citação, pelas sucessivas modalidades previstas no art. 8º;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "penhora, se não for paga a dívida, nem garantida a execução, por meio de depósito, fiança ou seguro garantia; (Inciso com redação dada pela Lei nº 13.043, de 13/11/2014) III - arresto, se o executado não tiver domicílio ou dele se ocultar;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "registro da penhora ou do arresto, independentemente do pagamento de custas ou outras despesas, observado o disposto no art. 14; e V - avaliação dos bens penhorados ou arrestados.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 7º. O despacho do Juiz que deferir a inicial importa em ordem para:",
+        "I – citação, pelas sucessivas modalidades previstas no art. 8º;",
+        "II – penhora, se não for paga a dívida, nem garantida a execução, por meio de depósito, fiança ou seguro garantia; (Inciso com redação dada pela Lei nº 13.043, de 13/11/2014) III - arresto, se o executado não tiver domicílio ou dele se ocultar;",
+        "IV – registro da penhora ou do arresto, independentemente do pagamento de custas ou outras despesas, observado o disposto no art. 14; e V - avaliação dos bens penhorados ou arrestados."
+      ]
+    },
+    {
+      "artigo_id": "LEI_6830_1980_8",
+      "norma_id": "LEI_6830_1980",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "8",
+      "rotulo": "Art. 8º",
+      "paginas_pdf": [],
+      "hierarquia": "",
+      "caput": "O executado será citado para, no prazo de 5 (cinco) dias, pagar a dívida com os juros e multa de mora e encargos indicados na Certidão de Dívida Ativa, ou garantir a execução, observadas as seguintes normas:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "a citação será feita pelo correio, com aviso de recepção, se a Fazenda Pública não a requerer por outra forma;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "a citação pelo correio considera-se feita na data da entrega da carta no endereço do executado, ou, se a data for omitida, no aviso de recepção, 10 (dez) dias após a entrega da carta à agência postal;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "se o aviso de recepção não retornar no prazo de 15 (quinze) dias da entrega da carta à agência postal, a citação será feita por Oficial de Justiça ou por edital;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "o edital de citação será afixado na sede do Juízo, publicado uma só vez no órgão oficial, gratuitamente, como expediente judiciário, com o prazo de 30 (trinta) dias, e conterá, apenas, a indicação da exeqüente, o nome do devedor e dos co-responsáveis, a quantia devida, a natureza da dívida, a data e o número da inscrição no Registro da Dívida Ativa, o prazo e o endereço da sede do Juízo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O executado ausente do País será citado por edital, com prazo de 60 (sessenta) dias.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O despacho do Juiz, que ordenar a citação, interrompe a prescrição.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 8º. O executado será citado para, no prazo de 5 (cinco) dias, pagar a dívida com os juros e multa de mora e encargos indicados na Certidão de Dívida Ativa, ou garantir a execução, observadas as seguintes normas:",
+        "I – a citação será feita pelo correio, com aviso de recepção, se a Fazenda Pública não a requerer por outra forma;",
+        "II – a citação pelo correio considera-se feita na data da entrega da carta no endereço do executado, ou, se a data for omitida, no aviso de recepção, 10 (dez) dias após a entrega da carta à agência postal;",
+        "III – se o aviso de recepção não retornar no prazo de 15 (quinze) dias da entrega da carta à agência postal, a citação será feita por Oficial de Justiça ou por edital;",
+        "IV – o edital de citação será afixado na sede do Juízo, publicado uma só vez no órgão oficial, gratuitamente, como expediente judiciário, com o prazo de 30 (trinta) dias, e conterá, apenas, a indicação da exeqüente, o nome do devedor e dos co-responsáveis, a quantia devida, a natureza da dívida, a data e o número da inscrição no Registro da Dívida Ativa, o prazo e o endereço da sede do Juízo.",
+        "§ 1º O executado ausente do País será citado por edital, com prazo de 60 (sessenta) dias.",
+        "§ 2º O despacho do Juiz, que ordenar a citação, interrompe a prescrição."
+      ]
+    },
+    {
+      "artigo_id": "LEI_6830_1980_11",
+      "norma_id": "LEI_6830_1980",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "11",
+      "rotulo": "Art. 11",
+      "paginas_pdf": [],
+      "hierarquia": "",
+      "caput": "A penhora ou arresto de bens obedecerá à seguinte ordem:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "dinheiro;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "título da dívida pública, bem como título de crédito, que tenham cotação em bolsa;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "pedras e metais preciosos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "imóveis;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "navios e aeronaves;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "veículos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "móveis ou semoventes; e VIII - direitos e ações.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Excepcionalmente, a penhora poderá recair sobre estabelecimento comercial, industrial ou agrícola, bem como em plantações ou edifícios em construção.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "A penhora efetuada em dinheiro será convertida no depósito de que trata o inciso I do art. 9º.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O Juiz ordenará a remoção do bem penhorado para depósito judicial, particular ou da Fazenda Pública exeqüente, sempre que esta o requerer, em qualquer fase do processo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 11. A penhora ou arresto de bens obedecerá à seguinte ordem:",
+        "I – dinheiro;",
+        "II – título da dívida pública, bem como título de crédito, que tenham cotação em bolsa;",
+        "III – pedras e metais preciosos;",
+        "IV – imóveis;",
+        "V – navios e aeronaves;",
+        "VI – veículos;",
+        "VII – móveis ou semoventes; e VIII - direitos e ações.",
+        "§ 1º Excepcionalmente, a penhora poderá recair sobre estabelecimento comercial, industrial ou agrícola, bem como em plantações ou edifícios em construção.",
+        "§ 2º A penhora efetuada em dinheiro será convertida no depósito de que trata o inciso I do art. 9º.",
+        "§ 3º O Juiz ordenará a remoção do bem penhorado para depósito judicial, particular ou da Fazenda Pública exeqüente, sempre que esta o requerer, em qualquer fase do processo."
+      ]
+    },
+    {
+      "artigo_id": "LEI_6830_1980_37",
+      "norma_id": "LEI_6830_1980",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "37",
+      "rotulo": "Art. 37",
+      "paginas_pdf": [],
+      "hierarquia": "",
+      "caput": "O Auxiliar de Justiça que, por ação ou omissão, culposa ou dolosa, prejudicar a execução, será responsabilizado, civil, penal e administrativamente.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "O Oficial de Justiça deverá efetuar, em 10 (dez) dias, as diligências que lhe forem ordenadas, salvo motivo de força maior devidamente justificado perante o Juízo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 37. O Auxiliar de Justiça que, por ação ou omissão, culposa ou dolosa, prejudicar a execução, será responsabilizado, civil, penal e administrativamente.",
+        "Parágrafo único. O Oficial de Justiça deverá efetuar, em 10 (dez) dias, as diligências que lhe forem ordenadas, salvo motivo de força maior devidamente justificado perante o Juízo."
+      ]
+    }
+  ]
+}

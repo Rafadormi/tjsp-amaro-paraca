@@ -1,0 +1,131 @@
+{
+  "matriz_id": "MATRIZ_BLOCO3_ATUALIDADES_2026",
+  "tipo_base": "matriz_nao_normativa",
+  "titulo": "Atualidades (1º Semestre de 2026 até 19/10/2026) — Matriz Temática (Anexo VIII — Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco III",
+  "disciplina": "Atualidades",
+  "professor_titular": "Prof. de Atualidades/PCD",
+  "questoes_prova": 3,
+  "regras_eliminatorias": [
+    "Compõe o Bloco III (15 questões totais) junto com Matemática/RLM (7) e Informática (5); não pode zerar o bloco.",
+    "Recorte temporal estrito do Edital: fatos divulgados a partir do 1º semestre de 2026 até a publicação do edital (19/10/2026), somados aos artigos 1º a 13, 34 a 38 e 79 a 87 da Lei nº 13.146/2015 (já autenticada em 02_LIMPO_BLOCO3_ATUALIDADES_L13146.json)."
+  ],
+  "fonte_arquivo": "01_ORIGINAL_TJSP_EDITAL_01_2026_ANEXO_VIII_PAG30_31.pdf",
+  "sha256_fonte": "9537e50e6ab2ac5bf84eb3b6a55a2468ccd8a5bdf547cb4a41bc0cf92d10e0b4",
+  "total_topicos": 5,
+  "topicos": [
+    {
+      "topico_id": "BLOCO3_ATUAL_01",
+      "matriz_id": "MATRIZ_BLOCO3_ATUALIDADES_2026",
+      "bloco": "Bloco III",
+      "disciplina": "Atualidades",
+      "professor": "Prof. de Atualidades/PCD",
+      "item_edital": "1.1",
+      "titulo_topico": "Política Nacional, Instituições e Eleições Gerais de 2026 (Jan/2026 a Out/2026)",
+      "subtopicos": [
+        "Ciclo eleitoral brasileiro de outubro de 2026 (regras eleitorais, combate à desinformação/IA nas eleições, atuação do TSE)",
+        "Principais reformas institucionais, transição da Reforma Tributária (início da fase de testes CBS/IBS em 2026) e pautas do Congresso/STF no período"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "A VUNESP cobra fatos objetivos amplamente noticiados na grande imprensa nacional (G1, Folha, Estadão, Agência Brasil), evitando polêmicas partidárias subjetivas.",
+      "pegadinhas_classicas": [
+        "Alternativas que misturam datas ou atribuições de órgãos públicos ou trocam o ano de vigência de regras de transição."
+      ],
+      "checklist_dominio": [
+        "Revisar boletim factual fechado de janeiro a outubro de 2026 sem extrapolar para eventos posteriores a 19/10/2026."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_ATUAL_02",
+      "matriz_id": "MATRIZ_BLOCO3_ATUALIDADES_2026",
+      "bloco": "Bloco III",
+      "disciplina": "Atualidades",
+      "professor": "Prof. de Atualidades/PCD",
+      "item_edital": "1.2",
+      "titulo_topico": "Economia Brasileira e Internacional (1º Semestre/2026 a Out/2026)",
+      "subtopicos": [
+        "Política monetária (Copom/Selic), inflação (IPCA), mercado de trabalho e balança comercial brasileira em 2026",
+        "Relações comerciais internacionais (Mercosul-União Europeia, BRICS, tarifas comerciais globais e transição energética)"
+      ],
+      "peso_estrategico_vunesp": "medio",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Indicadores macroeconômicos de destaque na mídia nacional e acordos comerciais de grande repercussão.",
+      "pegadinhas_classicas": [
+        "Inverter tendências (ex.: afirmar queda quando houve alta registrada no período)."
+      ],
+      "checklist_dominio": [
+        "Consultar síntese objetiva dos marcos econômicos de jan–out/2026."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_ATUAL_03",
+      "matriz_id": "MATRIZ_BLOCO3_ATUALIDADES_2026",
+      "bloco": "Bloco III",
+      "disciplina": "Atualidades",
+      "professor": "Prof. de Atualidades/PCD",
+      "item_edital": "1.3",
+      "titulo_topico": "Geopolítica e Conflitos Internacionais (1º Semestre/2026 a Out/2026)",
+      "subtopicos": [
+        "Desdobramentos dos conflitos no Leste Europeu e no Oriente Médio em 2026",
+        "Cúpulas multilaterais (ONU, G20, COP) e relações diplomáticas do Brasil na América do Sul"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Questões contextuais que identificam países envolvidos, organismos internacionais e acordos firmados no período.",
+      "pegadinhas_classicas": [
+        "Trocar nomes de tratados, capitais ou organismos internacionais."
+      ],
+      "checklist_dominio": [
+        "Mapear os 5 principais focos geopolíticos noticiados entre jan/2026 e out/2026."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_ATUAL_04",
+      "matriz_id": "MATRIZ_BLOCO3_ATUALIDADES_2026",
+      "bloco": "Bloco III",
+      "disciplina": "Atualidades",
+      "professor": "Prof. de Atualidades/PCD",
+      "item_edital": "1.4",
+      "titulo_topico": "Sociedade, Meio Ambiente, Ciência e Tecnologia (1º Semestre/2026 a Out/2026)",
+      "subtopicos": [
+        "Eventos climáticos extremos, políticas ambientais e desmatamento no Brasil (Amazônia/Pantanal/Cerrado) em 2026",
+        "Regulação e impactos da Inteligência Artificial, saúde pública e segurança digital"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Temas socioambientais e tecnológicos ligados ao serviço público e à cidadania.",
+      "pegadinhas_classicas": [
+        "Atribuir metas ou dados de um bioma a outro."
+      ],
+      "checklist_dominio": [
+        "Revisar boletim socioambiental e tecnológico de 2026."
+      ]
+    },
+    {
+      "topico_id": "BLOCO3_ATUAL_05",
+      "matriz_id": "MATRIZ_BLOCO3_ATUALIDADES_2026",
+      "bloco": "Bloco III",
+      "disciplina": "Atualidades",
+      "professor": "Prof. de Atualidades/PCD",
+      "item_edital": "2",
+      "titulo_topico": "Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015 — arts. 1º a 13; 34 a 38; 79 a 87) — Vínculo Normativo",
+      "subtopicos": [
+        "Disposições Preliminares, Igualdade e Não Discriminação, Atendimento Prioritário (arts. 1º a 13)",
+        "Direito ao Trabalho e Habilitação/Reabilitação Profissional (arts. 34 a 38)",
+        "Acesso à Justiça e Reconhecimento Igual perante a Lei — Curatela e Tomada de Decisão Apoiada (arts. 79 a 87)"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Em 3 questões de Atualidades, tradicionalmente 1 a 2 são de letra de lei do Estatuto da Pessoa com Deficiência! Foco máximo nos arts. 79 a 87 (Acesso à Justiça, deveres dos servidores e auxiliares da justiça) e atendimento prioritário (art. 9º).",
+      "pegadinhas_classicas": [
+        "Afirmar que a curatela afeta atos existenciais (casamento, sexualidade, voto, trabalho) — pela LBI, a curatela afeta tão somente os atos relacionados aos direitos de natureza patrimonial e negocial (art. 85).",
+        "Confundir Tomada de Decisão Apoiada (requerida pela própria pessoa com deficiência, com 2 pessoas idôneas) com Curatela (medida extraordinária)."
+      ],
+      "checklist_dominio": [
+        "Estudar os artigos literais na base normativa 02_LIMPO_BLOCO3_ATUALIDADES_L13146.json vinculada a este tópico."
+      ]
+    }
+  ]
+}

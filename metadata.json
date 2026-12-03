@@ -1,0 +1,6 @@
+{
+  "name": "AMARO PARACA NORMA — Estudo Principal",
+  "description": "Plataforma de estudo jurídico estratégico para concursos VUNESP com Lei Seca comentada, questões com ferramenta de riscar alternativas, flashcards e telemetria de rotina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

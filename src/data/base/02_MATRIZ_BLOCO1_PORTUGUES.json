@@ -1,0 +1,350 @@
+{
+  "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+  "tipo_base": "matriz_nao_normativa",
+  "titulo": "Língua Portuguesa — Conteúdo Programático Estruturado (Anexo VIII — Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco I",
+  "disciplina": "Língua Portuguesa",
+  "professor_titular": "Profa. Helena",
+  "questoes_prova": 15,
+  "peso_percentual_prova": 21.43,
+  "regras_eliminatorias": [
+    "Exige mínimo de 50% de acertos no Bloco I (8 de 15 questões).",
+    "1º critério oficial de desempate na classificação da prova objetiva (funil Top 15 — 41ª CJ Ribeirão Preto).",
+    "Meta estratégica: 13 a 14 acertos (45 min/dia obrigatórios na rotina)."
+  ],
+  "fonte_arquivo": "01_ORIGINAL_TJSP_EDITAL_01_2026_ANEXO_VIII_PAG30_31.pdf",
+  "sha256_fonte": "9537e50e6ab2ac5bf84eb3b6a55a2468ccd8a5bdf547cb4a41bc0cf92d10e0b4",
+  "total_topicos": 13,
+  "topicos": [
+    {
+      "topico_id": "BLOCO1_PORT_01",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "1",
+      "titulo_topico": "Análise, compreensão e interpretação de diversos tipos de textos verbais, não verbais, literários e não literários.",
+      "subtopicos": [
+        "Leitura analítica de textos jornalísticos, crônicas contemporâneas e charges/tirinhas (gênero clássico da abertura de prova VUNESP)",
+        "Diferenciação entre compreensão (o que está escrito) e interpretação (o que se conclui sem extrapolar)",
+        "Identificação de ironia, humor crítico e crítica social em textos não verbais e mistos"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "A VUNESP abre a prova com 1 tirinha/charge (2 a 3 questões) seguida de 1 texto dissertativo ou crônica (4 a 6 questões), cobrando paráfrase fiel e relação entre imagem e legenda.",
+      "pegadinhas_classicas": [
+        "Alternativas que extrapolam o texto com generalizações ('sempre', 'todos', 'nunca', 'exclusivamente').",
+        "Alternativas que reproduzem palavras exatas do texto, mas invertem a relação de causa e consequência.",
+        "Redução do sentido de uma charge apenas ao aspecto literal do desenho, ignorando a crítica implícita."
+      ],
+      "checklist_dominio": [
+        "Sublinhar palavras restritivas ou absolutas nas alternativas antes de marcar.",
+        "Conferir se a conclusão cabe 100% dentro das premissas do texto-base (auditoria de evidência)."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_02",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "2",
+      "titulo_topico": "Informações literais e inferências possíveis.",
+      "subtopicos": [
+        "Localização de dados explícitos e paráfrase semântica",
+        "Pressupostos (marcadores linguísticos internos) vs. Subentendidos (dedução contextual)",
+        "Limites lógicos da inferência válida"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Enunciados com 'De acordo com o texto, infere-se que...' ou 'O autor permite concluir que...'.",
+      "pegadinhas_classicas": [
+        "Confundir opinião de terceiro citado no texto com a tese do próprio autor.",
+        "Transformar uma possibilidade ('pode ocorrer') em certeza ('ocorrerá')."
+      ],
+      "checklist_dominio": [
+        "Separar voz do autor vs. voz de personagens/fontes citadas.",
+        "Validar cada inferência apontando a linha exata do texto que a sustenta."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_03",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "3",
+      "titulo_topico": "Ponto de vista do autor.",
+      "subtopicos": [
+        "Identificação da tese central e intenção comunicativa",
+        "Modalizadores discursivos (advérbios, adjetivos valorativos, modos verbais)",
+        "Tom do texto: crítico, irônico, objetivo, elogioso ou cético"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Cobrança sobre a postura do enunciador diante do tema debatido na crônica ou artigo de opinião.",
+      "pegadinhas_classicas": [
+        "Confundir apresentação de contra-argumento (concessão) com adesão do autor àquela ideia."
+      ],
+      "checklist_dominio": [
+        "Mapear conectivos concessivos ('embora', 'ainda que', 'conquanto') que introduzem o ponto de vista oposto ao do autor."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_04",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "4",
+      "titulo_topico": "Estruturação do texto: relações entre ideias; recursos de coesão.",
+      "subtopicos": [
+        "Coesão referencial: pronomes demonstrativos (este/esse/aquele), relativos (que, o qual, cujo, onde) e pessoais",
+        "Coesão sequencial: valores semânticos das conjunções coordenativas e subordinativas",
+        "Reescrita de períodos mantendo o sentido original e a correção gramatical"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Questões clássicas pedindo substituição de conectivo sem alteração de sentido (ex.: 'visto que' por 'uma vez que'; 'contudo' por 'entretanto') e identificação do referente de pronomes.",
+      "pegadinhas_classicas": [
+        "Trocar conjunção conclusiva ('portanto', 'logo') por explicativa ('pois' antes do verbo, 'porque').",
+        "Trocar 'onde' (lugar físico/virtual fixo) por 'aonde' (movimento) ou usá-lo para tempo/situação abstrata.",
+        "Confundir 'este' (catafórico / próximo no texto) com 'esse' (anafórico / retomada)."
+      ],
+      "checklist_dominio": [
+        "Dominar tabela completa de conectivos (causa, consequência, concessão, condição, finalidade, adversidade, conclusão).",
+        "Testar substituições diretamente na frase original verificando sentido + pontuação."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_05",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "5",
+      "titulo_topico": "Significação contextual de palavras e expressões.",
+      "subtopicos": [
+        "Polissemia e vocabulário culto recorrente na VUNESP",
+        "Substituição lexical mantendo coerência contextual",
+        "Parônimos e homônimos (ratificar/retificar, eminente/iminente, vultoso/vultuoso, discriminar/descriminar)"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Questão com 2 ou 3 termos destacados no texto pedindo o par/trio equivalente no contexto.",
+      "pegadinhas_classicas": [
+        "Oferecer um sinônimo de dicionário que funciona em outros contextos, mas destoa do sentido específico daquela frase."
+      ],
+      "checklist_dominio": [
+        "Substituir a palavra na frase e reler o período inteiro antes de confirmar."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_06",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "6",
+      "titulo_topico": "Sinônimos e antônimos.",
+      "subtopicos": [
+        "Relações de sinonímia e antonímia no contexto",
+        "Prefixos de negação e oposição (in-, des-, a-, anti-, contra-)"
+      ],
+      "peso_estrategico_vunesp": "medio",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Identificação de termos de sentido equivalente ou oposto dentro de trechos selecionados.",
+      "pegadinhas_classicas": [
+        "Inverter o comando da questão (pedir antônimo e o candidato marcar sinônimo por pressa)."
+      ],
+      "checklist_dominio": [
+        "Circular palavras-chave do enunciado ('equivalente', 'contrário', 'oposto')."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_07",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "7",
+      "titulo_topico": "Sentido próprio e figurado das palavras.",
+      "subtopicos": [
+        "Denotação (sentido literal/próprio) vs. Conotação (sentido figurado/metafórico)",
+        "Principais figuras de linguagem cobradas pela VUNESP: metáfora, metonímia, ironia, hipérbole, eufemismo, antítese e personificação"
+      ],
+      "peso_estrategico_vunesp": "alto",
+      "formato_visual_recomendado": "folha_a4",
+      "foco_vunesp": "Questão perguntando qual alternativa apresenta expressão empregada em sentido figurado (ou próprio).",
+      "pegadinhas_classicas": [
+        "Confundir expressão idiomática cotidiana desgastada com sentido literal."
+      ],
+      "checklist_dominio": [
+        "Aplicar o teste de literalidade física/objetiva da palavra na frase."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_08",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "8",
+      "titulo_topico": "Classes de palavras: emprego e sentido que imprimem às relações que estabelecem: substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição e conjunção.",
+      "subtopicos": [
+        "Valores semânticos e sintáticos de 'que' e 'se' (pronome relativo, conjunção integrante, partícula apassivadora, índice de indeterminação do sujeito)",
+        "Tempos e modos verbais (pretérito imperfeito vs. perfeito, futuro do pretérito, subjuntivo) e correlação verbal",
+        "Flexão de verbos irregulares e defectivos (ver, vir, ter, pôr, intervir, requerer, manter, reaver)",
+        "Advérbios e locuções adverbiais (intensidade, modo, tempo, negação, dúvida) e preposições"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Correlação de tempos verbais, conjugação de verbos derivados de 'ter/vir/pôr/ver' e papel sintático-semântico de pronomes e advérbios.",
+      "pegadinhas_classicas": [
+        "Usar 'se ele ver' ou 'se ele vir' incorretamente (Futuro do Subjuntivo: quando ele vir / se ele vier).",
+        "Usar 'eles intervêm' vs. 'ele intervém' (acentuação diferencial e derivação de 'vir').",
+        "Confundir adjetivo adverbializado (invariável) com adjetivo comum (variável)."
+      ],
+      "checklist_dominio": [
+        "Dominar conjugação completa dos derivados de TER, VIR, PÔR e VER.",
+        "Identificar funções do 'SE' (VTD + se = voz passiva; VTI/VI/VL + se = sujeito indeterminado)."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_09",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "9",
+      "titulo_topico": "Concordância verbal e nominal.",
+      "subtopicos": [
+        "Concordância verbal com sujeito posposto, sujeito composto e expressões partitivas ('a maioria de', 'grande parte de')",
+        "Verbos impessoais: HAVER (existir/tempo decorrido), FAZER (tempo/clima) e locuções verbais com auxiliares ('deve haver', 'pode existir')",
+        "Voz passiva sintética (VTD + SE: 'Alugam-se casas') vs. Indeterminação do sujeito (VTI + SE: 'Precisa-se de técnicos')",
+        "Concordância nominal: 'anexo', 'incluso', 'obrigado', 'mesmo', 'próprio', 'bastante', 'meio', 'menas' (inexistente), 'é proibido / é proibida'"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Presença garantida em 1 a 2 questões da prova. A VUNESP ama sujeito posposto distante do verbo e locuções com verbos impessoais.",
+      "pegadinhas_classicas": [
+        "Pluralizar 'Devem haver soluções' (errado: o auxiliar herda a impessoalidade -> 'Deve haver soluções'; mas 'Devem existir soluções' está correto).",
+        "Deixar no singular 'Fazem dez anos' (errado: 'Faz dez anos').",
+        "Erros em 'Vende-se apartamentos' (errado: 'Vendem-se apartamentos').",
+        "Confundir 'bastante' adjetivo ('bastantes motivos') com 'bastante' advérbio ('bastante cansados')."
+      ],
+      "checklist_dominio": [
+        "Localizar sempre o núcleo do sujeito antes de validar o verbo (especialmente quando o sujeito vem depois do verbo).",
+        "Aplicar regra da transferência de impessoalidade em locuções verbais."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_10",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "10",
+      "titulo_topico": "Regência verbal e nominal.",
+      "subtopicos": [
+        "Verbos clássicos de dupla regência: assistir, visar, aspirar, implicar, proceder, obedecer/desobedecer, pagar/perdoar, preferir, esquecer/lembrar",
+        "Regência com pronome relativo: preposição exigida pelo verbo/nome deslocada antes de 'que', 'o qual', 'cujo', 'quem' ('o cargo a que aspiro', 'a lei de que precisamos')",
+        "Regência nominal: acessível a, compatível com, residente em, alheio a, passível de, favorável a"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Omissão de preposição antes de pronome relativo ('o filme que assistimos' em vez de 'a que assistimos') e verbos 'implicar' (sem preposição no sentido de acarretar) e 'preferir' ('preferir X a Y').",
+      "pegadinhas_classicas": [
+        "Usar 'implica em' (errado na norma culta VUNESP: 'implica consequências').",
+        "Usar 'prefiro mais X do que Y' (errado: 'prefiro X a Y').",
+        "Usar 'obedecer o regulamento' (errado: 'obedecer ao regulamento' — VTI)."
+      ],
+      "checklist_dominio": [
+        "Desdobrar toda oração adjetiva para verificar se o verbo pede preposição antes do relativo.",
+        "Memorizar lista dos 12 verbos campeões da VUNESP."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_11",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "11",
+      "titulo_topico": "Colocação pronominal.",
+      "subtopicos": [
+        "Próclise obrigatória: palavras atrativas (negação, advérbios sem vírgula, pronomes relativos, indefinidos, interrogativos, conjunções subordinativas, 'em + gerúndio')",
+        "Mesóclise: futuro do presente e futuro do pretérito sem palavra atrativa",
+        "Ênclise: início de período, após pausa/vírgula, imperativo afirmativo, gerúndio sem 'em'",
+        "Colocação nas locuções verbais e adaptação fonética (-lo, -la, -no, -na)"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Identificação da única alternativa correta segundo a norma culta, especialmente com advérbios, pronomes relativos e início de oração após vírgula.",
+      "pegadinhas_classicas": [
+        "Iniciar oração (no começo da frase ou logo após vírgula) com pronome oblíquo átono ('Me disseram...', 'Hoje, me falaram...').",
+        "Colocar ênclise quando há palavra atrativa antes do verbo ('Não entregou-me' -> errado: 'Não me entregou').",
+        "Usar ênclise em verbo no futuro ('Entregarei-lhe' -> errado: 'Entregar-lhe-ei')."
+      ],
+      "checklist_dominio": [
+        "Verificar primeiro se há palavra atrativa antes do verbo.",
+        "Verificar se há vírgula isolando advérbio inicial (vírgula quebra a atração e exige ênclise: 'Hoje, entrega-se...')."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_12",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "12",
+      "titulo_topico": "Crase.",
+      "subtopicos": [
+        "Regra geral: fusão da preposição 'a' + artigo definido 'a(s)' ou pronome demonstrativo 'a(s)', 'aquele(s)', 'aquela(s)', 'aquilo'",
+        "Casos proibidos: antes de verbo, palavra masculina, pronomes pessoais/tratamento (exceto senhora/senhorita/dona), pronomes indefinidos, 'a' no singular + palavra no plural",
+        "Casos facultativos: antes de pronome possessivo feminino singular ('à sua / a sua'), nome próprio feminino e após 'até'",
+        "Locuções adverbiais, prepositivas e conjuntivas femininas ('à medida que', 'à proporção que', 'às vezes', 'à vista') e 'à moda de'"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Questão com 3 a 5 lacunas para preencher com 'a', 'à', 'as', 'às', 'há'.",
+      "pegadinhas_classicas": [
+        "Crase diante de 'a' no singular seguido de substantivo feminino plural ('referiu-se a pessoas' -> sem crase; 'referiu-se às pessoas' -> com crase).",
+        "Crase antes de 'essa/esta' ('referiu-se a essa norma' -> proibido) vs. 'aquela' ('referiu-se àquela norma' -> obrigatório se houver preposição).",
+        "Confundir 'a' (futuro/distância) com 'há' (tempo passado/existir)."
+      ],
+      "checklist_dominio": [
+        "Aplicar a substituição por termo masculino correspondente ('ao' = tem crase; 'a' ou 'o' = não tem crase).",
+        "Checar a lista dos 5 casos proibidos absolutos."
+      ]
+    },
+    {
+      "topico_id": "BLOCO1_PORT_13",
+      "matriz_id": "MATRIZ_BLOCO1_PORTUGUES",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "item_edital": "13",
+      "titulo_topico": "Pontuação.",
+      "subtopicos": [
+        "Proibição absoluta: nunca separar por vírgula única Sujeito + Verbo ou Verbo + Complemento",
+        "Uso obrigatório da vírgula: adjunto adverbial deslocado longo, aposto explicativo, vocativo, termos intercalados, orações subordinadas adverbiais antepostas e adjetivas explicativas",
+        "Diferença semântica entre oração adjetiva restritiva (sem vírgula) e explicativa (com vírgula)",
+        "Ponto e vírgula, dois-pontos e travessão na reescrita de períodos"
+      ],
+      "peso_estrategico_vunesp": "critico",
+      "formato_visual_recomendado": "carrossel_slides",
+      "foco_vunesp": "Identificar o período pontuado corretamente ou explicar a alteração de sentido causada pela retirada/inserção de vírgulas.",
+      "pegadinhas_classicas": [
+        "Vírgula isolando sujeito oracional ou sujeito longo antes do verbo.",
+        "Colocar apenas UMA vírgula em termo intercalado (esquecer de fechar o par de vírgulas).",
+        "Separar oração principal da subordinada substantiva (objetiva direta/subjetiva) por vírgula."
+      ],
+      "checklist_dominio": [
+        "Auditar estrutura S-V-C (Sujeito - Verbo - Complemento): não pode haver vírgula única rompendo esse eixo.",
+        "Verificar se intercalações possuem abertura e fechamento (2 vírgulas ou 2 travessões)."
+      ]
+    }
+  ]
+}

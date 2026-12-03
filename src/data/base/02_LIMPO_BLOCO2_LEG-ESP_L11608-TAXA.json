@@ -1,0 +1,498 @@
+{
+  "norma_id": "LEI_SP_11608_2003",
+  "titulo": "Lei Estadual SP nº 11.608/2003 — Taxa Judiciária (Integral — Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco II",
+  "disciplina": "Legislação Especial",
+  "professor_titular": "Prof. de Legislação Especial",
+  "fonte_arquivo": "TJSP_LEG-ESP_L11608-taxa.txt",
+  "sha256_fonte": "605f5636178d9a13f47f1c94a745d5e4fa0fb1cda3019398fc2c86c849f82398",
+  "total_artigos": 12,
+  "artigos": [
+    {
+      "artigo_id": "LEI_SP_11608_2003_1",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Da Taxa Judiciária",
+      "caput": "A taxa judiciária, que tem por fato gerador a prestação de serviços públicos de natureza forense, devida pelas partes ao Estado, nas ações de conhecimento, na execução, nas ações cautelares, nos procedimentos de jurisdição voluntária, nos recursos e na carta arbitral, passa a ser regida por esta lei. (NR)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 1º. A taxa judiciária, que tem por fato gerador a prestação de serviços públicos de natureza forense, devida pelas partes ao Estado, nas ações de conhecimento, na execução, nas ações cautelares, nos procedimentos de jurisdição voluntária, nos recursos e na carta arbitral, passa a ser regida por esta lei. (NR)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_2",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "2",
+      "rotulo": "Art. 2º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Da Taxa Judiciária",
+      "caput": "A taxa judiciária abrange todos os atos processuais, inclusive os relativos aos serviços de distribuidor, contador, partidor, de hastas públicas, da Secretaria dos Tribunais, bem como as despesas com registros, intimações e publicações na Imprensa Oficial.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Na taxa judiciária não se incluem:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "as publicações de editais;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "as despesas com o porte de remessa e de retorno dos autos, no caso de recurso, cujo valor será estabelecido por ato do Conselho Superior da Magistratura;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "as despesas postais com citações e intimações;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "a comissão dos leiloeiros e assemelhados;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "a expedição de certidão, cartas de sentença, de arrematação, de adjudicação ou de remição, e a reprodução de peças do processo, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "a remuneração do perito, assistente técnico, avaliador, depositário, tradutor, intérprete e administrador;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "a indenização de viagem e diária de testemunha;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VIII –",
+          "texto": "as consultas de andamento dos processos por via eletrônica, ou da informática;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IX –",
+          "texto": "as despesas de diligências dos Oficiais de Justiça, salvo em relação aos mandados:",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "a)",
+          "texto": "expedidos de ofício;",
+          "vinculado_a": "IX –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "b)",
+          "texto": "requeridos pelo Ministério Público;",
+          "vinculado_a": "IX –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "c)",
+          "texto": "do interesse de beneficiário de assistência judiciária;",
+          "vinculado_a": "IX –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "d)",
+          "texto": "expedidos nos processos referidos no Artigo 5°, incisos I a IV;",
+          "vinculado_a": "IX –"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "X –",
+          "texto": "a despesa com o desarquivamento de processo físico ou digital no Arquivo Geral do Tribunal ou em empresa terceirizada é fixada em 1,212 Unidade Fiscal do Estado de São Paulo (UFESP) e para processo arquivado nas Unidades Judiciais é fixada em 0,661 UFESP. (NR) XI - a inclusão e a exclusão de ordens judiciais ou a obtenção de informações via sistemas informatizados, tais como Infojud, Sisbajud, Renajud, SerasaJud ou análogos, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XII - as despesas de arrombamento e remoção, nas ações de despejo e reintegração de posse, ou de quaisquer outras diligências preparatórias de ação ordenadas por magistrados, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XIII - o envio eletrônico de citações, intimações, ofícios e notificações, por qualquer meio eletrônico, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XIV - as despesas com restauração de autos e cancelamento de processos, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XV - todas as demais despesas que não correspondam aos serviços relacionados no \"caput\" deste artigo. (NR)",
+          "vinculado_a": "Parágrafo único."
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 2º. A taxa judiciária abrange todos os atos processuais, inclusive os relativos aos serviços de distribuidor, contador, partidor, de hastas públicas, da Secretaria dos Tribunais, bem como as despesas com registros, intimações e publicações na Imprensa Oficial.",
+        "Parágrafo único. Na taxa judiciária não se incluem:",
+        "I – as publicações de editais;",
+        "II – as despesas com o porte de remessa e de retorno dos autos, no caso de recurso, cujo valor será estabelecido por ato do Conselho Superior da Magistratura;",
+        "III – as despesas postais com citações e intimações;",
+        "IV – a comissão dos leiloeiros e assemelhados;",
+        "V – a expedição de certidão, cartas de sentença, de arrematação, de adjudicação ou de remição, e a reprodução de peças do processo, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura;",
+        "VI – a remuneração do perito, assistente técnico, avaliador, depositário, tradutor, intérprete e administrador;",
+        "VII – a indenização de viagem e diária de testemunha;",
+        "VIII – as consultas de andamento dos processos por via eletrônica, ou da informática;",
+        "IX – as despesas de diligências dos Oficiais de Justiça, salvo em relação aos mandados:",
+        "a) expedidos de ofício;",
+        "b) requeridos pelo Ministério Público;",
+        "c) do interesse de beneficiário de assistência judiciária;",
+        "d) expedidos nos processos referidos no Artigo 5°, incisos I a IV;",
+        "X – a despesa com o desarquivamento de processo físico ou digital no Arquivo Geral do Tribunal ou em empresa terceirizada é fixada em 1,212 Unidade Fiscal do Estado de São Paulo (UFESP) e para processo arquivado nas Unidades Judiciais é fixada em 0,661 UFESP. (NR) XI - a inclusão e a exclusão de ordens judiciais ou a obtenção de informações via sistemas informatizados, tais como Infojud, Sisbajud, Renajud, SerasaJud ou análogos, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XII - as despesas de arrombamento e remoção, nas ações de despejo e reintegração de posse, ou de quaisquer outras diligências preparatórias de ação ordenadas por magistrados, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XIII - o envio eletrônico de citações, intimações, ofícios e notificações, por qualquer meio eletrônico, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XIV - as despesas com restauração de autos e cancelamento de processos, cujos custos serão fixados periodicamente pelo Conselho Superior da Magistratura; (NR) XV - todas as demais despesas que não correspondam aos serviços relacionados no \"caput\" deste artigo. (NR)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_3",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "3",
+      "rotulo": "Art. 3º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Da Taxa Judiciária",
+      "caput": "O valor e a forma de ressarcimento das despesas de condução dos Oficiais de Justiça, não incluídos na taxa judiciária, serão estabelecidos pelo Corregedor Geral da Justiça, nos termos dos parágrafos 1° e 2° do Artigo 19 do Código de Processo Civil, respectivamente.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 3º. O valor e a forma de ressarcimento das despesas de condução dos Oficiais de Justiça, não incluídos na taxa judiciária, serão estabelecidos pelo Corregedor Geral da Justiça, nos termos dos parágrafos 1° e 2° do Artigo 19 do Código de Processo Civil, respectivamente."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_4",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "4",
+      "rotulo": "Art. 4º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO II - Da Forma de Cálculo e do Momento do Recolhimento da Taxa",
+      "caput": "O recolhimento da taxa judiciária será feito da seguinte forma:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "1,5% (um e meio por cento) sobre o valor da causa no momento da distribuição ou, na falta desta, antes do despacho inicial, aplicando-se esta mesma regra às hipóteses de reconvenção e oposição; (NR) II - 4% (quatro por cento) sobre o valor da causa, nos termos do artigo 1.007 do Código de Processo Civil, como preparo da apelação e do recurso adesivo; (NR) III - 2% (dois por cento) sobre o valor da causa no momento da distribuição da execução de título extrajudicial; (NR) IV - 2% (dois por cento) sobre o valor do crédito a ser satisfeito, por ocasião da instauração da fase de cumprimento de sentença. (NR)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "° - Os valores mínimo e máximo a recolher-se, em cada uma das hipóteses previstas nos incisos anteriores, equivalerão a 5 (cinco) e a 3.000 (três mil) UFESPs - Unidades Fiscais do Estado de São Paulo, respectivamente, segundo o valor de cada UFESP vigente no primeiro dia do mês em que deva ser feito o recolhimento.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "° - Nas hipóteses de pedido condenatório, o valor do preparo a que se refere o inciso II, será calculado sobre o valor fixado na sentença, se for líquido, ou, se ilíquido, sobre o valor fixado eqüitativamente para esse fim, pelo MM. Juiz de Direito, de modo a viabilizar o acesso à Justiça, observado o disposto no § 1°.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "° - Nas cartas de ordem e nas cartas precatórias, além de outras despesas ressalvadas no parágrafo único do Artigo 2°, o valor da taxa judiciária será de 10 (dez) UFESPs.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "° - O Conselho Superior da Magistratura baixará Provimento fixando os valores a serem recolhidos para cobrir as despesas postais, para fins de citação e intimação, bem como com o porte de remessa e de retorno dos autos, no caso de interposição de recurso, como previsto no Artigo 511 do Código de Processo Civil.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "° - A petição do agravo de instrumento deverá ser instruída com o comprovante de pagamento da taxa judiciária correspondente a 15 (quinze) UFESPs e do porte de retorno, fixado na forma do parágrafo anterior, nos termos do art. 1.007 do Código de Processo Civil. (NR) - § 5° com redação dada pela Lei nº 17.785, de 03/10/2023.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 6º",
+          "texto": "° - Na ação popular, a taxa será paga a final (Artigo 10 da Lei Federal nº 4.717, de 29 de junho de 1965) e, na ação civil pública, na forma prevista no Artigo 18 da Lei nº 7.347, de 24 de julho de 1985.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 7º",
+          "texto": "° - Nos inventários, arrolamentos e nas causas de separação judicial e de divórcio, e outras, em que haja partilha de bens ou direitos, a taxa judiciária será recolhida antes da adjudicação ou da homologação da partilha, observado o disposto no § 2° do Artigo 1.031, do Código de Processo Civil, de acordo com a seguinte tabela, considerado o valor total dos bens que integram o monte mor, inclusive a meação do cônjuge supérstite, nos inventários e arrolamentos:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 8º",
+          "texto": "° - No caso de habilitação retardatária de crédito em processo de recuperação judicial e de falência, o credor recolherá a taxa judiciária na forma prevista nos incisos I e II do artigo 4°, calculada sobre o valor atualizado do crédito, observados os limites estabelecidos no § 1°. (NR) - § 8° com redação dada pela Lei nº 15.760, de 31/03/2015.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 9º",
+          "texto": "° - Nas ações penais, salvo aquelas de competência do Juizado Especial Criminal - JECRIM, em primeiro grau de jurisdição, o recolhimento da taxa judiciária será feito da seguinte forma:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "a)",
+          "texto": "nas ações penais, em geral, o valor equivalente a 100 (cem) UFESPs, será pago, a final, pelo réu, se condenado;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "b)",
+          "texto": "nas ações penais privadas, será recolhido o valor equivalente a 50 (cinqüenta) UFESPs no momento da distribuição, ou, na falta desta, antes do despacho inicial, bem como o valor equivalente a 50 (cinqüenta) UFESPs no momento da interposição do recurso cabível, nos termos do disposto no § 2° do Artigo 806 do Código de Processo Penal.",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 10º",
+          "texto": "Na hipótese de litisconsórcio ativo voluntário, além dos valores previstos nos incisos I e II, será cobrada a parcela equivalente a 10 (dez) Unidades Fiscais do Estado de São Paulo - UFESPs, para cada grupo de dez autores, ou fração, que exceder a primeira dezena.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 11º",
+          "texto": "Nos casos de admissão de litisconsorte ativo voluntário ulterior e de assistente, cada qual deverá recolher o mesmo valor pago, até aquele momento, pelo autor da ação.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 12º",
+          "texto": "O valor da causa, para fins de cálculo da taxa judiciária, em qualquer fase do processo, deverá ser sempre atualizado monetariamente. (NR) - § 12 acrescentado pela Lei nº 17.785, de 03/10/2023.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 13º",
+          "texto": "Ao dar início à execução, o exequente incluirá no demonstrativo de débito a taxa prevista nos incisos III e IV do presente artigo. (NR) - § 13 acrescentado pela Lei nº 17.785, de 03/10/2023.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 4º. O recolhimento da taxa judiciária será feito da seguinte forma:",
+        "I – 1,5% (um e meio por cento) sobre o valor da causa no momento da distribuição ou, na falta desta, antes do despacho inicial, aplicando-se esta mesma regra às hipóteses de reconvenção e oposição; (NR) II - 4% (quatro por cento) sobre o valor da causa, nos termos do artigo 1.007 do Código de Processo Civil, como preparo da apelação e do recurso adesivo; (NR) III - 2% (dois por cento) sobre o valor da causa no momento da distribuição da execução de título extrajudicial; (NR) IV - 2% (dois por cento) sobre o valor do crédito a ser satisfeito, por ocasião da instauração da fase de cumprimento de sentença. (NR)",
+        "§ 1º ° - Os valores mínimo e máximo a recolher-se, em cada uma das hipóteses previstas nos incisos anteriores, equivalerão a 5 (cinco) e a 3.000 (três mil) UFESPs - Unidades Fiscais do Estado de São Paulo, respectivamente, segundo o valor de cada UFESP vigente no primeiro dia do mês em que deva ser feito o recolhimento.",
+        "§ 2º ° - Nas hipóteses de pedido condenatório, o valor do preparo a que se refere o inciso II, será calculado sobre o valor fixado na sentença, se for líquido, ou, se ilíquido, sobre o valor fixado eqüitativamente para esse fim, pelo MM. Juiz de Direito, de modo a viabilizar o acesso à Justiça, observado o disposto no § 1°.",
+        "§ 3º ° - Nas cartas de ordem e nas cartas precatórias, além de outras despesas ressalvadas no parágrafo único do Artigo 2°, o valor da taxa judiciária será de 10 (dez) UFESPs.",
+        "§ 4º ° - O Conselho Superior da Magistratura baixará Provimento fixando os valores a serem recolhidos para cobrir as despesas postais, para fins de citação e intimação, bem como com o porte de remessa e de retorno dos autos, no caso de interposição de recurso, como previsto no Artigo 511 do Código de Processo Civil.",
+        "§ 5º ° - A petição do agravo de instrumento deverá ser instruída com o comprovante de pagamento da taxa judiciária correspondente a 15 (quinze) UFESPs e do porte de retorno, fixado na forma do parágrafo anterior, nos termos do art. 1.007 do Código de Processo Civil. (NR) - § 5° com redação dada pela Lei nº 17.785, de 03/10/2023.",
+        "§ 6º ° - Na ação popular, a taxa será paga a final (Artigo 10 da Lei Federal nº 4.717, de 29 de junho de 1965) e, na ação civil pública, na forma prevista no Artigo 18 da Lei nº 7.347, de 24 de julho de 1985.",
+        "§ 7º ° - Nos inventários, arrolamentos e nas causas de separação judicial e de divórcio, e outras, em que haja partilha de bens ou direitos, a taxa judiciária será recolhida antes da adjudicação ou da homologação da partilha, observado o disposto no § 2° do Artigo 1.031, do Código de Processo Civil, de acordo com a seguinte tabela, considerado o valor total dos bens que integram o monte mor, inclusive a meação do cônjuge supérstite, nos inventários e arrolamentos:",
+        "§ 8º ° - No caso de habilitação retardatária de crédito em processo de recuperação judicial e de falência, o credor recolherá a taxa judiciária na forma prevista nos incisos I e II do artigo 4°, calculada sobre o valor atualizado do crédito, observados os limites estabelecidos no § 1°. (NR) - § 8° com redação dada pela Lei nº 15.760, de 31/03/2015.",
+        "§ 9º ° - Nas ações penais, salvo aquelas de competência do Juizado Especial Criminal - JECRIM, em primeiro grau de jurisdição, o recolhimento da taxa judiciária será feito da seguinte forma:",
+        "a) nas ações penais, em geral, o valor equivalente a 100 (cem) UFESPs, será pago, a final, pelo réu, se condenado;",
+        "b) nas ações penais privadas, será recolhido o valor equivalente a 50 (cinqüenta) UFESPs no momento da distribuição, ou, na falta desta, antes do despacho inicial, bem como o valor equivalente a 50 (cinqüenta) UFESPs no momento da interposição do recurso cabível, nos termos do disposto no § 2° do Artigo 806 do Código de Processo Penal.",
+        "§ 10º Na hipótese de litisconsórcio ativo voluntário, além dos valores previstos nos incisos I e II, será cobrada a parcela equivalente a 10 (dez) Unidades Fiscais do Estado de São Paulo - UFESPs, para cada grupo de dez autores, ou fração, que exceder a primeira dezena.",
+        "§ 11º Nos casos de admissão de litisconsorte ativo voluntário ulterior e de assistente, cada qual deverá recolher o mesmo valor pago, até aquele momento, pelo autor da ação.",
+        "§ 12º O valor da causa, para fins de cálculo da taxa judiciária, em qualquer fase do processo, deverá ser sempre atualizado monetariamente. (NR) - § 12 acrescentado pela Lei nº 17.785, de 03/10/2023.",
+        "§ 13º Ao dar início à execução, o exequente incluirá no demonstrativo de débito a taxa prevista nos incisos III e IV do presente artigo. (NR) - § 13 acrescentado pela Lei nº 17.785, de 03/10/2023."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_5",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "5",
+      "rotulo": "Art. 5º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO III - Do Diferimento e das Isenções",
+      "caput": "O recolhimento da taxa judiciária será diferido para depois da satisfação da execução quando comprovada, por meio idôneo, a momentânea impossibilidade financeira do seu recolhimento, ainda que parcial:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "nas ações de alimentos e nas revisionais de alimentos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "nas ações de reparação de dano por ato ilícito extracontratual, quando promovidas pela própria vítima ou seus herdeiros;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "na declaratória incidental;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "nos embargos à execução.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "O disposto no \"caput\" deste artigo aplica-se a pessoas físicas e a pessoas jurídicas.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 5º. O recolhimento da taxa judiciária será diferido para depois da satisfação da execução quando comprovada, por meio idôneo, a momentânea impossibilidade financeira do seu recolhimento, ainda que parcial:",
+        "I – nas ações de alimentos e nas revisionais de alimentos;",
+        "II – nas ações de reparação de dano por ato ilícito extracontratual, quando promovidas pela própria vítima ou seus herdeiros;",
+        "III – na declaratória incidental;",
+        "IV – nos embargos à execução.",
+        "Parágrafo único. O disposto no \"caput\" deste artigo aplica-se a pessoas físicas e a pessoas jurídicas."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_6",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "6",
+      "rotulo": "Art. 6º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO III - Do Diferimento e das Isenções",
+      "caput": "A União, o Estado, o Município e respectivas autarquias e fundações, assim como o Ministério Público estão isentos da taxa judiciária.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 6º. A União, o Estado, o Município e respectivas autarquias e fundações, assim como o Ministério Público estão isentos da taxa judiciária."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_7",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "7",
+      "rotulo": "Art. 7º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO IV - Da Não Incidência",
+      "caput": "Não incidirá a taxa judiciária nas seguintes causas:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "as da jurisdição de menores;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "as de acidentes do trabalho;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "as ações de alimentos em que o valor da prestação mensal não seja superior a 2 (dois) salários-mínimos.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 7º. Não incidirá a taxa judiciária nas seguintes causas:",
+        "I – as da jurisdição de menores;",
+        "II – as de acidentes do trabalho;",
+        "III – as ações de alimentos em que o valor da prestação mensal não seja superior a 2 (dois) salários-mínimos."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_8",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "8",
+      "rotulo": "Art. 8º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Das Disposições Finais",
+      "caput": "Alterado para mais o valor da causa, a diferença da taxa será recolhida em até 30 (trinta) dias.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "O recolhimento da diferença da taxa será diferido para final quando comprovada, por meio idôneo, a impossibilidade financeira de seu recolhimento, ainda que parcial, no prazo referido no \"caput\" deste artigo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 8º. Alterado para mais o valor da causa, a diferença da taxa será recolhida em até 30 (trinta) dias.",
+        "Parágrafo único. O recolhimento da diferença da taxa será diferido para final quando comprovada, por meio idôneo, a impossibilidade financeira de seu recolhimento, ainda que parcial, no prazo referido no \"caput\" deste artigo."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_9",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "9",
+      "rotulo": "Art. 9º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Das Disposições Finais",
+      "caput": "O montante da taxa judiciária arrecadada terá a seguinte destinação: (NR) - \"Caput\" com redação dada pela Lei nº 17.288, de 31/08/2020.",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "10% (dez por cento) para custeio das diligências dos Oficiais de Justiça, indicadas no inciso IX do parágrafo único do artigo 2° desta lei; (NR) II - 30% (trinta por cento) para custeio das despesas com pessoal no âmbito do Tribunal de Justiça; (NR) III - 60% (sessenta por cento) ao Fundo Especial de Despesa do Tribunal de Justiça, instituído pela Lei nº 8.876, de 2 de setembro de 1994. (NR)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 9º. O montante da taxa judiciária arrecadada terá a seguinte destinação: (NR) - \"Caput\" com redação dada pela Lei nº 17.288, de 31/08/2020.",
+        "I – 10% (dez por cento) para custeio das diligências dos Oficiais de Justiça, indicadas no inciso IX do parágrafo único do artigo 2° desta lei; (NR) II - 30% (trinta por cento) para custeio das despesas com pessoal no âmbito do Tribunal de Justiça; (NR) III - 60% (sessenta por cento) ao Fundo Especial de Despesa do Tribunal de Justiça, instituído pela Lei nº 8.876, de 2 de setembro de 1994. (NR)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_10",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "10",
+      "rotulo": "Art. 10",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Das Disposições Finais",
+      "caput": "Revogado.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 10. Revogado."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_11",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "11",
+      "rotulo": "Art. 11",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Das Disposições Finais",
+      "caput": "Revogado.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 11. Revogado."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_11608_2003_12",
+      "norma_id": "LEI_SP_11608_2003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial",
+      "professor": "Prof. de Legislação Especial",
+      "artigo": "12",
+      "rotulo": "Art. 12",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Das Disposições Finais",
+      "caput": "Esta lei entra em vigor na data de sua publicação e produzirá efeitos a partir de 1° de janeiro de 2004, revogadas as disposições em contrário, em especial as contidas nas Leis n°s. 4.476, de 20 de dezembro de 1984, e 4.952, de 27 de dezembro de 1985.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 12. Esta lei entra em vigor na data de sua publicação e produzirá efeitos a partir de 1° de janeiro de 2004, revogadas as disposições em contrário, em especial as contidas nas Leis n°s. 4.476, de 20 de dezembro de 1984, e 4.952, de 27 de dezembro de 1985."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1611 @@
+{
+  "norma_id": "CF_1988",
+  "titulo": "Constituição da República Federativa do Brasil de 1988 (Recorte Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco II",
+  "disciplina": "Direito Constitucional",
+  "professor_titular": "Prof. de Constitucional",
+  "fonte_arquivo": "constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.docx",
+  "sha256_fonte": "c38994bae55bb6697385bcf331c4c2c733f5bc26be136b8d960e9122197c8ece",
+  "total_artigos": 35,
+  "artigos": [
+    {
+      "artigo_id": "CF_1988_1",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "O Presidente da República, o Presidente do Supremo Tribunal Federal e os membros do Congresso Nacional prestarão o compromisso de manter, defender e cumprir a Constituição, no ato e na data de sua promulgação.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 1º. O Presidente da República, o Presidente do Supremo Tribunal Federal e os membros do Congresso Nacional prestarão o compromisso de manter, defender e cumprir a Constituição, no ato e na data de sua promulgação."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_2",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "2",
+      "rotulo": "Art. 2º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "No dia 7 de setembro de 1993 o eleitorado definirá, através de plebiscito, a forma (república ou monarquia constitucional) e o sistema de governo (parlamentarismo ou presidencialismo) que devem vigorar no País.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Será assegurada gratuidade na livre divulgação dessas formas e sistemas, através dos meios de comunicação de massa cessionários de serviço público.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O Tribunal Superior Eleitoral, promulgada a Constituição, expedirá as normas regulamentadoras deste artigo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 2º. No dia 7 de setembro de 1993 o eleitorado definirá, através de plebiscito, a forma (república ou monarquia constitucional) e o sistema de governo (parlamentarismo ou presidencialismo) que devem vigorar no País.",
+        "§ 1º Será assegurada gratuidade na livre divulgação dessas formas e sistemas, através dos meios de comunicação de massa cessionários de serviço público.",
+        "§ 2º O Tribunal Superior Eleitoral, promulgada a Constituição, expedirá as normas regulamentadoras deste artigo."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_3",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "3",
+      "rotulo": "Art. 3º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "A revisão constitucional será realizada após cinco anos, contados da promulgação da Constituição, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 3º. A revisão constitucional será realizada após cinco anos, contados da promulgação da Constituição, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_4",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "4",
+      "rotulo": "Art. 4º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "O mandato do atual Presidente da República terminará em 15 de março de 1990.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "A primeira eleição para Presidente da República após a promulgação da Constituição será realizada no dia 15 de novembro de 1989, não se lhe aplicando o disposto no art. 16 da Constituição.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "É assegurada a irredutibilidade da atual representação dos Estados e do Distrito Federal na Câmara dos Deputados.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Os mandatos dos Governadores e dos Vice-Governadores eleitos em 15 de novembro de 1986 terminarão em 15 de março de 1991.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Os mandatos dos atuais Prefeitos, Vice-Prefeitos e Vereadores terminarão no dia 1º de janeiro de 1989, com a posse dos eleitos.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 4º. O mandato do atual Presidente da República terminará em 15 de março de 1990.",
+        "§ 1º A primeira eleição para Presidente da República após a promulgação da Constituição será realizada no dia 15 de novembro de 1989, não se lhe aplicando o disposto no art. 16 da Constituição.",
+        "§ 2º É assegurada a irredutibilidade da atual representação dos Estados e do Distrito Federal na Câmara dos Deputados.",
+        "§ 3º Os mandatos dos Governadores e dos Vice-Governadores eleitos em 15 de novembro de 1986 terminarão em 15 de março de 1991.",
+        "§ 4º Os mandatos dos atuais Prefeitos, Vice-Prefeitos e Vereadores terminarão no dia 1º de janeiro de 1989, com a posse dos eleitos."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_5",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "5",
+      "rotulo": "Art. 5º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Não se aplicam às eleições previstas para 15 de novembro de 1988 o disposto no art. 16 e as regras do art. 77 da Constituição.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Para as eleições de 15 de novembro de 1988 será exigido domicílio eleitoral na circunscrição pelo menos durante os quatro meses anteriores ao pleito, podendo os candidatos que preencham este requisito, atendidas as demais exigências da lei, ter seu registro efetivado pela Justiça Eleitoral após a promulgação da Constituição.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Na ausência de norma legal específica, caberá ao Tribunal Superior Eleitoral editar as normas necessárias à realização das eleições de 1988, respeitada a legislação vigente.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Os atuais parlamentares federais e estaduais eleitos Vice-Prefeitos, se convocados a exercer a função de Prefeito, não perderão o mandato parlamentar.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "O número de Vereadores por município será fixado, para a representação a ser eleita em 1988, pelo respectivo Tribunal Regional Eleitoral, respeitados os limites estipulados no art. 29, IV, da Constituição.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "Para as eleições de 15 de novembro de 1988, ressalvados os que já exercem mandato eletivo, são inelegíveis para qualquer cargo, no território de jurisdição do titular, o cônjuge e os parentes por consangüinidade ou afinidade, até o segundo grau, ou por adoção, do Presidente da República, do Governador de Estado, do Governador do Distrito Federal e do Prefeito que tenham exercido mais da metade do mandato.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 5º. Não se aplicam às eleições previstas para 15 de novembro de 1988 o disposto no art. 16 e as regras do art. 77 da Constituição.",
+        "§ 1º Para as eleições de 15 de novembro de 1988 será exigido domicílio eleitoral na circunscrição pelo menos durante os quatro meses anteriores ao pleito, podendo os candidatos que preencham este requisito, atendidas as demais exigências da lei, ter seu registro efetivado pela Justiça Eleitoral após a promulgação da Constituição.",
+        "§ 2º Na ausência de norma legal específica, caberá ao Tribunal Superior Eleitoral editar as normas necessárias à realização das eleições de 1988, respeitada a legislação vigente.",
+        "§ 3º Os atuais parlamentares federais e estaduais eleitos Vice-Prefeitos, se convocados a exercer a função de Prefeito, não perderão o mandato parlamentar.",
+        "§ 4º O número de Vereadores por município será fixado, para a representação a ser eleita em 1988, pelo respectivo Tribunal Regional Eleitoral, respeitados os limites estipulados no art. 29, IV, da Constituição.",
+        "§ 5º Para as eleições de 15 de novembro de 1988, ressalvados os que já exercem mandato eletivo, são inelegíveis para qualquer cargo, no território de jurisdição do titular, o cônjuge e os parentes por consangüinidade ou afinidade, até o segundo grau, ou por adoção, do Presidente da República, do Governador de Estado, do Governador do Distrito Federal e do Prefeito que tenham exercido mais da metade do mandato."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_6",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "6",
+      "rotulo": "Art. 6º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Nos seis meses posteriores à promulgação da Constituição, parlamentares federais, reunidos em número não inferior a trinta, poderão requerer ao Tribunal Superior Eleitoral o registro de novo partido político, juntando ao requerimento o manifesto, o estatuto e o programa devidamente assinados pelos requerentes.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O registro provisório, que será concedido de plano pelo Tribunal Superior Eleitoral, nos termos deste artigo, defere ao novo partido todos os direitos, deveres e prerrogativas dos atuais, entre eles o de participar, sob legenda própria, das eleições que vierem a ser realizadas nos doze meses seguintes a sua formação.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O novo partido perderá automaticamente seu registro provisório se, no prazo de vinte e quatro meses, contados de sua formação, não obtiver registro definitivo no Tribunal Superior Eleitoral, na forma que a lei dispuser.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 6º. Nos seis meses posteriores à promulgação da Constituição, parlamentares federais, reunidos em número não inferior a trinta, poderão requerer ao Tribunal Superior Eleitoral o registro de novo partido político, juntando ao requerimento o manifesto, o estatuto e o programa devidamente assinados pelos requerentes.",
+        "§ 1º O registro provisório, que será concedido de plano pelo Tribunal Superior Eleitoral, nos termos deste artigo, defere ao novo partido todos os direitos, deveres e prerrogativas dos atuais, entre eles o de participar, sob legenda própria, das eleições que vierem a ser realizadas nos doze meses seguintes a sua formação.",
+        "§ 2º O novo partido perderá automaticamente seu registro provisório se, no prazo de vinte e quatro meses, contados de sua formação, não obtiver registro definitivo no Tribunal Superior Eleitoral, na forma que a lei dispuser."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_7",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "7",
+      "rotulo": "Art. 7º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "O Brasil propugnará pela formação de um tribunal internacional dos direitos humanos.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 7º. O Brasil propugnará pela formação de um tribunal internacional dos direitos humanos."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_8",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "8",
+      "rotulo": "Art. 8º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "É concedida anistia aos que, no período de 18 de setembro de 1946 até a data da promulgação da Constituição, foram atingidos, em decorrência de motivação exclusivamente política, por atos de exceção, institucionais ou complementares, aos que foram abrangidos pelo Decreto Legislativo nº 18, de 15 de dezembro de 1961, e aos atingidos pelo Decreto-Lei nº 864, de 12 de setembro de 1969, asseguradas as promoções, na inatividade, ao cargo, emprego, posto ou graduação a que teriam direito se estivessem em serviço ativo, obedecidos os prazos de permanência em atividade previstos nas leis e regulamentos vigentes, respeitadas as características e peculiaridades das carreiras dos servidores públicos civis e militares e observados os respectivos regimes jurídicos.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O disposto neste artigo somente gerará efeitos financeiros a partir da promulgação da Constituição, vedada a remuneração de qualquer espécie em caráter retroativo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Ficam assegurados os benefícios estabelecidos neste artigo aos trabalhadores do setor privado, dirigentes e representantes sindicais que, por motivos exclusivamente políticos, tenham sido punidos, demitidos ou compelidos ao afastamento das atividades remuneradas que exerciam, bem como aos que foram impedidos de exercer atividades profissionais em virtude de pressões ostensivas ou expedientes oficiais sigilosos.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Aos cidadãos que foram impedidos de exercer, na vida civil, atividade profissional específica, em decorrência das Portarias Reservadas do Ministério da Aeronáutica n.º S-50-GM5, de 19 de junho de 1964, e n.º S-285-GM5, será concedida reparação de natureza econômica, na forma que dispuser lei de iniciativa do Congresso Nacional e a entrar em vigor no prazo de doze meses a contar da promulgação da Constituição.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Aos que, por força de atos institucionais, tenham exercido gratuitamente mandato eletivo de vereador serão computados, para efeito de aposentadoria no serviço público e previdência social, os respectivos períodos.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "A anistia concedida nos termos deste artigo aplica-se aos servidores públicos civis e aos empregados em todos os níveis de governo ou em suas fundações, empresas públicas ou empresas mistas sob controle estatal, exceto nos Ministérios militares, que tenham sido punidos ou demitidos por atividades profissionais interrompidas em virtude de decisão de seus trabalhadores, bem como em decorrência do Decreto-Lei nº 1.632, de 4 de agosto de 1978, ou por motivos exclusivamente políticos, assegurada a readmissão dos que foram atingidos a partir de 1979, observado o disposto no § 1º.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 8º. É concedida anistia aos que, no período de 18 de setembro de 1946 até a data da promulgação da Constituição, foram atingidos, em decorrência de motivação exclusivamente política, por atos de exceção, institucionais ou complementares, aos que foram abrangidos pelo Decreto Legislativo nº 18, de 15 de dezembro de 1961, e aos atingidos pelo Decreto-Lei nº 864, de 12 de setembro de 1969, asseguradas as promoções, na inatividade, ao cargo, emprego, posto ou graduação a que teriam direito se estivessem em serviço ativo, obedecidos os prazos de permanência em atividade previstos nas leis e regulamentos vigentes, respeitadas as características e peculiaridades das carreiras dos servidores públicos civis e militares e observados os respectivos regimes jurídicos.",
+        "§ 1º O disposto neste artigo somente gerará efeitos financeiros a partir da promulgação da Constituição, vedada a remuneração de qualquer espécie em caráter retroativo.",
+        "§ 2º Ficam assegurados os benefícios estabelecidos neste artigo aos trabalhadores do setor privado, dirigentes e representantes sindicais que, por motivos exclusivamente políticos, tenham sido punidos, demitidos ou compelidos ao afastamento das atividades remuneradas que exerciam, bem como aos que foram impedidos de exercer atividades profissionais em virtude de pressões ostensivas ou expedientes oficiais sigilosos.",
+        "§ 3º Aos cidadãos que foram impedidos de exercer, na vida civil, atividade profissional específica, em decorrência das Portarias Reservadas do Ministério da Aeronáutica n.º S-50-GM5, de 19 de junho de 1964, e n.º S-285-GM5, será concedida reparação de natureza econômica, na forma que dispuser lei de iniciativa do Congresso Nacional e a entrar em vigor no prazo de doze meses a contar da promulgação da Constituição.",
+        "§ 4º Aos que, por força de atos institucionais, tenham exercido gratuitamente mandato eletivo de vereador serão computados, para efeito de aposentadoria no serviço público e previdência social, os respectivos períodos.",
+        "§ 5º A anistia concedida nos termos deste artigo aplica-se aos servidores públicos civis e aos empregados em todos os níveis de governo ou em suas fundações, empresas públicas ou empresas mistas sob controle estatal, exceto nos Ministérios militares, que tenham sido punidos ou demitidos por atividades profissionais interrompidas em virtude de decisão de seus trabalhadores, bem como em decorrência do Decreto-Lei nº 1.632, de 4 de agosto de 1978, ou por motivos exclusivamente políticos, assegurada a readmissão dos que foram atingidos a partir de 1979, observado o disposto no § 1º."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_9",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "9",
+      "rotulo": "Art. 9º",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Os que, por motivos exclusivamente políticos, foram cassados ou tiveram seus direitos políticos suspensos no período de 15 de julho a 31 de dezembro de 1969, por ato do então Presidente da República, poderão requerer ao Supremo Tribunal Federal o reconhecimento dos direitos e vantagens interrompidos pelos atos punitivos, desde que comprovem terem sido estes eivados de vício grave.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "O Supremo Tribunal Federal proferirá a decisão no prazo de cento e vinte dias, a contar do pedido do interessado.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 9º. Os que, por motivos exclusivamente políticos, foram cassados ou tiveram seus direitos políticos suspensos no período de 15 de julho a 31 de dezembro de 1969, por ato do então Presidente da República, poderão requerer ao Supremo Tribunal Federal o reconhecimento dos direitos e vantagens interrompidos pelos atos punitivos, desde que comprovem terem sido estes eivados de vício grave.",
+        "Parágrafo único. O Supremo Tribunal Federal proferirá a decisão no prazo de cento e vinte dias, a contar do pedido do interessado."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_10",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "10",
+      "rotulo": "Art. 10",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Até que seja promulgada a lei complementar a que se refere o art. 7º, I, da Constituição:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "fica limitada a proteção nele referida ao aumento, para quatro vezes, da porcentagem prevista no art. 6º, caput e § 1º, da Lei nº 5.107, de 13 de setembro de 1966;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "fica vedada a dispensa arbitrária ou sem justa causa:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "a)",
+          "texto": "do empregado eleito para cargo de direção de comissões internas de prevenção de acidentes, desde o registro de sua candidatura até um ano após o final de seu mandato;",
+          "vinculado_a": "II –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "b)",
+          "texto": "da empregada gestante, desde a confirmação da gravidez até cinco meses após o parto.",
+          "vinculado_a": "II –"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Até que a lei venha a disciplinar o disposto no art. 7º, XIX, da Constituição, o prazo da licença-paternidade a que se refere o inciso é de cinco dias.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Até ulterior disposição legal, a cobrança das contribuições para o custeio das atividades dos sindicatos rurais será feita juntamente com a do imposto territorial rural, pelo mesmo órgão arrecadador.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Na primeira comprovação do cumprimento das obrigações trabalhistas pelo empregador rural, na forma do art. 233, após a promulgação da Constituição, será certificada perante a Justiça do Trabalho a regularidade do contrato e das atualizações das obrigações trabalhistas de todo o período.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 10. Até que seja promulgada a lei complementar a que se refere o art. 7º, I, da Constituição:",
+        "I – fica limitada a proteção nele referida ao aumento, para quatro vezes, da porcentagem prevista no art. 6º, caput e § 1º, da Lei nº 5.107, de 13 de setembro de 1966;",
+        "II – fica vedada a dispensa arbitrária ou sem justa causa:",
+        "a) do empregado eleito para cargo de direção de comissões internas de prevenção de acidentes, desde o registro de sua candidatura até um ano após o final de seu mandato;",
+        "b) da empregada gestante, desde a confirmação da gravidez até cinco meses após o parto.",
+        "§ 1º Até que a lei venha a disciplinar o disposto no art. 7º, XIX, da Constituição, o prazo da licença-paternidade a que se refere o inciso é de cinco dias.",
+        "§ 2º Até ulterior disposição legal, a cobrança das contribuições para o custeio das atividades dos sindicatos rurais será feita juntamente com a do imposto territorial rural, pelo mesmo órgão arrecadador.",
+        "§ 3º Na primeira comprovação do cumprimento das obrigações trabalhistas pelo empregador rural, na forma do art. 233, após a promulgação da Constituição, será certificada perante a Justiça do Trabalho a regularidade do contrato e das atualizações das obrigações trabalhistas de todo o período."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_11",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "11",
+      "rotulo": "Art. 11",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Cada Assembléia Legislativa, com poderes constituintes, elaborará a Constituição do Estado, no prazo de um ano, contado da promulgação da Constituição Federal, obedecidos os princípios desta.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Promulgada a Constituição do Estado, caberá à Câmara Municipal, no prazo de seis meses, votar a Lei Orgânica respectiva, em dois turnos de discussão e votação, respeitado o disposto na Constituição Federal e na Constituição Estadual.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 11. Cada Assembléia Legislativa, com poderes constituintes, elaborará a Constituição do Estado, no prazo de um ano, contado da promulgação da Constituição Federal, obedecidos os princípios desta.",
+        "Parágrafo único. Promulgada a Constituição do Estado, caberá à Câmara Municipal, no prazo de seis meses, votar a Lei Orgânica respectiva, em dois turnos de discussão e votação, respeitado o disposto na Constituição Federal e na Constituição Estadual."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_12",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "12",
+      "rotulo": "Art. 12",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Será criada, dentro de noventa dias da promulgação da Constituição, Comissão de Estudos Territoriais, com dez membros indicados pelo Congresso Nacional e cinco pelo Poder Executivo, com a finalidade de apresentar estudos sobre o território nacional e anteprojetos relativos a novas unidades territoriais, notadamente na Amazônia Legal e em áreas pendentes de solução.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "No prazo de um ano, a Comissão submeterá ao Congresso Nacional os resultados de seus estudos para, nos termos da Constituição, serem apreciados nos doze meses subseqüentes, extinguindo-se logo após.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Os Estados e os Municípios deverão, no prazo de três anos, a contar da promulgação da Constituição, promover, mediante acordo ou arbitramento, a demarcação de suas linhas divisórias atualmente litigiosas, podendo para isso fazer alterações e compensações de área que atendam aos acidentes naturais, critérios históricos, conveniências administrativas e comodidade das populações limítrofes.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Havendo solicitação dos Estados e Municípios interessados, a União poderá encarregar-se dos trabalhos demarcatórios.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Se, decorrido o prazo de três anos, a contar da promulgação da Constituição, os trabalhos demarcatórios não tiverem sido concluídos, caberá à União determinar os limites das áreas litigiosas.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "Ficam reconhecidos e homologados os atuais limites do Estado do Acre com os Estados do Amazonas e de Rondônia, conforme levantamentos cartográficos e geodésicos realizados pela Comissão Tripartite integrada por representantes dos Estados e dos serviços técnico-especializados do Instituto Brasileiro de Geografia e Estatística.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 12. Será criada, dentro de noventa dias da promulgação da Constituição, Comissão de Estudos Territoriais, com dez membros indicados pelo Congresso Nacional e cinco pelo Poder Executivo, com a finalidade de apresentar estudos sobre o território nacional e anteprojetos relativos a novas unidades territoriais, notadamente na Amazônia Legal e em áreas pendentes de solução.",
+        "§ 1º No prazo de um ano, a Comissão submeterá ao Congresso Nacional os resultados de seus estudos para, nos termos da Constituição, serem apreciados nos doze meses subseqüentes, extinguindo-se logo após.",
+        "§ 2º Os Estados e os Municípios deverão, no prazo de três anos, a contar da promulgação da Constituição, promover, mediante acordo ou arbitramento, a demarcação de suas linhas divisórias atualmente litigiosas, podendo para isso fazer alterações e compensações de área que atendam aos acidentes naturais, critérios históricos, conveniências administrativas e comodidade das populações limítrofes.",
+        "§ 3º Havendo solicitação dos Estados e Municípios interessados, a União poderá encarregar-se dos trabalhos demarcatórios.",
+        "§ 4º Se, decorrido o prazo de três anos, a contar da promulgação da Constituição, os trabalhos demarcatórios não tiverem sido concluídos, caberá à União determinar os limites das áreas litigiosas.",
+        "§ 5º Ficam reconhecidos e homologados os atuais limites do Estado do Acre com os Estados do Amazonas e de Rondônia, conforme levantamentos cartográficos e geodésicos realizados pela Comissão Tripartite integrada por representantes dos Estados e dos serviços técnico-especializados do Instituto Brasileiro de Geografia e Estatística."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_13",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "13",
+      "rotulo": "Art. 13",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "É criado o Estado do Tocantins, pelo desmembramento da área descrita neste artigo, dando-se sua instalação no quadragésimo sexto dia após a eleição prevista no § 3º, mas não antes de 1º de janeiro de 1989.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O Estado do Tocantins integra a Região Norte e limita-se com o Estado de Goiás pelas divisas norte dos Municípios de São Miguel do Araguaia, Porangatu, Formoso, Minaçu, Cavalcante, Monte Alegre de Goiás e Campos Belos, conservando a leste, norte e oeste as divisas atuais de Goiás com os Estados da Bahia, Piauí, Maranhão, Pará e Mato Grosso.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O Poder Executivo designará uma das cidades do Estado para sua capital provisória até a aprovação da sede definitiva do governo pela Assembléia Constituinte.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O Governador, o Vice-Governador, os Senadores, os Deputados Federais e os Deputados Estaduais serão eleitos, em um único turno, até setenta e cinco dias após a promulgação da Constituição, mas não antes de 15 de novembro de 1988, a critério do Tribunal Superior Eleitoral, obedecidas, entre outras, as seguintes normas:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "o prazo de filiação partidária dos candidatos será encerrado setenta e cinco dias antes da data das eleições;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "as datas das convenções regionais partidárias destinadas a deliberar sobre coligações e escolha de candidatos, de apresentação de requerimento de registro dos candidatos escolhidos e dos demais procedimentos legais serão fixadas, em calendário especial, pela Justiça Eleitoral;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "são inelegíveis os ocupantes de cargos estaduais ou municipais que não se tenham deles afastado, em caráter definitivo, setenta e cinco dias antes da data das eleições previstas neste parágrafo;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "ficam mantidos os atuais diretórios regionais dos partidos políticos do Estado de Goiás, cabendo às comissões executivas nacionais designar comissões provisórias no Estado do Tocantins, nos termos e para os fins previstos na lei.",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Os mandatos do Governador, do Vice-Governador, dos Deputados Federais e Estaduais eleitos na forma do parágrafo anterior extinguir-se-ão concomitantemente aos das demais unidades da Federação; o mandato do Senador eleito menos votado extinguir-se-á nessa mesma oportunidade, e os dos outros dois, juntamente com os dos Senadores eleitos em 1986 nos demais Estados.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "A Assembléia Estadual Constituinte será instalada no quadragésimo sexto dia da eleição de seus integrantes, mas não antes de 1º de janeiro de 1989, sob a presidência do Presidente do Tribunal Regional Eleitoral do Estado de Goiás, e dará posse, na mesma data, ao Governador e ao Vice-Governador eleitos.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 6º",
+          "texto": "Aplicam-se à criação e instalação do Estado do Tocantins, no que couber, as normas legais disciplinadoras da divisão do Estado de Mato Grosso, observado o disposto no art. 234 da Constituição.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 7º",
+          "texto": "Fica o Estado de Goiás liberado dos débitos e encargos decorrentes de empreendimentos no território do novo Estado, e autorizada a União, a seu critério, a assumir os referidos débitos.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 13. É criado o Estado do Tocantins, pelo desmembramento da área descrita neste artigo, dando-se sua instalação no quadragésimo sexto dia após a eleição prevista no § 3º, mas não antes de 1º de janeiro de 1989.",
+        "§ 1º O Estado do Tocantins integra a Região Norte e limita-se com o Estado de Goiás pelas divisas norte dos Municípios de São Miguel do Araguaia, Porangatu, Formoso, Minaçu, Cavalcante, Monte Alegre de Goiás e Campos Belos, conservando a leste, norte e oeste as divisas atuais de Goiás com os Estados da Bahia, Piauí, Maranhão, Pará e Mato Grosso.",
+        "§ 2º O Poder Executivo designará uma das cidades do Estado para sua capital provisória até a aprovação da sede definitiva do governo pela Assembléia Constituinte.",
+        "§ 3º O Governador, o Vice-Governador, os Senadores, os Deputados Federais e os Deputados Estaduais serão eleitos, em um único turno, até setenta e cinco dias após a promulgação da Constituição, mas não antes de 15 de novembro de 1988, a critério do Tribunal Superior Eleitoral, obedecidas, entre outras, as seguintes normas:",
+        "I – o prazo de filiação partidária dos candidatos será encerrado setenta e cinco dias antes da data das eleições;",
+        "II – as datas das convenções regionais partidárias destinadas a deliberar sobre coligações e escolha de candidatos, de apresentação de requerimento de registro dos candidatos escolhidos e dos demais procedimentos legais serão fixadas, em calendário especial, pela Justiça Eleitoral;",
+        "III – são inelegíveis os ocupantes de cargos estaduais ou municipais que não se tenham deles afastado, em caráter definitivo, setenta e cinco dias antes da data das eleições previstas neste parágrafo;",
+        "IV – ficam mantidos os atuais diretórios regionais dos partidos políticos do Estado de Goiás, cabendo às comissões executivas nacionais designar comissões provisórias no Estado do Tocantins, nos termos e para os fins previstos na lei.",
+        "§ 4º Os mandatos do Governador, do Vice-Governador, dos Deputados Federais e Estaduais eleitos na forma do parágrafo anterior extinguir-se-ão concomitantemente aos das demais unidades da Federação; o mandato do Senador eleito menos votado extinguir-se-á nessa mesma oportunidade, e os dos outros dois, juntamente com os dos Senadores eleitos em 1986 nos demais Estados.",
+        "§ 5º A Assembléia Estadual Constituinte será instalada no quadragésimo sexto dia da eleição de seus integrantes, mas não antes de 1º de janeiro de 1989, sob a presidência do Presidente do Tribunal Regional Eleitoral do Estado de Goiás, e dará posse, na mesma data, ao Governador e ao Vice-Governador eleitos.",
+        "§ 6º Aplicam-se à criação e instalação do Estado do Tocantins, no que couber, as normas legais disciplinadoras da divisão do Estado de Mato Grosso, observado o disposto no art. 234 da Constituição.",
+        "§ 7º Fica o Estado de Goiás liberado dos débitos e encargos decorrentes de empreendimentos no território do novo Estado, e autorizada a União, a seu critério, a assumir os referidos débitos."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_14",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "14",
+      "rotulo": "Art. 14",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Os Territórios Federais de Roraima e do Amapá são transformados em Estados Federados, mantidos seus atuais limites geográficos.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "A instalação dos Estados dar-se-á com a posse dos Governadores eleitos em 1990.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Aplicam-se à transformação e instalação dos Estados de Roraima e Amapá as normas e os critérios seguidos na criação do Estado de Rondônia, respeitado o disposto na Constituição e neste Ato.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O Presidente da República, até quarenta e cinco dias após a promulgação da Constituição, encaminhará à apreciação do Senado Federal os nomes dos governadores dos Estados de Roraima e do Amapá que exercerão o Poder Executivo até a instalação dos novos Estados com a posse dos governadores eleitos.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Enquanto não concretizada a transformação em Estados, nos termos deste artigo, os Territórios Federais de Roraima e do Amapá serão beneficiados pela transferência de recursos prevista nos arts. 159, I, a, da Constituição, e 34, § 2º, II, deste Ato.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 14. Os Territórios Federais de Roraima e do Amapá são transformados em Estados Federados, mantidos seus atuais limites geográficos.",
+        "§ 1º A instalação dos Estados dar-se-á com a posse dos Governadores eleitos em 1990.",
+        "§ 2º Aplicam-se à transformação e instalação dos Estados de Roraima e Amapá as normas e os critérios seguidos na criação do Estado de Rondônia, respeitado o disposto na Constituição e neste Ato.",
+        "§ 3º O Presidente da República, até quarenta e cinco dias após a promulgação da Constituição, encaminhará à apreciação do Senado Federal os nomes dos governadores dos Estados de Roraima e do Amapá que exercerão o Poder Executivo até a instalação dos novos Estados com a posse dos governadores eleitos.",
+        "§ 4º Enquanto não concretizada a transformação em Estados, nos termos deste artigo, os Territórios Federais de Roraima e do Amapá serão beneficiados pela transferência de recursos prevista nos arts. 159, I, a, da Constituição, e 34, § 2º, II, deste Ato."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_15",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "15",
+      "rotulo": "Art. 15",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Fica extinto o Território Federal de Fernando de Noronha, sendo sua área reincorporada ao Estado de Pernambuco.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 15. Fica extinto o Território Federal de Fernando de Noronha, sendo sua área reincorporada ao Estado de Pernambuco."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_16",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "16",
+      "rotulo": "Art. 16",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Até que se efetive o disposto no art. 32, § 2º, da Constituição, caberá ao Presidente da República, com a aprovação do Senado Federal, indicar o Governador e o Vice-Governador do Distrito Federal.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "A competência da Câmara Legislativa do Distrito Federal, até que se instale, será exercida pelo Senado Federal.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Distrito Federal, enquanto não for instalada a Câmara Legislativa, será exercida pelo Senado Federal, mediante controle externo, com o auxílio do Tribunal de Contas do Distrito Federal, observado o disposto no art. 72 da Constituição.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Incluem-se entre os bens do Distrito Federal aqueles que lhe vierem a ser atribuídos pela União na forma da lei.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 16. Até que se efetive o disposto no art. 32, § 2º, da Constituição, caberá ao Presidente da República, com a aprovação do Senado Federal, indicar o Governador e o Vice-Governador do Distrito Federal.",
+        "§ 1º A competência da Câmara Legislativa do Distrito Federal, até que se instale, será exercida pelo Senado Federal.",
+        "§ 2º A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Distrito Federal, enquanto não for instalada a Câmara Legislativa, será exercida pelo Senado Federal, mediante controle externo, com o auxílio do Tribunal de Contas do Distrito Federal, observado o disposto no art. 72 da Constituição.",
+        "§ 3º Incluem-se entre os bens do Distrito Federal aqueles que lhe vierem a ser atribuídos pela União na forma da lei."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_18",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "18",
+      "rotulo": "Art. 18",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo, lavrado a partir da instalação da Assembléia Nacional Constituinte, que tenha por objeto a concessão de estabilidade a servidor admitido sem concurso público, da administração direta ou indireta, inclusive das fundações instituídas e mantidas pelo Poder Público.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 18. Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo, lavrado a partir da instalação da Assembléia Nacional Constituinte, que tenha por objeto a concessão de estabilidade a servidor admitido sem concurso público, da administração direta ou indireta, inclusive das fundações instituídas e mantidas pelo Poder Público."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_37",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "37",
+      "rotulo": "Art. 37",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "A adaptação ao que estabelece o art. 167, III, deverá processar-se no prazo de cinco anos, reduzindo-se o excesso à base de, pelo menos, um quinto por ano.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 37. A adaptação ao que estabelece o art. 167, III, deverá processar-se no prazo de cinco anos, reduzindo-se o excesso à base de, pelo menos, um quinto por ano."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_38",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "38",
+      "rotulo": "Art. 38",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Até a promulgação da lei complementar referida no art. 169, a União, os Estados, o Distrito Federal e os Municípios não poderão despender com pessoal mais do que sessenta e cinco por cento do valor das respectivas receitas correntes.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "A União, os Estados, o Distrito Federal e os Municípios, quando a respectiva despesa de pessoal exceder o limite previsto neste artigo, deverão retornar àquele limite, reduzindo o percentual excedente à razão de um quinto por ano. (Parágrafo único transformado em § 1º pela Emenda Constitucional nº 127, de 2022)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "As despesas com pessoal resultantes do cumprimento do disposto nos §§ 12, 13, 14 e 15 do art. 198 da Constituição Federal serão contabilizadas, para fins dos limites de que trata o art. 169 da Constituição Federal, da seguinte forma:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "até o fim do exercício financeiro subsequente ao da publicação deste dispositivo, não serão contabilizadas para esses limites;",
+          "vinculado_a": "§ 2º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "no segundo exercício financeiro subsequente ao da publicação deste dispositivo, serão deduzidas em 90% (noventa por cento) do seu valor;",
+          "vinculado_a": "§ 2º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "entre o terceiro e o décimo segundo exercício financeiro subsequente ao da publicação deste dispositivo, a dedução de que trata o inciso II deste parágrafo será reduzida anualmente na proporção de 10% (dez por cento) de seu valor. (Parágrafo acrescido pela Emenda Constitucional nº 127, de 2022)",
+          "vinculado_a": "§ 2º"
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 38. Até a promulgação da lei complementar referida no art. 169, a União, os Estados, o Distrito Federal e os Municípios não poderão despender com pessoal mais do que sessenta e cinco por cento do valor das respectivas receitas correntes.",
+        "§ 1º A União, os Estados, o Distrito Federal e os Municípios, quando a respectiva despesa de pessoal exceder o limite previsto neste artigo, deverão retornar àquele limite, reduzindo o percentual excedente à razão de um quinto por ano. (Parágrafo único transformado em § 1º pela Emenda Constitucional nº 127, de 2022)",
+        "§ 2º As despesas com pessoal resultantes do cumprimento do disposto nos §§ 12, 13, 14 e 15 do art. 198 da Constituição Federal serão contabilizadas, para fins dos limites de que trata o art. 169 da Constituição Federal, da seguinte forma:",
+        "I – até o fim do exercício financeiro subsequente ao da publicação deste dispositivo, não serão contabilizadas para esses limites;",
+        "II – no segundo exercício financeiro subsequente ao da publicação deste dispositivo, serão deduzidas em 90% (noventa por cento) do seu valor;",
+        "III – entre o terceiro e o décimo segundo exercício financeiro subsequente ao da publicação deste dispositivo, a dedução de que trata o inciso II deste parágrafo será reduzida anualmente na proporção de 10% (dez por cento) de seu valor. (Parágrafo acrescido pela Emenda Constitucional nº 127, de 2022)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_39",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "39",
+      "rotulo": "Art. 39",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Para efeito do cumprimento das disposições constitucionais que impliquem variações de despesas e receitas da União, após a promulgação da Constituição, o Poder Executivo deverá elaborar e o Poder Legislativo apreciar projeto de revisão da lei orçamentária referente ao exercício financeiro de 1989.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "O Congresso Nacional deverá votar no prazo de doze meses a lei complementar prevista no art. 161, II.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 39. Para efeito do cumprimento das disposições constitucionais que impliquem variações de despesas e receitas da União, após a promulgação da Constituição, o Poder Executivo deverá elaborar e o Poder Legislativo apreciar projeto de revisão da lei orçamentária referente ao exercício financeiro de 1989.",
+        "Parágrafo único. O Congresso Nacional deverá votar no prazo de doze meses a lei complementar prevista no art. 161, II."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_40",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "40",
+      "rotulo": "Art. 40",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "É mantida a Zona Franca de Manaus, com suas características de área livre de comércio, de exportação e importação, e de incentivos fiscais, pelo prazo de vinte e cinco anos, a partir da promulgação da Constituição.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Somente por lei federal podem ser modificados os critérios que disciplinaram ou venham a disciplinar a aprovação dos projetos na Zona Franca de Manaus.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 40. É mantida a Zona Franca de Manaus, com suas características de área livre de comércio, de exportação e importação, e de incentivos fiscais, pelo prazo de vinte e cinco anos, a partir da promulgação da Constituição.",
+        "Parágrafo único. Somente por lei federal podem ser modificados os critérios que disciplinaram ou venham a disciplinar a aprovação dos projetos na Zona Franca de Manaus."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_41",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "41",
+      "rotulo": "Art. 41",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Os Poderes Executivos da União, dos Estados, do Distrito Federal e dos Municípios reavaliarão todos os incentivos fiscais de natureza setorial ora em vigor, propondo aos Poderes Legislativos respectivos as medidas cabíveis.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Considerar-se-ão revogados após dois anos, a partir da data da promulgação da Constituição, os incentivos que não forem confirmados por lei.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "A revogação não prejudicará os direitos que já tiverem sido adquiridos, àquela data, em relação a incentivos concedidos sob condição e com prazo certo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Os incentivos concedidos por convênio entre Estados, celebrados nos termos do art. 23, § 6º, da Constituição de 1967, com a redação da Emenda nº 1, de 17 de outubro de 1969, também deverão ser reavaliados e reconfirmados nos prazos deste artigo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 41. Os Poderes Executivos da União, dos Estados, do Distrito Federal e dos Municípios reavaliarão todos os incentivos fiscais de natureza setorial ora em vigor, propondo aos Poderes Legislativos respectivos as medidas cabíveis.",
+        "§ 1º Considerar-se-ão revogados após dois anos, a partir da data da promulgação da Constituição, os incentivos que não forem confirmados por lei.",
+        "§ 2º A revogação não prejudicará os direitos que já tiverem sido adquiridos, àquela data, em relação a incentivos concedidos sob condição e com prazo certo.",
+        "§ 3º Os incentivos concedidos por convênio entre Estados, celebrados nos termos do art. 23, § 6º, da Constituição de 1967, com a redação da Emenda nº 1, de 17 de outubro de 1969, também deverão ser reavaliados e reconfirmados nos prazos deste artigo."
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_92",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "92",
+      "rotulo": "Art. 92",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "São acrescidos dez anos ao prazo fixado no art. 40 deste Ato das Disposições Constitucionais Transitórias. (Artigo acrescido pela Emenda Constitucional nº 42, de 2003)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 92. São acrescidos dez anos ao prazo fixado no art. 40 deste Ato das Disposições Constitucionais Transitórias. (Artigo acrescido pela Emenda Constitucional nº 42, de 2003)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_92_A",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "92-A",
+      "rotulo": "Art. 92-A",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "São acrescidos 50 (cinquenta) anos ao prazo fixado pelo art. 92 deste Ato das Disposições Constitucionais Transitórias. (Artigo acrescido pela Emenda Constitucional nº 83, de 2014)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 92-A. São acrescidos 50 (cinquenta) anos ao prazo fixado pelo art. 92 deste Ato das Disposições Constitucionais Transitórias. (Artigo acrescido pela Emenda Constitucional nº 83, de 2014)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_92_B",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "92-B",
+      "rotulo": "Art. 92-B",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Para assegurar o disposto no caput, serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Lei complementar instituirá Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas, que será constituído com recursos da União e por ela gerido, com a efetiva participação do Estado do Amazonas na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação das atividades econômicas no Estado.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "A lei complementar de que trata o § 2º:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "estabelecerá o montante mínimo de aporte anual de recursos ao Fundo, bem como os critérios para sua correção;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "preverá a possibilidade de utilização dos recursos do Fundo para compensar eventual perda de receita do Estado do Amazonas em função das alterações no sistema tributário decorrentes da instituição dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal.",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "A União, mediante acordo com o Estado do Amazonas, poderá reduzir o alcance dos instrumentos previstos no § 1º, condicionado ao aporte de recursos adicionais ao Fundo de que trata o § 2º, asseguradas a diversificação das atividades econômicas e a antecedência mínima de 3 (três) anos.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "Não se aplica aos mecanismos previstos no caput o disposto nos incisos III e IV do caput do art. 149-B da Constituição Federal.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 6º",
+          "texto": "Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, que será constituído com recursos da União e por ela gerido, com a efetiva participação desses Estados na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação de suas atividades econômicas.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 7º",
+          "texto": "O Fundo de que trata o § 6º será integrado pelos Estados onde estão localizadas as áreas de livre comércio de que trata o caput e observará, no que couber, o disposto no § 3º, I e II, sendo, quanto a este inciso, considerados os respectivos Estados, e no § 4º. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.",
+        "§ 1º Para assegurar o disposto no caput, serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.",
+        "§ 2º Lei complementar instituirá Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas, que será constituído com recursos da União e por ela gerido, com a efetiva participação do Estado do Amazonas na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação das atividades econômicas no Estado.",
+        "§ 3º A lei complementar de que trata o § 2º:",
+        "I – estabelecerá o montante mínimo de aporte anual de recursos ao Fundo, bem como os critérios para sua correção;",
+        "II – preverá a possibilidade de utilização dos recursos do Fundo para compensar eventual perda de receita do Estado do Amazonas em função das alterações no sistema tributário decorrentes da instituição dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal.",
+        "§ 4º A União, mediante acordo com o Estado do Amazonas, poderá reduzir o alcance dos instrumentos previstos no § 1º, condicionado ao aporte de recursos adicionais ao Fundo de que trata o § 2º, asseguradas a diversificação das atividades econômicas e a antecedência mínima de 3 (três) anos.",
+        "§ 5º Não se aplica aos mecanismos previstos no caput o disposto nos incisos III e IV do caput do art. 149-B da Constituição Federal.",
+        "§ 6º Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, que será constituído com recursos da União e por ela gerido, com a efetiva participação desses Estados na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação de suas atividades econômicas.",
+        "§ 7º O Fundo de que trata o § 6º será integrado pelos Estados onde estão localizadas as áreas de livre comércio de que trata o caput e observará, no que couber, o disposto no § 3º, I e II, sendo, quanto a este inciso, considerados os respectivos Estados, e no § 4º. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_93",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "93",
+      "rotulo": "Art. 93",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "A vigência do disposto no art. 159, III, e § 4º, iniciará somente após a edição da lei de que trata o referido inciso III. (Artigo acrescido pela Emenda Constitucional nº 42, de 2003)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 93. A vigência do disposto no art. 159, III, e § 4º, iniciará somente após a edição da lei de que trata o referido inciso III. (Artigo acrescido pela Emenda Constitucional nº 42, de 2003)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_94",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "94",
+      "rotulo": "Art. 94",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Os regimes especiais de tributação para microempresas e empresas de pequeno porte próprios da União, dos Estados, do Distrito Federal e dos Municípios cessarão a partir da entrada em vigor do regime previsto no art. 146, III, d, da Constituição. (Artigo acrescido pela Emenda Constitucional nº 42, de 2003)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 94. Os regimes especiais de tributação para microempresas e empresas de pequeno porte próprios da União, dos Estados, do Distrito Federal e dos Municípios cessarão a partir da entrada em vigor do regime previsto no art. 146, III, d, da Constituição. (Artigo acrescido pela Emenda Constitucional nº 42, de 2003)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_95",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "95",
+      "rotulo": "Art. 95",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Os nascidos no estrangeiro entre 7 de junho de 1994 e a data da promulgação desta Emenda Constitucional, filhos de pai brasileiro ou mãe brasileira, poderão ser registrados em repartição diplomática ou consular brasileira competente ou em ofício de registro, se vierem a residir na República Federativa do Brasil. (Artigo acrescido pela Emenda Constitucional nº 54, de 2007)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 95. Os nascidos no estrangeiro entre 7 de junho de 1994 e a data da promulgação desta Emenda Constitucional, filhos de pai brasileiro ou mãe brasileira, poderão ser registrados em repartição diplomática ou consular brasileira competente ou em ofício de registro, se vierem a residir na República Federativa do Brasil. (Artigo acrescido pela Emenda Constitucional nº 54, de 2007)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_96",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "96",
+      "rotulo": "Art. 96",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Ficam convalidados os atos de criação, fusão, incorporação e desmembramento de Municípios, cuja lei tenha sido publicada até 31 de dezembro de 2006, atendidos os requisitos estabelecidos na legislação do respectivo Estado à época de sua criação. (Artigo acrescido pela Emenda Constitucional nº 57, de 2008)",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 96. Ficam convalidados os atos de criação, fusão, incorporação e desmembramento de Municípios, cuja lei tenha sido publicada até 31 de dezembro de 2006, atendidos os requisitos estabelecidos na legislação do respectivo Estado à época de sua criação. (Artigo acrescido pela Emenda Constitucional nº 57, de 2008)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_97",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "97",
+      "rotulo": "Art. 97",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Até que seja editada a lei complementar de que trata o § 15 do art. 100 da Constituição Federal, os Estados, o Distrito Federal e os Municípios que, na data de publicação desta Emenda Constitucional, estejam em mora na quitação de precatórios vencidos, relativos às suas administrações direta e indireta, inclusive os emitidos durante o período de vigência do regime especial instituído por este artigo, farão esses pagamentos de acordo com as normas a seguir estabelecidas, sendo inaplicável o disposto no art. 100 desta Constituição Federal, exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14, e sem prejuízo dos acordos de juízos conciliatórios já formalizados na data de promulgação desta Emenda Constitucional. (“Caput” do artigo acrescido pela Emenda Constitucional nº 62, de 2009)",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Os Estados, o Distrito Federal e os Municípios sujeitos ao regime especial de que trata este artigo optarão, por meio de ato do Poder Executivo:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "pelo depósito em conta especial do valor referido pelo § 2º deste artigo; ou II - pela adoção do regime especial pelo prazo de até 15 (quinze) anos, caso em que o percentual a ser depositado na conta especial a que se refere o § 2º deste artigo corresponderá, anualmente, ao saldo total dos precatórios devidos, acrescido do índice oficial de remuneração básica da caderneta de poupança e de juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança para fins de compensação da mora, excluída a incidência de juros compensatórios, diminuído das amortizações e dividido pelo número de anos restantes no regime especial de pagamento. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Para saldar os precatórios, vencidos e a vencer, pelo regime especial, os Estados, o Distrito Federal e os Municípios devedores depositarão mensalmente, em conta especial criada para tal fim, 1/12 (um doze avos) do valor calculado percentualmente sobre as respectivas receitas correntes líquidas, apuradas no segundo mês anterior ao mês de pagamento, sendo que esse percentual, calculado no momento de opção pelo regime e mantido fixo até o final do prazo a que se refere o § 14 deste artigo, será:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "para os Estados e para o Distrito Federal:",
+          "vinculado_a": "§ 2º"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "a)",
+          "texto": "de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para os Estados das regiões Norte, Nordeste e Centro-Oeste, além do Distrito Federal, ou cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a até 35% (trinta e cinco por cento) do total da receita corrente líquida;",
+          "vinculado_a": "I –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "b)",
+          "texto": "de, no mínimo, 2% (dois por cento), para os Estados das regiões Sul e Sudeste, cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a mais de 35% (trinta e cinco por cento) da receita corrente líquida;",
+          "vinculado_a": "I –"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "para Municípios:",
+          "vinculado_a": "§ 2º"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "a)",
+          "texto": "de, no mínimo, 1% (um por cento), para Municípios das regiões Norte, Nordeste e Centro-Oeste, ou cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a até 35% (trinta e cinco por cento) da receita corrente líquida;",
+          "vinculado_a": "II –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "b)",
+          "texto": "de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para Municípios das regiões Sul e Sudeste, cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a mais de 35 % (trinta e cinco por cento) da receita corrente líquida. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "II –"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "Entende-se como receita corrente líquida, para os fins de que trata este artigo, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo mês de referência e os 11 (onze) meses anteriores, excluídas as duplicidades, e deduzidas:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "nos Estados, as parcelas entregues aos Municípios por determinação constitucional;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "nos Estados, no Distrito Federal e nos Municípios, a contribuição dos servidores para custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira referida no § 9º do art. 201 da Constituição Federal. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "As contas especiais de que tratam os §§ 1º e 2º serão administradas pelo Tribunal de Justiça local, para pagamento de precatórios expedidos pelos tribunais. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "Os recursos depositados nas contas especiais de que tratam os §§ 1º e 2º deste artigo não poderão retornar para Estados, Distrito Federal e Municípios devedores. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 6º",
+          "texto": "Pelo menos 50% (cinquenta por cento) dos recursos de que tratam os §§ 1º e 2º deste artigo serão utilizados para pagamento de precatórios em ordem cronológica de apresentação, respeitadas as preferências definidas no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100, para requisitórios de todos os anos. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 7º",
+          "texto": "Nos casos em que não se possa estabelecer a precedência cronológica entre 2 (dois) precatórios, pagar-se-á primeiramente o precatório de menor valor. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 8º",
+          "texto": "A aplicação dos recursos restantes dependerá de opção a ser exercida por Estados, Distrito Federal e Municípios devedores, por ato do Poder Executivo, obedecendo à seguinte forma, que poderá ser aplicada isoladamente ou simultaneamente:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "destinados ao pagamento dos precatórios por meio do leilão;",
+          "vinculado_a": "§ 8º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "destinados a pagamento a vista de precatórios não quitados na forma do § 6º e do inciso I, em ordem única e crescente de valor por precatório;",
+          "vinculado_a": "§ 8º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "destinados a pagamento por acordo direto com os credores, na forma estabelecida por lei própria da entidade devedora, que poderá prever criação e forma de funcionamento de câmara de conciliação. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "§ 8º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 9º",
+          "texto": "Os leilões de que trata o inciso I do § 8º deste artigo:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "serão realizados por meio de sistema eletrônico administrado por entidade autorizada pela Comissão de Valores Mobiliários ou pelo Banco Central do Brasil;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "admitirão a habilitação de precatórios, ou parcela de cada precatório indicada pelo seu detentor, em relação aos quais não esteja pendente, no âmbito do Poder Judiciário, recurso ou impugnação de qualquer natureza, permitida por iniciativa do Poder Executivo a compensação com débitos líquidos e certos, inscritos ou não em dívida ativa e constituídos contra devedor originário pela Fazenda Pública devedora até a data da expedição do precatório, ressalvados aqueles cuja exigibilidade esteja suspensa nos termos da legislação, ou que já tenham sido objeto de abatimento nos termos do § 9º do art. 100 da Constituição Federal;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "ocorrerão por meio de oferta pública a todos os credores habilitados pelo respectivo ente federativo devedor;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "considerarão automaticamente habilitado o credor que satisfaça o que consta no inciso II;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "serão realizados tantas vezes quanto necessário em função do valor disponível;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "a competição por parcela do valor total ocorrerá a critério do credor, com deságio sobre o valor desta;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "ocorrerão na modalidade deságio, associado ao maior volume ofertado cumulado ou não com o maior percentual de deságio, pelo maior percentual de deságio, podendo ser fixado valor máximo por credor, ou por outro critério a ser definido em edital;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VIII –",
+          "texto": "o mecanismo de formação de preço constará nos editais publicados para cada leilão;",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IX –",
+          "texto": "a quitação parcial dos precatórios será homologada pelo respectivo Tribunal que o expediu. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "§ 9º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 10º",
+          "texto": "No caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e os §§ 2º e 6º deste artigo:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "haverá o sequestro de quantia nas contas de Estados, Distrito Federal e Municípios devedores, por ordem do Presidente do Tribunal referido no § 4º, até o limite do valor não liberado;",
+          "vinculado_a": "§ 10º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "constituir-se-á, alternativamente, por ordem do Presidente do Tribunal requerido, em favor dos credores de precatórios, contra Estados, Distrito Federal e Municípios devedores, direito líquido e certo, autoaplicável e independentemente de regulamentação, à compensação automática com débitos líquidos lançados por esta contra aqueles, e, havendo saldo em favor do credor, o valor terá automaticamente poder liberatório do pagamento de tributos de Estados, Distrito Federal e Municípios devedores, até onde se compensarem;",
+          "vinculado_a": "§ 10º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "o chefe do Poder Executivo responderá na forma da legislação de responsabilidade fiscal e de improbidade administrativa;",
+          "vinculado_a": "§ 10º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "enquanto perdurar a omissão, a entidade devedora:",
+          "vinculado_a": "§ 10º"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "a)",
+          "texto": "não poderá contrair empréstimo externo ou interno;",
+          "vinculado_a": "IV –"
+        },
+        {
+          "tipo": "alinea",
+          "rotulo": "b)",
+          "texto": "ficará impedida de receber transferências voluntárias;",
+          "vinculado_a": "IV –"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "a União reterá os repasses relativos ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, e os depositará nas contas especiais referidas no § 1º, devendo sua utilização obedecer ao que prescreve o § 5º, ambos deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "§ 10º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 11º",
+          "texto": "No caso de precatórios relativos a diversos credores, em litisconsórcio, admite-se o desmembramento do valor, realizado pelo Tribunal de origem do precatório, por credor, e, por este, a habilitação do valor total a que tem direito, não se aplicando, neste caso, a regra do § 3º do art. 100 da Constituição Federal. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 12º",
+          "texto": "Se a lei a que se refere o § 4º do art. 100 não estiver publicada em até 180 (cento e oitenta) dias, contados da data de publicação desta Emenda Constitucional, será considerado, para os fins referidos, em relação a Estados, Distrito Federal e Municípios devedores, omissos na regulamentação, o valor de:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "40 (quarenta) salários mínimos para Estados e para o Distrito Federal;",
+          "vinculado_a": "§ 12º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "30 (trinta) salários mínimos para Municípios. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": "§ 12º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 13º",
+          "texto": "Enquanto Estados, Distrito Federal e Municípios devedores estiverem realizando pagamentos de precatórios pelo regime especial, não poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e o § 2º deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 14º",
+          "texto": "O regime especial de pagamento de precatório previsto no inciso I do § 1º vigorará enquanto o valor dos precatórios devidos for superior ao valor dos recursos vinculados, nos termos do § 2º, ambos deste artigo, ou pelo prazo fixo de até 15 (quinze) anos, no caso da opção prevista no inciso II do § 1º. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 15º",
+          "texto": "Os precatórios parcelados na forma do art. 33 ou do art. 78 deste Ato das Disposições Constitucionais Transitórias e ainda pendentes de pagamento ingressarão no regime especial com o valor atualizado das parcelas não pagas relativas a cada precatório, bem como o saldo dos acordos judiciais e extrajudiciais. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 16º",
+          "texto": "A partir de 1º de agosto de 2025, a atualização de valores de requisitórios expedidos contra os Estados, o Distrito Federal e os Municípios, a partir da sua expedição até o efetivo pagamento, será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e, para fins de compensação da mora, desde a expedição, incidirão juros simples de 2% a.a. (dois por cento ao ano), ficando excluída a incidência de juros compensatórios. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009, e com nova redação dada pela Emenda Constitucional nº 136, de 2025)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 16º-A",
+          "texto": "Caso o índice de atualização e juros calculado nos termos do § 16 deste artigo represente valor superior à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), esta deve ser aplicada em substituição àquele. (Parágrafo acrescido pela Emenda Constitucional nº 136, de 2025)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 17º",
+          "texto": "O valor que exceder o limite previsto no § 2º do art. 100 da Constituição Federal será pago, durante a vigência do regime especial, na forma prevista nos §§ 6º e 7º ou nos incisos I, II e III do § 8º deste artigo, devendo os valores dispendidos para o atendimento do disposto no § 2º do art. 100 da Constituição Federal serem computados para efeito do § 6º deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 18º",
+          "texto": "Durante a vigência do regime especial a que se refere este artigo, gozarão também da preferência a que se refere o § 6º os titulares originais de precatórios que tenham completado 60 (sessenta) anos de idade até a data da promulgação desta Emenda Constitucional. (Parágrafoo acrescido pela Emenda Constitucional nº 62, de 2009)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 97. Até que seja editada a lei complementar de que trata o § 15 do art. 100 da Constituição Federal, os Estados, o Distrito Federal e os Municípios que, na data de publicação desta Emenda Constitucional, estejam em mora na quitação de precatórios vencidos, relativos às suas administrações direta e indireta, inclusive os emitidos durante o período de vigência do regime especial instituído por este artigo, farão esses pagamentos de acordo com as normas a seguir estabelecidas, sendo inaplicável o disposto no art. 100 desta Constituição Federal, exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14, e sem prejuízo dos acordos de juízos conciliatórios já formalizados na data de promulgação desta Emenda Constitucional. (“Caput” do artigo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 1º Os Estados, o Distrito Federal e os Municípios sujeitos ao regime especial de que trata este artigo optarão, por meio de ato do Poder Executivo:",
+        "I – pelo depósito em conta especial do valor referido pelo § 2º deste artigo; ou II - pela adoção do regime especial pelo prazo de até 15 (quinze) anos, caso em que o percentual a ser depositado na conta especial a que se refere o § 2º deste artigo corresponderá, anualmente, ao saldo total dos precatórios devidos, acrescido do índice oficial de remuneração básica da caderneta de poupança e de juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança para fins de compensação da mora, excluída a incidência de juros compensatórios, diminuído das amortizações e dividido pelo número de anos restantes no regime especial de pagamento. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 2º Para saldar os precatórios, vencidos e a vencer, pelo regime especial, os Estados, o Distrito Federal e os Municípios devedores depositarão mensalmente, em conta especial criada para tal fim, 1/12 (um doze avos) do valor calculado percentualmente sobre as respectivas receitas correntes líquidas, apuradas no segundo mês anterior ao mês de pagamento, sendo que esse percentual, calculado no momento de opção pelo regime e mantido fixo até o final do prazo a que se refere o § 14 deste artigo, será:",
+        "I – para os Estados e para o Distrito Federal:",
+        "a) de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para os Estados das regiões Norte, Nordeste e Centro-Oeste, além do Distrito Federal, ou cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a até 35% (trinta e cinco por cento) do total da receita corrente líquida;",
+        "b) de, no mínimo, 2% (dois por cento), para os Estados das regiões Sul e Sudeste, cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a mais de 35% (trinta e cinco por cento) da receita corrente líquida;",
+        "II – para Municípios:",
+        "a) de, no mínimo, 1% (um por cento), para Municípios das regiões Norte, Nordeste e Centro-Oeste, ou cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a até 35% (trinta e cinco por cento) da receita corrente líquida;",
+        "b) de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para Municípios das regiões Sul e Sudeste, cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a mais de 35 % (trinta e cinco por cento) da receita corrente líquida. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 3º Entende-se como receita corrente líquida, para os fins de que trata este artigo, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo mês de referência e os 11 (onze) meses anteriores, excluídas as duplicidades, e deduzidas:",
+        "I – nos Estados, as parcelas entregues aos Municípios por determinação constitucional;",
+        "II – nos Estados, no Distrito Federal e nos Municípios, a contribuição dos servidores para custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira referida no § 9º do art. 201 da Constituição Federal. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 4º As contas especiais de que tratam os §§ 1º e 2º serão administradas pelo Tribunal de Justiça local, para pagamento de precatórios expedidos pelos tribunais. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 5º Os recursos depositados nas contas especiais de que tratam os §§ 1º e 2º deste artigo não poderão retornar para Estados, Distrito Federal e Municípios devedores. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 6º Pelo menos 50% (cinquenta por cento) dos recursos de que tratam os §§ 1º e 2º deste artigo serão utilizados para pagamento de precatórios em ordem cronológica de apresentação, respeitadas as preferências definidas no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100, para requisitórios de todos os anos. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 7º Nos casos em que não se possa estabelecer a precedência cronológica entre 2 (dois) precatórios, pagar-se-á primeiramente o precatório de menor valor. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 8º A aplicação dos recursos restantes dependerá de opção a ser exercida por Estados, Distrito Federal e Municípios devedores, por ato do Poder Executivo, obedecendo à seguinte forma, que poderá ser aplicada isoladamente ou simultaneamente:",
+        "I – destinados ao pagamento dos precatórios por meio do leilão;",
+        "II – destinados a pagamento a vista de precatórios não quitados na forma do § 6º e do inciso I, em ordem única e crescente de valor por precatório;",
+        "III – destinados a pagamento por acordo direto com os credores, na forma estabelecida por lei própria da entidade devedora, que poderá prever criação e forma de funcionamento de câmara de conciliação. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 9º Os leilões de que trata o inciso I do § 8º deste artigo:",
+        "I – serão realizados por meio de sistema eletrônico administrado por entidade autorizada pela Comissão de Valores Mobiliários ou pelo Banco Central do Brasil;",
+        "II – admitirão a habilitação de precatórios, ou parcela de cada precatório indicada pelo seu detentor, em relação aos quais não esteja pendente, no âmbito do Poder Judiciário, recurso ou impugnação de qualquer natureza, permitida por iniciativa do Poder Executivo a compensação com débitos líquidos e certos, inscritos ou não em dívida ativa e constituídos contra devedor originário pela Fazenda Pública devedora até a data da expedição do precatório, ressalvados aqueles cuja exigibilidade esteja suspensa nos termos da legislação, ou que já tenham sido objeto de abatimento nos termos do § 9º do art. 100 da Constituição Federal;",
+        "III – ocorrerão por meio de oferta pública a todos os credores habilitados pelo respectivo ente federativo devedor;",
+        "IV – considerarão automaticamente habilitado o credor que satisfaça o que consta no inciso II;",
+        "V – serão realizados tantas vezes quanto necessário em função do valor disponível;",
+        "VI – a competição por parcela do valor total ocorrerá a critério do credor, com deságio sobre o valor desta;",
+        "VII – ocorrerão na modalidade deságio, associado ao maior volume ofertado cumulado ou não com o maior percentual de deságio, pelo maior percentual de deságio, podendo ser fixado valor máximo por credor, ou por outro critério a ser definido em edital;",
+        "VIII – o mecanismo de formação de preço constará nos editais publicados para cada leilão;",
+        "IX – a quitação parcial dos precatórios será homologada pelo respectivo Tribunal que o expediu. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 10º No caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e os §§ 2º e 6º deste artigo:",
+        "I – haverá o sequestro de quantia nas contas de Estados, Distrito Federal e Municípios devedores, por ordem do Presidente do Tribunal referido no § 4º, até o limite do valor não liberado;",
+        "II – constituir-se-á, alternativamente, por ordem do Presidente do Tribunal requerido, em favor dos credores de precatórios, contra Estados, Distrito Federal e Municípios devedores, direito líquido e certo, autoaplicável e independentemente de regulamentação, à compensação automática com débitos líquidos lançados por esta contra aqueles, e, havendo saldo em favor do credor, o valor terá automaticamente poder liberatório do pagamento de tributos de Estados, Distrito Federal e Municípios devedores, até onde se compensarem;",
+        "III – o chefe do Poder Executivo responderá na forma da legislação de responsabilidade fiscal e de improbidade administrativa;",
+        "IV – enquanto perdurar a omissão, a entidade devedora:",
+        "a) não poderá contrair empréstimo externo ou interno;",
+        "b) ficará impedida de receber transferências voluntárias;",
+        "V – a União reterá os repasses relativos ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, e os depositará nas contas especiais referidas no § 1º, devendo sua utilização obedecer ao que prescreve o § 5º, ambos deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 11º No caso de precatórios relativos a diversos credores, em litisconsórcio, admite-se o desmembramento do valor, realizado pelo Tribunal de origem do precatório, por credor, e, por este, a habilitação do valor total a que tem direito, não se aplicando, neste caso, a regra do § 3º do art. 100 da Constituição Federal. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 12º Se a lei a que se refere o § 4º do art. 100 não estiver publicada em até 180 (cento e oitenta) dias, contados da data de publicação desta Emenda Constitucional, será considerado, para os fins referidos, em relação a Estados, Distrito Federal e Municípios devedores, omissos na regulamentação, o valor de:",
+        "I – 40 (quarenta) salários mínimos para Estados e para o Distrito Federal;",
+        "II – 30 (trinta) salários mínimos para Municípios. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 13º Enquanto Estados, Distrito Federal e Municípios devedores estiverem realizando pagamentos de precatórios pelo regime especial, não poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e o § 2º deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 14º O regime especial de pagamento de precatório previsto no inciso I do § 1º vigorará enquanto o valor dos precatórios devidos for superior ao valor dos recursos vinculados, nos termos do § 2º, ambos deste artigo, ou pelo prazo fixo de até 15 (quinze) anos, no caso da opção prevista no inciso II do § 1º. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 15º Os precatórios parcelados na forma do art. 33 ou do art. 78 deste Ato das Disposições Constitucionais Transitórias e ainda pendentes de pagamento ingressarão no regime especial com o valor atualizado das parcelas não pagas relativas a cada precatório, bem como o saldo dos acordos judiciais e extrajudiciais. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 16º A partir de 1º de agosto de 2025, a atualização de valores de requisitórios expedidos contra os Estados, o Distrito Federal e os Municípios, a partir da sua expedição até o efetivo pagamento, será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e, para fins de compensação da mora, desde a expedição, incidirão juros simples de 2% a.a. (dois por cento ao ano), ficando excluída a incidência de juros compensatórios. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009, e com nova redação dada pela Emenda Constitucional nº 136, de 2025)",
+        "§ 16º-A Caso o índice de atualização e juros calculado nos termos do § 16 deste artigo represente valor superior à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), esta deve ser aplicada em substituição àquele. (Parágrafo acrescido pela Emenda Constitucional nº 136, de 2025)",
+        "§ 17º O valor que exceder o limite previsto no § 2º do art. 100 da Constituição Federal será pago, durante a vigência do regime especial, na forma prevista nos §§ 6º e 7º ou nos incisos I, II e III do § 8º deste artigo, devendo os valores dispendidos para o atendimento do disposto no § 2º do art. 100 da Constituição Federal serem computados para efeito do § 6º deste artigo. (Parágrafo acrescido pela Emenda Constitucional nº 62, de 2009)",
+        "§ 18º Durante a vigência do regime especial a que se refere este artigo, gozarão também da preferência a que se refere o § 6º os titulares originais de precatórios que tenham completado 60 (sessenta) anos de idade até a data da promulgação desta Emenda Constitucional. (Parágrafoo acrescido pela Emenda Constitucional nº 62, de 2009)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_98",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "98",
+      "rotulo": "Art. 98",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "No prazo de 8 (oito) anos, a União, os Estados e o Distrito Federal deverão contar com defensores públicos em todas as unidades jurisdicionais, observado o disposto no caput deste artigo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Durante o decurso do prazo previsto no § 1º deste artigo, a lotação dos defensores públicos ocorrerá, prioritariamente, atendendo as regiões com maiores índices de exclusão social e adensamento populacional. (Artigo acrescido pela Emenda Constitucional nº 80, de 2014)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 98. O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população.",
+        "§ 1º No prazo de 8 (oito) anos, a União, os Estados e o Distrito Federal deverão contar com defensores públicos em todas as unidades jurisdicionais, observado o disposto no caput deste artigo.",
+        "§ 2º Durante o decurso do prazo previsto no § 1º deste artigo, a lotação dos defensores públicos ocorrerá, prioritariamente, atendendo as regiões com maiores índices de exclusão social e adensamento populacional. (Artigo acrescido pela Emenda Constitucional nº 80, de 2014)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_99",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "99",
+      "rotulo": "Art. 99",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Para efeito do disposto no inciso VII do § 2º do art. 155, no caso de operações e prestações que destinem bens e serviços a consumidor final não contribuinte localizado em outro Estado, o imposto correspondente à diferença entre a alíquota interna e a interestadual será partilhado entre os Estados de origem e de destino, na seguinte proporção:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "para o ano de 2015: 20% (vinte por cento) para o Estado de destino e 80% (oitenta por cento) para o Estado de origem;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "para o ano de 2016: 40% (quarenta por cento) para o Estado de destino e 60% (sessenta por cento) para o Estado de origem;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "para o ano de 2017: 60% (sessenta por cento) para o Estado de destino e 40% (quarenta por cento) para o Estado de origem;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "para o ano de 2018: 80% (oitenta por cento) para o Estado de destino e 20% (vinte por cento) para o Estado de origem;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "a partir do ano de 2019: 100% (cem por cento) para o Estado de destino. (Artigo acrescido pela Emenda Constitucional nº 87, de 2015, publicada no DOU de 17/4/2015, em vigor na data de sua publicação, produzindo efeitos no ano subsequente e após 90 dias desta)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 99. Para efeito do disposto no inciso VII do § 2º do art. 155, no caso de operações e prestações que destinem bens e serviços a consumidor final não contribuinte localizado em outro Estado, o imposto correspondente à diferença entre a alíquota interna e a interestadual será partilhado entre os Estados de origem e de destino, na seguinte proporção:",
+        "I – para o ano de 2015: 20% (vinte por cento) para o Estado de destino e 80% (oitenta por cento) para o Estado de origem;",
+        "II – para o ano de 2016: 40% (quarenta por cento) para o Estado de destino e 60% (sessenta por cento) para o Estado de origem;",
+        "III – para o ano de 2017: 60% (sessenta por cento) para o Estado de destino e 40% (quarenta por cento) para o Estado de origem;",
+        "IV – para o ano de 2018: 80% (oitenta por cento) para o Estado de destino e 20% (vinte por cento) para o Estado de origem;",
+        "V – a partir do ano de 2019: 100% (cem por cento) para o Estado de destino. (Artigo acrescido pela Emenda Constitucional nº 87, de 2015, publicada no DOU de 17/4/2015, em vigor na data de sua publicação, produzindo efeitos no ano subsequente e após 90 dias desta)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_125",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "125",
+      "rotulo": "Art. 125",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Em 2026, o imposto previsto no art. 156-A será cobrado à alíquota estadual de 0,1% (um décimo por cento), e a contribuição prevista no art. 195, V, ambos da Constituição Federal, será cobrada à alíquota de 0,9% (nove décimos por cento).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O montante recolhido na forma do caput será compensado com o valor devido das contribuições previstas no art. 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o § 1º, o valor recolhido poderá ser compensado com qualquer outro tributo federal ou ser ressarcido em até 60 (sessenta) dias, mediante requerimento.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "A arrecadação do imposto previsto no art. 156-A da Constituição Federal decorrente do disposto no caput deste artigo não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "o financiamento do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do art. 156-B, § 2º, III, da Constituição Federal;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal.",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Durante o período de que trata o caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 125. Em 2026, o imposto previsto no art. 156-A será cobrado à alíquota estadual de 0,1% (um décimo por cento), e a contribuição prevista no art. 195, V, ambos da Constituição Federal, será cobrada à alíquota de 0,9% (nove décimos por cento).",
+        "§ 1º O montante recolhido na forma do caput será compensado com o valor devido das contribuições previstas no art. 195, I, \"b\", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal.",
+        "§ 2º Caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o § 1º, o valor recolhido poderá ser compensado com qualquer outro tributo federal ou ser ressarcido em até 60 (sessenta) dias, mediante requerimento.",
+        "§ 3º A arrecadação do imposto previsto no art. 156-A da Constituição Federal decorrente do disposto no caput deste artigo não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para:",
+        "I – o financiamento do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do art. 156-B, § 2º, III, da Constituição Federal;",
+        "II – compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal.",
+        "§ 4º Durante o período de que trata o caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_127",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "127",
+      "rotulo": "Art. 127",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Em 2027 e 2028, o imposto previsto no art. 156-A da Constituição Federal será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "No período referido no caput, a alíquota da contribuição prevista no art. 195, V, da Constituição Federal, será reduzida em 0,1 (um décimo) ponto percentual. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 127. Em 2027 e 2028, o imposto previsto no art. 156-A da Constituição Federal será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).",
+        "Parágrafo único. No período referido no caput, a alíquota da contribuição prevista no art. 195, V, da Constituição Federal, será reduzida em 0,1 (um décimo) ponto percentual. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)"
+      ]
+    },
+    {
+      "artigo_id": "CF_1988_134",
+      "norma_id": "CF_1988",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. de Constitucional",
+      "artigo": "134",
+      "rotulo": "Art. 134",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS",
+      "caput": "Os saldos credores relativos ao imposto previsto no art. 155, II, da Constituição Federal, existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O disposto neste artigo alcança os saldos credores cujos aproveitamento ou ressarcimento sejam admitidos pela legislação em vigor em 31 de dezembro de 2032 e que tenham sido homologados pelos respectivos entes federativos, observadas as seguintes diretrizes:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "apresentado o pedido de homologação, o ente federativo deverá se pronunciar no prazo estabelecido na lei complementar a que se refere o caput;",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "na ausência de resposta ao pedido de homologação no prazo a que se refere o inciso I deste parágrafo, os respectivos saldos credores serão considerados homologados.",
+          "vinculado_a": "§ 1º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Aplica-se o disposto neste artigo também aos créditos reconhecidos após o prazo previsto no caput.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O saldo dos créditos homologados será informado pelos Estados e pelo Distrito Federal ao Comitê Gestor do Imposto sobre Bens e Serviços para que seja compensado com o imposto de que trata o art. 156-A da Constituição Federal:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "pelo prazo remanescente, apurado nos termos do art. 20, § 5º, da Lei Complementar nº 87, de 13 de setembro de 1996, para os créditos relativos à entrada de mercadorias destinadas ao ativo permanente;",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "em 240 (duzentos e quarenta) parcelas mensais, iguais e sucessivas, nos demais casos.",
+          "vinculado_a": "§ 3º"
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "O Comitê Gestor do Imposto sobre Bens e Serviços deduzirá do produto da arrecadação do imposto previsto no art. 156-A devido ao respectivo ente federativo o valor compensado na forma do § 3º, o qual não comporá base de cálculo para fins do disposto nos arts. 158, IV, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, todos da Constituição Federal.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "A partir de 2033, os saldos credores serão atualizados pelo IPCA ou por outro índice que venha a substituí-lo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 6º",
+          "texto": "Lei complementar disporá sobre:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "as regras gerais de implementação do parcelamento previsto no § 3º;",
+          "vinculado_a": "§ 6º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "a forma pela qual os titulares dos créditos de que trata este artigo poderão transferi-los a terceiros;",
+          "vinculado_a": "§ 6º"
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "a forma pela qual o crédito de que trata este artigo poderá ser ressarcido ao contribuinte pelo Comitê Gestor do Imposto sobre Bens e Serviços, caso não seja possível compensar o valor da parcela nos termos do § 3º. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)",
+          "vinculado_a": "§ 6º"
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 134. Os saldos credores relativos ao imposto previsto no art. 155, II, da Constituição Federal, existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar.",
+        "§ 1º O disposto neste artigo alcança os saldos credores cujos aproveitamento ou ressarcimento sejam admitidos pela legislação em vigor em 31 de dezembro de 2032 e que tenham sido homologados pelos respectivos entes federativos, observadas as seguintes diretrizes:",
+        "I – apresentado o pedido de homologação, o ente federativo deverá se pronunciar no prazo estabelecido na lei complementar a que se refere o caput;",
+        "II – na ausência de resposta ao pedido de homologação no prazo a que se refere o inciso I deste parágrafo, os respectivos saldos credores serão considerados homologados.",
+        "§ 2º Aplica-se o disposto neste artigo também aos créditos reconhecidos após o prazo previsto no caput.",
+        "§ 3º O saldo dos créditos homologados será informado pelos Estados e pelo Distrito Federal ao Comitê Gestor do Imposto sobre Bens e Serviços para que seja compensado com o imposto de que trata o art. 156-A da Constituição Federal:",
+        "I – pelo prazo remanescente, apurado nos termos do art. 20, § 5º, da Lei Complementar nº 87, de 13 de setembro de 1996, para os créditos relativos à entrada de mercadorias destinadas ao ativo permanente;",
+        "II – em 240 (duzentos e quarenta) parcelas mensais, iguais e sucessivas, nos demais casos.",
+        "§ 4º O Comitê Gestor do Imposto sobre Bens e Serviços deduzirá do produto da arrecadação do imposto previsto no art. 156-A devido ao respectivo ente federativo o valor compensado na forma do § 3º, o qual não comporá base de cálculo para fins do disposto nos arts. 158, IV, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, todos da Constituição Federal.",
+        "§ 5º A partir de 2033, os saldos credores serão atualizados pelo IPCA ou por outro índice que venha a substituí-lo.",
+        "§ 6º Lei complementar disporá sobre:",
+        "I – as regras gerais de implementação do parcelamento previsto no § 3º;",
+        "II – a forma pela qual os titulares dos créditos de que trata este artigo poderão transferi-los a terceiros;",
+        "III – a forma pela qual o crédito de que trata este artigo poderá ser ressarcido ao contribuinte pelo Comitê Gestor do Imposto sobre Bens e Serviços, caso não seja possível compensar o valor da parcela nos termos do § 3º. (Artigo acrescido pela Emenda Constitucional nº 132, de 2023)"
+      ]
+    }
+  ]
+}

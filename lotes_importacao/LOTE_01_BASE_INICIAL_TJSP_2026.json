@@ -1,0 +1,208 @@
+{
+  "lote_id": "LOTE_01_BASE_INICIAL_TJSP_2026",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026)",
+  "candidata": "Cristina Amaro Begosso (41ª CJ — Ribeirão Preto)",
+  "descricao": "Lote inicial de estudo com Carrosséis de Slides, Fichas Rápidas A4 e Questões VUNESP comentadas (Esquema, Pegadinha e Macete) nos eixos de maior peso.",
+  "materiais_visuais": [
+    {
+      "id": "MAT_NSCGJ_1000_SLIDES",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "titulo": "Prazos de Distribuição e Cumprimento de Mandados — NSCGJ Tomo I (Arts. 1.000 a 1.002)",
+      "formato": "carrossel_slides",
+      "conteudo": [
+        {
+          "slide": 1,
+          "tipo": "fluxo_procedimento",
+          "titulo": "1. Fluxo Operacional: Expedição → SADM → Oficial → Devolução",
+          "corpo": "Ofício emite o mandado → SADM confere e distribui → Oficial recebe e cumpre no prazo da classificação → Se precisar prorrogar: pede ao Juiz com 48h de antecedência (sem devolver) → Se vencido sem cumprimento: devolve certificando os motivos."
+        },
+        {
+          "slide": 2,
+          "tipo": "letra_lei",
+          "titulo": "2. Prazos de Distribuição pela SADM (Art. 1.000, § 1º)",
+          "corpo": "• Plantão: no mesmo dia em que expedido, até o término do expediente (ou após, conforme art. 998, § 2º, I).\n• Urgentes (incl. réus presos): no prazo de 24 horas.\n• Cumprimento remoto em unidades prisionais/internação: em até 24 horas.\n• Comuns (ou sem prazo fixado na ordem): em até 5 dias."
+        },
+        {
+          "slide": 3,
+          "tipo": "letra_lei",
+          "titulo": "3. Prazos de Cumprimento pelo Oficial (Art. 1.000, §§ 2º a 4º)",
+          "corpo": "• Plantão imediato (art. 440-A — vítima / medidas protetivas decretadas): 24 horas.\n• Réu preso (em processo de réu preso): 3 dias.\n• Remoto em unidade prisional/internação: recebe até o dia imediatamente seguinte; agenda em 48h; cumpre e devolve em até 7 dias úteis.\n• Urgentes (determinação judicial): 5 dias.\n• Comuns: recebimento até o dia imediatamente seguinte; cumprimento e devolução em até 45 dias corridos.\n• Audiência art. 334 CPC (conciliação/mediação): até 20 dias úteis antes.\n• Outras audiências: até 10 dias úteis antes (regra geral de antecedência mínima de intimação para audiência: 7 dias úteis no art. 1.015, § 2º — atenção à distinção literal do edital)."
+        },
+        {
+          "slide": 4,
+          "tipo": "pegadinhas_vunesp",
+          "titulo": "4. Pegadinhas Clássicas da Banca VUNESP (NSCGJ)",
+          "corpo": "• Mandado comum: 45 dias corridos (não são dias úteis! E se o Oficial não der baixa/recebimento no sistema, o prazo começa mesmo assim decorrido o prazo de recebimento do § 5º).\n• Prorrogação de prazo: requerimento justificado ao Juiz com 48 horas de antecedência, SEM devolver o mandado (art. 1.001, § 1º).\n• Cobrança de mandados com prazo excedido pela SADM: a cada 30 dias (art. 1.002); após cobrança, prazo máximo de 48 horas para devolução antes de comunicar ao Juiz Corregedor Permanente."
+        },
+        {
+          "slide": 5,
+          "tipo": "flashcards",
+          "titulo": "5. Flashcards de Fixação Rápida",
+          "cards": [
+            {
+              "frente": "Qual o prazo de cumprimento e devolução do mandado comum nas NSCGJ (art. 1.000, § 2º, V)?",
+              "verso": "Até 45 (quarenta e cinco) dias corridos, salvo prazo inferior fixado na decisão judicial."
+            },
+            {
+              "frente": "Com quanta antecedência o Oficial deve pedir prorrogação de prazo ao Juiz (art. 1.001, § 1º)?",
+              "verso": "Com 48 (quarenta e oito) horas de antecedência, sem devolver o mandado, sob pena de não conhecimento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MAT_CPC_212_A4",
+      "referencia_id": "LEI_13105_2015_212",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. Henrique",
+      "titulo": "Ficha A4 — Tempo dos Atos Processuais e Contagem de Prazos no CPC (Arts. 212 a 224)",
+      "formato": "folha_a4",
+      "conteudo": [
+        {
+          "titulo": "Regra Geral de Horário e Dias (Art. 212)",
+          "corpo": "Atos processuais realizam-se em dias úteis, das 6h às 20h. Atos iniciados antes das 20h podem ser concluídos após esse horário se o adiamento prejudicar a diligência ou causar grave dano (§ 1º). Citações, intimações e penhoras podem ocorrer em férias forenses, feriados ou dias úteis fora das 6h–20h, independentemente de autorização judicial, respeitada a inviolabilidade do domicílio (CF, art. 5º, XI)."
+        },
+        {
+          "titulo": "Contagem em Dias Úteis e Suspensão de Fim de Ano (Arts. 219 e 220)",
+          "corpo": "Computam-se somente os dias úteis nos prazos processuais (art. 219). Exclui-se o dia do começo e inclui-se o do vencimento (art. 224). Suspende-se o curso do prazo processual de 20 de dezembro a 20 de janeiro, inclusive (art. 220)."
+        },
+        {
+          "titulo": "Prazos dos Juízes e Serventuários (Arts. 226 e 228)",
+          "corpo": "Juiz: despachos em 5 dias; decisões interlocutórias em 10 dias; sentenças em 30 dias. Serventuário: remeter autos conclusos em 1 dia e executar atos processuais em 5 dias."
+        }
+      ]
+    },
+    {
+      "id": "MAT_PORT_09_SLIDES",
+      "referencia_id": "BLOCO1_PORT_09",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "titulo": "Concordância Verbal: Verbos Impessoais, 'SE' e Sujeito Posposto — Padrão VUNESP",
+      "formato": "carrossel_slides",
+      "conteudo": [
+        {
+          "slide": 1,
+          "tipo": "fluxo_procedimento",
+          "titulo": "1. Checklist de Auditoria Sintática na Concordância Verbal",
+          "corpo": "Passo 1: Procure o verbo e pergunte 'quem/o que pratica ou sofre a ação?'.\nPasso 2: Se o sujeito vier DEPOIS do verbo, não caia na armadilha de concordar com a palavra mais próxima; concorde com o NÚCLEO do sujeito.\nPasso 3: Se houver verbo 'haver' (sentido de existir/ocorrer/tempo) ou 'fazer' (tempo/clima), trate como impessoal (3ª pessoa do singular)."
+        },
+        {
+          "slide": 2,
+          "tipo": "letra_lei",
+          "titulo": "2. Impessoalidade e Transferência em Locuções Verbais",
+          "corpo": "• 'Há muitos mandados pendentes.' (Haver = existir → singular).\n• 'Faz dez anos que o processo tramita.' (Fazer = tempo decorrido → singular).\n• Em locução verbal com verbo impessoal auxiliar: 'Deve haver muitos mandados' / 'Vai fazer cinco dias' (o auxiliar não flexiona no plural)."
+        },
+        {
+          "slide": 3,
+          "tipo": "pegadinhas_vunesp",
+          "titulo": "3. Voz Passiva Sintética (VTD + SE) vs. Indeterminação",
+          "corpo": "• VTD + 'se' (partícula apassivadora): o termo ao lado é SUJEITO PACIENTE e o verbo concorda com ele no plural se for plural ('Cumpriram-se as diligências'; 'Publicaram-se os editais').\n• VTI / VI / VL + 'se' (índice de indeterminação do sujeito): o verbo fica SEMPRE na 3ª pessoa do singular ('Precisa-se de oficiais'; 'Trata-se de normas')."
+        },
+        {
+          "slide": 4,
+          "tipo": "flashcards",
+          "titulo": "4. Flashcards de Treino Rápido",
+          "cards": [
+            {
+              "frente": "Qual a forma correta: 'Fazem dois meses' ou 'Faz dois meses'?",
+              "verso": "'Faz dois meses' (verbo fazer indicando tempo decorrido é impessoal e fica no singular)."
+            },
+            {
+              "frente": "Qual a forma correta: 'Juntou-se aos autos as certidões' ou 'Juntaram-se aos autos as certidões'?",
+              "verso": "'Juntaram-se aos autos as certidões' ('as certidões' é sujeito paciente no plural)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_01",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com as Normas de Serviço da Corregedoria Geral da Justiça do TJSP (Tomo I, Capítulo VII), inexistindo prazo expressamente determinado na ordem judicial, os mandados comuns serão recebidos e cumpridos pelos Oficiais de Justiça, respectivamente, no prazo de",
+      "alternativas": {
+        "A": "recebimento no mesmo dia da distribuição e cumprimento em até 30 (trinta) dias úteis.",
+        "B": "recebimento no dia imediatamente seguinte ao da distribuição e cumprimento e devolução em até 45 (quarenta e cinco) dias corridos.",
+        "C": "recebimento em até 24 (vinte e quatro) horas e cumprimento e devolução em até 15 (quinze) dias úteis.",
+        "D": "recebimento em até 5 (cinco) dias e cumprimento e devolução em até 45 (quarenta e cinco) dias úteis.",
+        "E": "recebimento no dia imediatamente seguinte ao da distribuição e cumprimento em até 10 (dez) dias corridos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O recebimento ocorre no dia imediatamente seguinte ao da distribuição, e o cumprimento do mandado comum é de até 45 dias corridos (art. 1.000, § 2º, V).",
+        "B": "Correta. Reproduz o art. 1.000, § 2º, V, das NSCGJ: os mandados comuns serão recebidos no dia imediatamente seguinte ao da distribuição, para cumprimento e devolução em até 45 (quarenta e cinco) dias corridos, salvo prazo inferior estabelecido na decisão judicial.",
+        "C": "Incorreta. O prazo de 24 horas aplica-se à distribuição de urgentes/remotos ou cumprimento de plantão imediato, não ao mandado comum.",
+        "D": "Incorreta. O prazo do mandado comum é de 45 dias corridos, e não dias úteis.",
+        "E": "Incorreta. O prazo genérico do mandado comum é de até 45 dias corridos."
+      },
+      "esquema": "Mandado Comum (NSCGJ art. 1.000, § 2º, V): Recebimento até o dia imediatamente seguinte à distribuição → Cumprimento e devolução em até 45 dias corridos.",
+      "pegadinha_vunesp": "Trocar '45 dias corridos' por '45 dias úteis' ou '30 dias'.",
+      "macete": "Comum = 45 corridos (se não houver prazo menor fixado pelo juiz)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_212_01",
+      "referencia_id": "LEI_13105_2015_212",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. Henrique",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre o tempo e o lugar dos atos processuais previstos no Código de Processo Civil, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "Os atos processuais realizam-se em dias úteis, das 8 (oito) às 18 (dezoito) horas, sendo vedada a realização de penhoras em feriados mesmo com autorização judicial.",
+        "B": "Os atos processuais serão realizados em dias úteis, das 6 (seis) às 20 (vinte) horas, podendo citações, intimações e penhoras realizar-se em férias forenses, feriados ou dias úteis fora desse horário, independentemente de autorização judicial, observada a inviolabilidade do domicílio.",
+        "C": "A prática eletrônica de ato processual somente pode ocorrer até o encerramento do expediente forense normal do último dia do prazo.",
+        "D": "Os atos iniciados antes das 20 (vinte) horas não podem prosseguir após esse horário em nenhuma hipótese.",
+        "E": "Na contagem de prazo processual em dias, computam-se os dias corridos, salvo disposição em contrário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A regra do art. 212, caput, é das 6h às 20h, e o § 2º permite citações, intimações e penhoras em férias e feriados independentemente de autorização judicial.",
+        "B": "Correta. Combina o caput e o § 2º do art. 212 do CPC, resguardando o art. 5º, XI, da CF/88.",
+        "C": "Incorreta. Pelo art. 213 do CPC, a prática eletrônica pode ocorrer em qualquer horário até as 24 horas do último dia do prazo.",
+        "D": "Incorreta. Pelo art. 212, § 1º, serão concluídos após as 20h os atos iniciados antes, quando o adiamento prejudicar a diligência ou causar grave dano.",
+        "E": "Incorreta. Pelo art. 219 do CPC, computam-se somente os dias úteis nos prazos processuais."
+      },
+      "esquema": "Horário ordinário CPC: dias úteis, 6h–20h | Prática eletrônica: até 24h do último dia | Contagem: dias úteis (art. 219).",
+      "pegadinha_vunesp": "Afirmar que atos eletrônicos encerram às 18h/20h ou que citações/penhoras em feriados exigem autorização prévia do juiz.",
+      "macete": "6 às 20 no papel; até 24h no digital; só dias úteis na contagem."
+    },
+    {
+      "id": "Q_VUNESP_PORT_09_01",
+      "referencia_id": "BLOCO1_PORT_09",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa que apresenta concordância verbal integralmente de acordo com a norma-padrão.",
+      "alternativas": {
+        "A": "Fazem dois meses que o mandado foi distribuído à Central de Mandados.",
+        "B": "Devem haver muitas diligências pendentes naquela circunscrição judiciária.",
+        "C": "Publicaram-se no Diário da Justiça Eletrônico as novas normas da Corregedoria.",
+        "D": "Precisam-se de novos oficiais de justiça para atender ao aumento da demanda.",
+        "E": "Houveram divergências quanto ao cumprimento da ordem judicial."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O verbo 'fazer' indicando tempo decorrido é impessoal; o correto é 'Faz dois meses'.",
+        "B": "Incorreta. O verbo 'haver' no sentido de existir é impessoal e transmite sua impessoalidade ao auxiliar: 'Deve haver muitas diligências'.",
+        "C": "Correta. O verbo 'publicar' é transitivo direto acompanhado da partícula apassivadora 'se'; o sujeito paciente é 'as novas normas da Corregedoria' (plural), exigindo 'Publicaram-se'.",
+        "D": "Incorreta. Quem precisa, precisa 'de' algo (verbo transitivo indireto); com 'se', é índice de indeterminação do sujeito e o verbo fica no singular: 'Precisa-se de novos oficiais'.",
+        "E": "Incorreta. 'Haver' no sentido de ocorrer/existir é impessoal: 'Houve divergências'."
+      },
+      "esquema": "VTD + 'se' apassivador = concorda com o sujeito paciente | VTI/VI + 'se' = singular | Haver (existir/tempo) e Fazer (tempo) = impessoais (singular).",
+      "pegadinha_vunesp": "Pluralizar 'haver' (existir) ou 'fazer' (tempo) quando acompanhados de termos no plural.",
+      "macete": "Se dá para trocar 'haver' por 'existir', ele não vai para o plural (salvo se o próprio 'existir' for usado)."
+    }
+  ]
+}

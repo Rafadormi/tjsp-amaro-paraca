@@ -1,0 +1,577 @@
+{
+  "norma_id": "LEI_SP_10261_1968",
+  "titulo": "Lei Estadual nº 10.261/1968 — Estatuto dos Funcionários Públicos Civis de SP (Recorte Edital 01/2026)",
+  "concurso": "TJSP — Oficial de Justiça (Edital nº 01/2026 — DJE 19/10/2026)",
+  "bloco": "Bloco II",
+  "disciplina": "Direito Administrativo",
+  "professor_titular": "Prof. de Administrativo",
+  "fonte_arquivo": "01_ORIGINAL_TJSP_DIR-ADMIN_L10261.pdf",
+  "sha256_fonte": "68d928b7429be99f752fa7285ea3cf1e8e9d86fa158878ae1474fa9229fbfd78",
+  "total_artigos": 11,
+  "artigos": [
+    {
+      "artigo_id": "LEI_SP_10261_1968_1",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [
+        1
+      ],
+      "hierarquia": "TÍTULO I - Disposições Preliminares",
+      "caput": "Esta lei institui o regime jurídico dos funcionários públicos civis do Estado.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "As suas disposições, exceto no que colidirem com a legislação especial, aplicam-se aos funcionários dos 3 Poderes do Estado e aos do Tribunal de Contas do Estado.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 1º. Esta lei institui o regime jurídico dos funcionários públicos civis do Estado.",
+        "Parágrafo único. As suas disposições, exceto no que colidirem com a legislação especial, aplicam-se aos funcionários dos 3 Poderes do Estado e aos do Tribunal de Contas do Estado."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_3",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "3",
+      "rotulo": "Art. 3º",
+      "paginas_pdf": [
+        1
+      ],
+      "hierarquia": "TÍTULO I - Disposições Preliminares",
+      "caput": "Funcionário público, para os fins deste Estatuto, é a pessoa legalmente investida em cargo público.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 3º. Funcionário público, para os fins deste Estatuto, é a pessoa legalmente investida em cargo público."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_4",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "4",
+      "rotulo": "Art. 4º",
+      "paginas_pdf": [
+        1
+      ],
+      "hierarquia": "TÍTULO I - Disposições Preliminares",
+      "caput": "Cargo público é o conjunto de atribuições e responsabilidades cometidas a um funcionário.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 4º. Cargo público é o conjunto de atribuições e responsabilidades cometidas a um funcionário."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_13_A",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "13-A",
+      "rotulo": "Art. 13-A",
+      "paginas_pdf": [
+        2
+      ],
+      "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO II - Das Nomeações / SEÇÃO I - Das Formas de Nomeação",
+      "caput": "s nomeações serão feitas:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "em caráter vitalício, nos casos expressamente previstos na Constituição do Brasil;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "em comissão, quando se tratar de cargo que em virtude de lei assim deva ser provido; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "em caráter efetivo, quando se tratar de cargo de provimento dessa natureza.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 13-A. s nomeações serão feitas:",
+        "I – em caráter vitalício, nos casos expressamente previstos na Constituição do Brasil;",
+        "II – em comissão, quando se tratar de cargo que em virtude de lei assim deva ser provido; e",
+        "III – em caráter efetivo, quando se tratar de cargo de provimento dessa natureza."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_14_A",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "14-A",
+      "rotulo": "Art. 14-A",
+      "paginas_pdf": [
+        2
+      ],
+      "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO II - Das Nomeações / SEÇÃO II - Da Seleção de Pessoal / SUBSEÇÃO I - Do Concurso",
+      "caput": "nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "As provas serão avaliadas na escala de 0 (zero) a 100 (cem) pontos e aos títulos serão atribuídos, no máximo, 50 (cinqüenta) pontos.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 14-A. nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
+        "Parágrafo único. As provas serão avaliadas na escala de 0 (zero) a 100 (cem) pontos e aos títulos serão atribuídos, no máximo, 50 (cinqüenta) pontos."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_46_P",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "46-P",
+      "rotulo": "Art. 46-P",
+      "paginas_pdf": [
+        6
+      ],
+      "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO XII - Da Posse",
+      "caput": "sse é o ato que investe o cidadão em cargo público.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 46-P. sse é o ato que investe o cidadão em cargo público."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_47_S",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "47-S",
+      "rotulo": "Art. 47-S",
+      "paginas_pdf": [
+        6
+      ],
+      "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO XII - Da Posse",
+      "caput": "ão requisitos para a posse em cargo público:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "ser brasileiro;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "ter completado 18 (dezoito) anos de idade;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "estar em dia com as obrigações militares;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "estar no gozo dos direitos políticos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "ter boa conduta;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "gozar de boa saúde, comprovada em inspeção realizada por órgão médico oficial do Estado, para provimento de cargo efetivo, ou mediante apresentação de Atestado de Saúde Ocupacional, expedido por médico registrado no Conselho Regional correspondente, para provimento de cargo em comissão; (NR)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "possuir aptidão para o exercício do cargo; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VIII –",
+          "texto": "ter atendido às condições especiais prescritas para o cargo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "A deficiência da capacidade física, comprovadamente estacionária, não será considerada impedimento para a caracterização da capacidade psíquica e somática a que se refere o item VI deste artigo, desde que tal deficiência não impeça o desempenho normal das funções inerentes ao cargo de cujo provimento se trata.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 47-S. ão requisitos para a posse em cargo público:",
+        "I – ser brasileiro;",
+        "II – ter completado 18 (dezoito) anos de idade;",
+        "III – estar em dia com as obrigações militares;",
+        "IV – estar no gozo dos direitos políticos;",
+        "V – ter boa conduta;",
+        "VI – gozar de boa saúde, comprovada em inspeção realizada por órgão médico oficial do Estado, para provimento de cargo efetivo, ou mediante apresentação de Atestado de Saúde Ocupacional, expedido por médico registrado no Conselho Regional correspondente, para provimento de cargo em comissão; (NR)",
+        "VII – possuir aptidão para o exercício do cargo; e",
+        "VIII – ter atendido às condições especiais prescritas para o cargo.",
+        "Parágrafo único. A deficiência da capacidade física, comprovadamente estacionária, não será considerada impedimento para a caracterização da capacidade psíquica e somática a que se refere o item VI deste artigo, desde que tal deficiência não impeça o desempenho normal das funções inerentes ao cargo de cujo provimento se trata."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_241_S",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "241-S",
+      "rotulo": "Art. 241-S",
+      "paginas_pdf": [
+        34
+      ],
+      "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO I - Dos Deveres e das Proibições / SEÇÃO I - Dos Deveres",
+      "caput": "ão deveres do funcionário:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "ser assíduo e pontual;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "cumprir as ordens superiores, representando quando forem manifestamente ilegais;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "desempenhar com zelo e presteza os trabalhos de que for incumbido;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "guardar sigilo sobre os assuntos da repartição e, especialmente, sobre despachos, decisões ou providências;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "representar aos superiores sobre todas as irregularidades de que tiver conhecimento no exercício de suas funções;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "tratar com urbanidade as pessoas; (NR)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "residir no local onde exerce o cargo ou, onde autorizado;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VIII –",
+          "texto": "providenciar para que esteja sempre em ordem, no assentamento individual, a sua declaração de família;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IX –",
+          "texto": "zelar pela economia do material do Estado e pela conservação do que for confiado à sua guarda ou utilização;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "X –",
+          "texto": "apresentar -se convenientemente trajado em serviço ou com uniforme determinado, quando for o caso;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "XI –",
+          "texto": "atender prontamente, com preferência sobre qualquer outro serviço, às requisições de papéis, documentos, informações ou providências que lhe forem feitas pelas autoridades judiciárias ou administrativas, para defesa do Estado, em Juízo;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "XII –",
+          "texto": "cooperar e manter espírito de solidariedade com os companheiros de trabalho,",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "XIII –",
+          "texto": "estar em dia com as leis, regulamentos, regimentos, instruções e ordens de serviço que digam respeito às suas funções; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "XIV –",
+          "texto": "proceder na vida pública e privada na forma que dignifique a função pública.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Será considerado cumprido o dever a que se refere o inciso V deste artigo quando o funcionário apresentar denúncia sobre referida irregularidade diretamente à unidade de ouvidoria do órgão ou entidade a que esteja vinculado, ou a outro órgão da Administração com competência para apuração da irregularidade. (NR)",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 241-S. ão deveres do funcionário:",
+        "I – ser assíduo e pontual;",
+        "II – cumprir as ordens superiores, representando quando forem manifestamente ilegais;",
+        "III – desempenhar com zelo e presteza os trabalhos de que for incumbido;",
+        "IV – guardar sigilo sobre os assuntos da repartição e, especialmente, sobre despachos, decisões ou providências;",
+        "V – representar aos superiores sobre todas as irregularidades de que tiver conhecimento no exercício de suas funções;",
+        "VI – tratar com urbanidade as pessoas; (NR)",
+        "VII – residir no local onde exerce o cargo ou, onde autorizado;",
+        "VIII – providenciar para que esteja sempre em ordem, no assentamento individual, a sua declaração de família;",
+        "IX – zelar pela economia do material do Estado e pela conservação do que for confiado à sua guarda ou utilização;",
+        "X – apresentar -se convenientemente trajado em serviço ou com uniforme determinado, quando for o caso;",
+        "XI – atender prontamente, com preferência sobre qualquer outro serviço, às requisições de papéis, documentos, informações ou providências que lhe forem feitas pelas autoridades judiciárias ou administrativas, para defesa do Estado, em Juízo;",
+        "XII – cooperar e manter espírito de solidariedade com os companheiros de trabalho,",
+        "XIII – estar em dia com as leis, regulamentos, regimentos, instruções e ordens de serviço que digam respeito às suas funções; e",
+        "XIV – proceder na vida pública e privada na forma que dignifique a função pública.",
+        "Parágrafo único. Será considerado cumprido o dever a que se refere o inciso V deste artigo quando o funcionário apresentar denúncia sobre referida irregularidade diretamente à unidade de ouvidoria do órgão ou entidade a que esteja vinculado, ou a outro órgão da Administração com competência para apuração da irregularidade. (NR)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_242_A",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "242-A",
+      "rotulo": "Art. 242-A",
+      "paginas_pdf": [
+        35
+      ],
+      "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO I - Dos Deveres e das Proibições / SEÇÃO II - Das Proibições",
+      "caput": "funcionário é proibido:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "Revogado.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "retirar, sem prévia permissão da autoridade competente, qualquer documento ou objeto existente na repartição;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "entreter-se, durante as horas de trabalho, em palestras, leituras ou outras atividades estranhas ao serviço;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "deixar de comparecer ao serviço sem causa justificada;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "tratar de interesses particulares na repartição;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "promover manifestações de apreço ou desapreço dentro da repartição, ou tornar-se solidário com elas;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "exercer comércio entre os companheiros de serviço, promover ou subscrever listas de donativos dentro da repartição; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VIII –",
+          "texto": "empregar material do serviço público em serviço particular.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 242-A. funcionário é proibido:",
+        "I – Revogado.",
+        "II – retirar, sem prévia permissão da autoridade competente, qualquer documento ou objeto existente na repartição;",
+        "III – entreter-se, durante as horas de trabalho, em palestras, leituras ou outras atividades estranhas ao serviço;",
+        "IV – deixar de comparecer ao serviço sem causa justificada;",
+        "V – tratar de interesses particulares na repartição;",
+        "VI – promover manifestações de apreço ou desapreço dentro da repartição, ou tornar-se solidário com elas;",
+        "VII – exercer comércio entre os companheiros de serviço, promover ou subscrever listas de donativos dentro da repartição; e",
+        "VIII – empregar material do serviço público em serviço particular."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_243",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "243",
+      "rotulo": "Art. 243",
+      "paginas_pdf": [
+        35
+      ],
+      "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO I - Dos Deveres e das Proibições / SEÇÃO II - Das Proibições",
+      "caput": "É proibido ainda, ao funcionário:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "fazer contratos de natureza comercial e industrial com o Governo, por si, ou como representante de outrem;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "participar da gerência ou administração de empresas bancárias ou industriais, ou de sociedades comerciais, que mantenham relações comerciais ou administrativas com o Governo do Estado, sejam por este subvencionadas ou estejam diretamente relacionadas com a finalidade da repartição ou serviço em que esteja lotado;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "requerer ou promover a concessão de privilégios, garantias de juros ou outros favores semelhantes, federais, estaduais ou municipais, exceto privilégio de invenção própria;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "exercer, mesmo fora das horas de trabalho, emprego ou função em empresas, estabelecimentos ou instituições que tenham relações com o Governo, em matéria que se relacione com a finalidade da repartição ou serviço em que esteja lotado;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "aceitar representação de Estado estrangeiro, sem autorização do Presidente da República;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "comerciar ou ter parte em sociedades comerciais nas condições mencionadas no item II deste artigo, podendo, em qualquer caso, ser acionista, quotista ou comanditário;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VII –",
+          "texto": "incitar greves ou a elas aderir, ou praticar atos de sabotagem contra o serviço público;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VIII –",
+          "texto": "praticar a usura;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IX –",
+          "texto": "constituir-se procurador de partes ou servir de intermediário perante qualquer repartição pública, exceto quando se tratar de interesse de cônjuge ou parente até segundo grau;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "X –",
+          "texto": "receber estipêndios de firmas fornecedoras ou de entidades fiscalizadas, no País, ou no estrangeiro, mesmo quando estiver em missão referente à compra de material ou fiscalização de qualquer natureza;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "XI –",
+          "texto": "valer-se de sua qualidade de funcionário para desempenhar atividade estranha às funções ou para lograr, direta ou indiretamente, qualquer proveito; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "XII –",
+          "texto": "fundar sindicato de funcionários ou deles fazer parte.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Não está compreendida na proibição dos itens II e VI deste artigo, a participação do funcionário em sociedades em que o Estado seja acionista, bem assim na direção ou gerência de cooperativas e associações de classe, ou como seu sócio.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 243. É proibido ainda, ao funcionário:",
+        "I – fazer contratos de natureza comercial e industrial com o Governo, por si, ou como representante de outrem;",
+        "II – participar da gerência ou administração de empresas bancárias ou industriais, ou de sociedades comerciais, que mantenham relações comerciais ou administrativas com o Governo do Estado, sejam por este subvencionadas ou estejam diretamente relacionadas com a finalidade da repartição ou serviço em que esteja lotado;",
+        "III – requerer ou promover a concessão de privilégios, garantias de juros ou outros favores semelhantes, federais, estaduais ou municipais, exceto privilégio de invenção própria;",
+        "IV – exercer, mesmo fora das horas de trabalho, emprego ou função em empresas, estabelecimentos ou instituições que tenham relações com o Governo, em matéria que se relacione com a finalidade da repartição ou serviço em que esteja lotado;",
+        "V – aceitar representação de Estado estrangeiro, sem autorização do Presidente da República;",
+        "VI – comerciar ou ter parte em sociedades comerciais nas condições mencionadas no item II deste artigo, podendo, em qualquer caso, ser acionista, quotista ou comanditário;",
+        "VII – incitar greves ou a elas aderir, ou praticar atos de sabotagem contra o serviço público;",
+        "VIII – praticar a usura;",
+        "IX – constituir-se procurador de partes ou servir de intermediário perante qualquer repartição pública, exceto quando se tratar de interesse de cônjuge ou parente até segundo grau;",
+        "X – receber estipêndios de firmas fornecedoras ou de entidades fiscalizadas, no País, ou no estrangeiro, mesmo quando estiver em missão referente à compra de material ou fiscalização de qualquer natureza;",
+        "XI – valer-se de sua qualidade de funcionário para desempenhar atividade estranha às funções ou para lograr, direta ou indiretamente, qualquer proveito; e",
+        "XII – fundar sindicato de funcionários ou deles fazer parte.",
+        "Parágrafo único. Não está compreendida na proibição dos itens II e VI deste artigo, a participação do funcionário em sociedades em que o Estado seja acionista, bem assim na direção ou gerência de cooperativas e associações de classe, ou como seu sócio."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_243_A",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "243-A",
+      "rotulo": "Art. 243-A",
+      "paginas_pdf": [
+        35,
+        36
+      ],
+      "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO I - Dos Deveres e das Proibições / SEÇÃO II - Das Proibições",
+      "caput": "O disposto no artigo 243, inciso IV, desta lei, não se aplica ao funcionário de órgão ou entidade concedente de estágio que atuar como professor orientador. (NR) subsequente à data da sua publicação.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "O funcionário de que trata o ‘caput’ deste artigo deverá evitar qualquer conflito de interesses e estará sujeito, inclusive, aos deveres de: (NR) mês subsequente à data da sua publicação. 1 - comunicar, ao superior hierárquico, qualquer circunstância, suspeição ou fato impeditivo de sua participação em decisão a ser tomada no âmbito da unidade administrativa; (NR) subsequente à data da sua publicação. 2 - abster-se de atuar nos processos ou procedimentos em que houver interesse da instituição de ensino. (NR) subsequente à data da sua publicação.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 243-A. O disposto no artigo 243, inciso IV, desta lei, não se aplica ao funcionário de órgão ou entidade concedente de estágio que atuar como professor orientador. (NR) subsequente à data da sua publicação.",
+        "Parágrafo único. O funcionário de que trata o ‘caput’ deste artigo deverá evitar qualquer conflito de interesses e estará sujeito, inclusive, aos deveres de: (NR) mês subsequente à data da sua publicação. 1 - comunicar, ao superior hierárquico, qualquer circunstância, suspeição ou fato impeditivo de sua participação em decisão a ser tomada no âmbito da unidade administrativa; (NR) subsequente à data da sua publicação. 2 - abster-se de atuar nos processos ou procedimentos em que houver interesse da instituição de ensino. (NR) subsequente à data da sua publicação."
+      ]
+    }
+  ]
+}

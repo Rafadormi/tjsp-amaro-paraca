@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ΛMΛRO | PΛRΛCΛ • NORMA — Estudo Principal (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="de0ded824963077d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-deep': '#193C35',
+        'on-forest-deep': '#FFFFFF',
+        'emerald-action': '#285B48',
+        'on-emerald-action': '#FFFFFF',
+        'paper-ground': '#F7F6F1',
+        'sage-border': '#DCE3D8',
+        'success': '#1E6B47',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4F3EA',
+        'on-success-container': '#12402B',
+        'warning': '#9A5B13',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDF2E2',
+        'on-warning-container': '#693D09',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FDECEC',
+        'on-error-container': '#7A1111',
+        'light-primary': '#193C35',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D8E8E2',
+        'light-on-primary-container': '#12302A',
+        'light-secondary': '#285B48',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2EFE9',
+        'light-on-secondary-container': '#1B4234',
+        'light-surface': '#F7F6F1',
+        'light-on-surface': '#1A1C1B',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F0EA',
+        'light-surface-container': '#EAE9E2',
+        'light-surface-container-high': '#E2E1D9',
+        'light-on-surface-variant': '#464E4B',
+        'light-outline': '#6E7773',
+        'light-outline-variant': '#DCE3D8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'card-flip': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Libre+Baskerville:wght@400;700&amp;family=Red+Hat+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .flashcard-perspective { perspective: 1000px; }
+    .flashcard-inner { transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1); transform-style: preserve-3d; }
+    .flashcard-inner.is-flipped { transform: rotateY(180deg); }
+    .flashcard-face { backface-visibility: hidden; }
+    .flashcard-back { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="bg-paper-ground text-light-on-surface font-body antialiased min-h-screen flex flex-col pb-20">
+
+  <!-- HEADER COMPACTO MOBILE -->
+  <header class="sticky top-0 z-30 bg-forest-deep text-on-forest-deep border-b border-sage-border">
+    <div class="px-4 py-2.5 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="bg-light-surface-container-lowest rounded-sm px-2 py-1 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDS2V8nmoUXiaKKyRGzyPwgMyMGDgEL0KAhj6ohp7GxoKk0DCaUJqE_1TWlGfLZPVn5QhF-iHfjgA5ofargOy-c5TUtcv60AhspflG5pTN1jN10Ies3RdhXtfRPELxcUMtaaQ-KFoPwqgylm0We4VB1IhetLz1PquWyie7KhLj9CFEE0PAd2E5n8S4SPyc4VUCOXsUUIfTaJiVV5LFz1SDMFaB2WQwI4oKTorficnTTNyLVYU3evWE1rqw" alt="AMARO | PARACA" class="h-4 w-auto object-contain" data-stitch-original-src="709f79450f49c88b===../../uploads/file_00000000dd10820ea9ee0fab41d37dee-aa1489.jpg">
+        </div>
+        <div class="min-w-0">
+          <p class="font-title text-label-lg text-on-forest-deep truncate leading-tight">ΛMΛRO | PΛRΛCΛ • NORMA</p>
+          <p class="font-label text-label-sm text-light-primary-container truncate">Cristina • 41ª CJ Ribeirão Preto</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="m-timer-toggle" type="button" aria-label="Pausar ou retomar cronômetro" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-action text-on-emerald-action font-mono text-mono-sm tabular-nums">
+          <span id="m-timer-icon" class="material-symbols-outlined" style="font-size: 14px;" aria-hidden="true">pause</span>
+          <span id="m-timer-val">01:42:18</span>
+        </button>
+      </div>
+    </div>
+    <!-- Pílulas de rotina 3h/dia -->
+    <div class="px-4 py-1.5 bg-light-on-primary-container/25 border-t border-on-forest-deep/15 flex items-center justify-between gap-1.5 font-label text-label-sm tabular-nums">
+      <span class="px-2 py-0.5 rounded-full bg-emerald-action text-on-emerald-action">I: 45m</span>
+      <span class="px-2 py-0.5 rounded-full bg-light-surface-container-lowest text-forest-deep">II: 90m</span>
+      <span class="px-2 py-0.5 rounded-full bg-on-forest-deep/10 text-light-primary-container">III: 45m</span>
+    </div>
+  </header>
+
+  <main class="flex-1 p-4 flex flex-col gap-4">
+    <!-- Contexto do Artigo -->
+    <div class="flex items-center justify-between gap-2">
+      <div>
+        <span class="font-label text-label-sm text-emerald-action">Bloco II • Processo Civil</span>
+        <h1 class="font-headline text-headline-md text-forest-deep">Art. 252–253 CPC</h1>
+      </div>
+      <span class="px-2 py-0.5 rounded-sm bg-light-surface-container-lowest border border-sage-border font-mono text-mono-sm text-light-on-surface-variant">LEI_13105_2015_252</span>
+    </div>
+
+    <!-- Abas Mobile (Questões | Lei Seca | Estúdio Visual) -->
+    <div role="tablist" aria-label="Modos de estudo mobile" class="grid grid-cols-3 p-1 rounded-md bg-light-surface-container-low border border-sage-border gap-1">
+      <button id="m-tab-q" role="tab" aria-selected="true" type="button" class="py-2 px-1 rounded bg-forest-deep text-on-forest-deep font-label text-label-sm text-center">Questões</button>
+      <button id="m-tab-l" role="tab" aria-selected="false" type="button" class="py-2 px-1 rounded text-light-on-surface-variant font-label text-label-sm text-center">Lei Seca</button>
+      <button id="m-tab-e" role="tab" aria-selected="false" type="button" class="py-2 px-1 rounded text-light-on-surface-variant font-label text-label-sm text-center">Estúdio</button>
+    </div>
+
+    <!-- PAINEL 1: QUESTÕES VUNESP -->
+    <section id="m-panel-q" class="bg-light-surface-container-lowest border border-sage-border rounded-md p-4 flex flex-col gap-4">
+      <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-sage-border">
+        <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container text-forest-deep font-label text-label-sm">VUNESP • Art. 252 CPC</span>
+        <span class="font-label text-label-sm text-forest-deep">Prof. Dr. Henrique</span>
+      </div>
+
+      <p class="font-body text-body-md text-light-on-surface leading-relaxed text-pretty">
+        Durante cumprimento de mandado de citação em Ribeirão Preto, o Oficial de Justiça compareceu à residência do réu em duas oportunidades distintas sem localizá-lo, havendo suspeita de ocultação. À luz do CPC, deverá:
+      </p>
+
+      <div class="flex flex-col gap-2">
+        <div class="m-opt-row flex items-stretch gap-1.5" data-opt="A">
+          <button type="button" class="m-opt-btn flex-1 text-left p-3 rounded border border-sage-border bg-paper-ground flex items-start gap-2.5">
+            <span class="m-opt-ltr w-5 h-5 rounded-sm bg-light-surface-container text-forest-deep font-mono text-mono-sm font-bold flex items-center justify-center shrink-0">A</span>
+            <span class="m-opt-txt font-body text-body-md text-light-on-surface">Devolver o mandado requerendo citação por edital imediata.</span>
+          </button>
+          <button type="button" class="m-cut-btn w-9 rounded border border-sage-border text-light-on-surface-variant flex items-center justify-center shrink-0" aria-label="Riscar A">
+            <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">content_cut</span>
+          </button>
+        </div>
+
+        <div class="m-opt-row flex items-stretch gap-1.5" data-opt="B">
+          <button type="button" class="m-opt-btn flex-1 text-left p-3 rounded border border-sage-border bg-paper-ground flex items-start gap-2.5">
+            <span class="m-opt-ltr w-5 h-5 rounded-sm bg-light-surface-container text-forest-deep font-mono text-mono-sm font-bold flex items-center justify-center shrink-0">B</span>
+            <span class="m-opt-txt font-body text-body-md text-light-on-surface">Intimar familiar ou vizinho de que voltará no dia útil imediato na hora designada.</span>
+          </button>
+          <button type="button" class="m-cut-btn w-9 rounded border border-sage-border text-light-on-surface-variant flex items-center justify-center shrink-0" aria-label="Riscar B">
+            <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">content_cut</span>
+          </button>
+        </div>
+
+        <div class="m-opt-row flex items-stretch gap-1.5" data-opt="C">
+          <button type="button" class="m-opt-btn flex-1 text-left p-3 rounded border border-sage-border bg-paper-ground flex items-start gap-2.5">
+            <span class="m-opt-ltr w-5 h-5 rounded-sm bg-light-surface-container text-forest-deep font-mono text-mono-sm font-bold flex items-center justify-center shrink-0">C</span>
+            <span class="m-opt-txt font-body text-body-md text-light-on-surface">Aguardar 3 diligências frustradas para intimar o porteiro em 48 horas.</span>
+          </button>
+          <button type="button" class="m-cut-btn w-9 rounded border border-sage-border text-light-on-surface-variant flex items-center justify-center shrink-0" aria-label="Riscar C">
+            <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">content_cut</span>
+          </button>
+        </div>
+      </div>
+
+      <button id="m-submit-btn" type="button" class="w-full py-2.5 rounded bg-emerald-action text-on-emerald-action font-label text-label-lg">Confirmar Resposta</button>
+
+      <div id="m-post-answer" class="hidden pt-3 border-t border-sage-border flex flex-col gap-3">
+        <div class="p-3 rounded bg-success-container text-on-success-container font-title text-title-sm">
+          Gabarito B — Art. 252 do CPC
+        </div>
+        <div class="p-3 rounded bg-warning-container/60 border border-sage-border font-body text-body-md text-on-warning-container">
+          <strong>Pegadinha VUNESP:</strong> São 2 buscas (não 3) e retorno no dia útil imediato sem novo despacho.
+        </div>
+      </div>
+    </section>
+
+    <!-- PAINEL 2: TEXTO NORMATIVO LIMPO -->
+    <section id="m-panel-l" class="hidden bg-light-surface-container-lowest border border-sage-border rounded-md p-4 flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-sage-border pb-2.5">
+        <h2 class="font-headline text-title-md text-forest-deep">Texto Normativo Limpo</h2>
+        <span class="px-2 py-0.5 rounded-sm bg-error-container text-on-error-container font-label text-label-sm">Lei 14.195/21</span>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+        <strong class="text-forest-deep">Art. 252.</strong> Quando, por <mark class="bg-warning-container text-on-warning-container px-1 rounded-sm font-bold">2 (duas) vezes</mark>, o oficial de justiça houver procurado o citando em seu domicílio ou residência sem o encontrar, deverá, havendo <mark class="bg-light-secondary-container text-forest-deep px-1 rounded-sm font-bold">suspeita de ocultação</mark>, intimar qualquer pessoa da família ou, em sua falta, qualquer vizinho de que, no <mark class="bg-warning-container text-on-warning-container px-1 rounded-sm font-bold">dia útil imediato</mark>, voltará a fim de efetuar a citação, na hora que designar.
+      </p>
+    </section>
+
+    <!-- PAINEL 3: ESTÚDIO VISUAL (SLIDES + FLASHCARD + FICHA A4) -->
+    <section id="m-panel-e" class="hidden bg-light-surface-container-lowest border border-sage-border rounded-md p-4 flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-sage-border pb-2.5">
+        <h2 class="font-headline text-title-md text-forest-deep">Estúdio Visual</h2>
+        <span class="font-mono text-mono-sm text-emerald-action">Flashcard • Art. 254</span>
+      </div>
+      <div class="flashcard-perspective w-full">
+        <button id="m-flashcard-btn" type="button" class="w-full text-left">
+          <div id="m-flashcard-inner" class="flashcard-inner relative w-full min-h-[180px]">
+            <div class="flashcard-face absolute inset-0 p-4 rounded bg-paper-ground border-2 border-emerald-action flex flex-col justify-between">
+              <span class="font-label text-label-sm text-emerald-action uppercase">Frente • Toque para virar</span>
+              <p class="font-headline text-title-md text-forest-deep">Qual o prazo para o escrivão enviar carta após a hora certa?</p>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Art. 254 do CPC</span>
+            </div>
+            <div class="flashcard-face flashcard-back absolute inset-0 p-4 rounded bg-forest-deep text-on-forest-deep flex flex-col justify-between">
+              <span class="font-label text-label-sm text-light-primary-container uppercase">Verso</span>
+              <p class="font-body text-body-md"><strong>10 (dez) dias</strong> contados da juntada do mandado aos autos.</p>
+              <span class="font-label text-label-sm text-light-primary-container">Toque para voltar</span>
+            </div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- GAVETA DE ANOTAÇÕES PESSOAIS -->
+    <details class="bg-light-surface-container-lowest border border-sage-border rounded-md p-4">
+      <summary class="cursor-pointer list-none flex items-center justify-between font-title text-title-sm text-forest-deep">
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-emerald-action" style="font-size: 18px;" aria-hidden="true">edit_note</span>
+          Minhas Anotações do Artigo
+        </span>
+        <span class="material-symbols-outlined text-light-outline" style="font-size: 18px;" aria-hidden="true">expand_more</span>
+      </summary>
+      <div class="pt-3 mt-3 border-t border-sage-border flex flex-col gap-2.5">
+        <textarea rows="2" placeholder="Observações de revisão..." class="w-full rounded border-sage-border bg-paper-ground font-body text-body-md"></textarea>
+        <button type="button" class="px-3 py-1.5 rounded bg-emerald-action text-on-emerald-action font-label text-label-sm self-end">Salvar Nota</button>
+      </div>
+    </details>
+  </main>
+
+  <!-- NAVEGAÇÃO INFERIOR MOBILE -->
+  <nav aria-label="Navegação mobile" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-sage-border px-2 py-1.5 grid grid-cols-4 gap-1">
+    <a href="EstudoPrincipalMobile.html" class="flex flex-col items-center py-1 rounded text-forest-deep font-bold">
+      <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">menu_book</span>
+      <span class="font-label text-label-sm">Estudo</span>
+    </a>
+    <a href="../telemetria-estrategica-mobile/TelemetriaEstrategicaMobile.html" class="flex flex-col items-center py-1 rounded text-light-on-surface-variant">
+      <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">insights</span>
+      <span class="font-label text-label-sm">Telemetria</span>
+    </a>
+    <a href="../estudo-principal/EstudoPrincipal.html" class="flex flex-col items-center py-1 rounded text-light-on-surface-variant">
+      <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">quiz</span>
+      <span class="font-label text-label-sm">VUNESP</span>
+    </a>
+    <a href="../login-acesso/LoginAcesso.html" class="flex flex-col items-center py-1 rounded text-light-on-surface-variant">
+      <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">person</span>
+      <span class="font-label text-label-sm">Perfil</span>
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      var tabs = {
+        q: { btn: document.getElementById('m-tab-q'), panel: document.getElementById('m-panel-q') },
+        l: { btn: document.getElementById('m-tab-l'), panel: document.getElementById('m-panel-l') },
+        e: { btn: document.getElementById('m-tab-e'), panel: document.getElementById('m-panel-e') }
+      };
+
+      function showTab(key) {
+        Object.keys(tabs).forEach(function (k) {
+          var active = k === key;
+          tabs[k].panel.classList.toggle('hidden', !active);
+          tabs[k].panel.classList.toggle('flex', active);
+          tabs[k].btn.setAttribute('aria-selected', String(active));
+          tabs[k].btn.classList.toggle('bg-forest-deep', active);
+          tabs[k].btn.classList.toggle('text-on-forest-deep', active);
+          tabs[k].btn.classList.toggle('text-light-on-surface-variant', !active);
+        });
+      }
+
+      tabs.q.btn.addEventListener('click', function () { showTab('q'); });
+      tabs.l.btn.addEventListener('click', function () { showTab('l'); });
+      tabs.e.btn.addEventListener('click', function () { showTab('e'); });
+
+      document.querySelectorAll('.m-opt-row').forEach(function (row) {
+        var btn = row.querySelector('.m-opt-btn');
+        var cut = row.querySelector('.m-cut-btn');
+        var txt = row.querySelector('.m-opt-txt');
+        cut.addEventListener('click', function () {
+          txt.classList.toggle('line-through');
+          txt.classList.toggle('opacity-50');
+        });
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.m-opt-btn').forEach(function (b) {
+            b.classList.remove('border-forest-deep', 'bg-light-secondary-container/40');
+          });
+          btn.classList.add('border-forest-deep', 'bg-light-secondary-container/40');
+        });
+      });
+
+      document.getElementById('m-submit-btn').addEventListener('click', function () {
+        document.getElementById('m-post-answer').classList.remove('hidden');
+      });
+
+      document.getElementById('m-flashcard-btn').addEventListener('click', function () {
+        document.getElementById('m-flashcard-inner').classList.toggle('is-flipped');
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,111 @@
+{
+  "lote_id": "LOTE_00_AMOSTRA_INICIAL",
+  "descricao": "Amostra inicial com 1 Carrossel de Slides (Citação com Hora Certa - CPC) + 2 Questões VUNESP comentadas",
+  "materiais_visuais": [
+    {
+      "id": "MAT_CPC_252_SLIDES",
+      "referencia_id": "LEI_13105_2015_252",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "titulo": "Citação com Hora Certa — Procedimento Operacional do Oficial (Arts. 252 a 254 CPC)",
+      "formato": "carrossel_slides",
+      "conteudo": [
+        {
+          "slide": 1,
+          "tipo": "fluxo_procedimento",
+          "titulo": "1. Fluxo Auditável da Citação com Hora Certa",
+          "corpo": "Tentativa 1 (sem êxito) → Tentativa 2 (sem êxito) + Suspeita de Ocultação → Intimação de familiar/vizinho/porteiro → Retorno no DIA ÚTIL IMEDIATO na hora designada → Citação aperfeiçoada + Contrafé → Envio de carta/e-mail pelo escrivão em 10 dias."
+        },
+        {
+          "slide": 2,
+          "tipo": "letra_lei",
+          "titulo": "2. Requisitos Legais Estritos (Art. 252 CPC)",
+          "corpo": "Quando, por 2 (duas) vezes, o oficial de justiça houver procurado o citando em seu domicílio ou residência sem o encontrar, deverá, havendo suspeita de ocultação, intimar qualquer pessoa da família ou, em sua falta, qualquer vizinho de que, no dia útil imediato, voltará a fim de efetuar a citação, na hora que designar. Parágrafo único: Nos condomínios edilícios ou loteamentos com controle de acesso, é válida a intimação feita a funcionário da portaria responsável pelo recebimento de correspondência."
+        },
+        {
+          "slide": 3,
+          "tipo": "pratica_rua",
+          "titulo": "3. O que o Oficial Faz no Dia Útil Seguinte (Art. 253 CPC)",
+          "corpo": "Comparece INDEPENDENTEMENTE DE NOVO DESPACHO na hora marcada. Se o citando não estiver: informa-se das razões da ausência e DÁ POR FEITA A CITAÇÃO (mesmo que o réu tenha se ocultado em outra comarca). Deixa contrafé com familiar/vizinho declarando-lhe o nome e faz constar no mandado a advertência de nomeação de curador especial em caso de revelia."
+        },
+        {
+          "slide": 4,
+          "tipo": "pegadinhas_vunesp",
+          "titulo": "4. Pegadinhas Clássicas da Banca VUNESP",
+          "corpo": "• CPC exige 2 tentativas frustradas (o antigo CPC/73 exigia 3 — pegadinha frequente!).\n• Retorno ocorre no DIA ÚTIL IMEDIATO (nunca 'em até 48h' ou 'no dia seguinte' se for sábado/domingo).\n• Independe de novo despacho do juiz.\n• A carta/telegrama/e-mail de ciência em 10 dias é obrigação do ESCRIVÃO/CHEFE DE SECRETARIA (não do Oficial de Justiça!)."
+        },
+        {
+          "slide": 5,
+          "tipo": "flashcards",
+          "titulo": "5. Verificação Rápida (Flashcards)",
+          "cards": [
+            {
+              "frente": "Quantas tentativas frustradas no domicílio/residência o CPC exige antes de intimar para hora certa?",
+              "verso": "2 (duas) vezes, havendo suspeita de ocultação (Art. 252, caput, CPC)."
+            },
+            {
+              "frente": "Quem envia a carta/e-mail ao réu no prazo de 10 dias após a citação com hora certa?",
+              "verso": "O escrivão ou chefe de secretaria, contados da juntada do mandado aos autos (Art. 254, CPC)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_CPC_252_01",
+      "referencia_id": "LEI_13105_2015_252",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. Henrique",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Ao cumprir mandado de citação em condomínio edilício com controle de acesso, o Oficial de Justiça procurou o citando por duas vezes em sua residência sem encontrá-lo e constatou fundada suspeita de ocultação. Nos termos do Código de Processo Civil, o Oficial de Justiça deverá",
+      "alternativas": {
+        "A": "realizar uma terceira diligência no mesmo dia e, persistindo a ausência, intimar o síndico para que receba a contrafé.",
+        "B": "intimar funcionário da portaria responsável pelo recebimento de correspondência de que voltará no dia útil imediato, na hora que designar, a fim de efetuar a citação.",
+        "C": "devolver imediatamente o mandado ao cartório certificando a ocultação, para que o juiz autorize por despacho a citação com hora certa.",
+        "D": "intimar o porteiro de que voltará no prazo de 48 horas e, após efetivar o ato, enviar carta registrada ao citando em 10 dias.",
+        "E": "citar o citando por edital diretamente, uma vez que a portaria impede o acesso direto à unidade autônoma."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O CPC/2015 exige 2 (duas) tentativas (e não três), e a intimação recai sobre o funcionário da portaria responsável pelo recebimento de correspondência (art. 252, caput e parágrafo único).",
+        "B": "Correta. Reproduz literalmente o art. 252, caput e parágrafo único, do CPC: duas tentativas sem êxito + suspeita de ocultação + intimação do funcionário da portaria para retorno no dia útil imediato, em hora designada.",
+        "C": "Incorreta. A citação com hora certa é ato próprio do Oficial de Justiça e independe de prévio ou novo despacho judicial (art. 253, caput, CPC).",
+        "D": "Incorreta. O retorno é no 'dia útil imediato' (não em 48 horas), e o envio da carta/e-mail em 10 dias incumbe ao escrivão ou chefe de secretaria (art. 254, CPC), não ao Oficial.",
+        "E": "Incorreta. Não cabe citação por edital quando há endereço certo e suspeita de ocultação; o rito obrigatório é a hora certa."
+      },
+      "esquema": "2 tentativas + suspeita de ocultação → Intima familiar/vizinho/porteiro → Volta no DIA ÚTIL IMEDIATO (sem novo despacho) → Escrivão envia carta em 10 dias.",
+      "pegadinha_vunesp": "Trocar '2 vezes' por '3 vezes' (regra revogada do CPC/73) ou atribuir ao Oficial de Justiça o envio da carta em 10 dias (obrigação do escrivão — art. 254).",
+      "macete": "2-1-10: 2 tentativas, volta no 1º dia útil imediato, escrivão avisa em 10 dias."
+    },
+    {
+      "id": "Q_VUNESP_PORT_12_01",
+      "referencia_id": "BLOCO1_PORT_12",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que o sinal indicativo de crase está empregado em total conformidade com a norma-padrão da língua portuguesa.",
+      "alternativas": {
+        "A": "O oficial de justiça dirigiu-se à residências situadas na zona norte da comarca.",
+        "B": "As diligências foram cumpridas à partir das seis horas da manhã, conforme o código.",
+        "C": "O magistrado referiu-se àquela certidão circunstanciada juntada aos autos eletrônicos.",
+        "D": "Não cabe à ninguém recusar o recebimento da contrafé sem justificativa legal.",
+        "E": "O servidor entregou o mandado à uma testemunha que presenciou toda a diligência."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Antes de palavra no plural ('residências'), o 'a' no singular funciona apenas como preposição pura (sem artigo definido), sendo proibida a crase.",
+        "B": "Incorreta. Antes de verbo ('partir') não ocorre crase.",
+        "C": "Correta. O verbo 'referir-se' exige a preposição 'a' (quem se refere, refere-se a algo), que se funde com o 'a' inicial do pronome demonstrativo 'aquela' -> 'àquela'.",
+        "D": "Incorreta. Antes de pronome indefinido ('ninguém') não ocorre crase.",
+        "E": "Incorreta. Antes de artigo indefinido ('uma') não ocorre crase."
+      },
+      "esquema": "Preposição A + Demonstrativo AQUELE(S)/AQUELA(S)/AQUILO = ÀQUELE(S)/ÀQUELA(S)/ÀQUILO.",
+      "pegadinha_vunesp": "Colocar crase em 'a' singular antes de substantivo plural ('à residências') ou antes de verbos ('à partir').",
+      "macete": "A no singular + plural = crase nem a pau! Antes de verbo e pronome indefinido = crase proibida."
+    }
+  ]
+}
