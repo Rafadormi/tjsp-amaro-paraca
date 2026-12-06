@@ -1,0 +1,1303 @@
+{
+  "lote_id": "LOTE_03_BLOCO2_NSCGJ",
+  "descricao": "40 questões inéditas padrão VUNESP sobre Normas da Corregedoria Geral da Justiça do TJSP — Tomo I",
+  "materiais_visuais": [],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_NSCGJ_994_01",
+      "referencia_id": "NSCGJ_994",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 994 das NSCGJ (Tomo I), incumbe aos Oficiais de Justiça executar as ordens judiciais, observando prazos e normas aplicáveis, devendo manter atualizados seus dados cadastrais perante a SADM. Assinale a alternativa correta sobre o dever básico do Oficial quanto às diligências:",
+      "alternativas": {
+        "A": "Delegar o cumprimento de intimações simples a estagiários credenciados pelo ofício.",
+        "B": "Cumprir pessoalmente as diligências que lhes forem atribuídas, lavrando certidões circunstanciadas.",
+        "C": "Aguardar autorização mensal do escrivão para sair em diligência na zona rural.",
+        "D": "Substituir o mandado físico por contato telefônico informal sem certidão nos autos.",
+        "E": "Devolver o mandado sem cumprimento sempre que houver erro de CEP, sem consultar a SADM."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A função é pessoal e indelegável a estagiários.",
+        "B": "Correta. O cumprimento pessoal e a lavratura fiel de certidões são deveres essenciais previstos na Seção VIII das NSCGJ.",
+        "C": "Incorreta. Não depende de autorização mensal do escrivão.",
+        "D": "Incorreta. Toda diligência exige certidão formal documentada.",
+        "E": "Incorreta. Eventual irregularidade/remanejamento observa o rito da SADM."
+      },
+      "esquema": "Oficial de Justiça → execução pessoal + certidão circunstanciada + fé pública.",
+      "pegadinha_vunesp": "Admitir delegação de atos externos a estagiários ou escreventes.",
+      "macete": "Diligência de mandado = pessoalidade do Oficial + certidão detalhada."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_995_01",
+      "referencia_id": "NSCGJ_995",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo as NSCGJ (Tomo I), no que tange ao ressarcimento de despesas das diligências dos Oficiais de Justiça (art. 995 e seguintes), as diligências podem ser custeadas mediante depósito prévio ou realizadas sob o regime de gratuidade. Nas causas abrangidas pela assistência judiciária gratuita:",
+      "alternativas": {
+        "A": "o Oficial de Justiça fica dispensado de cumprir o mandado até que o autor deposite as custas.",
+        "B": "o cumprimento se dá sem antecipação de despesas pelo beneficiário, observando-se as regras de cota gratuita.",
+        "C": "o réu deve pagar previamente a condução do Oficial antes da citação.",
+        "D": "aplica-se taxa dupla de reembolso a ser descontada do salário do escrivão.",
+        "E": "somente mandados de prisão são cumpridos gratuitamente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É vedado reter cumprimento em processos com gratuidade.",
+        "B": "Correta. Nos processos com gratuidade/fazendários previstos, há apuração por cota gratuita sem exigência de depósito prévio do beneficiário.",
+        "C": "Incorreta. Nunca há cobrança prévia ao citando.",
+        "D": "Incorreta. Absurdo jurídico.",
+        "E": "Incorreta. A gratuidade abrange todas as diligências do processo beneficiado."
+      },
+      "esquema": "Mandado Pago (depósito prévio de condução) vs. Mandado Gratuito (justiça gratuita / réu preso / MP / Fazenda conforme regra).",
+      "pegadinha_vunesp": "Afirmar que gratuidade dispensa o registro da cota gratuita no mapa.",
+      "macete": "Gratuito para a parte ≠ sem controle: gera cota gratuita para ressarcimento."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_998_01",
+      "referencia_id": "NSCGJ_998",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre os mandados de plantão previstos nas Normas de Serviço da Corregedoria Geral da Justiça (Tomo I, art. 998), a distribuição pela SADM ocorrerá:",
+      "alternativas": {
+        "A": "no prazo máximo de 5 dias úteis após a expedição.",
+        "B": "em até 48 horas, salvo se houver réu preso.",
+        "C": "no mesmo dia em que expedido, até o término do expediente forense.",
+        "D": "exclusivamente na segunda-feira subsequente ao plantão.",
+        "E": "no prazo de 72 horas contadas da assinatura do escrivão."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O prazo de 5 dias aplica-se à distribuição de mandados comuns.",
+        "B": "Incorreta. 48h é prazo de agendamento remoto ou de devolução após cobrança.",
+        "C": "Correta. Mandados de plantão são distribuídos no mesmo dia da expedição (art. 998 e art. 1.000, § 1º, I).",
+        "D": "Incorreta. Viola a urgência do plantão.",
+        "E": "Incorreta. Não existe prazo de 72h."
+      },
+      "esquema": "Distribuição SADM: Plantão = mesmo dia | Urgente/Remoto prisional = 24h | Comum = até 5 dias.",
+      "pegadinha_vunesp": "Trocar 'mesmo dia' (plantão) por '24 horas' (urgente).",
+      "macete": "Plantão na SADM = HOJE (mesmo dia)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_02",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.000, § 1º, das NSCGJ, os mandados urgentes (inclusive os referentes a réus presos) e os mandados comuns deverão ser distribuídos pela SADM, respectivamente, nos prazos de:",
+      "alternativas": {
+        "A": "24 horas e até 5 dias.",
+        "B": "48 horas e até 10 dias.",
+        "C": "12 horas e até 15 dias.",
+        "D": "24 horas e até 45 dias.",
+        "E": "no mesmo dia e até 3 dias."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 1.000, § 1º: urgentes em 24 horas; comuns (ou sem prazo fixado) em até 5 dias.",
+        "B": "Incorreta. Trocou 24h/5d por 48h/10d.",
+        "C": "Incorreta. Prazos inexistentes no dispositivo.",
+        "D": "Incorreta. 45 dias corridos é o prazo de cumprimento pelo Oficial, não de distribuição pela SADM.",
+        "E": "Incorreta. 'Mesmo dia' é para plantão."
+      },
+      "esquema": "SADM distribui: Plantão (mesmo dia) | Urgente/Remoto prisional (24h) | Comum (até 5 dias).",
+      "pegadinha_vunesp": "Confundir o prazo da SADM (distribuir: 5 dias) com o do Oficial (cumprir comum: 45 dias corridos).",
+      "macete": "SADM = 0 (plantão) / 24h (urgente) / 5d (comum)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_03",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Quanto aos prazos de cumprimento pelos Oficiais de Justiça previstos no art. 1.000, § 2º, das NSCGJ, assinale a associação CORRETA:",
+      "alternativas": {
+        "A": "Plantão imediato (art. 440-A — medidas protetivas): 48 horas.",
+        "B": "Processo de réu preso: 3 dias.",
+        "C": "Mandados urgentes (determinação judicial): 10 dias úteis.",
+        "D": "Mandados comuns: 45 dias úteis.",
+        "E": "Audiência de conciliação/mediação (art. 334 CPC): até 10 dias úteis antes."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Plantão imediato do art. 440-A tem prazo de 24 horas.",
+        "B": "Correta. Art. 1.000, § 2º, II: processos de réu preso = 3 dias.",
+        "C": "Incorreta. Urgentes por determinação judicial = 5 dias.",
+        "D": "Incorreta. Mandados comuns = até 45 dias CORRIDOS (não úteis!).",
+        "E": "Incorreta. Audiência do art. 334 CPC = até 20 dias úteis antes."
+      },
+      "esquema": "Oficial cumpre: Plantão imediato 24h | Réu preso 3d | Urgente 5d | Remoto prisional 7d úteis | Comum 45d corridos.",
+      "pegadinha_vunesp": "Trocar '45 dias corridos' por '45 dias úteis' ou '3 dias' (réu preso) por '5 dias'.",
+      "macete": "Escadinha do Oficial: 24h (440-A) → 3d (preso) → 5d (urgente) → 7d úteis (remoto) → 45d corridos (comum)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_04",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.000, § 2º, III, das NSCGJ, para o cumprimento remoto de mandados dirigidos a unidades prisionais ou de internação, o Oficial de Justiça deverá:",
+      "alternativas": {
+        "A": "receber em 48 horas, agendar em 5 dias e cumprir em até 15 dias corridos.",
+        "B": "receber até o dia imediatamente seguinte ao da distribuição, agendar em 48 horas e cumprir e devolver em até 7 dias úteis.",
+        "C": "receber no mesmo dia, agendar em 24 horas e devolver em até 3 dias corridos.",
+        "D": "aguardar o comparecimento do diretor da unidade prisional em cartório.",
+        "E": "cumprir presencialmente em até 45 dias corridos, vedada a via remota."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazos trocados.",
+        "B": "Correta. Literalidade do art. 1.000, § 2º, III: recebimento até o dia seguinte, agendamento em 48h, cumprimento/devolução em até 7 dias úteis.",
+        "C": "Incorreta. Mistura prazos de plantão e réu preso.",
+        "D": "Incorreta. Sem previsão normativa.",
+        "E": "Incorreta. É expressamente modalidade de cumprimento remoto."
+      },
+      "esquema": "Remoto Prisional (Art. 1.000, § 2º, III): Recebe (dia seguinte) → Agenda (48h) → Cumpre e devolve (até 7 dias úteis).",
+      "pegadinha_vunesp": "Trocar '7 dias úteis' por '7 dias corridos' ou '48h' por '24h' no agendamento.",
+      "macete": "Remoto prisional: 1 dia recebe, 48h agenda, 7 úteis devolve!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1001_01",
+      "referencia_id": "NSCGJ_1001",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.001, § 1º, das NSCGJ, quando houver necessidade justificada de prorrogação de prazo para cumprimento do mandado, o Oficial de Justiça deverá requerê-la:",
+      "alternativas": {
+        "A": "ao responsável pela SADM, com 24 horas de antecedência, devolvendo o mandado.",
+        "B": "ao Juiz do processo, com 48 horas de antecedência, sem devolução do mandado.",
+        "C": "ao escrivão do ofício judicial, no último dia do prazo, após encerrar o expediente.",
+        "D": "ao Juiz Corregedor Permanente, em até 5 dias úteis após o vencimento do prazo.",
+        "E": "ao Juiz da causa, com 72 horas de antecedência, mediante devolução prévia nos autos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O pedido é dirigido ao Juiz (não à SADM), com 48h (não 24h) e SEM devolver.",
+        "B": "Correta. Art. 1.001, § 1º: requerimento justificado ao Juiz com 48 horas de antecedência, sem devolver o mandado, sob pena de não conhecimento.",
+        "C": "Incorreta. Não se pede ao escrivão nem no último dia.",
+        "D": "Incorreta. Competência do Juiz do processo e antes do vencimento.",
+        "E": "Incorreta. Prazo é 48h e sem devolução."
+      },
+      "esquema": "Prorrogação (Art. 1.001, § 1º): Juiz do processo | 48h antes | SEM devolver o mandado.",
+      "pegadinha_vunesp": "Exigir devolução do mandado ou trocar 'Juiz' por 'chefe da SADM' / 'Escrivão'.",
+      "macete": "Prorrogar = Juiz + 48h antes + Fica com o mandado!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1002_01",
+      "referencia_id": "NSCGJ_1002",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.002 das NSCGJ, a SADM fará a cobrança de mandados com prazos excedidos para cumprimento:",
+      "alternativas": {
+        "A": "a cada 15 dias, concedendo ao Oficial 24 horas para resposta.",
+        "B": "a cada 30 dias, com prazo máximo de 48 horas para devolução após a cobrança.",
+        "C": "a cada 45 dias, remetendo diretamente para apuração disciplinar sem intimação prévia.",
+        "D": "anualmente, durante a correição ordinária geral.",
+        "E": "a cada 60 dias, mediante publicação no Diário da Justiça Eletrônico."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Periodicidade é de 30 dias (não 15) e devolução em 48h.",
+        "B": "Correta. Art. 1.002: cobrança a cada 30 dias (ressalvado prazo menor fixado pelo Juiz Corregedor Permanente) e prazo máximo de 48 horas para devolução.",
+        "C": "Incorreta. Há cobrança prévia pela SADM.",
+        "D": "Incorreta. Cobrança é periódica (30 dias).",
+        "E": "Incorreta. Prazo é 30 dias."
+      },
+      "esquema": "Art. 1.002 NSCGJ: Cobrança pela SADM a cada 30 dias → Devolução em até 48 horas.",
+      "pegadinha_vunesp": "Trocar 30 dias por 15 ou 45 dias, ou 48 horas por 24 horas.",
+      "macete": "Cobrança = 30 em 30 dias; Devolução após cobrança = 48 horas."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1003_01",
+      "referencia_id": "NSCGJ_1003",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Para os fins das NSCGJ (art. 1.003), considera-se SADM:",
+      "alternativas": {
+        "A": "exclusivamente a unidade administrativa centralizada da Capital.",
+        "B": "tanto a unidade administrativa própria quanto o setor interno das Unidades Judiciais encarregados das atribuições dos Oficiais de Justiça.",
+        "C": "apenas o conjunto dos Oficiais de Justiça lotados na 1ª Instância Criminal.",
+        "D": "o órgão externo vinculado à Secretaria da Segurança Pública estadual.",
+        "E": "o setor exclusivo de protocolo e distribuição de petições iniciais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não se restringe à Capital nem apenas a unidades próprias.",
+        "B": "Correta. Literalidade do art. 1.003, caput, das NSCGJ.",
+        "C": "Incorreta. Abrange Cível e Criminal e se refere à seção/setor administrativo.",
+        "D": "Incorreta. Integra o Poder Judiciário.",
+        "E": "Incorreta. Atua nos mandados e atribuições dos Oficiais."
+      },
+      "esquema": "SADM (art. 1.003) = Unidade administrativa própria OU setor interno da Unidade Judicial.",
+      "pegadinha_vunesp": "Restringir o conceito apenas às centrais autônomas com palavra 'exclusivamente'.",
+      "macete": "Onde houver mandados organizados: Central própria OU setor interno = SADM."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1004_01",
+      "referencia_id": "NSCGJ_1004",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Consoante o art. 1.004 das NSCGJ, quando constituída em unidade administrativa, a SADM manterá obrigatoriamente os seguintes livros e classificadores, EXCETO:",
+      "alternativas": {
+        "A": "livro de visitas e correições.",
+        "B": "livro de registro de portarias e ordens de serviço, com índice.",
+        "C": "livro de registro de feitos administrativos.",
+        "D": "livro de registro de sentenças cíveis e criminais prolatadas nas varas da comarca.",
+        "E": "livro de registro de sentenças da própria unidade administrativa, se houver."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Correta na lista do art. 1.004, I (portanto não é a exceção).",
+        "B": "Correta na lista do art. 1.004, II.",
+        "C": "Correta na lista do art. 1.004, III.",
+        "D": "Incorreta na lista (gabarito — exceção). A SADM não registra sentenças cíveis e criminais das varas judiciais; essas pertencem aos respectivos Ofícios de Justiça.",
+        "E": "Correta na lista do art. 1.004, IV."
+      },
+      "esquema": "Livros obrigatórios da SADM (art. 1.004): Visitas/Correições + Portarias/OS + Feitos Adm. + Sentenças (quando aplicável à unidade).",
+      "pegadinha_vunesp": "Inserir livros exclusivos do Ofício Judicial (como sentenças das varas) ou de Tabelionatos.",
+      "macete": "SADM só registra atos administrativos e correcionais próprios."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1005_01",
+      "referencia_id": "NSCGJ_1005",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.005 das NSCGJ, a função correcional sobre a SADM e os servidores e Oficiais de Justiça a ela vinculados compete ao:",
+      "alternativas": {
+        "A": "Escrivão-Diretor do Ofício de Justiça mais antigo da comarca.",
+        "B": "Juiz Corregedor Permanente da SADM.",
+        "C": "Oficial de Justiça mais antigo na entrância.",
+        "D": "Presidente da Ordem dos Advogados da subseção local.",
+        "E": "Promotor de Justiça com atribuição cível."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Escrivão não exerce função correcional disciplinar.",
+        "B": "Correta. Literalidade do art. 1.005 das NSCGJ.",
+        "C": "Incorreta. Sem função correcional.",
+        "D": "Incorreta. Órgão externo.",
+        "E": "Incorreta. Sem atribuição correcional interna."
+      },
+      "esquema": "Competência Correcional SADM = Juiz Corregedor Permanente da SADM.",
+      "pegadinha_vunesp": "Atribuir competência correcional ao responsável administrativo da SADM ou ao Escrivão.",
+      "macete": "Função correcional = sempre Juiz Corregedor Permanente."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1006_01",
+      "referencia_id": "NSCGJ_1006",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.006, I, das NSCGJ, compete ao servidor responsável pela SADM conferir a exatidão, autenticidade, veracidade e adequação a regras de mapas, certidões e documentos:",
+      "alternativas": {
+        "A": "isentando integralmente o Oficial de Justiça de responsabilidade pelos dados lançados.",
+        "B": "sem prejuízo da responsabilidade do Oficial de Justiça e do Oficial encarregado.",
+        "C": "apenas nos processos em que haja condenação em honorários.",
+        "D": "somente após autorização prévia do Corregedor Geral da Justiça.",
+        "E": "excluindo os mandados gratuitos dessa conferência."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A conferência pela SADM NÃO isenta o Oficial.",
+        "B": "Correta. Literalidade do art. 1.006, I: 'sem prejuízo da responsabilidade do Oficial de Justiça e do Oficial encarregado'.",
+        "C": "Incorreta. Aplica-se de modo geral.",
+        "D": "Incorreta. É atribuição ordinária do responsável pela SADM.",
+        "E": "Incorreta. Abrange pagos e gratuitos."
+      },
+      "esquema": "Responsável SADM confere mapas/certidões SEM PREJUÍZO da responsabilidade do Oficial.",
+      "pegadinha_vunesp": "Dizer que a conferência da SADM exclui a responsabilidade do Oficial.",
+      "macete": "Conferiu na SADM? A responsabilidade é solidária/cumulativa, nunca exclusiva."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1007_01",
+      "referencia_id": "NSCGJ_1007",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 1.007 das NSCGJ, os Oficiais de Justiça serão distribuídos em setores observando:",
+      "alternativas": {
+        "A": "exclusivamente a ordem alfabética dos nomes dos réus.",
+        "B": "critério de CEP (código de endereçamento postal), por bairros ou outro critério razoável.",
+        "C": "sorteio aleatório diário sem delimitação territorial.",
+        "D": "indicação direta pelos advogados das partes exequentes.",
+        "E": "apenas a divisão por competência material (família, fazenda, crime), vedado o uso de CEP."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inexiste divisão por nome de réu.",
+        "B": "Correta. Literalidade do art. 1.007 das NSCGJ.",
+        "C": "Incorreta. O zoneamento por setores é estável.",
+        "D": "Incorreta. Fere a impessoalidade.",
+        "E": "Incorreta. O CEP é critério expresso na norma."
+      },
+      "esquema": "Zoneamento de Oficiais (art. 1.007): CEP, bairros ou outro critério razoável.",
+      "pegadinha_vunesp": "Afirmar que é proibido distribuir por CEP ou que a escolha cabe à parte.",
+      "macete": "Setor = CEP / Bairro / Critério razoável."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1008_01",
+      "referencia_id": "NSCGJ_1008",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 1.008 das NSCGJ, para equilibrar a distribuição no total de mandados entre setores, o remanejamento de Oficiais de Justiça poderá ser determinado:",
+      "alternativas": {
+        "A": "pelo Juiz Corregedor Permanente da SADM.",
+        "B": "pelo próprio Oficial de Justiça interessado, mediante simples comunicação por aplicativo.",
+        "C": "pelo escrivão de qualquer vara cível, sem ciência da SADM.",
+        "D": "pelo diretor da subseção local da OAB.",
+        "E": "apenas pelo Supremo Tribunal Federal."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 1.008, § 1º: compete ao Juiz Corregedor Permanente da SADM remanejar Oficiais.",
+        "B": "Incorreta. Não há auto-remanejamento informal.",
+        "C": "Incorreta. Escrivão não remaneja setores da SADM.",
+        "D": "Incorreta. Sem ingerência externa.",
+        "E": "Incorreta. Competência local do Juiz Corregedor Permanente."
+      },
+      "esquema": "Art. 1.008: Cada setor ≥ 1 Oficial; remanejamento = Juiz Corregedor Permanente da SADM.",
+      "pegadinha_vunesp": "Trocar 'Juiz Corregedor Permanente da SADM' por 'Escrivão' ou 'Chefe da SADM'.",
+      "macete": "Mexeu na lotação/setor de Oficial = Juiz Corregedor Permanente."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1009_01",
+      "referencia_id": "NSCGJ_1009",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.009 das NSCGJ, a realização de leilões pelos Oficiais de Justiça plantonistas ocorrerá:",
+      "alternativas": {
+        "A": "como regra ordinária e preferencial antes dos leiloeiros públicos.",
+        "B": "apenas em situações excepcionalíssimas, desde que o exequente não exerça indicação e haja impedimento legal de todos os leiloeiros públicos credenciados.",
+        "C": "sempre que o valor do bem penhorado for inferior a cem salários mínimos.",
+        "D": "mediante acordo verbal entre o executado e o Oficial encarregado.",
+        "E": "em caráter proibido, sendo vedada qualquer atuação do Oficial em hasta pública."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É hipótese excepcionalíssima, não preferencial.",
+        "B": "Correta. Literalidade exata do art. 1.009 das NSCGJ.",
+        "C": "Incorreta. Não depende de faixa de valor.",
+        "D": "Incorreta. Segue escala prévia sob fiscalização.",
+        "E": "Incorreta. Há previsão excepcionalíssima."
+      },
+      "esquema": "Leilão por Oficial (art. 1.009): Situação excepcionalíssima + sem indicação do exequente + impedimento de todos os leiloeiros credenciados.",
+      "pegadinha_vunesp": "Dizer que o Oficial é a regra ou que nunca pode realizar leilão.",
+      "macete": "Oficial em leilão = última opção do planeta ('excepcionalíssima')."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1010_01",
+      "referencia_id": "NSCGJ_1010",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre o compartilhamento de mandados digitais entre SADMs do TJSP (art. 1.010 das NSCGJ), assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Exige expedição de carta precatória física em todas as hipóteses entre comarcas.",
+        "B": "Depende de prévia decisão judicial específica em cada processo.",
+        "C": "Determina sua distribuição para a SADM que compreenda o setor do local da diligência, ainda que de outra Comarca ou Foro de SP, independentemente de decisão judicial.",
+        "D": "É restrito exclusivamente aos Foros Regionais da Capital, não alcançando o interior.",
+        "E": "Impõe que o Oficial de Justiça da comarca de origem viaje até a outra comarca."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Justamente substitui a precatória quando há compartilhamento.",
+        "B": "Incorreta. O § 1º afirma expressamente que independe de decisão judicial.",
+        "C": "Correta. Art. 1.010, caput e § 1º das NSCGJ.",
+        "D": "Incorreta. Aplica-se entre SADMs deste Tribunal em todo o Estado.",
+        "E": "Incorreta. É distribuído para a SADM do local de cumprimento."
+      },
+      "esquema": "Compartilhamento Digital (art. 1.010): SADM do local da diligência (mesmo outra comarca de SP) + Independe de decisão judicial.",
+      "pegadinha_vunesp": "Exigir despacho do juiz para acionar o compartilhamento de mandados digitais.",
+      "macete": "Mandado digital compartilhado = automático (sem despacho), vai para a SADM do local."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1012_01",
+      "referencia_id": "NSCGJ_1012",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 1.012 das NSCGJ, nos mandados para cumprimento de atos com deslocamento em relação a um mesmo destinatário em um mesmo endereço ou em endereços contíguos/lindeiros:",
+      "alternativas": {
+        "A": "deverá ser expedido um mandado separado para cada ato, ainda que simultâneos.",
+        "B": "será expedido um mandado para a prática de todos os atos, observadas as regras e exceções das Normas.",
+        "C": "é obrigatória a expedição de dois mandados distintos para citação e intimação.",
+        "D": "a cobrança de cotas será multiplicada pelo número de folhas do processo.",
+        "E": "somente o Oficial Corregedor pode agrupá-los."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Viola a regra da concentração em um único mandado.",
+        "B": "Correta. Literalidade do art. 1.012, caput, das NSCGJ.",
+        "C": "Incorreta. § 1º veda a expedição fragmentada indevida.",
+        "D": "Incorreta. Não se calcula por folhas.",
+        "E": "Incorreta. É regra de expedição do ofício."
+      },
+      "esquema": "Art. 1.012: Mesmo destinatário + mesmo endereço (ou contíguos) = UM único mandado para todos os atos.",
+      "pegadinha_vunesp": "Permitir expedição de vários mandados para o mesmo réu no mesmo endereço.",
+      "macete": "Mesmo alvo + mesmo local = 1 mandado único."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1014_01",
+      "referencia_id": "NSCGJ_1014",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.014, § 1º, das NSCGJ, quando um mandado é expedido pelo Ofício de Justiça SEM prazo expressamente definido, ele será automaticamente classificado como:",
+      "alternativas": {
+        "A": "urgente.",
+        "B": "comum.",
+        "C": "plantão imediato.",
+        "D": "prioritário de réu preso.",
+        "E": "nulo por ausência de classificação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Urgente exige determinação expressa ou hipótese legal específica.",
+        "B": "Correta. Art. 1.014, § 1º, I: 'comum, os mandados sem prazo definido no mandado'.",
+        "C": "Incorreta. Plantão imediato refere-se ao art. 440-A (medidas protetivas/vítima).",
+        "D": "Incorreta. Não se presume réu preso.",
+        "E": "Incorreta. Recebe classificação automática de comum."
+      },
+      "esquema": "Art. 1.014, § 1º: Sem prazo definido → automaticamente COMUM (45 dias corridos).",
+      "pegadinha_vunesp": "Classificar mandado sem prazo como urgente ou devolvê-lo por nulidade.",
+      "macete": "Não veio prazo escrito? Regra residual = COMUM."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1016_01",
+      "referencia_id": "NSCGJ_1016",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.016 das NSCGJ, sobre o aditamento de mandados já distribuídos, é correto afirmar que:",
+      "alternativas": {
+        "A": "somente poderão ser aditados enquanto ainda estiverem em posse do Oficial de Justiça e até o cumprimento do objeto do aditamento.",
+        "B": "o mandado deverá ser fisicamente devolvido ao cartório antes de qualquer aditamento.",
+        "C": "podem ser aditados mesmo após a juntada da certidão de devolução definitiva nos autos.",
+        "D": "a comunicação do aditamento dispensa e-mail à SADM.",
+        "E": "é vedado aditar mandado em qualquer hipótese."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 1.016, caput: enquanto em posse do Oficial e até o cumprimento do objeto do aditamento.",
+        "B": "Incorreta. § 1º diz expressamente 'sem devolução', por e-mail à SADM com cópia ao Oficial.",
+        "C": "Incorreta. Já devolvido/cumprido não admite aditamento.",
+        "D": "Incorreta. Comunica-se por e-mail à SADM com cópia ao Oficial.",
+        "E": "Incorreta. É expressamente admitido."
+      },
+      "esquema": "Aditamento (art. 1.016): Mandado em posse do Oficial + Antes do cumprimento + Comunicação por e-mail à SADM c/ cópia ao Oficial (SEM devolução).",
+      "pegadinha_vunesp": "Exigir devolução prévia do mandado para poder aditar.",
+      "macete": "Aditar = mandar e-mail à SADM com cópia pro Oficial, sem devolver!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1017_01",
+      "referencia_id": "NSCGJ_1017",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 1.017 das NSCGJ, quem relacionará mensalmente os mandados em poder dos Oficiais de Justiça além dos prazos legais ou fixados, comunicando ao Juiz Corregedor Permanente?",
+      "alternativas": {
+        "A": "O próprio Oficial de Justiça interessado.",
+        "B": "O escrivão.",
+        "C": "O representante do Ministério Público.",
+        "D": "O distribuidor cível.",
+        "E": "O leiloeiro público credenciado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há autorreporte mensal formalizado nesse papel.",
+        "B": "Correta. Art. 1.017, caput: 'Mensalmente, o escrivão relacionará os mandados em poder dos Oficiais de Justiça, além dos prazos legais ou fixados, comunicando ao Juiz Corregedor Permanente'.",
+        "C": "Incorreta. Órgão externo.",
+        "D": "Incorreta. Distribuidor não acompanha prazos após expedição.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 1.017: Mensalmente, o ESCRIVÃO relaciona mandados vencidos e comunica ao Juiz Corregedor Permanente.",
+      "pegadinha_vunesp": "Trocar 'Mensalmente + Escrivão' por 'Semestralmente' ou 'Oficial Encarregado'.",
+      "macete": "SADM cobra a cada 30 dias (art. 1.002); Escrivão relaciona mensalmente ao JCP (art. 1.017)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1019_01",
+      "referencia_id": "NSCGJ_1019",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.019 das NSCGJ, antes da distribuição, ao verificar que o mandado não está de acordo com as formalidades legais ou devidamente instruído, a SADM deverá:",
+      "alternativas": {
+        "A": "anular o processo judicial de ofício.",
+        "B": "cumprir o mandado mesmo incompleto para não atrasar a pauta.",
+        "C": "solicitar correção ao Ofício de Justiça de origem e justificar no sistema informatizado o motivo da devolução.",
+        "D": "aplicar multa pecuniária imediata ao escrevente que emitiu o documento.",
+        "E": "encaminhar diretamente ao Tribunal de Justiça para despacho do Desembargador."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. SADM não tem poder jurisdicional.",
+        "B": "Incorreta. Deve conferir regularidade antes de distribuir.",
+        "C": "Correta. Art. 1.019, I: solicita correção ao Ofício de Justiça de origem e justifica o motivo no sistema.",
+        "D": "Incorreta. Não aplica multa.",
+        "E": "Incorreta. Devolve ao Ofício de origem."
+      },
+      "esquema": "Irregularidade antes da distribuição (art. 1.019) → SADM devolve ao Ofício de origem + justifica no sistema.",
+      "pegadinha_vunesp": "Dizer que a SADM corrige diretamente o teor da ordem judicial ou remete ao Oficial para que ele descubra.",
+      "macete": "Mandado torto na SADM = volta pro Ofício com justificativa no sistema."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1032_01",
+      "referencia_id": "NSCGJ_1032",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.032 e § 1º das NSCGJ, cumprido o mandado, o Oficial de Justiça utilizará o sistema informatizado para informar o resultado e emitir certidão, auto ou termo. Quanto à impressão desses documentos:",
+      "alternativas": {
+        "A": "é sempre obrigatória em duas vias, inclusive nos processos digitais.",
+        "B": "é dispensada em relação a processos com autos eletrônicos.",
+        "C": "é substituída por arquivo de áudio gravado no local da diligência.",
+        "D": "só é dispensada mediante requerimento do advogado do autor.",
+        "E": "deve ser arquivada na residência do executado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Nos autos eletrônicos a impressão é dispensada.",
+        "B": "Correta. Art. 1.032, § 1º: 'A impressão é dispensada em relação a processos com autos eletrônicos'.",
+        "C": "Incorreta. Não há substituição por áudio.",
+        "D": "Incorreta. Dispensa automática pela norma.",
+        "E": "Incorreta. Absurdo operacional."
+      },
+      "esquema": "Art. 1.032, § 1º: Processo físico → imprime e anexa; Processo eletrônico → impressão DISPENSADA.",
+      "pegadinha_vunesp": "Exigir impressão física da certidão para arquivo na SADM mesmo em processo digital.",
+      "macete": "Autos eletrônicos = papel zero na certidão!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1036_01",
+      "referencia_id": "NSCGJ_1036",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 1.036 das NSCGJ, nos mandados relativos a atos com deslocamento, se o Oficial de Justiça precisar retornar em dias distintos para concluir as diligências do mesmo mandado (ex.: hora certa), ele fará jus a:",
+      "alternativas": {
+        "A": "uma cota por cada dia de deslocamento realizado.",
+        "B": "uma cota paga ou gratuita por mandado cumprido, independentemente do número de atos e diligências em cada um deles, inclusive se realizadas em dias distintos.",
+        "C": "dobro de cotas sempre que houver mais de um endereço na mesma rua.",
+        "D": "nenhuma cota caso o citando se recuse a assinar.",
+        "E": "três cotas fixas em qualquer mandado de hora certa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não se multiplica a cota por dia de tentativa.",
+        "B": "Correta. Literalidade do art. 1.036 das NSCGJ.",
+        "C": "Incorreta. O cálculo é por mandado cumprido.",
+        "D": "Incorreta. A recusa do citando não retira a cota.",
+        "E": "Incorreta. Regra inexistente."
+      },
+      "esquema": "Art. 1.036: 1 mandado cumprido = 1 cota (independentemente do número de diligências ou dias distintos).",
+      "pegadinha_vunesp": "Multiplicar o número de cotas pelo número de idas ao endereço (ex.: 2 idas + 1 hora certa = 3 cotas).",
+      "macete": "Um mandado com deslocamento = 1 cota única!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1038_01",
+      "referencia_id": "NSCGJ_1038",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.038 das NSCGJ, as dúvidas e divergências acerca das regras da Seção VIII serão decididas pelo Juiz da causa ou pelo Juiz Corregedor, conforme ocorram dentro ou fora do âmbito do processo, cabendo:",
+      "alternativas": {
+        "A": "recurso com efeito suspensivo para o STF em 5 dias.",
+        "B": "recurso sem efeito suspensivo para a Corregedoria Geral da Justiça, em instrumento apartado, no prazo de 15 dias.",
+        "C": "agravo de instrumento diretamente ao STJ em 10 dias.",
+        "D": "decisão irrecorrível de plano.",
+        "E": "recurso administrativo ao escrivão-diretor em 48 horas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Órgão e efeito errados.",
+        "B": "Correta. Literalidade do art. 1.038: recurso SEM efeito suspensivo para a CGJ, em instrumento apartado, no prazo de 15 dias.",
+        "C": "Incorreta. Recurso administrativo interno, não ao STJ.",
+        "D": "Incorreta. Cabe recurso à CGJ.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Dúvidas (art. 1.038): Dentro do processo (Juiz da causa) / Fora (Juiz Corregedor) → Recurso à CGJ em 15 dias, SEM efeito suspensivo, em instrumento apartado.",
+      "pegadinha_vunesp": "Trocar 'sem efeito suspensivo' por 'com efeito suspensivo' ou alterar o prazo de 15 dias.",
+      "macete": "Recurso à CGJ (art. 1.038) = 15 dias, apartado, SEM suspensivo."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_05",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Para audiências em geral e para audiência de conciliação/mediação do art. 334 do CPC, o art. 1.000, § 2º e § 3º, das NSCGJ estabelece que os mandados devem ser cumpridos e devolvidos pelo Oficial de Justiça, no mínimo, até:",
+      "alternativas": {
+        "A": "10 dias úteis antes (audiências em geral) e 20 dias úteis antes (art. 334 CPC).",
+        "B": "5 dias úteis antes (audiências em geral) e 10 dias corridos antes (art. 334 CPC).",
+        "C": "20 dias úteis antes (audiências em geral) e 30 dias úteis antes (art. 334 CPC).",
+        "D": "48 horas antes em ambos os casos.",
+        "E": "7 dias corridos antes (audiências em geral) e 15 dias corridos antes (art. 334 CPC)."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 1.000, §§ 2º e 3º: outras audiências até 10 dias úteis antes; audiência do art. 334 do CPC até 20 dias úteis antes.",
+        "B": "Incorreta. Prazos diminuídos incorretamente.",
+        "C": "Incorreta. Invertido/aumentado.",
+        "D": "Incorreta. Sem previsão nas NSCGJ.",
+        "E": "Incorreta. São dias úteis."
+      },
+      "esquema": "Audiências NSCGJ (art. 1.000): Art. 334 CPC → 20 dias úteis antes | Outras audiências → 10 dias úteis antes (antecedência mínima de intimação: 7d úteis no art. 1.015, § 2º).",
+      "pegadinha_vunesp": "Trocar 20 dias úteis (art. 334) por 20 dias corridos ou inverter 10 e 20.",
+      "macete": "334 CPC = 20 úteis; demais audiências = 10 úteis."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1015_01",
+      "referencia_id": "NSCGJ_1015",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 1.015 das NSCGJ, na emissão de mandados de processos digitais para encaminhamento à SADM, o Ofício de Justiça deverá:",
+      "alternativas": {
+        "A": "omitir o CEP para que o Oficial pesquise em campo.",
+        "B": "selecionar a zona correspondente ao CEP do mandado.",
+        "C": "imprimir três vias em papel timbrado antes de enviar à SADM.",
+        "D": "remeter por correio simples para a residência do Oficial.",
+        "E": "aguardar 10 dias após o despacho para lançar no sistema."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Deve selecionar a zona do CEP.",
+        "B": "Correta. Art. 1.015, I: 'os mandados de processos digitais deverão ser emitidos selecionando-se a zona correspondente ao CEP do mandado'.",
+        "C": "Incorreta. Processo digital tramita no sistema.",
+        "D": "Incorreta. Encaminhamento é via sistema informatizado.",
+        "E": "Incorreta. Sem previsão de espera."
+      },
+      "esquema": "Art. 1.015, I: Processo digital → selecionar zona correspondente ao CEP na emissão.",
+      "pegadinha_vunesp": "Dizer que o zoneamento por CEP só se aplica após a devolução.",
+      "macete": "Emitiu mandado digital = já seleciona a zona do CEP!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1018_01",
+      "referencia_id": "NSCGJ_1018",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.018, parágrafo único, das NSCGJ, os mandados deverão ser remetidos à SADM de forma a facilitar a identificação:",
+      "alternativas": {
+        "A": "do número do CPF do escrevente emissor.",
+        "B": "da classificação, do zoneamento e da data de audiência cadastrada na pauta.",
+        "C": "do valor da causa e da renda mensal das testemunhas.",
+        "D": "do histórico escolar dos patronos.",
+        "E": "apenas do nome completo do Juiz Corregedor."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não exigido nesse dispositivo.",
+        "B": "Correta. Literalidade do art. 1.018, parágrafo único.",
+        "C": "Incorreta. Renda de testemunhas não integra remessa.",
+        "D": "Incorreta. Impertinente.",
+        "E": "Incorreta. Insuficiente."
+      },
+      "esquema": "Art. 1.018, P.Ú.: Facilitar identificação de (1) Classificação + (2) Zoneamento + (3) Data de audiência.",
+      "pegadinha_vunesp": "Substituir 'data de audiência' por 'valor da condenação'.",
+      "macete": "Triângulo da remessa à SADM: Classificação + Zoneamento + Audiência."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1020_01",
+      "referencia_id": "NSCGJ_1020",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 1.020 das NSCGJ, serão agrupados pelo sistema ou no momento da distribuição pela SADM e no recebimento pelo Oficial de Justiça:",
+      "alternativas": {
+        "A": "somente os mandados urgentes de réus presos.",
+        "B": "os mandados emitidos em processos com gratuidade para cumprimento em endereços lindeiros ou contíguos, ainda que de processos e destinatários distintos.",
+        "C": "apenas os mandados de uma mesma vara cível para o mesmo autor.",
+        "D": "todos os mandados da comarca em um único lote mensal.",
+        "E": "nenhum mandado, sendo vedado o agrupamento de destinatários distintos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Réus presos seguem fluxo urgente próprio.",
+        "B": "Correta. Literalidade do art. 1.020, I, das NSCGJ.",
+        "C": "Incorreta. Alcança processos e destinatários distintos em endereços contíguos.",
+        "D": "Incorreta. Não há lote único mensal.",
+        "E": "Incorreta. O agrupamento é obrigatório quando possível."
+      },
+      "esquema": "Agrupamento (art. 1.020, I): Gratuidade + Endereços lindeiros/contíguos = agrupa mesmo se processos e pessoas diferentes!",
+      "pegadinha_vunesp": "Afirmar que não podem ser agrupados mandados de processos ou pessoas distintas.",
+      "macete": "Endereços vizinhos + gratuidade = agrupa no mesmo lote!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1034_01",
+      "referencia_id": "NSCGJ_1034",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 1.034 das NSCGJ, após devolvido o mandado cumprido pelo Oficial de Justiça com a respectiva certidão, o cadastramento dos dados no sistema informatizado próprio incumbe:",
+      "alternativas": {
+        "A": "ao próprio Oficial de Justiça, vedada intervenção do cartório.",
+        "B": "ao Ofício de Justiça.",
+        "C": "ao advogado do réu.",
+        "D": "ao Ministério Público.",
+        "E": "ao distribuidor de feitos criminais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Quem cadastra após devolução é o Ofício de Justiça.",
+        "B": "Correta. Art. 1.034, caput: 'os dados serão cadastrados pelo Ofício de Justiça no sistema informatizado próprio'.",
+        "C": "Incorreta. Partes não cadastram dados oficiais.",
+        "D": "Incorreta. Não compete ao MP.",
+        "E": "Incorreta. Não é função do distribuidor."
+      },
+      "esquema": "Devolução do mandado cumprido (art. 1.034) → Ofício de Justiça cadastra os dados no sistema.",
+      "pegadinha_vunesp": "Atribuir ao Chefe da SADM o cadastramento processual pós-devolução no Ofício.",
+      "macete": "Oficial certifica e devolve; Ofício de Justiça cadastra nos autos."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1035_01",
+      "referencia_id": "NSCGJ_1035",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.035 das NSCGJ, as despesas dos Oficiais de Justiça no cumprimento dos mandados serão reembolsadas por:",
+      "alternativas": {
+        "A": "salário-base acrescido de hora extra fixa.",
+        "B": "cotas, apuradas por mandado cumprido ou por lotes de mandados cumpridos.",
+        "C": "comissão percentual de 5% sobre o valor da causa executada.",
+        "D": "vale-transporte urbano entregue em papel pelo réu.",
+        "E": "diárias integrais de viagem para qualquer diligência urbana."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Reembolso de despesas ocorre por cotas.",
+        "B": "Correta. Literalidade do art. 1.035, caput.",
+        "C": "Incorreta. Nunca é percentual sobre o valor da causa.",
+        "D": "Incorreta. O réu não entrega vale ao Oficial.",
+        "E": "Incorreta. Não é regime de diárias."
+      },
+      "esquema": "Reembolso de despesas (art. 1.035) = COTAS por mandado cumprido ou por lotes de mandados.",
+      "pegadinha_vunesp": "Trocar 'cotas' por 'comissão sobre o valor da causa' ou 'diárias'.",
+      "macete": "Despesa de Oficial nas NSCGJ = sistema de COTAS."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1037_01",
+      "referencia_id": "NSCGJ_1037",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.037 das NSCGJ, nos mandados pagos para cumprimento de atos SEM deslocamento (ou na própria sede do Juízo), o ressarcimento será apurado por mandado cumprido:",
+      "alternativas": {
+        "A": "em valor equivalente ao triplo da cota com deslocamento.",
+        "B": "a partir do valor da diligência remota, deduzidas as despesas (uma cota paga sem deslocamento por mandado).",
+        "C": "sem direito a qualquer cota, ainda que pago.",
+        "D": "mediante divisão entre todos os escreventes da vara.",
+        "E": "apenas quando houver citação por edital."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há triplo de cota.",
+        "B": "Correta. Literalidade do art. 1.037, I, das NSCGJ.",
+        "C": "Incorreta. Há uma cota paga sem deslocamento por mandado.",
+        "D": "Incorreta. Escreventes não participam de cotas de Oficial.",
+        "E": "Incorreta. Edital não é cumprimento por Oficial."
+      },
+      "esquema": "Art. 1.037, I: Mandado pago SEM deslocamento = 1 cota paga sem deslocamento (valor da diligência remota, deduzidas despesas).",
+      "pegadinha_vunesp": "Afirmar que ato sem deslocamento não gera cota.",
+      "macete": "Sem deslocamento também gera cota própria (diligência remota)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1050_01",
+      "referencia_id": "NSCGJ_1050",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 1.050 das NSCGJ, nos mandados expedidos na Vara de Execução Fiscal da Fazenda da Capital do Estado de São Paulo, após peticionar nos autos solicitando a diligência, a Fazenda da Capital encaminhará a relação no:",
+      "alternativas": {
+        "A": "mesmo dia útil.",
+        "B": "mês seguinte.",
+        "C": "semestre subsequente.",
+        "D": "prazo de 24 horas.",
+        "E": "último dia útil do exercício anual."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A norma prevê o mês seguinte.",
+        "B": "Correta. Literalidade do art. 1.050, I, das NSCGJ.",
+        "C": "Incorreta. Não é semestral.",
+        "D": "Incorreta. Não é 24h.",
+        "E": "Incorreta. Não é anual."
+      },
+      "esquema": "Art. 1.050, I (Vara Exec. Fiscal Capital): Peticiona nos autos → encaminha relação no mês seguinte.",
+      "pegadinha_vunesp": "Trocar 'mês seguinte' por 'mesmo dia' ou '48 horas'.",
+      "macete": "Execução Fiscal Capital (art. 1.050) = relação no MÊS SEGUINTE."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1_01",
+      "referencia_id": "NSCGJ_1",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1º das NSCGJ (Tomo I), que abre o Capítulo I sobre Missão, Visão e Princípios Institucionais da Corregedoria Geral da Justiça, a função correcional visa assegurar:",
+      "alternativas": {
+        "A": "a substituição dos juízes de primeiro grau pelos serventuários.",
+        "B": "a regularidade, a eficiência e a qualidade dos serviços judiciários e extrajudiciais.",
+        "C": "a arrecadação exclusiva de multas administrativas para o Tesouro Federal.",
+        "D": "o sigilo absoluto das normas administrativas perante os jurisdicionados.",
+        "E": "a revogação das leis processuais federais no Estado de São Paulo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há substituição de magistrados.",
+        "B": "Correta. Reflete os princípios institucionais de regularidade, eficiência e qualidade previstos no Capítulo I.",
+        "C": "Incorreta. Sem finalidade arrecadatória federal.",
+        "D": "Incorreta. Pauta-se pela publicidade e transparência.",
+        "E": "Incorreta. Normas de serviço não revogam lei federal."
+      },
+      "esquema": "Capítulo I NSCGJ: Missão/Princípios = regularidade + eficiência + qualidade na prestação jurisdicional.",
+      "pegadinha_vunesp": "Atribuir poder legislativo revogatório às Normas da Corregedoria.",
+      "macete": "NSCGJ = normas administrativas de organização e correição (nunca revoga lei federal)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_33_01",
+      "referencia_id": "NSCGJ_33",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No Capítulo II das NSCGJ (Da Função Correcional), relativamente às visitas e correições ordinárias e extraordinárias (art. 33 e seguintes), assinale a alternativa correta:",
+      "alternativas": {
+        "A": "As correições ordinárias dependem de prévia denúncia anônima para ocorrer.",
+        "B": "O Juiz Corregedor Permanente exerce a fiscalização contínua sobre as unidades judiciais e administrativas subordinadas.",
+        "C": "É vedada a realização de correição extraordinária sem autorização do Congresso Nacional.",
+        "D": "As atas de correição devem ser destruídas após 30 dias.",
+        "E": "Os Oficiais de Justiça não se sujeitam à correição permanente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Correições ordinárias são periódicas/programadas; denúncia pode motivar extraordinária.",
+        "B": "Correta. O Juiz Corregedor Permanente realiza a fiscalização correcional permanente de sua unidade/SADM.",
+        "C": "Incorreta. Correição extraordinária pode ser feita a qualquer tempo pelo Corregedor.",
+        "D": "Incorreta. Registram-se no livro próprio (art. 1.004, I).",
+        "E": "Incorreta. Todos os servidores e Oficiais sujeitam-se à função correcional."
+      },
+      "esquema": "Função Correcional: Ordinária (periódica) | Extraordinária (a qualquer tempo) | Juiz Corregedor Permanente (fiscalização contínua).",
+      "pegadinha_vunesp": "Exigir denúncia prévia para a correição ordinária anual.",
+      "macete": "Ordinária = rotina programada; Extraordinária = quando necessário."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_47_01",
+      "referencia_id": "NSCGJ_47",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre a ordem dos serviços nos Ofícios de Justiça e atendimento ao público nas NSCGJ (Tomo I), assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Os advogados somente podem consultar autos digitais após requerimento com firma reconhecida.",
+        "B": "Os servidores devem zelar pela guarda, conservação e tramitação regular dos autos e documentos sob sua responsabilidade.",
+        "C": "É permitido ao servidor fornecer certidão verbal sem registro no sistema.",
+        "D": "Os mandados urgentes devem aguardar a ordem cronológica absoluta dos comuns.",
+        "E": "O atendimento prioritário legal não se aplica às unidades do Poder Judiciário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Autos públicos têm acesso garantido sem firma reconhecida.",
+        "B": "Correta. Dever básico de zelo, guarda e regularidade procedimental nas unidades judiciais.",
+        "C": "Incorreta. Certidões devem ser formais e registradas.",
+        "D": "Incorreta. Urgentes têm prioridade sobre comuns.",
+        "E": "Incorreta. Atendimento prioritário aplica-se plenamente."
+      },
+      "esquema": "Ofícios de Justiça → zelo documental + prioridade a urgentes + atendimento regular.",
+      "pegadinha_vunesp": "Submeter atos urgentes à fila cronológica dos comuns.",
+      "macete": "Urgente fura a fila do comum sempre!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_996_01",
+      "referencia_id": "NSCGJ_996",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos das NSCGJ (Tomo I, art. 996 e ss.), quanto ao exercício funcional e vedações aplicáveis aos Oficiais de Justiça no cumprimento de mandados:",
+      "alternativas": {
+        "A": "é permitido ao Oficial receber diretamente das partes valores referentes a custas não depositadas judicialmente.",
+        "B": "é vedado ao Oficial de Justiça atuar em processos em que figure como parte cônjuge ou parente até o grau proibido por impedimento legal.",
+        "C": "o Oficial pode alterar o teor do mandado para ampliar o valor da penhora sem ordem do juiz.",
+        "D": "o Oficial pode reter mandados vencidos por até seis meses sem justificativa.",
+        "E": "o cumprimento fora do horário forense é absolutamente vedado em qualquer hipótese."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É vedado receber valores diretamente fora do rito legal de depósito.",
+        "B": "Correta. As regras de impedimento e suspeição aplicam-se aos auxiliares da justiça (CPC + NSCGJ).",
+        "C": "Incorreta. Deve ater-se aos estritos termos do mandado.",
+        "D": "Incorreta. Prazos máximos são rígidos e cobrados a cada 30 dias.",
+        "E": "Incorreta. Citações/penhoras podem ocorrer fora das 6h–20h e em feriados (CPC art. 212, § 2º)."
+      },
+      "esquema": "Auxiliar da Justiça (Oficial) → sujeito a impedimento/suspeição + vedado receber valores diretos + estrita obediência ao mandado.",
+      "pegadinha_vunesp": "Permitir que Oficial cumpra mandado contra parente próximo ou altere a ordem.",
+      "macete": "Impedimento do Juiz também impede o Oficial de Justiça!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_997_01",
+      "referencia_id": "NSCGJ_997",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre a organização da SADM e o controle de distribuição de mandados (art. 997 e seguintes das NSCGJ), assinale a alternativa correta:",
+      "alternativas": {
+        "A": "A distribuição aos Oficiais de Justiça dispensa registro no sistema informatizado quando houver apenas um setor.",
+        "B": "A distribuição é controlada eletronicamente visando à equidade na carga de trabalho entre os Oficiais do setor.",
+        "C": "Cada Oficial escolhe livremente na fila os mandados mais próximos de sua residência.",
+        "D": "Os mandados urgentes não passam pelo sistema da SADM.",
+        "E": "A SADM funciona apenas durante o plantão de final de semana."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Todo mandado deve ser registrado/controlado no sistema.",
+        "B": "Correta. Distribuição eletrônica busca equilíbrio de carga entre os setores e Oficiais.",
+        "C": "Incorreta. Quebraria a impessoalidade e o zoneamento.",
+        "D": "Incorreta. Passam pela SADM em até 24h (ou plantão no mesmo dia).",
+        "E": "Incorreta. Funciona em todo expediente regular."
+      },
+      "esquema": "Distribuição SADM = eletrônica + zoneada + equitativa.",
+      "pegadinha_vunesp": "Permitir escolha livre de mandados pelo Oficial.",
+      "macete": "Distribuição = sistema informatizado + equilíbrio de carga."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_999_01",
+      "referencia_id": "NSCGJ_999",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No que diz respeito à atuação nos plantões judiciários prevista nas NSCGJ (arts. 998–999), o Oficial de Justiça escalado para o plantão deve:",
+      "alternativas": {
+        "A": "recusar mandados expedidos após as 13 horas, transferindo-os para a semana seguinte.",
+        "B": "manter-se contactável e pronto para imediato recebimento e cumprimento das ordens urgentes expedidas durante o plantão.",
+        "C": "cumprir apenas mandados de execução fiscal durante o plantão.",
+        "D": "remeter os mandados de plantão para o correio comum na segunda-feira.",
+        "E": "aguardar 5 dias para iniciar o cumprimento."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Plantão existe justamente para urgências fora do expediente comum.",
+        "B": "Correta. O plantonista deve garantir pronta disponibilidade e imediato cumprimento das ordens urgentes.",
+        "C": "Incorreta. Execução fiscal ordinária não é matéria de plantão.",
+        "D": "Incorreta. Incompatível com urgência.",
+        "E": "Incorreta. Prazo do plantão é imediato / mesmo dia / 24h."
+      },
+      "esquema": "Plantão Judiciário = disponibilidade imediata + ordens urgentes.",
+      "pegadinha_vunesp": "Transferir cumprimento de plantão para o fluxo comum de 5 dias.",
+      "macete": "Plantão = prontidão e execução imediata."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_06",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.000, § 5º, das NSCGJ, se o Oficial de Justiça não realizar o recebimento/baixa do mandado comum no sistema dentro do prazo regulamentar (até o dia imediatamente seguinte à distribuição):",
+      "alternativas": {
+        "A": "o prazo de 45 dias corridos fica suspenso por tempo indeterminado até que o Oficial clique no sistema.",
+        "B": "o prazo de cumprimento inicia-se automaticamente decorrido o prazo de recebimento previsto na norma.",
+        "C": "o mandado é automaticamente cancelado pelo distribuidor.",
+        "D": "o processo é arquivado por abandono.",
+        "E": "a contagem muda para 60 dias úteis."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Impediria o controle de prazos por omissão no recebimento.",
+        "B": "Correta. Regra expressa do art. 1.000: não se beneficia da própria demora em dar recebimento; o prazo começa a correr normalmente.",
+        "C": "Incorreta. Não há cancelamento.",
+        "D": "Incorreta. Não há arquivamento.",
+        "E": "Incorreta. Mantém-se o prazo da classificação."
+      },
+      "esquema": "Não deu recebimento no dia seguinte? O prazo de cumprimento COMEÇA ASSIM MESMO!",
+      "pegadinha_vunesp": "Afirmar que o prazo só começa quando o Oficial efetivamente abre o sistema.",
+      "macete": "Atrasou para receber no sistema? O relógio já disparou!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1000_07",
+      "referencia_id": "NSCGJ_1000",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 1.000, § 2º, I, das NSCGJ, os mandados classificados como 'plantão imediato' (referentes a vítimas e medidas protetivas decretadas na forma do art. 440-A) devem ser cumpridos pelo Oficial de Justiça no prazo máximo de:",
+      "alternativas": {
+        "A": "24 horas.",
+        "B": "48 horas.",
+        "C": "3 dias.",
+        "D": "5 dias.",
+        "E": "7 dias úteis."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 1.000, § 2º, I: 24 (vinte e quatro) horas.",
+        "B": "Incorreta. 48h é prazo de agendamento remoto ou devolução pós-cobrança.",
+        "C": "Incorreta. 3 dias é para réu preso.",
+        "D": "Incorreta. 5 dias é para mandado urgente por determinação judicial.",
+        "E": "Incorreta. 7 dias úteis é para cumprimento remoto em unidade prisional."
+      },
+      "esquema": "Plantão Imediato (art. 440-A — medidas protetivas/vítima) = 24 HORAS.",
+      "pegadinha_vunesp": "Confundir 24h (plantão imediato) com 3 dias (réu preso) ou 5 dias (urgente).",
+      "macete": "Vítima / Medida Protetiva (440-A) = 24 horas!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1001_02",
+      "referencia_id": "NSCGJ_1001",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 1.001 das NSCGJ, caso o prazo do mandado vença sem que tenha sido possível o seu cumprimento e sem prorrogação deferida, o Oficial de Justiça deverá:",
+      "alternativas": {
+        "A": "reter o mandado consigo até localizar o citando, independentemente do tempo.",
+        "B": "devolver o mandado certificando minuciosamente os motivos que impediram o cumprimento.",
+        "C": "destruir o mandado e solicitar segunda via ao advogado.",
+        "D": "repassar o mandado ao colega do setor vizinho sem informar a SADM.",
+        "E": "prorrogar automaticamente o prazo por mais 45 dias por ato próprio."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Vedado reter mandado vencido.",
+        "B": "Correta. Deve devolver certificando de forma pormenorizada os motivos do não cumprimento (art. 1.001).",
+        "C": "Incorreta. Nunca se destrói peça oficial.",
+        "D": "Incorreta. Repasse sem SADM é proibido.",
+        "E": "Incorreta. Apenas o Juiz prorroga."
+      },
+      "esquema": "Prazo vencido sem prorrogação → Devolução obrigatória + Certidão detalhada dos motivos.",
+      "pegadinha_vunesp": "Permitir prorrogação tácita ou retenção até achar a parte.",
+      "macete": "Venceu e não prorrogou? Devolve e certifica tudo!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1002_02",
+      "referencia_id": "NSCGJ_1002",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.002 das NSCGJ, após a cobrança de mandado com prazo excedido realizada pela SADM, esgotado o prazo máximo de 48 horas sem a devida devolução, a SADM deverá comunicar o fato:",
+      "alternativas": {
+        "A": "ao Juiz Corregedor Permanente.",
+        "B": "ao advogado da parte autora.",
+        "C": "à Polícia Militar local.",
+        "D": "ao Conselho Nacional de Justiça diretamente.",
+        "E": "ao contador judicial."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 1.002: após 48h da cobrança sem devolução, comunica ao Juiz Corregedor Permanente.",
+        "B": "Incorreta. Controle disciplinar é interno.",
+        "C": "Incorreta. Sem atribuição.",
+        "D": "Incorreta. Instância é o Juiz Corregedor Permanente.",
+        "E": "Incorreta. Contador não tem poder disciplinar."
+      },
+      "esquema": "SADM cobra (30d) → Oficial tem 48h para devolver → Não devolveu? Comunica ao Juiz Corregedor Permanente.",
+      "pegadinha_vunesp": "Enviar direto ao CNJ ou ao escrivão para punir.",
+      "macete": "Não devolveu em 48h após cobrança da SADM? Vai pro Juiz Corregedor Permanente."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1015_02",
+      "referencia_id": "NSCGJ_1015",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.015, § 2º, das NSCGJ, qual a regra geral de antecedência mínima para intimação das partes e testemunhas para audiência?",
+      "alternativas": {
+        "A": "24 horas antes da audiência.",
+        "B": "7 dias úteis antes da data designada.",
+        "C": "30 dias corridos antes da data designada.",
+        "D": "48 horas antes da audiência.",
+        "E": "60 dias úteis antes da audiência."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 24h não atende à regra geral do § 2º.",
+        "B": "Correta. Literalidade do art. 1.015, § 2º: antecedência mínima de 7 (sete) dias úteis.",
+        "C": "Incorreta. 30 dias não é a antecedência mínima de intimação.",
+        "D": "Incorreta. 48h é insuficiente.",
+        "E": "Incorreta. Prazo excessivo inexistente."
+      },
+      "esquema": "Atenção aos 3 prazos de audiência nas NSCGJ: 20d úteis (art. 334 CPC) | 10d úteis (outras audiências - art. 1.000) | 7d úteis (antecedência mínima de intimação - art. 1.015, § 2º).",
+      "pegadinha_vunesp": "Misturar 7 dias úteis (art. 1.015, § 2º) com 10 ou 20 dias úteis (art. 1.000).",
+      "macete": "20 (conciliação 334) / 10 (outras audiências) / 7 (antecedência mínima no art. 1.015, § 2º)."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1021_01",
+      "referencia_id": "NSCGJ_1021",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos das NSCGJ sobre o cumprimento dos mandados (arts. 1.021 e ss.), ao realizar citação ou intimação, o Oficial de Justiça deverá fazer constar em sua certidão:",
+      "alternativas": {
+        "A": "apenas o resumo de três palavras: 'citado na data'.",
+        "B": "dia, hora, local, identificação da pessoa com quem realizou o ato e eventuais circunstâncias relevantes (como recusa ou ocultação).",
+        "C": "somente o número da guia de recolhimento da taxa judiciária.",
+        "D": "opinião pessoal sobre a procedência ou improcedência do pedido inicial.",
+        "E": "apenas a assinatura do autor da ação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Certidão lacônica fere as normas e gera nulidade.",
+        "B": "Correta. Certidão circunstanciada exige data, hora, local, identificação do destinatário/recebedor e ocorrências relevantes.",
+        "C": "Incorreta. Guia não substitui dados do ato.",
+        "D": "Incorreta. Oficial não julga o mérito da ação.",
+        "E": "Incorreta. Autor não participa da certidão."
+      },
+      "esquema": "Certidão Completa (POP): Onde + Quando (dia/hora) + Quem (nome/RG) + Como (leu/entregou contrafé/recusou).",
+      "pegadinha_vunesp": "Admitir certidão genérica sem identificação do recebedor ou horário.",
+      "macete": "Certidão do Oficial = Evidência Auditável: Quem, Onde, Quando e Ocorrências."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1088_01",
+      "referencia_id": "NSCGJ_1088",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre a atuação nos Juizados Especiais e demais disposições especiais das NSCGJ (Tomo I), quando o cumprimento envolver mandados de processos que tramitam sob segredo de justiça:",
+      "alternativas": {
+        "A": "o Oficial deve publicar o conteúdo completo no mural do condomínio.",
+        "B": "o Oficial deve resguardar o sigilo dos dados e informações processuais, entregando contrafé apenas ao destinatário ou pessoa legalmente autorizada.",
+        "C": "não há necessidade de cuidado adicional, pois o segredo só vincula o juiz.",
+        "D": "é obrigatório entregar cópia da inicial a todos os vizinhos do prédio.",
+        "E": "o segredo de justiça impede o cumprimento de qualquer mandado por Oficial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Violaria o segredo de justiça.",
+        "B": "Correta. O dever de sigilo e reserva funcional alcança todos os servidores e auxiliares da justiça.",
+        "C": "Incorreta. Vincula todos os agentes envolvidos no feito.",
+        "D": "Incorreta. Exposição indevida de dados sigilosos.",
+        "E": "Incorreta. Mandados em segredo são cumpridos normalmente com reserva."
+      },
+      "esquema": "Segredo de Justiça → cumprimento normal + dever estrito de sigilo funcional.",
+      "pegadinha_vunesp": "Expor conteúdo sigiloso a vizinhos/terceiros fora do estrito rito legal.",
+      "macete": "Segredo de justiça vincula Juiz, Escrivão e Oficial de Justiça."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1004_02",
+      "referencia_id": "NSCGJ_1004",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.004 das NSCGJ, o livro de registro de portarias e ordens de serviço mantido pela SADM quando constituída em unidade administrativa deverá possuir:",
+      "alternativas": {
+        "A": "índice.",
+        "B": "reconhecimento de firma em cada folha.",
+        "C": "assinatura mensal de todos os advogados da comarca.",
+        "D": "encadernação exclusivamente em couro azul.",
+        "E": "visto anual do Prefeito Municipal."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 1.004, II: 'livro de registro de portarias e ordens de serviço, com índice'.",
+        "B": "Incorreta. Não existe essa exigência.",
+        "C": "Incorreta. Advogados não assinam livros internos da SADM.",
+        "D": "Incorreta. Exigência inventada.",
+        "E": "Incorreta. Separação de Poderes."
+      },
+      "esquema": "Art. 1.004, II: Livro de registro de portarias e ordens de serviço → COM ÍNDICE.",
+      "pegadinha_vunesp": "Suprimir o detalhe 'com índice' ou inventar formalidade externa.",
+      "macete": "Portarias e Ordens de Serviço da SADM = sempre COM ÍNDICE."
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1006_02",
+      "referencia_id": "NSCGJ_1006",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.006 das NSCGJ, além de conferir mapas e certidões, cabe ao servidor responsável pela SADM:",
+      "alternativas": {
+        "A": "julgar embargos à execução opostos pelos executados.",
+        "B": "organizar, controlar e fiscalizar o fluxo administrativo de distribuição, recebimento e devolução de mandados na unidade.",
+        "C": "revogar portarias editadas pelo Corregedor Geral da Justiça.",
+        "D": "decretar prisão civil de devedor de alimentos.",
+        "E": "alterar unilateralmente os valores das custas judiciais estaduais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ato jurisdicional exclusivo de juiz.",
+        "B": "Correta. Gestão administrativa, controle e fiscalização do fluxo interno de mandados na SADM.",
+        "C": "Incorreta. Hierarquicamente impossível.",
+        "D": "Incorreta. Reserva de jurisdição.",
+        "E": "Incorreta. Depende de lei estadual."
+      },
+      "esquema": "Responsável SADM = controle administrativo do fluxo + conferência de mapas/certidões (sem função jurisdicional).",
+      "pegadinha_vunesp": "Misturar atribuições administrativas da SADM com atos decisórios do Juiz.",
+      "macete": "SADM gere fluxo e confere mapas; quem decide/julga é o Juiz!"
+    },
+    {
+      "id": "Q_VUNESP_NSCGJ_1007_02",
+      "referencia_id": "NSCGJ_1007",
+      "bloco": "Bloco II",
+      "disciplina": "Legislação Especial (NSCGJ - Tomo I)",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 1.007 das NSCGJ, na definição e configuração dos setores de atuação dos Oficiais de Justiça, devem ser observadas as regras das Normas de Serviço e também as determinações do:",
+      "alternativas": {
+        "A": "Conselho Superior da Magistratura.",
+        "B": "Tribunal de Contas da União.",
+        "C": "Conselho Seccional da OAB.",
+        "D": "Sindicato dos Correios.",
+        "E": "Ministério da Justiça."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 1.007, caput: 'observado o disposto nestas Normas e nas determinações do Conselho Superior da Magistratura'.",
+        "B": "Incorreta. Órgão de controle externo financeiro.",
+        "C": "Incorreta. Entidade de classe.",
+        "D": "Incorreta. Impertinente.",
+        "E": "Incorreta. Poder Executivo Federal."
+      },
+      "esquema": "Distribuição em setores (art. 1.007) → NSCGJ + determinações do Conselho Superior da Magistratura (CSM).",
+      "pegadinha_vunesp": "Trocar 'Conselho Superior da Magistratura' por 'CNJ' ou 'Órgão Especial' na literalidade do art. 1.007.",
+      "macete": "Setorização nas NSCGJ = Normas + CSM."
+    }
+  ]
+}

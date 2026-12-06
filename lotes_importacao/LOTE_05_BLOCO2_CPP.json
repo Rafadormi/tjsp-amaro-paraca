@@ -1,0 +1,1303 @@
+{
+  "lote_id": "LOTE_05_BLOCO2_CPP",
+  "descricao": "40 questões inéditas padrão VUNESP de Direito Processual Penal (CPP — DL 3.689/41)",
+  "materiais_visuais": [],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_CPP_24_01",
+      "referencia_id": "DL_3689_1941_24",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 24, § 1º, do CPP, no caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de representação passará ao:",
+      "alternativas": {
+        "A": "Ministério Público, que substituirá a vontade familiar.",
+        "B": "cônjuge, ascendente, descendente ou irmão.",
+        "C": "delegado de polícia responsável pelo inquérito.",
+        "D": "tio, sobrinho, primo ou cunhado.",
+        "E": "advogado dativo nomeado de ofício."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A representação passa aos sucessores familiares.",
+        "B": "Correta. Literalidade do art. 24, § 1º, do CPP (CADI).",
+        "C": "Incorreta. Delegado não representa o ofendido.",
+        "D": "Incorreta. Colaterais além de irmão não integram o rol.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 24, § 1º CPP: Morte/ausência do ofendido → CADI (Cônjuge, Ascendente, Descendente, Irmão).",
+      "pegadinha_vunesp": "Incluir tios ou sobrinhos no rol sucessório.",
+      "macete": "CADI = Cônjuge, Ascendente, Descendente, Irmão!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_25_01",
+      "referencia_id": "DL_3689_1941_25",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 25 do CPP, a representação será irretratável:",
+      "alternativas": {
+        "A": "desde o boletim de ocorrência na delegacia.",
+        "B": "depois de oferecida a denúncia.",
+        "C": "apenas após o recebimento da denúncia pelo juiz.",
+        "D": "somente após a sentença penal condenatória.",
+        "E": "até o interrogatório do réu."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pode retratar durante o inquérito.",
+        "B": "Correta. Literalidade do art. 25 do CPP.",
+        "C": "Incorreta. Recebimento é regra da Lei Maria da Penha (art. 16).",
+        "D": "Incorreta. Tarde demais.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "CPP art. 25: Irretratável após OFERECIDA a denúncia | Maria da Penha: até o RECEBIMENTO.",
+      "pegadinha_vunesp": "Trocar 'oferecida' por 'recebida'.",
+      "macete": "CPP = Ofertou, travou!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_28_01",
+      "referencia_id": "DL_3689_1941_28",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 28 do CPP (Lei nº 13.964/2019), ordenado o arquivamento do inquérito policial, o órgão do Ministério Público comunicará:",
+      "alternativas": {
+        "A": "apenas ao escrivão do ofício criminal.",
+        "B": "à vítima, ao investigado e à autoridade policial.",
+        "C": "exclusivamente ao juiz corregedor permanente.",
+        "D": "somente à Defensoria Pública.",
+        "E": "apenas ao advogado constituído pela vítima."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Omite os interessados legais.",
+        "B": "Correta. Literalidade do art. 28, caput, do CPP.",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Não se limita à Defensoria.",
+        "E": "Incorreta. Comunica vítima, investigado e autoridade policial."
+      },
+      "esquema": "Art. 28 CPP: Arquivamento → MP comunica Vítima + Investigado + Autoridade Policial (vítima tem 30 dias p/ revisão).",
+      "pegadinha_vunesp": "Omitir a comunicação à autoridade policial ou trocar 30 dias por 15 dias.",
+      "macete": "MP arquivou = avisa Vítima, Investigado e Delegado."
+    },
+    {
+      "id": "Q_VUNESP_CPP_28A_01",
+      "referencia_id": "DL_3689_1941_28_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 28-A do CPP, o Acordo de Não Persecução Penal (ANPP) exige que a infração penal tenha sido praticada sem violência ou grave ameaça e tenha pena mínima:",
+      "alternativas": {
+        "A": "igual ou inferior a 2 anos.",
+        "B": "inferior a 4 anos.",
+        "C": "máxima não superior a 4 anos.",
+        "D": "inferior a 1 ano.",
+        "E": "inferior a 8 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pena máxima até 2 anos é transação penal.",
+        "B": "Correta. Art. 28-A, caput: pena MÍNIMA inferior a 4 anos + confissão formal e circunstancial.",
+        "C": "Incorreta. É pena mínima, não máxima.",
+        "D": "Incorreta. 1 ano é suspensão condicional do processo.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "ANPP (art. 28-A CPP): Confissão formal + Sem violência/grave ameaça + Pena MÍNIMA < 4 anos.",
+      "pegadinha_vunesp": "Trocar 'pena mínima' por 'pena máxima' ou 'inferior' por 'igual ou inferior'.",
+      "macete": "ANPP = MÍNIMA < 4 anos + Confissão!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_28A_02",
+      "referencia_id": "DL_3689_1941_28_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 28-A, § 2º, do CPP, é VEDADO propor Acordo de Não Persecução Penal:",
+      "alternativas": {
+        "A": "em crimes contra a ordem tributária sem violência.",
+        "B": "nos crimes praticados no âmbito de violência doméstica ou familiar, ou contra a mulher por razões da condição de sexo feminino.",
+        "C": "em furto simples praticado por réu primário.",
+        "D": "quando o investigado confessar formalmente na presença de advogado.",
+        "E": "em crimes tentados cuja pena mínima reduzida seja inferior a 4 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Admite ANPP.",
+        "B": "Correta. Art. 28-A, § 2º, IV, do CPP.",
+        "C": "Incorreta. Admite ANPP.",
+        "D": "Incorreta. Confissão é requisito positivo.",
+        "E": "Incorreta. Consideram-se causas de diminuição (§ 1º)."
+      },
+      "esquema": "Vedações ANPP: Cabe transação | Reincidente/habitual | Beneficiado nos últimos 5 anos | Violência doméstica ou contra mulher.",
+      "pegadinha_vunesp": "Admitir ANPP em violência doméstica se a vítima concordar.",
+      "macete": "Violência doméstica / contra mulher = ZERO ANPP!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_283_01",
+      "referencia_id": "DL_3689_1941_283",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 283, caput, do CPP, ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada da autoridade judiciária competente:",
+      "alternativas": {
+        "A": "ou por portaria do escrivão nos autos.",
+        "B": "em decorrência de prisão cautelar ou em virtude de condenação criminal transitada em julgado.",
+        "C": "apenas após condenação em 2º grau, vedada prisão cautelar.",
+        "D": "por ordem verbal de delegado nos crimes afiançáveis.",
+        "E": "em qualquer dia, sendo vedadas prisões em fins de semana."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Escrivão não ordena prisão.",
+        "B": "Correta. Literalidade do art. 283, caput, do CPP.",
+        "C": "Incorreta. Exige prisão cautelar ou trânsito em julgado.",
+        "D": "Incorreta. Delegado não expede mandado.",
+        "E": "Incorreta. § 2º permite em qualquer dia e hora."
+      },
+      "esquema": "Art. 283 CPP: Flagrante OU Ordem judicial escrita/fundamentada (Cautelar ou Trânsito em Julgado).",
+      "pegadinha_vunesp": "Excluir prisão cautelar ou admitir execução provisória automática em 2ª instância.",
+      "macete": "Só prende: Flagrante + Juiz (Cautelar ou Trânsito em Julgado)."
+    },
+    {
+      "id": "Q_VUNESP_CPP_283_02",
+      "referencia_id": "DL_3689_1941_283",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 283, § 2º, do CPP, a prisão poderá ser efetuada:",
+      "alternativas": {
+        "A": "somente das 6 às 20 horas em dias úteis.",
+        "B": "em qualquer dia e a qualquer hora, respeitadas as restrições relativas à inviolabilidade do domicílio.",
+        "C": "inclusive dentro de residência alheia durante a madrugada mediante simples mandado judicial.",
+        "D": "apenas após intimação prévia com 48h de antecedência.",
+        "E": "exclusivamente por agentes da Polícia Federal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Horário das 6h–20h é regra cível geral do art. 212 CPC.",
+        "B": "Correta. Literalidade do art. 283, § 2º, do CPP.",
+        "C": "Incorreta. Mandado judicial dentro de casa só se cumpre DE DIA (CF art. 5º, XI).",
+        "D": "Incorreta. Prisão não é agendada previamente.",
+        "E": "Incorreta. Sem restrição."
+      },
+      "esquema": "Art. 283, § 2º CPP: Prisão = qualquer dia e hora, respeitando inviolabilidade domiciliar.",
+      "pegadinha_vunesp": "Permitir cumprimento noturno de mandado dentro da casa.",
+      "macete": "Na rua = qualquer hora; Dentro da casa c/ mandado = só de dia!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_285_01",
+      "referencia_id": "DL_3689_1941_285",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 285 e o art. 286 do CPP, o mandado de prisão será passado em duplicata e o executor entregará ao preso, logo depois da prisão, um dos exemplares com declaração do dia, hora e lugar da diligência. Se o preso recusar ou não puder assinar o recibo no outro exemplar:",
+      "alternativas": {
+        "A": "a prisão será imediatamente relaxada.",
+        "B": "o fato será mencionado em declaração assinada por duas testemunhas.",
+        "C": "o oficial devolverá ambas as vias sem cumprir a ordem.",
+        "D": "exige-se assinatura do promotor público.",
+        "E": "o prazo recursal fica suspenso por 15 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A prisão permanece válida.",
+        "B": "Correta. Literalidade do art. 286 do CPP.",
+        "C": "Incorreta. Cumpre-se normalmente.",
+        "D": "Incorreta. Não envolve promotor.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Arts. 285–286 CPP: Mandado em duplicata → 1 via pro preso + recibo na outra (recusou/não soube = 2 testemunhas).",
+      "pegadinha_vunesp": "Anular prisão por recusa do preso em assinar recibo.",
+      "macete": "Preso recusou assinar recibo do mandado = 2 testemunhas!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_287_01",
+      "referencia_id": "DL_3689_1941_287",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 287 do CPP (Lei nº 13.964/2019), se a infração for inafiançável, a falta de exibição do mandado não obstará à prisão, e o preso será imediatamente apresentado ao juiz que tiver expedido o mandado para:",
+      "alternativas": {
+        "A": "julgamento imediato do mérito.",
+        "B": "a realização de audiência de custódia.",
+        "C": "arbitramento policial de fiança.",
+        "D": "dispensa de defesa técnica.",
+        "E": "conversão em prisão civil."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não julga o mérito.",
+        "B": "Correta. Literalidade do art. 287 do CPP.",
+        "C": "Incorreta. Infração inafiançável não admite fiança.",
+        "D": "Incorreta. Defesa técnica é indispensável.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 287 CPP: Crime inafiançável → falta do mandado físico não impede prisão → Audiência de Custódia imediata.",
+      "pegadinha_vunesp": "Aplicar o art. 287 a infrações afiançáveis.",
+      "macete": "Inafiançável sem mandado na mão = prende e leva pra Audiência de Custódia!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_289_01",
+      "referencia_id": "DL_3689_1941_289",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 289, § 3º, do CPP, efetivada a prisão de acusado em território nacional fora da jurisdição do juiz processante, este deverá providenciar a remoção do preso no prazo máximo de:",
+      "alternativas": {
+        "A": "5 dias.",
+        "B": "10 dias.",
+        "C": "15 dias.",
+        "D": "30 dias, contados da efetivação da medida.",
+        "E": "60 dias."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo curto inexistente.",
+        "B": "Incorreta. Sem previsão.",
+        "C": "Incorreta. Não é 15 dias.",
+        "D": "Correta. Art. 289, § 3º, do CPP: 30 dias da efetivação.",
+        "E": "Incorreta. Não é 60 dias."
+      },
+      "esquema": "Art. 289, § 3º CPP: Prisão deprecada em outra comarca → Remoção em até 30 dias da efetivação.",
+      "pegadinha_vunesp": "Trocar 30 dias por 15 ou 10 dias.",
+      "macete": "Remoção do preso de outra comarca = 30 dias!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_289A_01",
+      "referencia_id": "DL_3689_1941_289_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 289-A do CPP, o juiz competente providenciará o imediato registro do mandado de prisão em banco de dados mantido pelo:",
+      "alternativas": {
+        "A": "Supremo Tribunal Federal.",
+        "B": "Conselho Nacional de Justiça (CNJ).",
+        "C": "Ministério Público Estadual.",
+        "D": "Departamento de Polícia Federal.",
+        "E": "Tribunal de Contas da União."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Banco nacional é do CNJ.",
+        "B": "Correta. Literalidade do art. 289-A, caput, do CPP.",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Polícia consulta o banco, mas o banco é mantido pelo CNJ.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 289-A CPP: Registro de mandado de prisão = Banco mantido pelo CNJ (BNMP).",
+      "pegadinha_vunesp": "Trocar CNJ por Polícia Federal ou Ministério da Justiça.",
+      "macete": "Banco de Mandados = CNJ!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_290_01",
+      "referencia_id": "DL_3689_1941_290",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 290 do CPP, se o réu, sendo perseguido, passar ao território de outro município ou comarca, o executor:",
+      "alternativas": {
+        "A": "deverá interromper a perseguição na divisa municipal.",
+        "B": "poderá efetuar-lhe a prisão no lugar onde o alcançar, apresentando-o imediatamente à autoridade local.",
+        "C": "deverá aguardar carta precatória antes de cruzar a fronteira da comarca.",
+        "D": "só poderá prendê-lo se houver autorização do governador.",
+        "E": "poderá apenas fotografar o réu e retornar à comarca de origem."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não interrompe perseguição.",
+        "B": "Correta. Literalidade do art. 290 do CPP.",
+        "C": "Incorreta. Dispensa precatória na perseguição.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Prende onde alcançar."
+      },
+      "esquema": "Art. 290 CPP: Perseguição atravessou comarca → Prende onde alcançar + Apresenta imediato à autoridade local.",
+      "pegadinha_vunesp": "Exigir carta precatória durante perseguição contínua.",
+      "macete": "Perseguição não para na placa do município!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_292_01",
+      "referencia_id": "DL_3689_1941_292",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 292, caput, do CPP, se houver resistência à prisão (ainda que por parte de terceiros), o executor e seus auxiliares poderão usar dos meios necessários para defender-se ou vencer a resistência, lavrando:",
+      "alternativas": {
+        "A": "termo unilateral sem testemunhas.",
+        "B": "auto subscrito também por duas testemunhas.",
+        "C": "boletim assinado obrigatoriamente pelo preso resistente.",
+        "D": "certidão apenas ao final da instrução.",
+        "E": "despacho assinado pelo escrivão."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Exige duas testemunhas.",
+        "B": "Correta. Literalidade do art. 292, caput, do CPP.",
+        "C": "Incorreta. Não depende do preso.",
+        "D": "Incorreta. Lavra-se do ato.",
+        "E": "Incorreta. Escrivão não participa da diligência."
+      },
+      "esquema": "Art. 292 caput CPP: Resistência (própria ou de terceiro) → meios necessários + Auto com 2 TESTEMUNHAS.",
+      "pegadinha_vunesp": "Omitir que a resistência pode partir de terceiros ou trocar 2 testemunhas por 1.",
+      "macete": "Resistência na prisão = Auto + 2 Testemunhas!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_292_02",
+      "referencia_id": "DL_3689_1941_292",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 292, parágrafo único, do CPP (Lei nº 13.434/2017), é VEDADO o uso de algemas em mulheres:",
+      "alternativas": {
+        "A": "maiores de 50 anos em qualquer crime culposo.",
+        "B": "grávidas durante os atos médico-hospitalares preparatórios para a realização do parto, durante o trabalho de parto e durante o período de puerpério imediato.",
+        "C": "primárias durante todo o processo penal.",
+        "D": "apenas durante o primeiro trimestre de gestação em delegacia.",
+        "E": "quando acompanhadas de advogado constituído."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Sem previsão.",
+        "B": "Correta. Literalidade do art. 292, parágrafo único, do CPP.",
+        "C": "Incorreta. Não abrange qualquer mulher primária.",
+        "D": "Incorreta. A lei trata do pré-parto hospitalar, parto e puerpério imediato.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 292 PU CPP: Proibição absoluta de algemas = Pré-parto hospitalar + Trabalho de parto + Puerpério imediato.",
+      "pegadinha_vunesp": "Excluir o puerpério imediato ou limitar apenas ao momento do parto.",
+      "macete": "Pré-parto + Parto + Puerpério imediato = ZERO algemas!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_293_01",
+      "referencia_id": "DL_3689_1941_293",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 293 do CPP, se o executor do mandado de prisão verificar com segurança que o réu entrou ou se encontra em alguma casa e o morador não obedecer imediatamente à intimação para entregá-lo, sendo NOITE, o executor deverá:",
+      "alternativas": {
+        "A": "arrombar as portas imediatamente com duas testemunhas.",
+        "B": "fazer guardar todas as saídas, tornando a casa incomunicável, e, logo que amanheça, arrombar as portas e efetuar a prisão.",
+        "C": "desistir da prisão e devolver o mandado por impossibilidade.",
+        "D": "entrar pelos fundos sem testemunhas.",
+        "E": "deixar contrafé com hora certa para o dia seguinte."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Arrombamento imediato à vista de mandado só é permitido DE DIA (com 2 testemunhas).",
+        "B": "Correta. Literalidade exata do art. 293 do CPP.",
+        "C": "Incorreta. Deve cercar a casa até amanhecer.",
+        "D": "Incorreta. Viola a inviolabilidade domiciliar.",
+        "E": "Incorreta. Hora certa é para citação, não mandado de prisão."
+      },
+      "esquema": "Art. 293 CPP: Mandado na casa → Intima morador → Recusou? DIA: 2 testemunhas + entra/arromba | NOITE: cerca tudo + espera amanhecer p/ arrombar.",
+      "pegadinha_vunesp": "Autorizar entrada forçada noturna para cumprir mandado de prisão.",
+      "macete": "DIA = arromba c/ 2 testemunhas | NOITE = cerca e espera o sol!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_293_02",
+      "referencia_id": "DL_3689_1941_293",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 293, parágrafo único, do CPP, o morador que se recusar a entregar o réu oculto em sua casa após ser intimado à vista da ordem de prisão:",
+      "alternativas": {
+        "A": "nada sofrerá por exercer o direito de propriedade.",
+        "B": "será levado à presença da autoridade, para que se proceda contra ele como for de direito.",
+        "C": "receberá multa de 1 a 10 salários mínimos aplicada pelo Oficial de Justiça.",
+        "D": "ficará preso preventivamente por 30 dias automaticamente.",
+        "E": "passará a responder pelo mesmo crime do réu oculto em coautoria obrigatória."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há encaminhamento à autoridade.",
+        "B": "Correta. Literalidade do art. 293, parágrafo único, do CPP.",
+        "C": "Incorreta. Oficial não aplica multa.",
+        "D": "Incorreta. Sem prisão automática de 30 dias.",
+        "E": "Incorreta. Pode configurar favorecimento pessoal ou desobediência, não coautoria do crime anterior."
+      },
+      "esquema": "Art. 293, PU CPP: Morador recusou entregar réu oculto → conduzido à autoridade.",
+      "pegadinha_vunesp": "Isentar o morador de condução ou atribuir-lhe multa aplicada pelo oficial.",
+      "macete": "Escondeu o procurado? Vai junto pra presença da autoridade!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_295_01",
+      "referencia_id": "DL_3689_1941_295",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 295, §§ 1º e 2º, do CPP, a prisão especial consiste exclusivamente no recolhimento em local distinto da prisão comum e NÃO se estende:",
+      "alternativas": {
+        "A": "aos casos de prisão preventiva antes do julgamento.",
+        "B": "após a sentença penal condenatória definitiva (trânsito em julgado).",
+        "C": "aos magistrados e membros do Ministério Público enquanto presos provisoriamente.",
+        "D": "às celas distintas em estabelecimento comum quando não houver prédio específico.",
+        "E": "às prisões temporárias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Aplica-se justamente às prisões cautelares/provisórias.",
+        "B": "Correta. Prisão especial cessa com o trânsito em julgado da condenação.",
+        "C": "Incorreta. Têm direito durante a prisão provisória.",
+        "D": "Incorreta. Não havendo estabelecimento específico, cabe cela distinta (§ 2º).",
+        "E": "Incorreta. Aplica-se na provisória."
+      },
+      "esquema": "Prisão Especial (art. 295 CPP): Somente provisória → Cessa com o trânsito em julgado!",
+      "pegadinha_vunesp": "Estender prisão especial ao cumprimento definitivo de pena.",
+      "macete": "Prisão especial = só antes do trânsito em julgado!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_300_01",
+      "referencia_id": "DL_3689_1941_300",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 300 do CPP, as pessoas presas provisoriamente ficarão:",
+      "alternativas": {
+        "A": "juntas com condenados definitivos de baixa periculosidade.",
+        "B": "separadas das que já estiverem definitivamente condenadas, nos termos da lei de execução penal.",
+        "C": "sempre em prisão domiciliar com tornozeleira.",
+        "D": "sob custódia do Oficial de Justiça no cartório.",
+        "E": "em delegacia durante todo o trâmite recursal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Separação é obrigatória.",
+        "B": "Correta. Literalidade do art. 300, caput, do CPP.",
+        "C": "Incorreta. Não há domiciliar automática.",
+        "D": "Incorreta. Absurdo.",
+        "E": "Incorreta. Cadeia pública."
+      },
+      "esquema": "Art. 300 CPP: Provisório ≠ Definitivo (separados!).",
+      "pegadinha_vunesp": "Permitir convivência na mesma cela por falta de vagas.",
+      "macete": "Preso provisório não se mistura com condenado definitivo!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_301_01",
+      "referencia_id": "DL_3689_1941_301",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 301 do CPP, qualquer do povo _______ e as autoridades policiais e seus agentes _______ prender quem quer que seja encontrado em flagrante delito.",
+      "alternativas": {
+        "A": "deverá / poderão",
+        "B": "poderá / deverão",
+        "C": "poderá / poderão",
+        "D": "deverá / deverão",
+        "E": "fica proibido de / poderão"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Verbos invertidos.",
+        "B": "Correta. Povo = faculdade (poderá); Polícia = dever legal (deverão).",
+        "C": "Incorreta. Para polícia é obrigatório.",
+        "D": "Incorreta. Para particular é facultativo.",
+        "E": "Incorreta. Particular pode prender em flagrante."
+      },
+      "esquema": "Art. 301 CPP: Povo = PODERÁ (facultativo) | Polícia = DEVERÃO (obrigatório).",
+      "pegadinha_vunesp": "Inverter poderá e deverão.",
+      "macete": "Povo = Pode | Polícia = Precisa!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_302_01",
+      "referencia_id": "DL_3689_1941_302",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 302 do CPP, considera-se em flagrante delito quem é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração. Trata-se do flagrante:",
+      "alternativas": {
+        "A": "próprio.",
+        "B": "impróprio.",
+        "C": "presumido (ou ficto).",
+        "D": "preparado.",
+        "E": "esperado."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Incisos I e II.",
+        "B": "Incorreta. Inciso III (perseguição logo após).",
+        "C": "Correta. Inciso IV = flagrante presumido (logo depois + objetos).",
+        "D": "Incorreta. Crime impossível (Súmula 145 STF).",
+        "E": "Incorreta. Não é a hipótese descrita."
+      },
+      "esquema": "Art. 302 CPP: I/II = Próprio | III (perseguido logo após) = Impróprio | IV (encontrado logo depois c/ objetos) = Presumido.",
+      "pegadinha_vunesp": "Confundir o inciso III (impróprio) com o inciso IV (presumido).",
+      "macete": "Perseguido logo após = Impróprio | Com objetos logo depois = Presumido!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_303_01",
+      "referencia_id": "DL_3689_1941_302",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 303 do CPP, nas infrações permanentes (como extorsão mediante sequestro ou cárcere privado), entende-se o agente em flagrante delito:",
+      "alternativas": {
+        "A": "somente nas primeiras 24 horas após o início do crime.",
+        "B": "enquanto não cessar a permanência.",
+        "C": "apenas se houver perseguição imediata.",
+        "D": "somente após a expedição de mandado preventivo.",
+        "E": "apenas nos dias úteis entre 6h e 20h."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inexiste prazo de 24h.",
+        "B": "Correta. Literalidade do art. 303 do CPP.",
+        "C": "Incorreta. Independe de perseguição.",
+        "D": "Incorreta. Flagrante dispensa mandado.",
+        "E": "Incorreta. Pode ocorrer a qualquer dia e hora."
+      },
+      "esquema": "Art. 303 CPP: Crime permanente = flagrante permanente enquanto não cessar.",
+      "pegadinha_vunesp": "Impor limite de 24 horas para o flagrante no crime permanente.",
+      "macete": "Crime permanente = flagrante 24h/7d enquanto durar!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_353_01",
+      "referencia_id": "DL_3689_1941_353",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "lei_seca",
+      "enunciado": "Conforme literalidade do art. 353 do Código de Processo Penal, quando o réu estiver fora do território da jurisdição do juiz processante, a citação inicial far-se-á:",
+      "alternativas": {
+        "A": "diretamente por mandado cumprido pelo oficial de justiça da comarca processante, independentemente da distância.",
+        "B": "por edital com prazo de 30 dias, dispensada qualquer expedição de carta.",
+        "C": "mediante carta precatória.",
+        "D": "exclusivamente por via postal com aviso de recebimento em mãos próprias.",
+        "E": "por hora certa imediata na residência de seus familiares na comarca de origem."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Por mandado ocorre quando o réu estiver no território sujeito à jurisdição do juiz que a ordenou (art. 351 do CPP).",
+        "B": "Incorreta. A citação por edital (art. 361) é para réu não encontrado, e o prazo é de 15 dias.",
+        "C": "Correta. Texto literal do art. 353 do CPP: \"Quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante precatória.\"",
+        "D": "Incorreta. O CPP adota mandado/precatória/edital/hora certa, e não citação postal ordinária para o réu fora da jurisdição.",
+        "E": "Incorreta. A hora certa (art. 362) exige verificação de ocultação pelo oficial de justiça."
+      },
+      "esquema": "Território da jurisdição (Art. 351 CPP) -> Mandado | Fora do território (Art. 353 CPP) -> Carta Precatória.",
+      "pegadinha_vunesp": "Confundir réu em lugar incerto (edital, art. 361) com réu em endereço certo fora da jurisdição (precatória, art. 353).",
+      "macete": "Dentro = Mandado (351); Fora com endereço = Precatória (353); Não encontrado = Edital 15d (361)."
+    },
+    {
+      "id": "Q_VUNESP_CPP_354_01",
+      "referencia_id": "DL_3689_1941_354",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "lei_seca",
+      "enunciado": "Nos termos do art. 354 do Código de Processo Penal, NÃO constitui requisito obrigatório indicado na carta precatória citatória:",
+      "alternativas": {
+        "A": "o juiz deprecado e o juiz deprecante.",
+        "B": "a sede da jurisdição de um e de outro.",
+        "C": "o fim para que é feita a citação, com todas as especificações.",
+        "D": "o juízo do lugar, o dia e a hora em que o réu deverá comparecer.",
+        "E": "a transcrição integral da denúncia e de todos os depoimentos colhidos no inquérito policial."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Incorreta como resposta, pois consta expressamente no art. 354, inciso I, do CPP.",
+        "B": "Incorreta como resposta, pois consta expressamente no art. 354, inciso II, do CPP.",
+        "C": "Incorreta como resposta, pois consta expressamente no art. 354, inciso III, do CPP.",
+        "D": "Incorreta como resposta, pois consta expressamente no art. 354, inciso IV, do CPP.",
+        "E": "Correta (é o que NÃO consta no art. 354). O rol do art. 354 traz apenas os incisos I a IV, não exigindo transcrição integral de todos os depoimentos do inquérito policial."
+      },
+      "esquema": "Requisitos da Precatória (Art. 354 CPP): I - Juiz deprecado e deprecante; II - Sede das jurisdições; III - Fim da citação com especificações; IV - Juízo do lugar, dia e hora do comparecimento.",
+      "pegadinha_vunesp": "Enunciado negativo (\"NÃO constitui\") exigindo memorização exata dos 4 incisos do art. 354 do CPP.",
+      "macete": "354 CPP = Quem pede/cumpre + Sedes + Fim + Lugar/Dia/Hora."
+    },
+    {
+      "id": "Q_VUNESP_CPP_351_01",
+      "referencia_id": "DL_3689_1941_351",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 351 do CPP, estando o réu no território sujeito à jurisdição do juiz que a houver ordenado, a citação inicial no processo penal far-se-á:",
+      "alternativas": {
+        "A": "preferencialmente pelo correio.",
+        "B": "por mandado.",
+        "C": "por edital de 15 dias como regra geral.",
+        "D": "por carta rogatória.",
+        "E": "exclusivamente via publicação no DJE."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Citação postal é regra do CPC e do JECRIM (intimação), não da citação inicial do CPP comum.",
+        "B": "Correta. Literalidade do art. 351 do CPP.",
+        "C": "Incorreta. Edital só se não encontrado.",
+        "D": "Incorreta. Rogatória é para o exterior.",
+        "E": "Incorreta. DJE intima advogado, não cita réu."
+      },
+      "esquema": "Art. 351 CPP: Réu na comarca = Citação POR MANDADO (Oficial de Justiça).",
+      "pegadinha_vunesp": "Aplicar citação postal do CPC no CPP comum.",
+      "macete": "CPP cita solto na comarca por MANDADO!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_352_01",
+      "referencia_id": "DL_3689_1941_352",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 352, III, do CPP, se o nome do réu for desconhecido, o mandado de citação indicará:",
+      "alternativas": {
+        "A": "a suspensão imediata da ação penal.",
+        "B": "os seus sinais característicos.",
+        "C": "o nome completo do querelante no lugar do réu.",
+        "D": "o arquivamento pelo Ministério Público.",
+        "E": "a presunção de óbito civil."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O mandado é expedido com sinais característicos.",
+        "B": "Correta. Literalidade do art. 352, III, do CPP.",
+        "C": "Incorreta. Sem sentido.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Absurdo."
+      },
+      "esquema": "Art. 352, III CPP: Nome desconhecido → indica SINAIS CARACTERÍSTICOS.",
+      "pegadinha_vunesp": "Impedir a citação por mandado quando não se sabe o nome completo.",
+      "macete": "Sem nome no CPP? Descreve os sinais característicos!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_355_01",
+      "referencia_id": "DL_3689_1941_355",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 355, § 1º, do CPP, se na citação por carta precatória verificar-se que o réu se encontra em território sujeito à jurisdição de outro juiz, o juiz deprecado:",
+      "alternativas": {
+        "A": "devolverá obrigatoriamente os autos ao juízo de origem.",
+        "B": "a ele remeterá a carta precatória para efetivação da diligência, desde que haja tempo para fazer-se a citação.",
+        "C": "anulará a denúncia por erro territorial.",
+        "D": "expedirá edital imediato sem tentar cumprir.",
+        "E": "encaminhará ao Tribunal de Justiça."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A precatória tem caráter itinerante.",
+        "B": "Correta. Literalidade do art. 355, § 1º, do CPP.",
+        "C": "Incorreta. Não anula.",
+        "D": "Incorreta. Deve tentar localizar no novo juízo.",
+        "E": "Incorreta. Remete direto ao outro juiz."
+      },
+      "esquema": "Art. 355, § 1º CPP: Precatória itinerante → remete direto ao outro juiz se houver tempo.",
+      "pegadinha_vunesp": "Obrigar devolução ao juiz deprecante antes do repasse.",
+      "macete": "Precatória no CPP é itinerante!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_357_01",
+      "referencia_id": "DL_3689_1941_357",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 357 do CPP, são requisitos da citação por mandado pelo oficial de justiça:",
+      "alternativas": {
+        "A": "envio postal simples e dispensa de contrafé.",
+        "B": "leitura do mandado ao citando e entrega da contrafé (com menção a dia e hora), além da declaração na certidão de entrega e sua aceitação ou recusa.",
+        "C": "assinatura obrigatória de duas testemunhas em toda e qualquer citação.",
+        "D": "envio de carta pelo escrivão em 10 dias.",
+        "E": "leitura apenas se o citando solicitar formalmente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Exige leitura e entrega de contrafé.",
+        "B": "Correta. Literalidade dos incisos I e II do art. 357 do CPP.",
+        "C": "Incorreta. Não exige 2 testemunhas.",
+        "D": "Incorreta. Carta em 10 dias é do CPC na hora certa.",
+        "E": "Incorreta. Leitura é obrigatória."
+      },
+      "esquema": "Art. 357 CPP: Lê mandado + entrega contrafé (c/ dia e hora) + certifica entrega e aceitação/recusa.",
+      "pegadinha_vunesp": "Omitir dia e hora na contrafé.",
+      "macete": "Contrafé penal leva dia e hora + certidão diz se aceitou ou recusou."
+    },
+    {
+      "id": "Q_VUNESP_CPP_358_01",
+      "referencia_id": "DL_3689_1941_358",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme os arts. 358 e 359 do CPP, a citação do militar far-se-á por intermédio do chefe do respectivo serviço; já o dia designado para funcionário público comparecer em juízo como acusado será notificado:",
+      "alternativas": {
+        "A": "somente ao funcionário público, por sigilo funcional.",
+        "B": "assim a ele como ao chefe de sua repartição.",
+        "C": "apenas ao chefe da repartição, dispensada intimação pessoal.",
+        "D": "ao sindicato da categoria.",
+        "E": "exclusivamente pelo Diário Oficial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Notifica também o chefe da repartição.",
+        "B": "Correta. Literalidade do art. 359 do CPP.",
+        "C": "Incorreta. Notifica a ambos.",
+        "D": "Incorreta. Sindicato não é notificado.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 358: Militar → Chefe do serviço | Art. 359: Funcionário acusado → Notifica ele + Chefe da repartição.",
+      "pegadinha_vunesp": "Dispensar a notificação ao chefe da repartição.",
+      "macete": "Funcionário acusado em audiência = avisa ele e o chefe!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_360_01",
+      "referencia_id": "DL_3689_1941_360",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 360 do CPP e da Súmula 351 do STF, se o réu estiver preso:",
+      "alternativas": {
+        "A": "será citado por edital de 15 dias.",
+        "B": "será pessoalmente citado, sendo nula a citação por edital do réu preso na mesma unidade federativa do juízo.",
+        "C": "será citado apenas na pessoa do diretor da penitenciária.",
+        "D": "será citado pelo correio com AR simples.",
+        "E": "dispensa citação em razão da custódia estatal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Edital de réu preso é nulo.",
+        "B": "Correta. Art. 360 CPP + Súmula 351 STF.",
+        "C": "Incorreta. Citação é pessoal ao réu preso.",
+        "D": "Incorreta. Não se faz por correio.",
+        "E": "Incorreta. Citação é indispensável."
+      },
+      "esquema": "Art. 360 CPP: Réu preso → Citação PESSOAL!",
+      "pegadinha_vunesp": "Validar citação por edital de réu recolhido em presídio do mesmo Estado.",
+      "macete": "Preso = endereço certo = citação PESSOAL!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_361_01",
+      "referencia_id": "DL_3689_1941_361",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 361 do CPP, se o réu não for encontrado, será citado por edital com o prazo de:",
+      "alternativas": {
+        "A": "5 dias.",
+        "B": "10 dias.",
+        "C": "15 dias.",
+        "D": "20 dias.",
+        "E": "30 dias."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo errado.",
+        "B": "Incorreta. 10 dias é resposta à acusação.",
+        "C": "Correta. Art. 361 do CPP: edital com prazo de 15 dias.",
+        "D": "Incorreta. 20 a 60 dias é no CPC.",
+        "E": "Incorreta. 30 dias é na LEF."
+      },
+      "esquema": "Edital no CPP (art. 361) = 15 DIAS.",
+      "pegadinha_vunesp": "Trocar 15 dias por 20–60 dias (CPC) ou 30 dias (LEF).",
+      "macete": "Edital CPP = 15 dias!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_362_01",
+      "referencia_id": "DL_3689_1941_362",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 362 do CPP, verificando que o réu se oculta para não ser citado, o oficial de justiça procederá à citação com hora certa. Completada a citação com hora certa, se o acusado não comparecer:",
+      "alternativas": {
+        "A": "ficam suspensos o processo e a prescrição na forma do art. 366.",
+        "B": "ser-lhe-á nomeado defensor dativo, prosseguindo o processo.",
+        "C": "será expedido novo edital de 15 dias.",
+        "D": "ocorrerá perempção da ação penal.",
+        "E": "haverá confissão ficta imediata dos fatos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Suspensão do art. 366 é só para edital.",
+        "B": "Correta. Art. 362, parágrafo único, do CPP.",
+        "C": "Incorreta. Sem edital.",
+        "D": "Incorreta. Sem perempção.",
+        "E": "Incorreta. Processo penal busca verdade real com defesa técnica."
+      },
+      "esquema": "Hora Certa CPP (art. 362): Não compareceu → Nomeia DEFENSOR DATIVO e processo SEGUE!",
+      "pegadinha_vunesp": "Aplicar a suspensão do art. 366 à citação com hora certa.",
+      "macete": "Hora Certa no CPP = Defensor Dativo + Processo não para!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_363_01",
+      "referencia_id": "DL_3689_1941_363",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 363 e art. 396 do CPP, o processo terá completada sua formação quando realizada a citação do acusado, iniciando-se o prazo para resposta escrita à acusação de:",
+      "alternativas": {
+        "A": "5 dias.",
+        "B": "10 dias.",
+        "C": "15 dias.",
+        "D": "20 dias.",
+        "E": "30 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo errado.",
+        "B": "Correta. Art. 396 do CPP: resposta à acusação em 10 dias.",
+        "C": "Incorreta. 15 dias é contestação no CPC.",
+        "D": "Incorreta. Sem previsão.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 363 + 396 CPP: Citação completa formação do processo → Resposta à acusação em 10 DIAS.",
+      "pegadinha_vunesp": "Trocar 10 dias por 15 dias.",
+      "macete": "Resposta à Acusação CPP = 10 dias!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_359_01",
+      "referencia_id": "DL_3689_1941_359",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "lei_seca",
+      "enunciado": "Segundo a literalidade do art. 359 do Código de Processo Penal, o dia designado para funcionário público comparecer em juízo, como acusado, será notificado:",
+      "alternativas": {
+        "A": "exclusivamente ao chefe de sua repartição, dispensada a comunicação pessoal ao acusado.",
+        "B": "assim a ele como ao chefe de sua repartição.",
+        "C": "apenas ao próprio acusado, sendo vedado dar ciência à chefia administrativa sob pena de nulidade.",
+        "D": "por carta precatória dirigida ao Tribunal de Contas competente.",
+        "E": "somente por edital publicado no Diário Oficial do Estado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A notificação não dispensa o próprio acusado.",
+        "B": "Correta. Literalidade exata do art. 359 do CPP: \"O dia designado para funcionário público comparecer em juízo, como acusado, será notificado assim a ele como ao chefe de sua repartição.\"",
+        "C": "Incorreta. Ao contrário do militar (citado por intermédio do chefe do serviço, art. 358), ao funcionário público notifica-se duplamente: a ele e ao chefe.",
+        "D": "Incorreta. Não há previsão de participação do Tribunal de Contas.",
+        "E": "Incorreta. O art. 359 prevê notificação direta ao servidor e ao chefe da repartição."
+      },
+      "esquema": "Militar (Art. 358 CPP) -> Por intermédio do chefe do serviço | Funcionário Público acusado (Art. 359 CPP) -> Notificação dupla (a ELE + ao CHEFE da repartição).",
+      "pegadinha_vunesp": "Misturar o art. 358 (militar: por intermédio do chefe) com o art. 359 (funcionário público: a ele e ao chefe).",
+      "macete": "358 Militar = VIA chefe; 359 Funcionário = ELE + chefe."
+    },
+    {
+      "id": "Q_VUNESP_CPP_370_01",
+      "referencia_id": "DL_3689_1941_370",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 370, §§ 1º e 4º, do CPP, a intimação do defensor constituído far-se-á _______ (incluindo, sob pena de nulidade, o nome do acusado), enquanto a intimação do Ministério Público e do defensor nomeado será _______:",
+      "alternativas": {
+        "A": "pessoalmente / por publicação oficial.",
+        "B": "por publicação no órgão incumbido da publicidade dos atos judiciais / pessoal.",
+        "C": "por edital / por correio simples.",
+        "D": "por telefone / por edital.",
+        "E": "ambas por publicação oficial apenas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Formas invertidas.",
+        "B": "Correta. Literalidade do art. 370, §§ 1º e 4º, do CPP.",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Sem previsão.",
+        "E": "Incorreta. MP e defensor nomeado têm intimação pessoal."
+      },
+      "esquema": "Art. 370 CPP: Advogado constituído = DJE (c/ nome do réu sob pena de nulidade) | MP e Defensor nomeado = PESSOAL.",
+      "pegadinha_vunesp": "Dizer que defensor dativo é intimado via DJE.",
+      "macete": "Constituído = DJE; MP e Nomeado = Pessoal!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_371_01",
+      "referencia_id": "DL_3689_1941_371",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 370, § 2º, do CPP, caso não haja órgão de publicação dos atos judiciais na comarca, a intimação do defensor constituído far-se-á:",
+      "alternativas": {
+        "A": "exclusivamente por edital afixado na prefeitura.",
+        "B": "diretamente pelo escrivão, por mandado, ou via postal com comprovante de recebimento, ou por qualquer outro meio idôneo.",
+        "C": "por publicação obrigatória no Diário Oficial da União.",
+        "D": "dispensando qualquer ciência formal nos autos.",
+        "E": "somente pelo rádio comunitário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não é via prefeitura.",
+        "B": "Correta. Literalidade do art. 370, § 2º, do CPP.",
+        "C": "Incorreta. Não vai ao DOU.",
+        "D": "Incorreta. Ciência é obrigatória.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 370, § 2º CPP: Sem órgão de publicação na comarca → Escrivão / Mandado / Postal c/ AR / Meio idôneo.",
+      "pegadinha_vunesp": "Exigir publicação no DOU ou edital quando faltar jornal na comarca.",
+      "macete": "Sem DJE na comarca? Escrivão, Mandado ou Correio c/ AR!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_396A_01",
+      "referencia_id": "DL_3689_1941_396_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 396-A, § 2º, do CPP, não apresentada a resposta à acusação no prazo legal pelo réu regularmente citado pessoalmente, o juiz:",
+      "alternativas": {
+        "A": "decretará imediatamente a revelia e julgará procedente a denúncia.",
+        "B": "nomeará defensor para oferecê-la, concedendo-lhe vista dos autos por 10 dias.",
+        "C": "suspenderá o processo e a prescrição nos termos do art. 366.",
+        "D": "arquivará o processo penal.",
+        "E": "aplicará multa pecuniária ao oficial de justiça."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há julgamento antecipado condenatório por revelia no CPP.",
+        "B": "Correta. Literalidade do art. 396-A, § 2º, do CPP.",
+        "C": "Incorreta. Art. 366 é só para citação por edital.",
+        "D": "Incorreta. Sem arquivamento.",
+        "E": "Incorreta. Absurdo."
+      },
+      "esquema": "Art. 396-A, § 2º CPP: Réu citado pessoalmente não respondeu → Nomeia DEFENSOR (vista por 10 dias).",
+      "pegadinha_vunesp": "Aplicar a suspensão do art. 366 para réu citado pessoalmente.",
+      "macete": "Citado pessoalmente calou? Nomeia defensor (10 dias)!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_436_01",
+      "referencia_id": "DL_3689_1941_436",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 436, § 2º, do CPP, a recusa injustificada ao serviço do júri acarretará multa no valor de:",
+      "alternativas": {
+        "A": "1 a 10 salários mínimos, a critério do juiz, de acordo com a condição econômica do jurado.",
+        "B": "10 a 30 salários mínimos.",
+        "C": "meio salário mínimo fixo.",
+        "D": "detenção de 15 dias a 3 meses.",
+        "E": "perda imediata do cargo público."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 436, § 2º, do CPP.",
+        "B": "Incorreta. Faixa errada.",
+        "C": "Incorreta. Valor errado.",
+        "D": "Incorreta. Sanção prevista é multa.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 436, § 2º CPP: Recusa injustificada ao júri = Multa de 1 a 10 SM.",
+      "pegadinha_vunesp": "Trocar a multa por pena de detenção.",
+      "macete": "Faltou ao Júri sem justificativa = 1 a 10 SM!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_514_01",
+      "referencia_id": "DL_3689_1941_514",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No procedimento dos crimes de responsabilidade dos funcionários públicos (art. 514 do CPP), nos crimes afiançáveis, o juiz ordenará a notificação do acusado para responder por escrito (defesa preliminar) dentro do prazo de:",
+      "alternativas": {
+        "A": "5 dias.",
+        "B": "10 dias.",
+        "C": "15 dias.",
+        "D": "20 dias.",
+        "E": "30 dias."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo errado.",
+        "B": "Incorreta. 10 dias é resposta à acusação após recebimento.",
+        "C": "Correta. Art. 514 CPP: defesa preliminar antes do recebimento = 15 dias.",
+        "D": "Incorreta. Sem previsão.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 514 CPP: Funcionário público (crime funcional afiançável) → Notificação p/ resposta preliminar em 15 DIAS (antes do recebimento).",
+      "pegadinha_vunesp": "Trocar 15 dias por 10 dias.",
+      "macete": "Art. 514 (pré-recebimento de servidor) = 15 dias!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_563_01",
+      "referencia_id": "DL_3689_1941_563",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 563 e o art. 565 do CPP, sobre as nulidades processuais penais:",
+      "alternativas": {
+        "A": "declara-se nulidade mesmo sem qualquer prejuízo às partes.",
+        "B": "nenhum ato será declarado nulo se da nulidade não resultar prejuízo para a acusação ou para a defesa, e nenhuma das partes poderá arguir nulidade a que haja dado causa.",
+        "C": "apenas o Ministério Público pode arguir nulidades.",
+        "D": "a parte que deu causa à nulidade pode invocá-la em apelação.",
+        "E": "nulidade de intimação nunca se sana."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Exige prejuízo.",
+        "B": "Correta. Literalidade dos arts. 563 e 565 do CPP.",
+        "C": "Incorreta. Defesa também pode.",
+        "D": "Incorreta. Proibido pelo art. 565.",
+        "E": "Incorreta. Art. 570 sana pelo comparecimento."
+      },
+      "esquema": "Arts. 563 e 565 CPP: Sem prejuízo = Sem nulidade | Quem deu causa não pode arguir.",
+      "pegadinha_vunesp": "Afastar o princípio do prejuízo nas nulidades penais.",
+      "macete": "Pas de nullité sans grief = Sem prejuízo, sem nulidade!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_647_01",
+      "referencia_id": "DL_3689_1941_647",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 647 do CPP, dar-se-á habeas corpus sempre que alguém sofrer ou se achar na iminência de sofrer violência ou coação ilegal na sua liberdade de ir e vir, SALVO nos casos de:",
+      "alternativas": {
+        "A": "prisão preventiva ilegal.",
+        "B": "punição disciplinar.",
+        "C": "excesso de prazo.",
+        "D": "processo manifestamente nulo.",
+        "E": "extinção da punibilidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Cabe HC.",
+        "B": "Correta. Literalidade do art. 647 do CPP.",
+        "C": "Incorreta. Cabe HC.",
+        "D": "Incorreta. Cabe HC.",
+        "E": "Incorreta. Cabe HC."
+      },
+      "esquema": "Art. 647 CPP: Cabe HC contra coação ilegal na locomoção, SALVO punição disciplinar (mérito).",
+      "pegadinha_vunesp": "Admitir HC contra o mérito de punição disciplinar militar.",
+      "macete": "Mérito de punição disciplinar = não cabe HC (art. 647)!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_792_01",
+      "referencia_id": "DL_3689_1941_792",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 792, § 1º, do CPP, se da publicidade da audiência ou ato processual puder resultar escândalo, inconveniente grave ou perigo de perturbação da ordem, o juiz ou o tribunal:",
+      "alternativas": {
+        "A": "anulará a ação penal imediatamente.",
+        "B": "poderá, de ofício ou a requerimento da parte ou do Ministério Público, determinar que o ato seja realizado a portas fechadas, limitando o número de pessoas presentes.",
+        "C": "deverá transferir o julgamento para o STF.",
+        "D": "proibirá a presença dos advogados das partes.",
+        "E": "não poderá agir de ofício, dependendo de requerimento unânime."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não anula.",
+        "B": "Correta. Literalidade do art. 792, § 1º, do CPP.",
+        "C": "Incorreta. Sem deslocamento para STF.",
+        "D": "Incorreta. Partes e defensores participam.",
+        "E": "Incorreta. Pode atuar de ofício."
+      },
+      "esquema": "Art. 792, § 1º CPP: Escândalo/inconveniente grave/perigo à ordem → Portas fechadas (de ofício ou a requerimento).",
+      "pegadinha_vunesp": "Negar atuação de ofício ao juiz.",
+      "macete": "Tumulto/escândalo = Juiz fecha as portas de ofício!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_798_01",
+      "referencia_id": "DL_3689_1941_798",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 798, caput e § 1º, do CPP, todos os prazos no processo penal:",
+      "alternativas": {
+        "A": "computam-se apenas em dias úteis.",
+        "B": "serão contínuos e peremptórios, não se interrompendo por férias, domingo ou dia feriado; não se computando o dia do começo e incluindo-se o do vencimento.",
+        "C": "incluem o dia do começo e excluem o vencimento.",
+        "D": "iniciam-se sempre da juntada do mandado aos autos.",
+        "E": "interrompem-se nos feriados intermediários."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Dias úteis é regra do CPC.",
+        "B": "Correta. Literalidade do art. 798, caput e § 1º, do CPP.",
+        "C": "Incorreta. Incluir o dia do começo é regra de direito penal material (CP art. 10).",
+        "D": "Incorreta. No CPP corre da intimação (Súmula 710 STF).",
+        "E": "Incorreta. Não se interrompem."
+      },
+      "esquema": "Art. 798 CPP: Contínuos (corridos) + Peremptórios | Exclui começo / Inclui fim | Venceu dom/feriado = prorroga p/ 1º dia útil | Corre da intimação.",
+      "pegadinha_vunesp": "Usar dias úteis ou contar da juntada no processo penal.",
+      "macete": "CPP = Corridos + Exclui começo + Da intimação!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_798_02",
+      "referencia_id": "DL_3689_1941_798",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 798, § 4º, do CPP, NÃO correrão os prazos no processo penal:",
+      "alternativas": {
+        "A": "aos sábados e domingos.",
+        "B": "se houver impedimento do juiz, força maior, ou obstáculo judicial oposto pela parte contrária.",
+        "C": "durante férias individuais do advogado constituído.",
+        "D": "nos crimes apenados com reclusão.",
+        "E": "entre a expedição e a juntada do mandado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Correm normalmente aos fins de semana.",
+        "B": "Correta. Literalidade do art. 798, § 4º, do CPP.",
+        "C": "Incorreta. Não suspende prazo.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 798, § 4º CPP: Não correm os prazos = Impedimento do juiz + Força maior + Obstáculo da parte contrária.",
+      "pegadinha_vunesp": "Dizer que feriados intermediários param a contagem.",
+      "macete": "Trava prazo CPP: Juiz impedido + Força maior + Obstáculo adverso."
+    },
+    {
+      "id": "Q_VUNESP_CPP_798A_01",
+      "referencia_id": "DL_3689_1941_798_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 798-A do CPP (Lei nº 14.365/2022), a suspensão do curso do prazo processual penal entre 20 de dezembro e 20 de janeiro NÃO se aplica aos casos:",
+      "alternativas": {
+        "A": "de ação penal privada com réu solto.",
+        "B": "que envolvam réus presos (nos processos vinculados a essas prisões), procedimentos da Lei Maria da Penha e medidas consideradas urgentes mediante despacho fundamentado.",
+        "C": "de contravenções penais de menor potencial ofensivo.",
+        "D": "de crimes contra a honra.",
+        "E": "não há nenhuma exceção legal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Suspende normalmente.",
+        "B": "Correta. Literalidade dos incisos I, II e III do art. 798-A do CPP.",
+        "C": "Incorreta. Suspende normalmente.",
+        "D": "Incorreta. Suspende normalmente.",
+        "E": "Incorreta. Há três exceções expressas."
+      },
+      "esquema": "Recesso CPP (20/12–20/01, art. 798-A): NÃO suspende em: Réus presos + Lei Maria da Penha + Urgentes c/ despacho.",
+      "pegadinha_vunesp": "Suspender processos da Lei Maria da Penha no recesso.",
+      "macete": "20/12 a 20/01 CPP não para: Preso + Maria da Penha + Urgente!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_798_03",
+      "referencia_id": "DL_3689_1941_798",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um acusado foi intimado pessoalmente por oficial de justiça na quarta-feira (dia útil) de decisão cujo prazo recursal é de 5 dias no CPP. O mandado foi juntado aos autos apenas na sexta-feira seguinte. Considerando o art. 798 do CPP e a Súmula 710 do STF (sem feriados no período), o vencimento do prazo ocorrerá na:",
+      "alternativas": {
+        "A": "quarta-feira da semana seguinte.",
+        "B": "segunda-feira seguinte.",
+        "C": "sexta-feira da semana seguinte.",
+        "D": "terça-feira seguinte.",
+        "E": "domingo imediatamente seguinte."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Contou da juntada na sexta.",
+        "B": "Correta. Intimação na quarta (exclui); Dia 1 = quinta; Dia 2 = sexta; Dia 3 = sábado; Dia 4 = domingo; Dia 5 (vencimento) = segunda-feira útil seguinte! (Súmula 710 STF).",
+        "C": "Incorreta. Contou em dias úteis a partir da juntada.",
+        "D": "Incorreta. Contagem errada.",
+        "E": "Incorreta. Vencimento cairia na segunda."
+      },
+      "esquema": "Quarta (intimação = Dia 0) → Qui(1) Sex(2) Sáb(3) Dom(4) Seg(5 = Vencimento!).",
+      "pegadinha_vunesp": "Contar da juntada ou pular sábado e domingo.",
+      "macete": "Súmula 710 STF + Art. 798 CPP: Conta da intimação em dias CORRIDOS!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_289_02",
+      "referencia_id": "DL_3689_1941_289",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 289, § 1º, do CPP, havendo urgência na prisão de réu fora da jurisdição do juiz processante, este poderá requisitar a prisão:",
+      "alternativas": {
+        "A": "apenas por carta precatória física.",
+        "B": "por qualquer meio de comunicação, constando o motivo da prisão e o valor da fiança, se arbitrada.",
+        "C": "somente após anuência do Tribunal de Justiça.",
+        "D": "mediante edital de 15 dias.",
+        "E": "apenas por ofício pessoal do delegado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Urgência dispensa precatória física prévia.",
+        "B": "Correta. Literalidade do art. 289, § 1º, do CPP.",
+        "C": "Incorreta. Sem exigência de tribunal.",
+        "D": "Incorreta. Edital é citação.",
+        "E": "Incorreta. É ato do juiz."
+      },
+      "esquema": "Art. 289, § 1º CPP: Urgência fora da comarca → Qualquer meio de comunicação (motivo + fiança).",
+      "pegadinha_vunesp": "Exigir precatória física em caso urgente.",
+      "macete": "Prisão urgente fora da comarca = qualquer meio de comunicação!"
+    },
+    {
+      "id": "Q_VUNESP_CPP_363_02",
+      "referencia_id": "DL_3689_1941_363",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 570 do CPP, a falta ou nulidade da citação, intimação ou notificação estará sanada:",
+      "alternativas": {
+        "A": "somente se houver confissão do réu.",
+        "B": "desde que o interessado compareça, antes de o ato consumar-se, embora declare que o faz para o único fim de argui-la.",
+        "C": "nunca, por ser nulidade absoluta insanável.",
+        "D": "apenas após concordância do Ministério Público.",
+        "E": "automaticamente depois de 5 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Independe de confissão.",
+        "B": "Correta. Literalidade do art. 570 do CPP.",
+        "C": "Incorreta. Sana-se pelo comparecimento.",
+        "D": "Incorreta. Não depende do MP.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 570 CPP: Compareceu antes de consumar o ato (mesmo só p/ arguir nulidade) = Sanada a falta/nulidade!",
+      "pegadinha_vunesp": "Dizer que comparecer apenas para reclamar não sana o vício.",
+      "macete": "Compareceu? Sanou! (Mas juiz pode adiar o ato se houver prejuízo)."
+    },
+    {
+      "id": "Q_VUNESP_CPP_28A_03",
+      "referencia_id": "DL_3689_1941_28_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 28-A, §§ 6º, 12 e 13, do CPP, uma vez homologado judicialmente o Acordo de Não Persecução Penal (ANPP):",
+      "alternativas": {
+        "A": "a celebração constará na certidão de antecedentes criminais como maus antecedentes.",
+        "B": "sua execução ocorrerá perante o juízo de execução penal e, cumprido integralmente o acordo, o juízo competente decretará a extinção da punibilidade.",
+        "C": "o juiz da homologação arquiva imediatamente antes do cumprimento.",
+        "D": "o investigado perde os direitos políticos durante o cumprimento.",
+        "E": "gera reincidência automática pelo prazo de 5 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não consta em certidão de antecedentes (§ 12), salvo p/ controle de novo ANPP em 5 anos.",
+        "B": "Correta. Literalidade dos §§ 6º e 13 do art. 28-A do CPP.",
+        "C": "Incorreta. Só extingue após cumprimento integral.",
+        "D": "Incorreta. Sem suspensão de direitos políticos.",
+        "E": "Incorreta. Não gera reincidência."
+      },
+      "esquema": "Execução ANPP: Juízo da Execução Penal → Cumprido = Extinção da punibilidade | Não gera reincidência nem antecedentes.",
+      "pegadinha_vunesp": "Afirmar que ANPP gera antecedentes criminais ou reincidência.",
+      "macete": "Cumpriu ANPP = extingue punibilidade e ficha limpa!"
+    }
+  ]
+}

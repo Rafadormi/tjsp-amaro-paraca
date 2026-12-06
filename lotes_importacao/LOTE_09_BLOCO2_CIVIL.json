@@ -1,0 +1,1144 @@
+{
+  "lote_id": "LOTE_09_BLOCO2_CIVIL",
+  "titulo": "Direito Civil e LINDB — Edital TJSP Oficial de Justiça 2026",
+  "disciplina": "Direito Civil",
+  "bloco": "Bloco II",
+  "candidata": "Cristina Amaro Begosso",
+  "orgao": "TJSP — Oficial de Justiça (Edital 01/2026)",
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_CIV_01",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_2",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o início da personalidade civil e a proteção ao nascituro no Código Civil brasileiro (art. 2º), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A personalidade civil começa desde a concepção, adquirindo o nascituro plena capacidade negocial.",
+        "B": "A personalidade civil da pessoa começa do nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro.",
+        "C": "A personalidade civil inicia-se apenas após o registro público de nascimento no Cartório de Registro Civil.",
+        "D": "O nascituro não possui qualquer proteção jurídica até completar vinte e quatro horas de vida extrauterina.",
+        "E": "Somente o nascimento seguido de viabilidade orgânica superior a sete dias confere personalidade civil."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A personalidade inicia-se com o nascimento com vida (teoria natalista adotada no art. 2º), resguardados os direitos do nascituro.",
+        "B": "Correta. Reproduz com exatidão o comando do art. 2º do Código Civil.",
+        "C": "Incorreta. O registro público (art. 9º) tem efeito declaratório, não constitutivo da personalidade.",
+        "D": "Incorreta. A lei resguarda os direitos do nascituro desde a concepção e basta o nascimento com vida (respiração).",
+        "E": "Incorreta. O direito brasileiro não exige prazo mínimo de sobrevivência após o nascimento com vida."
+      },
+      "esquema": "Art. 2º CC -> Personalidade: nascimento com vida | Nascituro: direitos protegidos desde a concepção.",
+      "pegadinha_vunesp": "Trocar 'nascimento com vida' por 'registro civil' ou atribuir personalidade plena já na concepção.",
+      "macete": "Nasceu com vida = personalidade; concebido = direitos a salvo.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_02",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_3",
+      "banca": "VUNESP",
+      "enunciado": "Após as alterações promovidas pelo Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015) no art. 3º do Código Civil, são considerados ABSOLUTAMENTE incapazes de exercer pessoalmente os atos da vida civil:",
+      "alternativas": {
+        "A": "os menores de 16 anos e as pessoas com deficiência mental severa.",
+        "B": "os menores de 16 anos, os ébrios habituais e os pródigos.",
+        "C": "exclusivamente os menores de 16 (dezesseis) anos.",
+        "D": "os menores de 18 anos e aqueles que, por causa permanente, não puderem exprimir sua vontade.",
+        "E": "os menores de 16 anos e os que, por causa transitória, não puderem exprimir sua vontade."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A deficiência mental não mais gera incapacidade absoluta após a Lei 13.146/2015.",
+        "B": "Incorreta. Ébrios habituais e pródigos são relativamente incapazes (art. 4º, II e IV).",
+        "C": "Correta. O art. 3º teve todos os seus incisos revogados, restando apenas os menores de 16 anos como absolutamente incapazes.",
+        "D": "Incorreta. Maiores de 16 e menores de 18 e impossibilitados de exprimir vontade são relativamente incapazes (art. 4º, I e III).",
+        "E": "Incorreta. Causa transitória ou permanente de impossibilidade de exprimir vontade deslocou-se para o art. 4º, III."
+      },
+      "esquema": "Art. 3º CC (pós-EPD) -> ÚNICO absolutamente incapaz = menor de 16 anos!",
+      "pegadinha_vunesp": "Manter 'quem não puder exprimir vontade' no rol de absolutamente incapazes — hoje é incapacidade RELATIVA (art. 4º, III).",
+      "macete": "Absoluto hoje = só menor de 16 (um único caso!).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_03",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_4",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 4º do Código Civil vigente, enquadram-se como RELATIVAMENTE incapazes, quanto a certos atos ou à maneira de os exercer:",
+      "alternativas": {
+        "A": "os menores de 16 anos e os excepcionais sem desenvolvimento mental completo.",
+        "B": "os maiores de 16 e menores de 18 anos; os ébrios habituais e os viciados em tóxico; aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; e os pródigos.",
+        "C": "os maiores de 16 e menores de 18 anos, os pródigos e os silvícolas em qualquer situação.",
+        "D": "apenas os menores entre 16 e 18 anos e os ébrios habituais.",
+        "E": "os enfermos com deficiência física estacionária e os maiores de setenta anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Menor de 16 é absoluto (art. 3º) e a antiga menção a 'excepcionais' foi revogada pela Lei 13.146/2015.",
+        "B": "Correta. Enumera os quatro incisos vigentes do art. 4º do Código Civil (note que os indígenas têm legislação especial).",
+        "C": "Incorreta. Faltou quem não puder exprimir vontade e viciados em tóxico; 'silvícolas' foi substituído por 'indígenas' regulados em lei especial.",
+        "D": "Incorreta. Incompleta, omitindo incisos III e IV.",
+        "E": "Incorreta. Idade avançada ou deficiência física estacionária não geram incapacidade."
+      },
+      "esquema": "Art. 4º CC (Relativos): I) 16–18 anos; II) Ébrios habituais e viciados em tóxico; III) Sem poder exprimir vontade (transitória/permanente); IV) Pródigos.",
+      "pegadinha_vunesp": "Misturar termos revogados ('enfermidade mental', 'excepcionais sem desenvolvimento') com a redação atual.",
+      "macete": "Relativos = 16–18 + Ébrio/Viciado + Sem Exprimir Vontade + Pródigo.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_04",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_6",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o término da existência da pessoa natural (art. 6º do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A existência da pessoa natural termina somente com a morte real atestada por dois legistas, sendo vedada presunção quanto aos ausentes.",
+        "B": "A existência da pessoa natural termina com a morte, presumindo-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão provisória.",
+        "C": "A existência da pessoa natural termina com a morte; presume-se esta, quanto aos ausentes, nos casos em que a lei autoriza a abertura de sucessão definitiva.",
+        "D": "A morte presumida do ausente ocorre no instante da declaração de ausência com arrecadação de bens.",
+        "E": "A comoriência impede a abertura de sucessão definitiva para os ausentes."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Admite-se a morte presumida tanto com declaração de ausência (art. 6º) quanto sem ela (art. 7º).",
+        "B": "Incorreta. Pegadinha clássica: o art. 6º exige abertura de sucessão DEFINITIVA, não provisória!",
+        "C": "Correta. Corresponde ao teor exato do art. 6º do Código Civil.",
+        "D": "Incorreta. Na declaração inicial de ausência ainda não se presume a morte.",
+        "E": "Incorreta. Comoriência (art. 8º) trata de morte simultânea, sem impedir sucessão de ausentes."
+      },
+      "esquema": "Art. 6º CC -> Fim da pessoa natural: morte | Presunção quanto ao ausente = quando autorizada abertura de SUCESSÃO DEFINITIVA.",
+      "pegadinha_vunesp": "Trocar 'sucessão definitiva' por 'sucessão provisória' no art. 6º.",
+      "macete": "Morte presumida do ausente só na DEFINITIVA (art. 6º).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_05",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_9",
+      "banca": "VUNESP",
+      "enunciado": "Distinguindo registro e averbação nos arts. 9º e 10 do Código Civil, assinale a alternativa que apresenta um ato sujeito a REGISTRO (e não a mera averbação) em registro público.",
+      "alternativas": {
+        "A": "Sentença que decreta o divórcio consensual.",
+        "B": "Sentença de anulação de casamento.",
+        "C": "Ato judicial que reconhece a filiação.",
+        "D": "Emancipação por outorga dos pais ou por sentença do juiz.",
+        "E": "Restabelecimento da sociedade conjugal."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Divórcio sujeita-se a averbação (art. 10, I).",
+        "B": "Incorreta. Nulidade ou anulação de casamento sujeita-se a averbação (art. 10, I).",
+        "C": "Incorreta. Atos judiciais que declarem/reconheçam filiação sujeitam-se a averbação (art. 10, II).",
+        "D": "Correta. Nascimento, casamento, óbito, emancipação (por outorga dos pais ou sentença), interdição e sentença declaratória de ausência/morte presumida são objeto de REGISTRO (art. 9º).",
+        "E": "Incorreta. Restabelecimento da sociedade conjugal é objeto de averbação (art. 10, I)."
+      },
+      "esquema": "REGISTRO (art. 9º): nascimento, casamento, óbito, emancipação, interdição, ausência/morte presumida | AVERBAÇÃO (art. 10): divórcio, nulidade/anulação, restabelecimento conjugal, reconhecimento de filiação.",
+      "pegadinha_vunesp": "Trocar emancipação (registro) por divórcio/reconhecimento de filiação (averbação).",
+      "macete": "Nasceu, casou, morreu, emancipou, interditou, sumiu -> REGISTRA (9º). Mudou estado depois (divórcio, filiação) -> AVERBA (10).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_06",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_41",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 41 do Código Civil, NÃO constitui pessoa jurídica de direito público interno:",
+      "alternativas": {
+        "A": "a União e os Estados.",
+        "B": "os Municípios e o Distrito Federal.",
+        "C": "as autarquias, inclusive as associações públicas.",
+        "D": "as sociedades de economia mista e as empresas públicas.",
+        "E": "as demais entidades de caráter público criadas por lei."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta (são PJ de direito público interno — art. 41, I e II).",
+        "B": "Incorreta (art. 41, II e III).",
+        "C": "Incorreta (art. 41, IV, com redação dada pela Lei 11.107/2005).",
+        "D": "Correta (empresas públicas e sociedades de economia mista possuem personalidade jurídica de direito PRIVADO, nos termos do art. 44 / art. 173 §1º CF).",
+        "E": "Incorreta (art. 41, V)."
+      },
+      "esquema": "Art. 41 CC (PJ Direito Público Interno): União, Estados, DF, Territórios, Municípios, Autarquias (incl. associações públicas), demais entidades públicas criadas por lei.",
+      "pegadinha_vunesp": "Inserir empresas públicas, sociedades de economia mista ou fundações privadas como se fossem PJ de direito público interno.",
+      "macete": "Administração Indireta: Autarquia e Associação Pública = Direito Público (41, IV). EP e SEM = Direito Privado!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_07",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_45",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o início da existência legal das pessoas jurídicas de direito privado e os efeitos dos atos constitutivos (art. 45 do Código Civil), é correto afirmar:",
+      "alternativas": {
+        "A": "Começa a existência legal com a assinatura particular do contrato social pelos sócios, independentemente de registro.",
+        "B": "Começa a existência legal com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações.",
+        "C": "O prazo decadencial para anular a constituição de pessoa jurídica de direito privado por defeito do ato respectivo é de cinco anos contados do registro.",
+        "D": "Somente após a integralização de cem por cento do capital social inicia-se a personalidade da pessoa jurídica.",
+        "E": "O início da existência das associações depende sempre de alvará judicial expedido pelo juiz corregedor."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Sem inscrição no respectivo registro, há mera sociedade despersonificada.",
+        "B": "Correta. Reprodução fiel do caput do art. 45 do Código Civil.",
+        "C": "Incorreta. O parágrafo único do art. 45 fixa prazo decadencial de TRÊS anos contados da publicação da inscrição no registro.",
+        "D": "Incorreta. O marco legal é a inscrição do ato constitutivo no registro.",
+        "E": "Incorreta. Autorização do Poder Executivo é exigida apenas 'quando necessário' (não alvará judicial geral)."
+      },
+      "esquema": "Art. 45 CC -> Início PJ Privada: inscrição do ato constitutivo no registro (autorização executiva só quando necessário) | Decadência p/ anular: 3 anos.",
+      "pegadinha_vunesp": "Trocar o prazo decadencial de 3 anos (art. 45, parágrafo único) por 4 ou 5 anos, ou afirmar que basta assinatura do contrato.",
+      "macete": "PJ Privada nasce no REGISTRO (45); anular defeito = 3 anos.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_08",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_49_A",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça realiza diligência de penhora contra uma sociedade limitada e constata bens apenas na residência particular de um sócio minoritário sem poder de gestão. Considerando os arts. 49-A e 50 do Código Civil (redação da Lei nº 13.874/2019), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O Oficial de Justiça pode penhorar livremente os bens particulares do sócio minoritário de ofício, pois sócios e empresa respondem indistintamente.",
+        "B": "A pessoa jurídica não se confunde com seus sócios ou administradores; a desconsideração da personalidade jurídica exige decisão judicial, a requerimento da parte ou do MP, diante de abuso caracterizado por desvio de finalidade ou confusão patrimonial, alcançando apenas sócios/administradores beneficiados direta ou indiretamente.",
+        "C": "Basta o mero encerramento irregular sem bens penhoráveis para presumir automaticamente o desvio de finalidade e atingir todos os sócios.",
+        "D": "O juiz pode decretar a desconsideração da personalidade jurídica de ofício, sem requerimento da parte ou do MP.",
+        "E": "A expansão ou alteração da finalidade original da atividade econômica constitui automaticamente desvio de finalidade ilícito."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Viola a autonomia patrimonial (art. 49-A) e os limites funcionais do Oficial de Justiça.",
+        "B": "Correta. Sintetiza fielmente os arts. 49-A e 50 do CC após a Lei da Liberdade Econômica (Lei 13.874/2019).",
+        "C": "Incorreta. O art. 50 exige desvio de finalidade (propósito de lesar credores/atos ilícitos) ou confusão patrimonial; mera insolvência não basta (teoria maior).",
+        "D": "Incorreta. O art. 50 exige requerimento da parte ou do Ministério Público (quando lhe couber intervir).",
+        "E": "Incorreta. O art. 50, § 5º dispõe expressamente que não constitui desvio de finalidade a mera expansão ou alteração da finalidade original."
+      },
+      "esquema": "Arts. 49-A e 50 CC (Teoria Maior): Regra = autonomia patrimonial | Exceção = decisão judicial mediante requerimento (parte/MP) + abuso (desvio de finalidade OU confusão patrimonial) -> atinge sócios/administradores beneficiados.",
+      "pegadinha_vunesp": "Dizer que o juiz desconsidera 'de ofício' no CC ou que mera falta de bens/encerramento basta para atingir o sócio.",
+      "macete": "CC = Teoria MAIOR: Juiz NÃO faz de ofício + exige Desvio ou Confusão!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_09",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_70",
+      "banca": "VUNESP",
+      "enunciado": "Em matéria de domicílio da pessoa natural (arts. 70 a 74 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Se a pessoa natural tiver diversas residências onde, alternadamente, viva, considerar-se-á domicílio apenas aquela em que permanecer por mais tempo no ano.",
+        "B": "A pessoa natural sem residência habitual terá por domicílio o lugar onde se encontrava na data de seu nascimento.",
+        "C": "O domicílio da pessoa natural é o lugar onde ela estabelece a sua residência com ânimo definitivo; se tiver diversas residências onde alternadamente viva, considerar-se-á seu domicílio qualquer delas.",
+        "D": "Quanto às relações concernentes à profissão, o domicílio é exclusivamente a residência familiar, nunca o local do exercício profissional.",
+        "E": "Muda-se o domicílio apenas mediante escritura pública lavrada em tabelionato de notas."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Considera-se domicílio QUALQUER delas (art. 71).",
+        "B": "Incorreta. Sem residência habitual, o domicílio é o lugar onde for encontrada (art. 73).",
+        "C": "Correta. Combina com precisão os arts. 70 e 71 do Código Civil.",
+        "D": "Incorreta. Quanto às relações profissionais, é também domicílio o lugar onde a profissão é exercida (art. 72).",
+        "E": "Incorreta. Muda-se pela transferência da residência com intenção manifesta de mudar (art. 74)."
+      },
+      "esquema": "Art. 70: residência c/ ânimo definitivo | Art. 71: várias residências -> qualquer delas | Art. 72: profissão -> local do trabalho (para atos dela) | Art. 73: itinerante -> onde for encontrada.",
+      "pegadinha_vunesp": "Exigir unicidade de domicílio ou afirmar que itinerante tem domicílio na última residência conhecida.",
+      "macete": "Várias casas = qualquer uma (71); Sem casa fixa = onde achá-lo (73)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_10",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_76",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça precisa cumprir mandado citatório contra um servidor público estadual titular de cargo efetivo e contra um réu preso em cumprimento de sentença. Segundo o art. 76 do Código Civil, o domicílio NECESSÁRIO de ambos corresponde, respectivamente, ao lugar em que:",
+      "alternativas": {
+        "A": "o servidor possui casa própria e onde o preso residia antes da condenação.",
+        "B": "o servidor exercer permanentemente suas funções e o lugar em que o preso cumprir a sentença.",
+        "C": "o servidor foi nomeado inicialmente e a comarca de nascimento do preso.",
+        "D": "o servidor vota e a sede da Secretaria de Administração Penitenciária.",
+        "E": "apenas o preso possui domicílio necessário, sendo o servidor regido pelo domicílio voluntário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Tanto servidor público quanto preso possuem domicílio necessário (legal), independente de moradia anterior.",
+        "B": "Correta. Literalidade do art. 76, caput e parágrafo único: servidor público (onde exerce permanentemente suas funções) e preso (onde cumprir a sentença).",
+        "C": "Incorreta. Não se vincula à nomeação inicial nem à naturalidade.",
+        "D": "Incorreta. Critérios estranhos ao art. 76.",
+        "E": "Incorreta. O art. 76 enumera cinco hipóteses: incapaz, servidor público, militar, marítimo e preso."
+      },
+      "esquema": "Art. 76 CC (Domicílio Necessário): Incapaz (do representante/assistente) | Servidor público (exercício permanente) | Militar (onde servir; Marinha/Aeronáutica = sede do comando) | Marítimo (matrícula do navio) | Preso (onde cumprir sentença).",
+      "pegadinha_vunesp": "Colocar 'preso provisório' com domicílio onde cumpre sentença definitiva ou trocar 'exercício permanente' do servidor por residência eleitoral.",
+      "macete": "5 necessários (IS-MMP): Incapaz, Servidor, Militar, Marítimo, Preso.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_11",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_80",
+      "banca": "VUNESP",
+      "enunciado": "Considerando a classificação jurídica dos bens nos arts. 79 a 84 do Código Civil, são considerados BENS IMÓVEIS por determinação legal:",
+      "alternativas": {
+        "A": "as energias que tenham valor econômico.",
+        "B": "os direitos pessoais de caráter patrimonial e respectivas ações.",
+        "C": "os direitos reais sobre imóveis e as ações que os asseguram, bem como o direito à sucessão aberta.",
+        "D": "os materiais provisoriamente separados de um prédio para nele se reempregarem? Não; apenas os materiais destinados a alguma construção enquanto não forem empregados.",
+        "E": "os direitos de autor e a propriedade industrial."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Energias com valor econômico são bens MÓVEIS para efeitos legais (art. 83, I).",
+        "B": "Incorreta. Direitos pessoais patrimoniais são bens MÓVEIS por determinação legal (art. 83, III).",
+        "C": "Correta. Literalidade dos incisos I e II do art. 80 do Código Civil.",
+        "D": "Incorreta. Materiais destinados a construção enquanto NÃO forem empregados conservam a qualidade de MÓVEIS (art. 84); os separados para reemprego NÃO perdem o caráter de imóveis (art. 81, II).",
+        "E": "Incorreta. Direitos autorais são bens móveis (Lei 9.610/98, art. 3º)."
+      },
+      "esquema": "IMÓVEIS legais (art. 80): direitos reais sobre imóveis + ações respectivas; direito à sucessão aberta | MÓVEIS legais (art. 83): energias c/ valor econômico; direitos reais sobre móveis; direitos pessoais patrimoniais.",
+      "pegadinha_vunesp": "Classificar energia elétrica ou direito à sucessão aberta de modo invertido (sucessão aberta é IMÓVEL, mesmo se só houver dinheiro na herança!).",
+      "macete": "Sucessão aberta = IMÓVEL (80, II) | Energia = MÓVEL (83, I).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_12",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_81",
+      "banca": "VUNESP",
+      "enunciado": "Um proprietário retira provisoriamente as telhas coloniais de sua casa apenas para impermeabilizar o madeiramento e recolocá-las na mesma cobertura; simultaneamente, mantém no quintal tijolos recém-comprados destinados a futura construção ainda não iniciada. Conforme os arts. 81 e 84 do Código Civil, as telhas e os tijolos são classificados, respectivamente, como bens:",
+      "alternativas": {
+        "A": "móvel e imóvel.",
+        "B": "imóvel e móvel.",
+        "C": "ambos imóveis por acessão artificial.",
+        "D": "ambos móveis por mobilização temporária.",
+        "E": "consumível e infungível."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inverteu a classificação legal.",
+        "B": "Correta. As telhas separadas provisoriamente para se reempregarem não perdem o caráter de imóveis (art. 81, II); já os tijolos destinados à construção ainda não empregados conservam a qualidade de móveis (art. 84).",
+        "C": "Incorreta. Os tijolos ainda não foram incorporados ao solo.",
+        "D": "Incorreta. As telhas conservam a imobilidade (art. 81, II).",
+        "E": "Incorreta. A pergunta pede a dicotomia imóvel vs. móvel dos arts. 81 e 84."
+      },
+      "esquema": "Art. 81, II: Materiais separados PROVISORIAMENTE para reemprego -> continuam IMÓVEIS | Art. 84: Materiais destinados à construção ainda NÃO empregados -> continuam MÓVEIS.",
+      "pegadinha_vunesp": "Inverter o art. 81, II (tirou para pôr de volta = imóvel) com o art. 84 (comprou para construir mas ainda não pôs = móvel).",
+      "macete": "Já era do prédio e vai voltar = IMÓVEL (81). Ainda vai estrear na obra = MÓVEL (84).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_13",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_99",
+      "banca": "VUNESP",
+      "enunciado": "Durante diligência de busca e apreensão, discute-se a natureza de três bens públicos pertencentes ao Estado de São Paulo: (1) uma praça municipal; (2) o edifício do Fórum de Ribeirão Preto; (3) um terreno urbano estadual desafetado e sem destinação administrativa específica. Segundo os arts. 99 a 102 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O prédio do Fórum é bem de uso comum do povo e pode ser adquirido por usucapião extraordinária após vinte anos.",
+        "B": "São bens públicos de uso comum do povo (1), de uso especial (2) e dominical (3); apenas os bens dominicais podem ser alienados, observadas as exigências da lei, mas nenhum bem público está sujeito a usucapião.",
+        "C": "Os bens de uso especial podem ser livremente alienados sem desafetação prévia.",
+        "D": "Os bens dominicais integram o patrimônio disponível e, portanto, sujeitam-se a usucapião especial urbana.",
+        "E": "O uso comum dos bens públicos é obrigatoriamente gratuito em todo o território nacional."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O prédio do Fórum é bem de uso especial (art. 99, II), e bens públicos não sofrem usucapião (art. 102).",
+        "B": "Correta. Classificação exata do art. 99 somada à alienabilidade exclusiva dos dominicais (arts. 100–101) e imprescritibilidade absoluta de todos os bens públicos (art. 102).",
+        "C": "Incorreta. Bens de uso comum e uso especial são inalienáveis enquanto conservarem sua qualificação (art. 100).",
+        "D": "Incorreta. Todos os bens públicos — inclusive os dominicais — são insuscetíveis de usucapião (art. 102 e CF art. 183 §3º / 191 § único).",
+        "E": "Incorreta. O art. 103 dispõe que o uso comum pode ser gratuito OU retribuído (ex.: pedágio)."
+      },
+      "esquema": "Art. 99: Uso Comum (praça/rio/rua) | Uso Especial (Fórum/escola) | Dominical (sem afetação). Art. 100–102: Só dominical pode alienar; NENHUM sofre usucapião!",
+      "pegadinha_vunesp": "Afirmar que bem público dominical pode sofrer usucapião por ser alienável.",
+      "macete": "Dominical = pode VENDER (101), mas JAMAIS usucapir (102)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_14",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_138",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os defeitos do negócio jurídico disciplinados no Código Civil (arts. 138 a 158), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O erro substancial torna o negócio jurídico absolutamente nulo, insuscetível de confirmação.",
+        "B": "O dolo acidental também anula integralmente o negócio jurídico, independentemente de perdas e danos.",
+        "C": "São anuláveis os negócios jurídicos quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal, em face das circunstâncias do negócio.",
+        "D": "Na lesão, exige-se que a parte favorecida tenha conhecimento prévio do estado de perigo do declarante e dolo específico.",
+        "E": "O temor reverencial vicia a vontade por coação e gera a anulação do contrato."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O erro substancial gera ANULABILIDADE (art. 138), não nulidade absoluta.",
+        "B": "Incorreta. O dolo acidental só obriga à satisfação das perdas e danos (art. 146), sem anular o negócio.",
+        "C": "Correta. Literalidade exata do art. 138 do Código Civil.",
+        "D": "Incorreta. Na lesão (art. 157) não se exige dolo de aproveitamento conhecido como no estado de perigo; basta premente necessidade ou inexperiência + prestação manifestamente desproporcional.",
+        "E": "Incorreta. Não se considera coação o simples temor reverencial (art. 153)."
+      },
+      "esquema": "Vícios do consentimento -> Anuláveis (4 anos decadência): Erro substancial (138), Dolo principal (145), Coação (151), Estado de perigo (156), Lesão (157).",
+      "pegadinha_vunesp": "Classificar defeito do consentimento como 'nulidade' ou dizer que dolo acidental / temor reverencial anulam o negócio.",
+      "macete": "Dolo acidental = só indeniza (146). Temor reverencial = não é coação (153).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_15",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_156",
+      "banca": "VUNESP",
+      "enunciado": "Comparando o estado de perigo (art. 156) e a lesão (art. 157) no Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Na lesão, se a parte favorecida oferecer suplemento suficiente ou concordar com a redução do proveito, não se decretará a anulação do negócio.",
+        "B": "No estado de perigo, a obrigação excessivamente onerosa dispensa que a outra parte conheça o grave dano.",
+        "C": "A lesão é sempre causa de nulidade absoluta imprescritível.",
+        "D": "No estado de perigo, se a pessoa em perigo não pertencer à família do declarante, o contrato é sempre válido sem apreciação judicial.",
+        "E": "Na lesão, a desproporção das prestações apura-se segundo os valores vigentes na data da sentença judicial."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 157, § 2º (princípio da conservação do negócio jurídico).",
+        "B": "Incorreta. O art. 156 exige expressamente 'de grave dano conhecido pela outra parte'.",
+        "C": "Incorreta. A lesão torna o negócio anulável (art. 171, II), sujeito ao prazo decadencial de 4 anos (art. 178, II).",
+        "D": "Incorreta. O parágrafo único do art. 156 determina que o juiz decidirá segundo as circunstâncias.",
+        "E": "Incorreta. O art. 157, § 1º apura a desproporção segundo os valores vigentes AO TEMPO em que foi celebrado o negócio."
+      },
+      "esquema": "Estado de Perigo (156): salvar-se de grave dano + conhecido pela outra parte | Lesão (157): necessidade/inexperiência + desproporção na data do negócio + evita anulação c/ suplemento ou redução do proveito.",
+      "pegadinha_vunesp": "Afirmar que na lesão não é possível conservar o contrato por revisão/suplemento ou que o valor é apurado na data da sentença.",
+      "macete": "Lesão = salva o contrato com suplemento/redução (§ 2º) e mede o preço na DATA DO CONTRATO (§ 1º)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_16",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_166",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o negócio jurídico NULO (arts. 166 a 169 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O negócio jurídico nulo pode ser confirmado pelas partes expressamente após dois anos e convalesce pelo decurso do tempo.",
+        "B": "A nulidade absoluta somente pode ser alegada pelo Ministério Público, vedada a pronúncia de ofício pelo juiz.",
+        "C": "É nulo o negócio jurídico celebrado por pessoa absolutamente incapaz, quando for ilícito, impossível ou indeterminável o seu objeto, ou quando tiver por objetivo fraudar lei imperativa, não sendo suscetível de confirmação nem convalescendo pelo decurso do tempo.",
+        "D": "O negócio jurídico simulado é meramente anulável no prazo decadencial de quatro anos.",
+        "E": "O juiz pode suprir a nulidade absoluta se nenhuma das partes a alegar até a contestação."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O negócio nulo NÃO é suscetível de confirmação nem convalesce pelo decurso do tempo (art. 169).",
+        "B": "Incorreta. Pode ser alegada por qualquer interessado ou pelo MP, devendo o juiz pronunciá-la quando conhecer do negócio e lhe for vedado supri-la (art. 168).",
+        "C": "Correta. Combina com fidelidade os arts. 166 e 169 do Código Civil.",
+        "D": "Incorreta. O negócio simulado é NULO (art. 167), subsistindo o que se dissimulou se válido na substância e na forma.",
+        "E": "Incorreta. O art. 168, parágrafo único proíbe ao juiz suprir a nulidade, ainda que a requerimento das partes."
+      },
+      "esquema": "NULO (166–169): Incapaz absoluto, objeto ilícito/impossível/indeterminável, motivo ilícito comum, forma preterida, fraude à lei imperativa, simulação (167). Não confirma, não convalesce, juiz pronuncia sem poder suprir.",
+      "pegadinha_vunesp": "Tratar simulação como 'anulável' (era no CC/1916!) ou dizer que negócio nulo convalesce com o tempo.",
+      "macete": "Simulação hoje = NULO (167)! Nulo = não confirma nem convalesce (169).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_17",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_171",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos dos arts. 171 e 178 do Código Civil, o prazo para pleitear a ANULAÇÃO do negócio jurídico celebrado com vício de coação é de:",
+      "alternativas": {
+        "A": "2 anos de prescrição, contados da assinatura do instrumento.",
+        "B": "4 anos de decadência, contados do dia em que a coação cessar.",
+        "C": "4 anos de decadência, contados invariavelmente da data de celebração do negócio.",
+        "D": "3 anos de prescrição, contados da notificação extrajudicial do coator.",
+        "E": "5 anos de decadência, contados da descoberta do vício."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O prazo é de 4 anos e tem natureza decadencial (art. 178).",
+        "B": "Correta. Literalidade do art. 178, inciso I: 4 anos de decadência, contado do dia em que a coação cessar.",
+        "C": "Incorreta. Contar do dia em que se realizou o negócio aplica-se ao erro, dolo, fraude contra credores, estado de perigo e lesão (inciso II), não à coação.",
+        "D": "Incorreta. Prazo e termo inicial incorretos.",
+        "E": "Incorreta. O prazo do art. 178 é de 4 anos."
+      },
+      "esquema": "Art. 178 CC (Anulação = 4 anos DECADÊNCIA): Coação -> do dia em que CESSAR (I) | Erro/Dolo/Fraude/Perigo/Lesão -> do dia da CELEBRAÇÃO (II) | Incapaz -> da cessação da incapacidade (III).",
+      "pegadinha_vunesp": "Contar os 4 anos da coação 'da realização do negócio' ou trocar 'decadência' por 'prescrição'.",
+      "macete": "Anulável = 4 anos DECADÊNCIA! Coação só começa a contar quando CESSA!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_18",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_186",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os atos ilícitos e as excludentes de ilicitude previstos nos arts. 186 a 188 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A violação de direito que cause dano exclusivamente moral não configura ato ilícito civil indenizável sem dano material conexo.",
+        "B": "O abuso de direito (art. 187) depende de comprovação de culpa subjetiva ou intenção de prejudicar do titular.",
+        "C": "Comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes; não constituem atos ilícitos os praticados em legítima defesa ou no exercício regular de direito reconhecido.",
+        "D": "No estado de necessidade (art. 188, II), a conduta que destrói coisa alheia para remover perigo iminente é considerada ato ilícito, gerando dever de indenizar por ilicitude.",
+        "E": "A remoção de perigo iminente com destruição de coisa alheia pode ultrapassar os limites do indispensável sem perder a licitude."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 186 inclui expressamente 'ainda que exclusivamente moral'.",
+        "B": "Incorreta. O art. 187 consagra critério objetivo de abuso de direito (excesso manifesto a fim econômico/social, boa-fé, bons costumes).",
+        "C": "Correta. Combina com fidelidade os arts. 187 e 188, I, do Código Civil.",
+        "D": "Incorreta. O art. 188, II declara que NÃO constitui ato ilícito (embora possa gerar dever de indenizar nos termos dos arts. 929/930 se o dono da coisa não for culpado).",
+        "E": "Incorreta. O parágrafo único do art. 188 exige que o ato não exceda os limites do indispensável para remoção do perigo."
+      },
+      "esquema": "Art. 186: dano ainda que só moral | Art. 187: abuso de direito (objetivo: fim econômico/social, boa-fé, bons costumes) | Art. 188: excludentes (legítima defesa, exercício regular de direito, estado de necessidade nos limites indispensáveis).",
+      "pegadinha_vunesp": "Afirmar que dano exclusivamente moral não caracteriza ato ilícito ou que o abuso de direito exige dolo.",
+      "macete": "186 = até só moral | 187 = abuso objetivo | 188 = não é ilícito (se indispensável).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_19",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_197",
+      "banca": "VUNESP",
+      "enunciado": "Sobre as causas que impedem ou suspendem a prescrição (arts. 197 a 200 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Corre normalmente a prescrição contra os absolutamente incapazes de que trata o art. 3º quando representados pelos pais.",
+        "B": "Não corre a prescrição entre os cônjuges na constância da sociedade conjugal, nem entre ascendentes e descendentes durante o poder familiar, nem contra os absolutamente incapazes do art. 3º.",
+        "C": "Quando a ação civil se originar de fato que deva ser apurado no juízo criminal, a prescrição civil corre paralelamente à ação penal desde a data do fato.",
+        "D": "Corre a prescrição pendendo condição suspensiva ou não estando vencido o prazo obrigacional.",
+        "E": "Suspensa a prescrição em favor de um dos credores solidários, aproveita sempre a todos os demais, mesmo sendo divisível a obrigação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não corre prescrição contra os incapazes do art. 3º (art. 198, I), mesmo com representante.",
+        "B": "Correta. Literalidade dos arts. 197, I e II, e 198, I, do Código Civil.",
+        "C": "Incorreta. Pelo art. 200, não correrá a prescrição antes da respectiva sentença criminal definitiva.",
+        "D": "Incorreta. O art. 199, I e II impede a prescrição enquanto pender condição suspensiva ou não vencer o prazo.",
+        "E": "Incorreta. Pelo art. 201, só aproveita aos demais credores solidários se a obrigação for INDIVISÍVEL."
+      },
+      "esquema": "Não corre prescrição (197–200): Cônjuges na constância; Pais/filhos no poder familiar; Tutela/curatela; Menores de 16 (art. 3º); Ausentes em serviço público no exterior; Militares em guerra; Condição suspensiva / prazo não vencido / evicção; Fato apurado no crime (até sentença definitiva).",
+      "pegadinha_vunesp": "Estender a suspensão de um credor solidário aos demais em obrigação divisível (só na indivisível — art. 201!) ou dizer que corre contra menor de 16.",
+      "macete": "Menor de 16 (art. 3º) = zero prescrição (198, I). Crime pendente = espera sentença definitiva (200).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_20",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_653",
+      "banca": "VUNESP",
+      "enunciado": "Conforme a disciplina do mandato no Código Civil (arts. 653 a 666), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A procuração é o contrato principal de mandato, não podendo este ser outorgado verbalmente em nenhuma hipótese.",
+        "B": "Opera-se o mandato quando alguém recebe de outrem poderes para, em seu nome, praticar atos ou administrar interesses, sendo a procuração o instrumento do mandato.",
+        "C": "O mandato em termos gerais confere automaticamente poderes para alienar imóveis, hipotecar e transigir.",
+        "D": "Os atos praticados por quem não tenha mandato ou lhe exceda os poderes obrigam sempre o suposto mandante.",
+        "E": "O maior de dezesseis e menor de dezoito anos não emancipado não pode em hipótese alguma ser mandatário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A procuração é apenas o instrumento; o mandato pode ser expresso ou tácito, verbal ou escrito (art. 656).",
+        "B": "Correta. Literalidade exata do art. 653 do Código Civil.",
+        "C": "Incorreta. Mandato em termos gerais só confere poderes de administração; alienar/hipotecar/transigir exige poderes especiais e expressos (art. 661, § 1º).",
+        "D": "Incorreta. São ineficazes em relação ao mandante, salvo se este os ratificar (art. 662).",
+        "E": "Incorreta. Pelo art. 666, o maior de 16 e menor de 18 anos não emancipado PODE ser mandatário, mas o mandante não tem ação contra ele senão segundo as regras das obrigações contraídas por menores."
+      },
+      "esquema": "Art. 653: Procuração = instrumento | Art. 661: Termos gerais = só administração; alienar/hipotecar = poderes especiais | Art. 666: 16–18 pode ser mandatário.",
+      "pegadinha_vunesp": "Afirmar que mandato geral autoriza vender/transigir ou que menor entre 16 e 18 anos não pode ser mandatário.",
+      "macete": "Mandato geral = só administra (661). Menor 16–18 = pode ser mandatário (666), risco do mandante!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_21",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_1197",
+      "banca": "VUNESP",
+      "enunciado": "Um locatário exerce a posse direta sobre imóvel residencial alugado. Durante visita não autorizada, o proprietário (possuidor indireto) tenta invadir a casa para retirar bens do inquilino. À luz dos arts. 1.196, 1.197 e 1.201 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A posse direta do locatário anula a posse indireta do proprietário locador.",
+        "B": "A posse direta não anula a indireta, podendo o possuidor direto defender a sua posse inclusive contra o possuidor indireto.",
+        "C": "O possuidor direto não tem legitimidade para manejar interditos possessórios contra o proprietário.",
+        "D": "Considera-se possuidor apenas quem reúne simultaneamente todos os poderes inerentes à propriedade.",
+        "E": "Quem detém justo título presume-se de má-fé até prova documental em contrário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. As posses direta e indireta coexistem simultaneamente (art. 1.197).",
+        "B": "Correta. Literalidade do art. 1.197 do Código Civil.",
+        "C": "Incorreta. O art. 1.197 autoriza expressamente que o possuidor direto defenda sua posse contra o indireto.",
+        "D": "Incorreta. Pelo art. 1.196, basta o exercício, pleno ou não, de ALGUM dos poderes inerentes à propriedade.",
+        "E": "Incorreta. O justo título gera presunção relativa de BOA-FÉ (art. 1.201, parágrafo único)."
+      },
+      "esquema": "Art. 1.196: exercício de algum poder da propriedade | Art. 1.197: posse direta NÃO anula indireta, e possuidor direto defende posse contra o indireto | Art. 1.201: justo título = presunção de boa-fé.",
+      "pegadinha_vunesp": "Dizer que o inquilino (possuidor direto) não pode defender a posse contra o dono (possuidor indireto).",
+      "macete": "Posse direta e indireta convivem, e o direto pode barrar o dono (1.197)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_22",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_1431",
+      "banca": "VUNESP",
+      "enunciado": "Quanto aos direitos reais de garantia — penhor e hipoteca — disciplinados nos arts. 1.431 e 1.467 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O penhor tradicional exige, como regra, a transferência efetiva da posse de coisa móvel suscetível de alienação ao credor ou a quem o represente, dispensando-se a tradição nas modalidades especiais como o penhor rural, industrial, mercantil e de veículos.",
+        "B": "Os hospedeiros e fornecedores de pousada não possuem direito de penhor legal sobre bagagens de consumidores salvo contrato escrito registrado em cartório.",
+        "C": "O penhor recai obrigatoriamente sobre bens imóveis por natureza.",
+        "D": "Em nenhuma hipótese existe penhor legal independentemente de convenção.",
+        "E": "No penhor rural e de veículos, as coisas empenhadas passam sempre à posse física exclusiva do credor."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do caput e parágrafo único do art. 1.431 do Código Civil (no penhor rural/industrial/mercantil/veículos as coisas continuam em poder do devedor!).",
+        "B": "Incorreta. Pelo art. 1.467, I, hospedeiros são credores pignoratícios independentemente de convenção (penhor legal).",
+        "C": "Incorreta. Penhor recai sobre móveis; hipoteca e anticrese sobre imóveis (salvo exceções legais específicas como navios/aeronaves na hipoteca).",
+        "D": "Incorreta. O art. 1.467 prevê o penhor legal independentemente de convenção.",
+        "E": "Incorreta. Continuam em poder do devedor que deve guardá-las e conservá-las (art. 1.431, parágrafo único)."
+      },
+      "esquema": "Penhor (1.431): Regra = transferência efetiva da posse de móvel | Exceção (§ único): rural, industrial, mercantil e veículos ficam com o DEVEDOR! | Penhor Legal (1.467): hospedeiros e locador de prédio rústico/urbano.",
+      "pegadinha_vunesp": "Dizer que no penhor de veículos ou rural o bem sai da posse do devedor.",
+      "macete": "Penhor comum: entrega o bem. Rural/Industrial/Mercantil/Veículos: fica com o devedor (1.431 § único)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_23",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_1767",
+      "banca": "VUNESP",
+      "enunciado": "Após a reforma promovida pela Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência) no art. 1.767 do Código Civil, estão sujeitos à CURATELA:",
+      "alternativas": {
+        "A": "todos os deficientes físicos e sensoriais, mesmo plenamente aptos a exprimir sua vontade.",
+        "B": "aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; os ébrios habituais e os viciados em tóxico; e os pródigos.",
+        "C": "os menores de 18 anos órfãos, independentemente do instituto da tutela.",
+        "D": "exclusivamente os pródigos e os portadores de deficiência visual severa.",
+        "E": "os menores de 16 anos sob poder familiar regular dos pais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Deficiência por si só não gera curatela (EPD).",
+        "B": "Correta. Incisos I, III e V vigentes do art. 1.767 do Código Civil.",
+        "C": "Incorreta. Menores cujos pais faleceram/ausentes/decaíram são postos em TUTELA (art. 1.728), não em curatela.",
+        "D": "Incorreta. Deficiência visual não sujeita ninguém à curatela.",
+        "E": "Incorreta. Menores sob poder familiar não se submetem à curatela."
+      },
+      "esquema": "Tutela (1.728) = menores de 18 sem poder familiar | Curatela (1.767) = sem poder exprimir vontade + ébrios habituais + viciados em tóxico + pródigos.",
+      "pegadinha_vunesp": "Trocar tutela por curatela ou manter os incisos II e IV do art. 1.767 revogados pela Lei 13.146/2015.",
+      "macete": "Tutela = menor sem pais (1.728). Curatela = quem não exprime vontade, ébrio/viciado, pródigo (1.767).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_24",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_1",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 1º da Lei de Introdução às Normas do Direito Brasileiro (LINDB — Decreto-Lei nº 4.657/1942), salvo disposição contrária, a lei começa a vigorar:",
+      "alternativas": {
+        "A": "imediatamente na data de sua publicação no Diário Oficial em todo o país e no exterior.",
+        "B": "no país, trinta dias depois de oficialmente publicada; no exterior, sessenta dias.",
+        "C": "em todo o país, quarenta e cinco dias depois de oficialmente publicada; nos Estados estrangeiros, quando admitida, três meses depois de oficialmente publicada.",
+        "D": "quarenta e cinco dias no país e cento e oitenta dias nos Estados estrangeiros.",
+        "E": "noventa dias no país e quarenta e cinco dias nos Estados estrangeiros."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Vacatio legis supletiva padrão é de 45 dias no Brasil e 3 meses no exterior.",
+        "B": "Incorreta. Prazos trocados (não são 30 nem 60 dias).",
+        "C": "Correta. Literalidade exata do art. 1º, caput e § 1º, da LINDB.",
+        "D": "Incorreta. No exterior são 3 meses (não 180 dias).",
+        "E": "Incorreta. Prazos invertidos e incorretos."
+      },
+      "esquema": "Art. 1º LINDB (Vacatio legis no silêncio da lei): Brasil = 45 dias | Exterior (quando admitida) = 3 meses!",
+      "pegadinha_vunesp": "Trocar '3 meses' por '90 dias' ou '180 dias', ou '45 dias' por '30 dias'.",
+      "macete": "LINDB art. 1º: Brasil 45 dias | Estrangeiro 3 meses (45 + 3 meses)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_25",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_1",
+      "banca": "VUNESP",
+      "enunciado": "Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo de vacatio legis para as disposições modificadas (art. 1º, §§ 3º e 4º, da LINDB):",
+      "alternativas": {
+        "A": "não se altera, permanecendo o termo inicial da primeira publicação.",
+        "B": "começará a correr da nova publicação quanto às alterações; já as correções a texto de lei já em vigor consideram-se lei nova.",
+        "C": "reinicia-se integralmente apenas se a correção alterar mais de metade dos artigos.",
+        "D": "considera-se retroativa à data da assinatura presidencial, mesmo se a lei já estava em vigor.",
+        "E": "dobra automaticamente de 45 para 90 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Para a parte corrigida antes da vigência, o prazo recomeça da nova publicação (§ 3º).",
+        "B": "Correta. Literalidade dos §§ 3º e 4º do art. 1º da LINDB.",
+        "C": "Incorreta. Não existe critério quantitativo de metade dos artigos.",
+        "D": "Incorreta. Correção a lei já em vigor considera-se LEI NOVA (§ 4º), sem retroagir automaticamente.",
+        "E": "Incorreta. Não dobra o prazo; reinicia a contagem da nova publicação."
+      },
+      "esquema": "Art. 1º, § 3º: Correção ANTES de vigorar -> prazo corre da nova publicação | Art. 1º, § 4º: Correção DEPOIS de vigorar -> considera-se LEI NOVA.",
+      "pegadinha_vunesp": "Dizer que correção de lei já em vigor tem efeito retroativo à primeira publicação.",
+      "macete": "Corrigiu antes = reinicia prazo (§ 3º). Corrigiu depois = lei nova (§ 4º).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_26",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_2",
+      "banca": "VUNESP",
+      "enunciado": "Sobre vigência, revogação e repristinação das leis no art. 2º da LINDB, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Revogada a lei revogadora, a lei anterior restaurada retorna automaticamente ao vigor, independentemente de previsão expressa.",
+        "B": "A lei nova que estabeleça disposições gerais ou especiais a par das já existentes revoga integralmente a lei anterior.",
+        "C": "Salvo disposição em contrário, a lei revogada NÃO se restaura por ter a lei revogadora perdido a vigência (vedação à repristinação automática).",
+        "D": "A lei destinada à vigência temporária continua em vigor indefinidamente até que outra a revogue expressamente.",
+        "E": "A revogação só ocorre de forma expressa, não existindo revogação tácita no direito brasileiro."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A repristinação tácita/automática é vedada no Brasil; só ocorre se houver disposição expressa (art. 2º, § 3º).",
+        "B": "Incorreta. Pelo art. 2º, § 2º, disposições gerais ou especiais a par das já existentes NÃO revogam nem modificam a lei anterior.",
+        "C": "Correta. Literalidade do art. 2º, § 3º, da LINDB.",
+        "D": "Incorreta. O art. 2º, caput, excepciona justamente as leis de vigência temporária.",
+        "E": "Incorreta. O art. 2º, § 1º admite revogação tácita por incompatibilidade ou regulação integral da matéria."
+      },
+      "esquema": "Art. 2º LINDB: § 1º revoga se expressa, incompatível ou regula tudo | § 2º norma geral/especial 'a par' NÃO revoga | § 3º NÃO há repristinação automática (salvo disposição em contrário).",
+      "pegadinha_vunesp": "Afirmar que revogar a lei revogadora faz voltar automaticamente a primeira lei, ou que lei especial a par revoga a geral.",
+      "macete": "Repristinação automática = NÃO EXISTE (2º, § 3º)! Só se a lei mandar expressamente.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_27",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_4",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos dos arts. 3º, 4º e 5º da LINDB, sobre obrigatoriedade, integração em caso de omissão e interpretação das normas, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O cidadão pode escusar-se de cumprir a lei estadual alegando desconhecimento comprovado por analfabetismo funcional.",
+        "B": "Quando a lei for omissa, o juiz decidirá o caso exclusivamente por equidade subjetiva, vedado o uso dos costumes.",
+        "C": "Ninguém se escusa de cumprir a lei alegando que não a conhece; quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito, atendendo sempre aos fins sociais a que ela se dirige e às exigências do bem comum.",
+        "D": "Os critérios de integração na lacuna legal seguem a ordem obrigatória: princípios gerais, equidade, analogia e costumes.",
+        "E": "Os fins sociais e o bem comum só orientam o juiz nos processos criminais, não no processo civil."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 3º estabelece regra absoluta de inadmissibilidade de alegação de desconhecimento da lei.",
+        "B": "Incorreta. Na omissão, aplicam-se analogia, costumes e princípios gerais de direito (art. 4º).",
+        "C": "Correta. Combina literalmente os arts. 3º, 4º e 5º da LINDB.",
+        "D": "Incorreta. A ordem do art. 4º é: Analogia -> Costumes -> Princípios Gerais de Direito (sem equidade na lista do art. 4º).",
+        "E": "Incorreta. O art. 5º aplica-se genericamente na aplicação da lei."
+      },
+      "esquema": "Art. 3º: Não alega desconhecimento | Art. 4º (Lacuna): Analogia -> Costumes -> Princípios gerais | Art. 5º (Aplicação): Fins sociais + bem comum.",
+      "pegadinha_vunesp": "Inserir 'equidade' ou 'jurisprudência' dentro do texto literal do art. 4º da LINDB.",
+      "macete": "Art. 4º LINDB = A-C-P: Analogia, Costumes, Princípios Gerais!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_28",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_6",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 6º da LINDB (direito intertemporal), a lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada. Segundo os §§ 1º a 3º desse artigo, reputa-se:",
+      "alternativas": {
+        "A": "ato jurídico perfeito a decisão judicial de que já não caiba recurso.",
+        "B": "coisa julgada o ato já consumado segundo a lei vigente ao tempo em que se efetuou.",
+        "C": "ato jurídico perfeito o já consumado segundo a lei vigente ao tempo em que se efetuou; coisa julgada ou caso julgado a decisão judicial de que já não caiba recurso; e direitos adquiridos aqueles cujo começo do exercício tenha termo prefixo ou condição preestabelecida inalterável a arbítrio de outrem, além dos que o titular ou alguém por ele possa exercer.",
+        "D": "direito adquirido a mera expectativa futura sujeita a condição alterável pelo legislador.",
+        "E": "ato jurídico perfeito o ato ainda pendente de condição suspensiva alterável pelo devedor."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Decisão judicial de que não caiba recurso é COISA JULGADA (§ 3º).",
+        "B": "Incorreta. Ato consumado segundo a lei vigente ao tempo é ATO JURÍDICO PERFEITO (§ 1º).",
+        "C": "Correta. Literalidade exata do art. 6º, caput e §§ 1º, 2º e 3º, da LINDB.",
+        "D": "Incorreta. Expectativa ou condição alterável a arbítrio de outrem não configura direito adquirido.",
+        "E": "Incorreta. A condição alterável ao arbítrio de outrem exclui a definição do § 2º."
+      },
+      "esquema": "Art. 6º LINDB: § 1º Ato jurídico perfeito = já consumado segundo a lei do tempo | § 2º Direito adquirido = exercitável ou com termo prefixo/condição inalterável | § 3º Coisa julgada = decisão judicial irrecorrível.",
+      "pegadinha_vunesp": "Inverter os conceitos dos §§ 1º, 2º e 3º do art. 6º da LINDB.",
+      "macete": "Consumado = Ato Perfeito; Termo prefixo/exercício = Direito Adquirido; Sem recurso = Coisa Julgada.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_29",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_7",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 7º da LINDB (direito internacional privado), a lei do país em que for DOMICILIADA a pessoa determina as regras sobre:",
+      "alternativas": {
+        "A": "a qualificação dos bens imóveis situados no Brasil.",
+        "B": "o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.",
+        "C": "as obrigações contraídas em território brasileiro entre estrangeiros aqui residentes.",
+        "D": "a execução fiscal de tributos municipais incidentes sobre imóveis.",
+        "E": "o regime de bens de estrangeiro casado no exterior que não se naturalize."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Bens regulam-se pela lei do país em que estiverem situados (art. 8º).",
+        "B": "Correta. Literalidade exata do art. 7º, caput, da LINDB (estatuto pessoal pelo domicílio).",
+        "C": "Incorreta. Obrigações regulam-se pela lei do país em que se constituírem (art. 9º).",
+        "D": "Incorreta. Matéria territorial pública.",
+        "E": "Incorreta. Se ambos os nubentes tiverem domicílio diverso, rege o primeiro domicílio conjugal (art. 7º, § 4º); mas o caput fixa o rol: começo/fim da personalidade, nome, capacidade e direitos de família."
+      },
+      "esquema": "Art. 7º LINDB (Domicílio) = P-N-C-F: Personalidade (começo/fim), Nome, Capacidade, Família | Art. 8º = Bens (lei onde situados) | Art. 9º = Obrigações (lei onde constituídas).",
+      "pegadinha_vunesp": "Trocar 'país em que for domiciliada' por 'país da nacionalidade' no art. 7º da LINDB.",
+      "macete": "Brasil adota DOMICÍLIO (não nacionalidade) para Personalidade, Nome, Capacidade e Família!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_30",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_20",
+      "banca": "VUNESP",
+      "enunciado": "Os arts. 20 e 21 da LINDB (incluídos pela Lei nº 13.655/2018) aplicam-se às esferas administrativa, controladora e judicial. Conforme esses artigos, é CORRETO afirmar que:",
+      "alternativas": {
+        "A": "nas esferas judicial e administrativa é permitido decidir exclusivamente com base em valores jurídicos abstratos quando a medida for urgente.",
+        "B": "não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão, devendo a motivação demonstrar necessidade e adequação; e a decisão que decretar invalidação de ato, contrato, ajuste, processo ou norma administrativa indicará expressamente suas consequências jurídicas e administrativas.",
+        "C": "o juiz pode invalidar contrato administrativo sem indicar as condições para regularização proporcional e equânime.",
+        "D": "os arts. 20 e 21 aplicam-se apenas aos tribunais de contas, não vinculando o Poder Judiciário.",
+        "E": "a indicação das consequências jurídicas e administrativas da invalidação é meramente facultativa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 20 veda decidir com base em valores jurídicos abstratos sem considerar as consequências práticas.",
+        "B": "Correta. Literalidade fiel dos arts. 20 e 21 da LINDB.",
+        "C": "Incorreta. O art. 21, parágrafo único exige indicar, quando for o caso, as condições para regularização proporcional e equânime.",
+        "D": "Incorreta. Aplicam-se às três esferas: administrativa, controladora e judicial.",
+        "E": "Incorreta. O caput do art. 21 usa o verbo impositivo 'deverá indicar de modo expresso'."
+      },
+      "esquema": "Art. 20 LINDB -> Proíbe valores jurídicos abstratos sem consequências práticas (motivação = necessidade + adequação) | Art. 21 -> Invalidação deve indicar consequências jurídicas/administrativas + condições de regularização proporcional.",
+      "pegadinha_vunesp": "Excluir a esfera 'judicial' da incidência dos arts. 20 a 24 da LINDB.",
+      "macete": "LINDB 20–24 vale para TUDO: Administrativa + Controladora + Judicial!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_31",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_22",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos dos arts. 22, 23 e 24 da LINDB (Lei nº 13.655/2018), analise a interpretação de normas de gestão pública e revisão de atos já completados, assinalando a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A mudança posterior de orientação geral autoriza a anulação retroativa de atos administrativos plenamente constituídos no passado.",
+        "B": "Serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas; nova orientação sobre norma indeterminada que imponha novo dever exige regime de transição quando indispensável; e a revisão de ato completado levará em conta as orientações gerais da época.",
+        "C": "Na aplicação de sanções administrativas ao agente público, não se consideram os antecedentes nem a natureza e gravidade da infração.",
+        "D": "O regime de transição para nova interpretação administrativa é proibido pelo princípio da legalidade estrita.",
+        "E": "Na avaliação da conduta do gestor, ignoram-se as circunstâncias práticas que tenham limitado sua ação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 24 VEDA expressamente declarar inválidas situações plenamente constituídas com base em mudança posterior de orientação geral.",
+        "B": "Correta. Sintetiza fielmente os arts. 22, 23 e 24 da LINDB.",
+        "C": "Incorreta. O art. 22, § 2º determina considerar natureza, gravidade, danos, agravantes/atenuantes e antecedentes do agente.",
+        "D": "Incorreta. O art. 23 prevê expressamente o regime de transição.",
+        "E": "Incorreta. O art. 22, § 1º determina considerar as circunstâncias práticas que limitaram ou condicionaram a ação."
+      },
+      "esquema": "Art. 22 (realidade do gestor) | Art. 23 (nova interpretação = regime de transição) | Art. 24 (revisão segue orientações gerais da época; vedada invalidação retroativa por mudança de entendimento).",
+      "pegadinha_vunesp": "Permitir anulação de ato antigo perfeito porque o tribunal mudou sua jurisprudência administrativa depois.",
+      "macete": "Mudou orientação depois? Não anula o passado (24)! Impôs dever novo? Regime de transição (23)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_32",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_28",
+      "banca": "VUNESP",
+      "enunciado": "Segundo o disposto nos arts. 28 e 30 da LINDB, o agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de:",
+      "alternativas": {
+        "A": "culpa leve ou simples divergência interpretativa razoável.",
+        "B": "dolo ou erro grosseiro; devendo as autoridades públicas atuar para aumentar a segurança jurídica inclusive por regulamentos, súmulas administrativas e respostas a consultas, que terão caráter vinculante em relação ao órgão ou entidade a que se destinam, até ulterior revisão.",
+        "C": "responsabilidade civil objetiva independente de dolo ou erro.",
+        "D": "apenas dolo específico, nunca por erro grosseiro.",
+        "E": "dolo ou erro leve, sendo meramente recomendatórias as respostas a consultas formuladas ao órgão."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Culpa leve ou divergência interpretativa não gera responsabilização pessoal do parecerista/decisor (art. 28).",
+        "B": "Correta. Literalidade dos arts. 28 e 30, caput e parágrafo único, da LINDB.",
+        "C": "Incorreta. A responsabilidade pessoal do art. 28 é subjetiva qualificada (dolo ou erro grosseiro).",
+        "D": "Incorreta. O art. 28 inclui expressamente 'dolo ou erro grosseiro'.",
+        "E": "Incorreta. Pelo art. 30, parágrafo único, têm caráter VINCULANTE em relação ao órgão/entidade a que se destinam até ulterior revisão."
+      },
+      "esquema": "Art. 28 LINDB -> Responsabilidade pessoal do agente por decisão/opinião técnica: DOLO ou ERRO GROSSEIRO | Art. 30 -> Regulamentos, súmulas e consultas = caráter VINCULANTE ao órgão.",
+      "pegadinha_vunesp": "Trocar 'erro grosseiro' por 'culpa simples/leve' no art. 28 ou negar caráter vinculante às respostas a consultas no art. 30.",
+      "macete": "Parecer/decisão (28): só responde por Dolo ou Erro Grosseiro! Consulta/Súmula (30): Vinculante!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_33",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_5",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a maioridade civil e as causas de emancipação previstas no art. 5º do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A menoridade cessa aos vinte e um anos completos.",
+        "B": "A emancipação concedida pelos pais mediante instrumento público depende obrigatoriamente de homologação judicial prévia.",
+        "C": "A menoridade cessa aos dezoito anos completos; cessa a incapacidade para os menores pela concessão dos pais por instrumento público independentemente de homologação judicial se o menor tiver dezesseis anos completos, pelo casamento, pelo exercício de emprego público efetivo, pela colação de grau em curso de ensino superior ou pelo estabelecimento civil ou comercial ou relação de emprego com economia própria aos dezesseis anos completos.",
+        "D": "A aprovação em estágio remunerado não vinculado a economia própria emancipa automaticamente o menor de dezesseis anos.",
+        "E": "A colação de grau em ensino médio técnico emancipa o menor civilmente."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A menoridade cessa aos 18 anos completos.",
+        "B": "Incorreta. A emancipação voluntária dos pais por instrumento público independe de homologação judicial (art. 5º, parágrafo único, I).",
+        "C": "Correta. Sintetiza com exatidão o caput e todos os cinco incisos do parágrafo único do art. 5º do CC.",
+        "D": "Incorreta. Exige 16 anos completos E que, em função do estabelecimento/relação de emprego, o menor tenha ECONOMIA PRÓPRIA.",
+        "E": "Incorreta. A lei exige colação de grau em curso de ensino SUPERIOR (inciso IV)."
+      },
+      "esquema": "Maioridade: 18 anos | Emancipação (5º, § único): I- pais (16 anos, escritura pública s/ juiz, ou sentença tutor); II- casamento; III- emprego público efetivo; IV- colação de grau ensino superior; V- estabelecimento/emprego (16 anos) c/ economia própria.",
+      "pegadinha_vunesp": "Exigir homologação judicial para escritura dos pais ou trocar 'ensino superior' por 'ensino médio' / 'emprego efetivo' por 'cargo em comissão'.",
+      "macete": "Pais dão escritura (s/ juiz, 16+) | Casou | Emprego público efetivo | Colou grau superior | Economia própria (16+).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_34",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_11",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os direitos da personalidade disciplinados nos arts. 11 a 21 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Os direitos da personalidade são livremente transmissíveis e renunciáveis mediante contrato oneroso.",
+        "B": "Com exceção dos casos previstos em lei, os direitos da personalidade são intransmissíveis e irrenunciáveis, não podendo o seu exercício sofrer limitação voluntária.",
+        "C": "Em se tratando de pessoa morta, não há legitimação para requerer cessação de ameaça ou lesão a direito da personalidade nem perdas e danos.",
+        "D": "A disposição gratuita do próprio corpo para depois da morte, com objetivo científico ou altruístico, é irrevogável após o registro.",
+        "E": "A proteção à imagem ou honra não admite tutela preventiva, apenas indenização posterior."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. São intransmissíveis e irrenunciáveis (art. 11).",
+        "B": "Correta. Literalidade do art. 11 do Código Civil.",
+        "C": "Incorreta. Têm legitimação o cônjuge sobrevivente ou qualquer parente em linha reta, ou colateral até o quarto grau (art. 12, parágrafo único).",
+        "D": "Incorreta. Tal ato de disposição pode ser livremente revogado a qualquer tempo (art. 14, parágrafo único).",
+        "E": "Incorreta. O art. 12 permite exigir que CESE a ameaça ou a lesão (tutela inibitória), sem prejuízo de perdas e danos."
+      },
+      "esquema": "Art. 11: Intransmissíveis + irrenunciáveis + s/ limitação voluntária (salvo lei) | Art. 12, § único (morto): cônjuge, linha reta, colateral até 4º grau | Art. 14, § único: doação pós-morte é livremente revogável.",
+      "pegadinha_vunesp": "Dizer que só o cônjuge/filhos defendem a honra do falecido (vai até 4º grau colateral: primo!) ou que a doação de órgãos/corpo em vida é irrevogável.",
+      "macete": "Defunto tem guarda até 4º grau (12 § único)! Doação pós-morte revoga quando quiser (14 § único)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_35",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_115",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a representação prevista nos arts. 115 a 120 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Os poderes de representação conferem-se exclusivamente por lei, jamais pelo interessado.",
+        "B": "É absolutamente válido o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo, independentemente de permissão legal ou do representado.",
+        "C": "A manifestação de vontade pelo representante, nos limites de seus poderes, produz efeitos em relação ao representado; sendo anulável o negócio celebrado pelo representante consigo mesmo, salvo se o permitir a lei ou o representado, e igualmente anulável o negócio concluído em conflito de interesses com o representado se tal fato era ou devia ser do conhecimento de quem com aquele tratou.",
+        "D": "A anulabilidade por conflito de interesses opera-se em até quatro anos contados da nomeação do representante.",
+        "E": "A prova de poderes de representação perante terceiros é dispensada nos atos escritos."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Conferem-se por lei OU pelo interessado (art. 115).",
+        "B": "Incorreta. O autocontrato (negócio consigo mesmo) é ANULÁVEL, salvo permissão da lei ou do representado (art. 117).",
+        "C": "Correta. Combina com fidelidade os arts. 116, 117 e 119 do Código Civil.",
+        "D": "Incorreta. O art. 119, parágrafo único fixa prazo decadencial de 180 (cento e oitenta) dias a contar da conclusão do negócio ou cessação da incapacidade.",
+        "E": "Incorreta. O art. 118 obriga o representante a provar às pessoas com quem tratar sua qualidade e extensão de poderes, sob pena de responder pelos atos excedentes."
+      },
+      "esquema": "Representação (115–120): Efeitos no representado (116) | Autocontrato = anulável salvo permissão da lei/representado (117) | Conflito de interesses = anulável em 180 dias decadenciais (119, § único).",
+      "pegadinha_vunesp": "Colocar 4 anos no lugar de 180 dias para o prazo decadencial de anulação por conflito de interesses (art. 119, § único).",
+      "macete": "Conflito de interesses na representação (119 § único) = 180 DIAS (não 4 anos)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_36",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_145",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o vício de DOLO nos negócios jurídicos (arts. 145 a 150 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O silêncio intencional de uma das partes nos negócios jurídicos bilaterais nunca constitui omissão dolosa.",
+        "B": "Se ambas as partes procederem com dolo, qualquer delas pode alegá-lo para anular o negócio ou reclamar indenização.",
+        "C": "O dolo de terceiro anula sempre o negócio jurídico, mesmo quando a parte a quem aproveite dele não tivesse conhecimento.",
+        "D": "Nos negócios jurídicos bilaterais, o silêncio intencional de uma das partes a respeito de fato ou qualidade que a outra parte haja ignorado constitui omissão dolosa, provando-se que sem ela o negócio não se teria celebrado; e se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular ou reclamar indenização.",
+        "E": "O dolo do representante legal obriga o representado a responder solidariamente por todas as perdas e danos excedentes ao proveito obtido."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 147 prevê expressamente a omissão dolosa pelo silêncio intencional relevante.",
+        "B": "Incorreta. No dolo recíproco (art. 150), NENHUMA das partes pode alegá-lo para anular ou pedir indenização.",
+        "C": "Incorreta. Pelo art. 148, o dolo de terceiro só anula se a parte aproveitada dele tivesse ou devesse ter conhecimento (senão subsiste o negócio e responde o terceiro por perdas e danos).",
+        "D": "Correta. Combina com fidelidade os arts. 147 e 150 do Código Civil.",
+        "E": "Incorreta. Pelo art. 149, o representado só responde civilmente até a importância do proveito que teve (se representante legal); no convencional, responde solidariamente."
+      },
+      "esquema": "Dolo (145–150): Omissão dolosa existe (147) | Dolo de 3º só anula se beneficiário sabia/devia saber (148) | Dolo do rep. legal -> até o proveito; convencional -> solidário (149) | Dolo recíproco -> ninguém alega (150).",
+      "pegadinha_vunesp": "Permitir anulação no dolo recíproco ou igualar a responsabilidade do representado no representante legal e no convencional.",
+      "macete": "Dolo dos dois = zero anulação (150)! Rep. Legal = limite do proveito (149).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_37",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_158",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a fraude contra credores prevista nos arts. 158 e 159 do Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Os negócios de transmissão gratuita de bens ou remissão de dívida praticados pelo devedor já insolvente só podem ser anulados se o beneficiário tinha conhecimento da insolvência.",
+        "B": "Os contratos onerosos do devedor insolvente serão anuláveis quando a insolvência for notória ou houver motivo para ser conhecida do outro contratante; já nos negócios de transmissão gratuita ou remissão de dívida praticados por devedor já insolvente (ou por eles reduzido à insolvência), prescinde-se da prova de má-fé do adquirente (eventus damni basta).",
+        "C": "A fraude contra credores torna o ato absolutamente nulo, imprescritível para os credores quirografários.",
+        "D": "Apenas credores com garantia real hipotecária têm legitimidade para pleitear a anulação por fraude.",
+        "E": "O adquirente de bens do devedor insolvente não pode evitar a anulação mesmo se depositar o preço correspondente ao valor real."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Na transmissão gratuita/remissão de dívida (art. 158), basta a insolvência (dispensa-se o consilium fraudis do donatário).",
+        "B": "Correta. Sintetiza com precisão os arts. 158 e 159 do Código Civil.",
+        "C": "Incorreta. A fraude contra credores gera ANULABILIDADE (art. 171, II), com prazo decadencial de 4 anos (art. 178, II).",
+        "D": "Incorreta. O art. 158, § 1º confere legitimidade expressamente aos credores QUIROGRAFÁRIOS.",
+        "E": "Incorreta. O art. 160 permite evitar o efeito se depositar o valor justo, quando o preço for inferior ao corrente."
+      },
+      "esquema": "Fraude contra credores (ação pauliana -> anulável em 4 anos): Negócio GRATUITO (158) = só insolvência basta | Negócio ONEROSO (159) = insolvência + notória/motivo de conhecimento do outro.",
+      "pegadinha_vunesp": "Exigir má-fé do donatário em doação gratuita de devedor insolvente ou dizer que a fraude gera nulidade absoluta.",
+      "macete": "Doação de insolvente (158): cai sem precisar provar má-fé do outro! Compra onerosa (159): precisa notoriedade/ciência.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_38",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_88",
+      "banca": "VUNESP",
+      "enunciado": "Conforme a distinção entre bens fungíveis, consumíveis, divisíveis, singulares, coletivos e benfeitorias (arts. 85 a 97 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "As benfeitorias necessárias são as que aumentam ou facilitam o uso do bem; as úteis são as que têm por fim conservar o bem ou evitar que se deteriore.",
+        "B": "Não se consideram benfeitorias os melhoramentos ou acréscimos sobrevindos ao bem sem a intervenção do proprietário, possuidor ou detentor.",
+        "C": "As pertenças sempre acompanham o bem principal automaticamente, mesmo sem disposição legal, contratual ou circunstancial.",
+        "D": "Os frutos e produtos não podem ser objeto de negócio jurídico antes de separados do bem principal.",
+        "E": "São fungíveis os móveis que não podem substituir-se por outros da mesma espécie, qualidade e quantidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inverteu necessárias (conservar/evitar deterioração) com úteis (aumentar/facilitar o uso) — art. 96.",
+        "B": "Correta. Literalidade exata do art. 97 do Código Civil (acessões naturais não são benfeitorias!).",
+        "C": "Incorreta. Os negócios que dizem respeito ao bem principal NÃO abrangem as pertenças, salvo se o contrário resultar da lei, vontade ou circunstâncias (art. 94).",
+        "D": "Incorreta. Apesar de não separados, PODEM ser objeto de negócio jurídico (art. 95).",
+        "E": "Incorreta. Fungíveis são os móveis que PODEM substituir-se por outros da mesma espécie, qualidade e quantidade (art. 85)."
+      },
+      "esquema": "Art. 94: Pertenças NÃO seguem o principal (regra!) | Art. 95: Frutos/produtos podem ser negociados antes de colhidos | Art. 96: Voluptuária (deleite), Útil (facilita uso), Necessária (conserva) | Art. 97: Sem intervenção humana = NÃO é benfeitoria.",
+      "pegadinha_vunesp": "Dizer que pertenças seguem o principal (como os acessórios comuns) ou inverter necessária x útil.",
+      "macete": "Pertença (ex.: trator da fazenda) NÃO vai junto por padrão (94)! Sem mão humana = não é benfeitoria (97)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_39",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_176",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o regime jurídico da anulabilidade (arts. 172 a 184 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O negócio anulável não pode ser confirmado pelas partes em nenhuma hipótese.",
+        "B": "O menor entre dezesseis e dezoito anos pode invocar a sua idade para eximir-se de uma obrigação mesmo se dolosamente a ocultou quando inquirido pela outra parte.",
+        "C": "A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, aproveitando exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
+        "D": "Quando a lei dispuser que determinado ato é anulável sem estabelecer prazo para pleitear-se a anulação, será este de quatro anos.",
+        "E": "Anulado o negócio jurídico, as partes nunca retornam ao estado anterior à celebração."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O negócio anulável PODE ser confirmado pelas partes (art. 172).",
+        "B": "Incorreta. Pelo art. 180, o menor de 16 a 18 anos NÃO pode invocar a idade se dolosamente a ocultou ou se declarou maior.",
+        "C": "Correta. Literalidade do art. 177 do Código Civil.",
+        "D": "Incorreta. O prazo residual de anulação sem prazo específico na lei é de DOIS ANOS (art. 179), não quatro!",
+        "E": "Incorreta. Anulado o negócio, restituem-se as partes ao estado em que antes dele se achavam (art. 182)."
+      },
+      "esquema": "Anulável (172–184): Pode confirmar (172); NÃO se pronuncia de ofício (177); Menor que mente idade não alega (180); Prazo residual = 2 anos (179).",
+      "pegadinha_vunesp": "Afirmar que o juiz pronuncia anulabilidade de ofício ou trocar o prazo residual de 2 anos (art. 179) por 4 anos (art. 178).",
+      "macete": "NULO = juiz decreta de ofício (168). ANULÁVEL = juiz NÃO decreta de ofício (177)! Prazo residual sem lei = 2 ANOS (179).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_40",
+      "disciplina": "Direito Civil",
+      "referencia_id": "DL_4657_1942_26",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 26 da LINDB (Lei nº 13.655/2018), para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público, a autoridade administrativa poderá celebrar compromisso com os interessados, observadas determinadas exigências legais. Assinale a alternativa CORRETA acerca desse compromisso.",
+      "alternativas": {
+        "A": "Dispensa oitiva prévia do órgão jurídico em qualquer hipótese.",
+        "B": "Exige oitiva do órgão jurídico e, quando for o caso, realização de consulta pública, além de razões de relevante interesse geral, produzindo efeitos somente a partir de sua publicação oficial, não podendo conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral.",
+        "C": "Produz efeitos retroativos imediatos desde a assinatura privada antes mesmo de sua publicação oficial.",
+        "D": "Permite conceder imunidade tributária permanente ao interessado em troca do encerramento do processo.",
+        "E": "É exclusivo da esfera judicial, sendo vedado à autoridade administrativa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O caput exige expressamente 'após oitiva do órgão jurídico'.",
+        "B": "Correta. Sintetiza com exatidão o caput e o § 1º do art. 26 da LINDB.",
+        "C": "Incorreta. Só produz efeitos a partir de sua publicação oficial (caput, parte final).",
+        "D": "Incorreta. O § 1º, II proíbe conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral.",
+        "E": "Incorreta. O caput atribui expressamente à 'autoridade administrativa'."
+      },
+      "esquema": "Art. 26 LINDB (Compromisso Administrativo): Oitiva órgão jurídico + consulta pública (quando o caso) + relevante interesse geral -> Só vigora após PUBLICAÇÃO OFICIAL -> Vedada desoneração permanente.",
+      "pegadinha_vunesp": "Dizer que vigora na assinatura (antes da publicação oficial) ou dispensa parecer do órgão jurídico.",
+      "macete": "Compromisso art. 26 LINDB = Órgão jurídico ouve + Publica p/ valer + Sem desoneração permanente.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_41",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_1198",
+      "banca": "VUNESP",
+      "enunciado": "Um caseiro reside em chácara pertencente ao réu e recebe o Oficial de Justiça durante diligência de penhora, alegando que ocupa o imóvel há dez anos em nome próprio. Considerando a distinção legal entre possuidor e detentor (arts. 1.198, 1.202 e 1.203 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O caseiro em relação de dependência com o proprietário exerce posse autônoma e pode adquirir o imóvel por usucapião.",
+        "B": "Considera-se detentor aquele que, achando-se em relação de dependência para com outro, conserva a posse em nome deste e em cumprimento de ordens ou instruções suas; salvo prova em contrário, entende-se manter a posse o mesmo caráter com que foi adquirida.",
+        "C": "A posse de boa-fé nunca perde esse caráter, mesmo quando as circunstâncias demonstrarem claramente que o possuidor passou a saber da posse indevida.",
+        "D": "O fâmulo da posse tem proteção possessória autônoma contra o seu patrão.",
+        "E": "O art. 1.203 presume que toda detenção se converte automaticamente em posse justa após cinco anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O caseiro que cumpre ordens/dependência é DETENTOR (fâmulo da posse, art. 1.198), sem posse própria para usucapião.",
+        "B": "Correta. Literalidade fiel dos arts. 1.198 e 1.203 do Código Civil.",
+        "C": "Incorreta. Pelo art. 1.202, a posse de boa-fé só perde esse caráter no caso e desde o momento em que as circunstâncias façam presumir que o possuidor não ignora que possui indevidamente.",
+        "D": "Incorreta. Detentor (fâmulo) não tem posse em nome próprio.",
+        "E": "Incorreta. O art. 1.203 afirma justamente a continuidade do caráter original salvo prova em contrário."
+      },
+      "esquema": "Art. 1.198: Detentor (fâmulo) = relação de dependência + cumpre ordens/instruções | Art. 1.202: Boa-fé cessa quando sabe que possui indevidamente | Art. 1.203: Posse mantém caráter originário (salvo prova em contrário).",
+      "pegadinha_vunesp": "Equiparar caseiro/empregado (detentor) a possuidor direto (como locatário/comodatário).",
+      "macete": "Caseiro = Detentor (cumpre ordens, 1.198). Inquilino = Possuidor Direto (1.197)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    },
+    {
+      "id": "Q_VUNESP_CIV_42",
+      "disciplina": "Direito Civil",
+      "referencia_id": "LEI_10406_2002_1471",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a abrangência da hipoteca e a possibilidade de gravação de imóvel já hipotecado (arts. 1.471 a 1.477 do Código Civil), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "É nulo o contrato que constitui segunda hipoteca sobre imóvel já gravado por uma primeira hipoteca.",
+        "B": "O dono do imóvel hipotecado pode constituir outra hipoteca sobre ele, mediante novo título, em favor do mesmo ou de outro credor, respondendo pelos ônus segundo a prioridade de registro.",
+        "C": "A penhora de imóvel hipotecado extingue automaticamente a preferência do credor hipotecário anterior.",
+        "D": "Não cabe hipoteca legal nem judicial no ordenamento civil brasileiro.",
+        "E": "Os títulos da dívida pública nunca admitem constituição de garantia real de penhor ou caução."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 1.476 permite expressamente nova hipoteca (sub-hipoteca) sobre o mesmo imóvel!",
+        "B": "Correta. Sintetiza com fidelidade a regra da pluralidade de hipotecas (art. 1.476) e da prioridade registral no Código Civil.",
+        "C": "Incorreta. O direito real de garantia confere preferência e sequela ao credor hipotecário inscrito.",
+        "D": "Incorreta. O Código Civil prevê hipoteca convencional, legal (art. 1.489) e judicial.",
+        "E": "Incorreta. O art. 1.451 disciplina o penhor de direitos e títulos de crédito."
+      },
+      "esquema": "Garantias Reais (CC): Imóvel já hipotecado PODE receber nova hipoteca em favor do mesmo ou de outro credor (1.476), respeitada a preferência registral.",
+      "pegadinha_vunesp": "Afirmar que imóvel hipotecado fica inalienável ou proibido de receber segunda hipoteca.",
+      "macete": "Pode ter 2ª hipoteca no mesmo imóvel! Quem registrou primeiro recebe primeiro!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Civil"
+    }
+  ]
+}

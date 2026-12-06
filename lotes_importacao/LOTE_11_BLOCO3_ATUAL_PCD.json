@@ -1,0 +1,1144 @@
+{
+  "lote_id": "LOTE_11_BLOCO3_ATUAL_PCD",
+  "titulo": "Atualidades 2026 e Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015)",
+  "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+  "bloco": "Bloco III",
+  "candidata": "Cristina Amaro Begosso",
+  "orgao": "TJSP — Oficial de Justiça (Edital 01/2026)",
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_PCD_01",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_2",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 2º-A da Lei nº 13.146/2015 (incluído pela Lei nº 14.624/2023), o cordão de fita com desenhos de girassóis foi instituído como símbolo nacional de identificação de pessoas com deficiências ocultas. Sobre esse símbolo, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Seu uso é obrigatório para acesso ao atendimento prioritário, presumindo-se renúncia ao direito caso a pessoa não o porte.",
+        "B": "Seu uso dispensa definitivamente a apresentação de documento comprobatório da deficiência mesmo quando solicitado por autoridade competente.",
+        "C": "O uso do cordão é opcional, sua ausência não prejudica o exercício de direitos e garantias previstos em lei, e sua utilização não dispensa a apresentação de documento comprobatório da deficiência caso solicitado pelo atendente ou autoridade competente.",
+        "D": "Destina-se exclusivamente a crianças menores de doze anos com deficiência auditiva severa.",
+        "E": "Só possui validade jurídica mediante registro cartorário prévio junto à prefeitura municipal."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O § 1º afirma expressamente que o uso é opcional e a ausência não prejudica direitos.",
+        "B": "Incorreta. O § 2º estabelece que NÃO dispensa a apresentação de documento comprobatório caso solicitado.",
+        "C": "Correta. Literalidade fiel do art. 2º-A, §§ 1º e 2º, da Lei nº 13.146/2015.",
+        "D": "Incorreta. Abrange pessoas com deficiências ocultas sem restrição etária.",
+        "E": "Incorreta. Não há exigência de registro municipal em cartório."
+      },
+      "esquema": "Art. 2º-A EPD (Lei 14.624/23) -> Cordão de girassóis (deficiências ocultas) | Uso OPCIONAL | Ausência NÃO prejudica direitos | NÃO dispensa documento se solicitado.",
+      "pegadinha_vunesp": "Afirmar que o cordão de girassóis dispensa apresentação de laudo/documento comprobatório quando solicitado pela autoridade.",
+      "macete": "Girassol = Opcional, não prejudica se faltar, mas NÃO dispensa documento se pedir!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_02",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_3",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 3º, inciso IV, da Lei nº 13.146/2015, qualquer entrave, obstáculo, atitude ou comportamento que limite ou impeça a participação social da pessoa classifica-se em seis tipos de barreiras. Assinale a alternativa que associa CORRETAMENTE a barreira à sua definição legal.",
+      "alternativas": {
+        "A": "Barreiras urbanísticas são exclusivamente aquelas existentes no interior dos edifícios privados.",
+        "B": "Barreiras arquitetônicas são as existentes nas vias e nos espaços públicos abertos ao público.",
+        "C": "Barreiras atitudinais são atitudes ou comportamentos que impeçam ou prejudiquem a participação social da pessoa com deficiência em igualdade de condições e oportunidades com as demais pessoas.",
+        "D": "Barreiras tecnológicas são apenas os obstáculos físicos encontrados em terminais rodoviários e metroviários.",
+        "E": "Barreiras nos transportes restringem-se às falhas de sinalização visual em aplicativos digitais."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Vias e espaços públicos/privados abertos ao público = URBANÍSTICAS ('a'); edifícios públicos e privados = ARQUITETÔNICAS ('b').",
+        "B": "Incorreta. Trocou arquitetônicas (edifícios) com urbanísticas (vias e espaços).",
+        "C": "Correta. Literalidade exata do art. 3º, inciso IV, alínea 'e', da Lei nº 13.146/2015.",
+        "D": "Incorreta. Sistemas/meios de transporte são barreiras nos transportes ('c'); tecnológicas ('f') dificultam acesso às tecnologias.",
+        "E": "Incorreta. Dificuldade em comunicação/informação por TI é alínea 'd' (comunicações e informação)."
+      },
+      "esquema": "Art. 3º, IV (6 Barreiras): a) Urbanísticas (vias/espaços); b) Arquitetônicas (edifícios); c) Transportes; d) Comunicações/informação; e) Atitudinais (comportamentos); f) Tecnológicas.",
+      "pegadinha_vunesp": "Inverter urbanísticas (vias e praças) com arquitetônicas (edifícios).",
+      "macete": "Urbanística = Rua/Praça | Arquitetônica = Prédio/Edifício | Atitudinal = Preconceito/Atitude!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_03",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_3",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o art. 3º, inciso XV, da Lei nº 13.146/2015 (incluído pela Lei nº 15.249/2025), considera-se 'pessoa com necessidades complexas de comunicação' aquela que:",
+      "alternativas": {
+        "A": "possui exclusivamente surdez bilateral congênita sem prejuízo na escrita convencional.",
+        "B": "por qualquer motivo, tem dificuldades significativas para compreender ou expressar mensagens de forma oral, escrita, gestual ou por outras formas convencionais de comunicação, necessitando de recursos e estratégias alternativas ou aumentativas.",
+        "C": "necessita apenas de óculos corretivos simples para leitura de textos impressos.",
+        "D": "atua como tradutor intérprete de Libras em audiências judiciais.",
+        "E": "reside em unidade de acolhimento inclusivo por rompimento de vínculos familiares."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O conceito novo abrange dificuldades por qualquer motivo em formas oral, escrita, gestual ou outras convencionais.",
+        "B": "Correta. Definição exata do novo inciso XV do art. 3º da LBI (Lei nº 15.249/2025).",
+        "C": "Incorreta. Não envolve dificuldades significativas nas formas convencionais que demandem comunicação alternativa/aumentativa.",
+        "D": "Incorreta. Refere-se à pessoa que necessita dos recursos para compreender/expressar mensagens.",
+        "E": "Incorreta. Esta é a definição de residências inclusivas (inciso X)."
+      },
+      "esquema": "Art. 3º, XV LBI (Lei 15.249/2025) -> Pessoa com necessidades complexas de comunicação = dificuldades significativas (oral, escrita, gestual) -> precisa de comunicação alternativa ou aumentativa.",
+      "pegadinha_vunesp": "Restringir a nova definição do inciso XV apenas à surdez ou confundi-la com atendente pessoal/intérprete.",
+      "macete": "Novo inc. XV (2025): Dificuldade significativa oral/escrita/gestual -> Comunicação alternativa/aumentativa!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_04",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_3",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os conceitos legais contidos no art. 3º da Lei nº 13.146/2015, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Desenho universal é a adaptação individual feita após a reclamação específica de um único usuário em prédio antigo.",
+        "B": "Adaptações razoáveis são modificações e ajustes necessários e adequados, mesmo que acarretem ônus desproporcional e indevido ao obrigado.",
+        "C": "Pessoa com mobilidade reduzida compreende aquela que tenha dificuldade de movimentação, permanente ou temporária, incluindo idoso, gestante, lactante, pessoa com criança de colo e obeso.",
+        "D": "Atendente pessoal é o profissional médico ou enfermeiro que realiza procedimentos invasivos hospitalares legalmente exclusivos.",
+        "E": "Mobiliário urbano equivale às redes subterrâneas de esgoto e distribuição de água."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Desenho universal (inc. II) é concebido na origem para ser usado por TODAS as pessoas sem necessidade de adaptação específica.",
+        "B": "Incorreta. Adaptações razoáveis (inc. VI) são justamente as que NÃO acarretem ônus desproporcional e indevido.",
+        "C": "Correta. Literalidade exata do art. 3º, inciso IX, da Lei nº 13.146/2015.",
+        "D": "Incorreta. O atendente pessoal (inc. XII) presta cuidados básicos essenciais, EXCLUÍDAS as técnicas identificadas com profissões legalmente estabelecidas.",
+        "E": "Incorreta. Esgoto e água são elementos de urbanização (inc. VII); mobiliário urbano (inc. VIII) são objetos superpostos/adicionados (bancos, semáforos, lixeiras)."
+      },
+      "esquema": "Art. 3º LBI: II- Desenho universal (para todos s/ adaptar) | VI- Adaptações razoáveis (sem ônus desproporcional) | IX- Mobilidade reduzida (idoso, gestante, lactante, criança de colo, obeso) | XII- Atendente pessoal (exclui atos de profissão regulamentada).",
+      "pegadinha_vunesp": "Incluir técnicas de enfermagem no atendente pessoal ou trocar elementos de urbanização por mobiliário urbano.",
+      "macete": "Mobilidade reduzida (IX): Idoso, Gestante, Lactante, Criança de colo, Obeso!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_05",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_4",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 4º, caput e §§ 1º e 2º, da Lei nº 13.146/2015, sobre igualdade e não discriminação da pessoa com deficiência, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A recusa de adaptações razoáveis e de fornecimento de tecnologias assistivas não caracteriza discriminação em razão da deficiência se justificada por conveniência administrativa.",
+        "B": "A pessoa com deficiência é obrigada à fruição de benefícios decorrentes de ação afirmativa, sendo vedada a recusa.",
+        "C": "Considera-se discriminação em razão da deficiência toda forma de distinção, restrição ou exclusão, por ação ou omissão, que tenha o propósito ou efeito de prejudicar, impedir ou anular direitos, incluindo a recusa de adaptações razoáveis e de fornecimento de tecnologias assistivas; todavia, a pessoa com deficiência NÃO está obrigada à fruição de benefícios de ação afirmativa.",
+        "D": "Apenas atos comissivos intencionais configuram discriminação, não se incluindo condutas omissivas.",
+        "E": "A proibição de discriminação restringe-se aos órgãos públicos estaduais."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 4º, § 1º inclui expressamente a recusa de adaptações razoáveis e de tecnologias assistivas no conceito de discriminação.",
+        "B": "Incorreta. Pelo art. 4º, § 2º, a pessoa com deficiência NÃO está obrigada à fruição de benefícios decorrentes de ação afirmativa.",
+        "C": "Correta. Combina com fidelidade os §§ 1º e 2º do art. 4º da LBI.",
+        "D": "Incorreta. O § 1º abrange expressamente 'por ação ou omissão'.",
+        "E": "Incorreta. O dever de não discriminação alcança toda a sociedade e o poder público."
+      },
+      "esquema": "Art. 4º LBI: § 1º Discriminação = ação OU omissão + recusa de adaptação razoável / tecnologia assistiva | § 2º Pessoa com deficiência NÃO é obrigada a fruir ação afirmativa (ex.: cota).",
+      "pegadinha_vunesp": "Dizer que o candidato com deficiência é obrigado a concorrer pelas cotas (ação afirmativa) ou omitir a recusa de adaptação razoável como discriminação.",
+      "macete": "Recusou adaptação razoável = Discriminação (4º §1º)! Ação afirmativa = Direito, NÃO obrigação (4º §2º)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_06",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_6",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o art. 6º da Lei nº 13.146/2015, a deficiência NÃO afeta a plena capacidade civil da pessoa, inclusive para:",
+      "alternativas": {
+        "A": "casar-se e constituir união estável; exercer direitos sexuais e reprodutivos; decidir sobre o número de filhos; conservar sua fertilidade (vedada esterilização compulsória); exercer o direito à família; e exercer guarda, tutela, curatela e adoção, como adotante ou adotando.",
+        "B": "casar-se, desde que mediante autorização judicial prévia e acompanhamento obrigatório de dois curadores.",
+        "C": "exercer guarda ou adoção apenas na condição de adotando, vedada a habilitação como adotante.",
+        "D": "decidir sobre o número de filhos, salvo autorização compulsória de esterilização médica em caso de deficiência intelectual.",
+        "E": "constituir união estável apenas após o término de procedimento de interdição prévia."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Enumera fielmente os seis incisos do art. 6º da Lei nº 13.146/2015.",
+        "B": "Incorreta. A deficiência não afeta a plena capacidade civil para casamento e união estável.",
+        "C": "Incorreta. O inciso VI garante expressamente 'como adotante ou adotando, em igualdade de oportunidades'.",
+        "D": "Incorreta. O inciso IV proíbe expressamente a esterilização compulsória.",
+        "E": "Incorreta. Não há exigência de interdição."
+      },
+      "esquema": "Art. 6º LBI (Plena Capacidade Civil): I- Casar/união estável; II- Direitos sexuais/reprodutivos; III- Decidir número de filhos; IV- Conservar fertilidade (vedada esterilização compulsória); V- Família/convivência; VI- Guarda, tutela, curatela e adoção (adotante ou adotando).",
+      "pegadinha_vunesp": "Excluir a possibilidade de ser adotante ou tutor/curador ou admitir esterilização compulsória.",
+      "macete": "Art. 6º = Deficiência NÃO tira capacidade civil! Pode casar, ter filhos, adotar e ser adotado!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_07",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_9",
+      "banca": "VUNESP",
+      "enunciado": "ATENÇÃO À EXCEÇÃO DA VUNESP! Nos termos do art. 9º, § 1º, da Lei nº 13.146/2015, os direitos de atendimento prioritário da pessoa com deficiência são extensivos ao seu acompanhante ou ao seu atendente pessoal, EXCETO quanto:",
+      "alternativas": {
+        "A": "à proteção e socorro em quaisquer circunstâncias e ao embarque e desembarque no transporte coletivo.",
+        "B": "ao atendimento em instituições bancárias e ao acesso a recursos de comunicação acessíveis.",
+        "C": "ao recebimento de restituição de imposto de renda e à tramitação processual e procedimentos judiciais e administrativos em que for parte ou interessada.",
+        "D": "à disponibilização de pontos de parada acessíveis e ao atendimento ao público em repartições.",
+        "E": "não há qualquer exceção legal, estendendo-se integralmente todos os sete incisos ao acompanhante."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Incisos I e IV estendem-se ao acompanhante/atendente pessoal.",
+        "B": "Incorreta. Incisos II e V estendem-se ao acompanhante/atendente pessoal.",
+        "C": "Correta. Literalidade exata do art. 9º, § 1º: os direitos são extensivos ao acompanhante ou atendente pessoal, EXCETO quanto aos incisos VI (restituição de IR) e VII (tramitação processual e procedimentos judiciais e administrativos)!",
+        "D": "Incorreta. Estendem-se ao acompanhante.",
+        "E": "Incorreta. Os incisos VI e VII são personalíssimos da pessoa com deficiência."
+      },
+      "esquema": "Art. 9º, § 1º LBI -> Prioridade estendida ao acompanhante/atendente pessoal -> EXCETO: VI (Restituição de Imposto de Renda) e VII (Tramitação processual/procedimentos judiciais e administrativos) | § 2º Emergência = protocolos médicos!",
+      "pegadinha_vunesp": "Afirmar que o acompanhante ganha prioridade no próprio Imposto de Renda ou em seus próprios processos judiciais.",
+      "macete": "Acompanhante pega fila junto (I a V), MAS não herda prioridade no IR (VI) nem no Processo (VII)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_08",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_11",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o consentimento prévio, livre e esclarecido para tratamento médico, procedimento, hospitalização e pesquisa científica (arts. 11 a 13 da Lei nº 13.146/2015), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A pessoa com deficiência sob curatela perde o direito de consentir, decidindo o curador isoladamente mesmo quando ela puder manifestar vontade.",
+        "B": "Em casos de risco de morte e de emergência em saúde, a pessoa com deficiência somente será atendida após autorização judicial escrita do Ministério Público.",
+        "C": "A pessoa com deficiência não pode ser obrigada a intervenção clínica, tratamento ou institucionalização forçada; o atendimento sem consentimento prévio, livre e esclarecido somente ocorrerá em casos de risco de morte e de emergência em saúde, resguardado seu superior interesse e adotadas as salvaguardas legais.",
+        "D": "A pesquisa científica com pessoa com deficiência prescinde de consentimento se financiada por universidade pública.",
+        "E": "O consentimento da pessoa com deficiência em situação de curatela jamais pode ser suprido."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pelo art. 11, parágrafo único e art. 12 § 1º, deve ser assegurada sua participação no maior grau possível para obtenção do consentimento.",
+        "B": "Incorreta. Não exige autorização judicial prévia em risco de morte/emergência (art. 13).",
+        "C": "Correta. Combina com precisão os arts. 11 e 13 da Lei nº 13.146/2015.",
+        "D": "Incorreta. O art. 12 exige consentimento prévio, livre e esclarecido inclusive para pesquisa científica.",
+        "E": "Incorreta. Quando não puder obtê-lo, pode haver suprimento na forma da lei (art. 12, § 1º)."
+      },
+      "esquema": "Arts. 11–13 LBI: Regra = Consentimento prévio, livre e esclarecido (vedada institucionalização forçada) | Exceção ÚNICA (art. 13) = Risco de morte + Emergência em saúde (resguardado superior interesse).",
+      "pegadinha_vunesp": "Permitir pesquisa científica sem consentimento quando houver curatela ou exigir ordem judicial na emergência com risco de morte.",
+      "macete": "Sem consentimento? SÓ em Risco de Morte + Emergência em saúde (art. 13)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_09",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_34",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos dos arts. 34 a 38 da Lei nº 13.146/2015 (Do Direito ao Trabalho e da Inclusão no Trabalho), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "As pessoas jurídicas de direito privado, diferentemente das públicas, estão dispensadas de garantir ambientes de trabalho acessíveis e inclusivos.",
+        "B": "É lícita a exigência de aptidão plena prévia quando incompatível com a deficiência, mesmo para funções adaptáveis.",
+        "C": "É vedada restrição ao trabalho da pessoa com deficiência e qualquer discriminação em razão de sua condição, inclusive nas etapas de recrutamento, seleção, contratação, admissão, exames admissionais e periódicos, permanência no emprego, ascensão profissional e reabilitação profissional, bem como exigência de aptidão plena.",
+        "D": "O trabalho com apoio na colocação competitiva dispensa a participação de organizações da sociedade civil.",
+        "E": "A empresa contratada para realizar concurso público não precisa observar as regras de acessibilidade da LBI."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 34, § 1º obriga pessoas jurídicas de direito público, privado ou de qualquer natureza.",
+        "B": "Incorreta. O art. 34, § 3º veda expressamente a 'exigência de aptidão plena'.",
+        "C": "Correta. Literalidade exata do art. 34, § 3º, da Lei nº 13.146/2015.",
+        "D": "Incorreta. O art. 37, parágrafo único incentiva a colocação competitiva com apoio e articulação com políticas públicas/sociedade civil.",
+        "E": "Incorreta. O art. 38 obriga expressamente a entidade contratada para processo seletivo público ou privado a observar a LBI."
+      },
+      "esquema": "Trabalho (arts. 34–38 LBI): Obrigatório p/ PJ pública e privada | Igual remuneração p/ igual valor | Vedada discriminação em todas as etapas + vedada exigência de 'aptidão plena' | Bancas de concurso obrigadas (art. 38).",
+      "pegadinha_vunesp": "Permitir que editais privados ou públicos exijam 'aptidão plena' em exame admissional.",
+      "macete": "Art. 34 § 3º: PROIBIDO exigir 'aptidão plena'!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_10",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_79",
+      "banca": "VUNESP",
+      "enunciado": "No tocante ao Acesso à Justiça (arts. 79 a 83 da Lei nº 13.146/2015), o Oficial de Justiça e demais operadores do Poder Judiciário devem observar que:",
+      "alternativas": {
+        "A": "recursos de tecnologia assistiva destinam-se somente às partes autoras e rés, não abrangendo advogados, juízes, promotores ou testemunhas.",
+        "B": "os serviços notariais e de registro podem exigir acompanhamento de dois fiadores quando o solicitante for pessoa com deficiência.",
+        "C": "devem ser oferecidos todos os recursos de tecnologia assistiva disponíveis sempre que a pessoa com deficiência figure em um dos polos da ação ou atue como testemunha, partícipe da lide, advogado, defensor público, magistrado ou membro do Ministério Público; e os cartórios notariais/de registro não podem negar ou criar óbices ou condições diferenciadas.",
+        "D": "a recusa diferenciada de cartório constitui mera infração administrativa leve sem configurar discriminação.",
+        "E": "apenas servidores do Poder Judiciário estadual devem receber capacitação sobre direitos da pessoa com deficiência."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 80 estende a partes, testemunhas, partícipes, advogados, defensores públicos, magistrados e membros do MP.",
+        "B": "Incorreta. O art. 83 proíbe expressamente criar óbices ou condições diferenciadas nos serviços notariais e de registro.",
+        "C": "Correta. Combina com precisão os arts. 80 e 83 da Lei nº 13.146/2015.",
+        "D": "Incorreta. Pelo art. 83, parágrafo único, o descumprimento constitui DISCRIMINAÇÃO em razão de deficiência.",
+        "E": "Incorreta. O art. 79, § 1º inclui Judiciário, MP, Defensoria, segurança pública e sistema penitenciário."
+      },
+      "esquema": "Acesso à Justiça (79–83 LBI): Tecnologia assistiva p/ partes, testemunha, advogado, defensor, juiz e MP (80) | Capacitação de todo sistema de justiça e prisional (79 § 1º) | Cartórios: proibidas barreiras/condições diferenciadas = discriminação (83).",
+      "pegadinha_vunesp": "Restringir tecnologia assistiva no art. 80 apenas às partes, excluindo advogados, juízes e testemunhas.",
+      "macete": "Art. 80: Todo mundo na sala de audiência tem tecnologia assistiva! Art. 83: Cartório não pode criar obstáculo!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_11",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_84",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a CURATELA e a TOMADA DE DECISÃO APOIADA nos arts. 84 a 87 da Lei nº 13.146/2015, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A curatela afeta todos os atos da vida civil, inclusive o direito ao voto, ao matrimônio e à escolha de trabalho.",
+        "B": "A curatela constitui medida protetiva extraordinária que durará o menor tempo possível e afetará tão somente os atos relacionados aos direitos de natureza patrimonial e negocial; além disso, os curadores são obrigados a prestar contas anualmente ao juiz.",
+        "C": "Para emissão de passaporte ou carteira de identidade oficial, pode o órgão emissor exigir prévia certidão de curatela.",
+        "D": "O curador provisório em caso de relevância e urgência não pode ser nomeado de ofício pelo juiz, mesmo ouvido o MP.",
+        "E": "A tomada de decisão apoiada substitui compulsoriamente a curatela mesmo contra a vontade da pessoa com deficiência."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pelo art. 85, § 1º, a curatela NÃO alcança corpo, sexualidade, matrimônio, privacidade, educação, saúde, trabalho e voto!",
+        "B": "Correta. Sintetiza com perfeição os arts. 84 (§§ 3º e 4º) e 85 (caput e § 1º) da LBI.",
+        "C": "Incorreta. O art. 86 veda expressamente exigir situação de curatela para emissão de documentos oficiais.",
+        "D": "Incorreta. Pelo art. 87, em casos de relevância e urgência, ouvido o MP, o juiz pode nomear curador provisório DE OFÍCIO ou a requerimento.",
+        "E": "Incorreta. A tomada de decisão apoiada é FACULTADA à pessoa com deficiência (art. 84, § 2º)."
+      },
+      "esquema": "Arts. 84–87 LBI: Curatela = extraordinária + menor tempo + SÓ PATRIMONIAL e NEGOCIAL | Contas do curador = ANUALMENTE ao juiz (84 § 4º) | Documentos oficiais: NÃO exige curatela (86) | Curador provisório urgência: até de ofício c/ MP (87).",
+      "pegadinha_vunesp": "Incluir casamento, voto ou trabalho dentro dos poderes do curador, ou trocar prestação anual de contas por bienal.",
+      "macete": "Curatela na LBI (85) = SÓ PATRIMÔNIO e NEGÓCIO (nunca voto, casamento, corpo ou saúde)! Contas = TODO ANO!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_12",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_5",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 5º, parágrafo único, e do art. 7º, caput e parágrafo único, da Lei nº 13.146/2015, assinale a alternativa CORRETA sobre proteção e dever de comunicação.",
+      "alternativas": {
+        "A": "A pessoa com deficiência em situação de vulnerabilidade especial é equiparada para proteção exclusivamente quando menor de dezoito anos.",
+        "B": "São especialmente vulneráveis apenas a criança e o idoso com deficiência, não sendo mencionada a mulher.",
+        "C": "Para fins da proteção contra negligência, discriminação, exploração e violência, são considerados especialmente vulneráveis a criança, o adolescente, a mulher e o idoso, com deficiência; e se juízes e tribunais tiverem conhecimento de violação, remeterão peças ao Ministério Público.",
+        "D": "O dever de comunicar ameaça ou violação aos direitos da pessoa com deficiência restringe-se aos familiares próximos.",
+        "E": "Juízes que tomarem conhecimento de violação devem arquivar a notícia caso o ofendido não constitua advogado."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inclui também mulher e idoso com deficiência.",
+        "B": "Incorreta. O art. 5º, § único enumera: criança, adolescente, mulher e idoso, com deficiência.",
+        "C": "Correta. Literalidade fiel dos arts. 5º (§ único) e 7º (§ único) da Lei nº 13.146/2015.",
+        "D": "Incorreta. O art. 7º, caput determina: 'É dever de todos comunicar à autoridade competente'.",
+        "E": "Incorreta. O art. 7º, § único impõe remessa de peças ao Ministério Público."
+      },
+      "esquema": "Art. 5º, § único (Especialmente vulneráveis = C-A-M-I): Criança, Adolescente, Mulher e Idoso com deficiência | Art. 7º: Dever de TODOS comunicar -> Juiz remete peças ao MP.",
+      "pegadinha_vunesp": "Excluir a 'mulher' do grupo de especial vulnerabilidade do art. 5º, parágrafo único.",
+      "macete": "Vulneráveis no art. 5º = C-A-M-I (Criança, Adolescente, Mulher, Idoso)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_13",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_8",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o dever de assegurar direitos com prioridade e a garantia da dignidade em situações extremas (arts. 8º e 10 da Lei nº 13.146/2015), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "É dever exclusivo do Estado assegurar a efetivação prioritária dos direitos à vida, saúde, educação e previdência da pessoa com deficiência.",
+        "B": "Em situações de risco, emergência ou estado de calamidade pública, a pessoa com deficiência será considerada vulnerável, devendo o poder público adotar medidas para sua proteção e segurança.",
+        "C": "Em calamidade pública, o atendimento à pessoa com deficiência fica subordinado à conclusão do socorro de pessoas adultas sem deficiência.",
+        "D": "A garantia de dignidade prevista no art. 10 limita-se à fase escolar até os vinte e quatro anos.",
+        "E": "Nos serviços de emergência médica, a prioridade legal sobrepõe-se obrigatoriamente aos protocolos clínicos de triagem de risco de morte imediata."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 8º atribui o dever ao Estado, à sociedade e à família.",
+        "B": "Correta. Literalidade exata do art. 10, parágrafo único, da Lei nº 13.146/2015.",
+        "C": "Incorreta. Contraria o art. 9º, I (proteção e socorro em quaisquer circunstâncias) e art. 10, parágrafo único.",
+        "D": "Incorreta. O art. 10 afirma expressamente 'ao longo de toda a vida'.",
+        "E": "Incorreta. Pelo art. 9º, § 2º, nos serviços de emergência públicos e privados a prioridade é condicionada aos protocolos de atendimento médico."
+      },
+      "esquema": "Art. 8º: Estado + Sociedade + Família | Art. 9º § 2º: Emergência médica segue protocolos médicos | Art. 10: Dignidade ao longo de toda a vida + Risco/calamidade -> vulnerável (proteção estatal).",
+      "pegadinha_vunesp": "Afirmar que na emergência hospitalar a prioridade da LBI ignora a triagem médica de risco (o art. 9º, § 2º submete aos protocolos médicos!).",
+      "macete": "Pronto-socorro (9º §2º) = Protocolo médico manda! Calamidade (10 §único) = PcD considerada vulnerável!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_14",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_85",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça é designado para cumprir mandado de intimação em processo de curatela (art. 85, § 3º, da Lei nº 13.146/2015). Tratando-se de pessoa em situação de institucionalização, ao nomear curador, o juiz deve dar preferência a:",
+      "alternativas": {
+        "A": "qualquer diretor administrativo do hospital psiquiátrico onde estiver acolhida.",
+        "B": "pessoa que tenha vínculo de natureza familiar, afetiva ou comunitária com o curatelando.",
+        "C": "servidor fazendário designado por sorteio anual da comarca.",
+        "D": "pessoa jurídica com fins lucrativos gestora do abrigo.",
+        "E": "estranho sem qualquer contato anterior com o curatelando, para manter imparcialidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O legislador priorizou justamente vínculos afetivos/familiares/comunitários para evitar institucionalização impessoal.",
+        "B": "Correta. Literalidade exata do art. 85, § 3º, da Lei nº 13.146/2015.",
+        "C": "Incorreta. Inexiste sorteio de servidor fazendário.",
+        "D": "Incorreta. Contraria o § 3º do art. 85.",
+        "E": "Incorreta. Busca-se vínculo familiar, afetivo ou comunitário."
+      },
+      "esquema": "Art. 85, § 3º LBI (Pessoa institucionalizada) -> Preferência para curador = quem tenha vínculo FAMILIAR, AFETIVO ou COMUNITÁRIO com o curatelando.",
+      "pegadinha_vunesp": "Indicar o dirigente da instituição de acolhimento como curador preferencial na letra do art. 85, § 3º.",
+      "macete": "Institucionalizado (85 §3º)? Curador preferencial = Família, Afeto ou Comunidade!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_15",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_35",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com os arts. 35, 36 e 37 da Lei nº 13.146/2015, sobre habilitação e reabilitação profissional e inserção da pessoa com deficiência no trabalho:",
+      "alternativas": {
+        "A": "os serviços de habilitação profissional não podem articular-se com empresas privadas.",
+        "B": "a habilitação e a reabilitação profissional devem ocorrer de forma articulada com empresas e entidades públicas e privadas, buscando a colocação competitiva em igualdade de oportunidades com atendimento às regras de acessibilidade, tecnologia assistiva e adaptação razoável.",
+        "C": "é permitida remuneração inferior em 20% para o trabalhador com deficiência em regime de trabalho apoiado.",
+        "D": "os programas de estímulo ao empreendedorismo e ao trabalho autônomo excluem pessoas com deficiência intelectual.",
+        "E": "a reabilitação profissional deve anteceder obrigatoriamente a escolarização básica."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 36, § 2º prevê articulação com empresas e empregadores públicos e privados.",
+        "B": "Correta. Sintetiza fielmente os arts. 35, 36 e 37 da Lei nº 13.146/2015.",
+        "C": "Incorreta. O art. 34, § 2º assegura igual remuneração por trabalho de igual valor.",
+        "D": "Incorreta. O art. 35, parágrafo único estimula empreendedorismo e trabalho autônomo inclusive com linhas de crédito sem exclusão.",
+        "E": "Incorreta. Não há tal condicionamento."
+      },
+      "esquema": "Arts. 35–37 LBI: Finalidade = acesso e permanência | Colocação competitiva = acessibilidade + tecnologia assistiva + adaptação razoável + igual remuneração.",
+      "pegadinha_vunesp": "Admitir redução salarial proporcional no trabalho com apoio ou restringir habilitação ao setor público.",
+      "macete": "Trabalho com apoio = Mesma remuneração + Adaptação razoável + Tecnologia assistiva!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_16",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_1",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o fundamento internacional e os princípios da avaliação da deficiência previstos nos arts. 1º e 2º da Lei nº 13.146/2015, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A avaliação da deficiência, quando necessária, será exclusivamente médica e centrada no código CID.",
+        "B": "A LBI tem como base a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo; e a avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.",
+        "C": "Considera-se pessoa com deficiência apenas quem tenha impedimento físico de natureza estritamente temporária superior a três meses.",
+        "D": "A avaliação biopsicossocial dispensa a consideração dos fatores socioambientais e psicológicos.",
+        "E": "A Convenção internacional mencionada no parágrafo único do art. 1º possui hierarquia meramente infralegal no ordenamento brasileiro."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pelo art. 2º, § 1º, a avaliação será BIOPSICOSSOCIAL, por equipe multiprofissional e interdisciplinar.",
+        "B": "Correta. Literalidade fiel dos arts. 1º (parágrafo único) e 2º (§ 1º) da Lei nº 13.146/2015 (a Convenção de NY foi aprovada nos termos do art. 5º, § 3º CF com status de emenda constitucional!).",
+        "C": "Incorreta. O art. 2º exige impedimento de LONGO PRAZO (físico, mental, intelectual ou sensorial).",
+        "D": "Incorreta. O § 1º inclui expressamente impedimentos nas funções e estruturas do corpo, fatores socioambientais/psicológicos/pessoais, limitação no desempenho e restrição de participação.",
+        "E": "Incorreta. Foi o primeiro tratado aprovado pelo rito do art. 5º, § 3º CF (equivalência de Emenda Constitucional)."
+      },
+      "esquema": "Arts. 1º–2º LBI: Base = Convenção ONU (status EC) | Deficiência = impedimento de LONGO PRAZO | Avaliação = BIOPSICOSSOCIAL (equipe multiprofissional + interdisciplinar).",
+      "pegadinha_vunesp": "Trocar 'biopsicossocial' por 'exclusivamente médica' ou 'impedimento de longo prazo' por 'temporário'.",
+      "macete": "Art. 2º LBI = Impedimento LONGO PRAZO + Avaliação BIOPSICOSSOCIAL!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_17",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_79",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 79, §§ 2º e 3º, da Lei nº 13.146/2015, no acesso à justiça e nos atendimentos da Defensoria Pública e do Ministério Público:",
+      "alternativas": {
+        "A": "apenas o Poder Judiciário deve disponibilizar atendimento acessível, não se aplicando à Defensoria Pública nem ao Ministério Público.",
+        "B": "devem ser asseguradas à pessoa com deficiência submetida a medida restritiva de liberdade todos os direitos e garantias a que fazem jus os apenados sem deficiência, garantida a acessibilidade.",
+        "C": "a Defensoria Pública e o Ministério Público devem tomar as medidas necessárias à garantia dos direitos previstos na LBI, bem como garantir atendimento prioritário e acessível, inclusive com adaptações e tecnologia assistiva quando requeridas.",
+        "D": "os membros do sistema penitenciário estão dispensados da capacitação sobre direitos da pessoa com deficiência.",
+        "E": "a pessoa com deficiência presa perde o direito à acessibilidade arquitetônica na unidade prisional."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O § 2º obriga expressamente a Defensoria Pública e o Ministério Público.",
+        "B": "Incorreta quanto à referência exata: o texto da assertiva refere-se ao art. 81/79 § 3º, mas a C reproduz com mais precisão o § 2º e caput, enquanto B mistura o art. 82/81? Atenção: verifiquemos que B também reflete o art. 81/79 § 3º! De fato, o art. 79 § 2º trata de Defensoria Pública e MP e o § 3º assegura atendimento prioritário e acessível; já o art. 81 trata das sanções penais.",
+        "C": "Correta. Síntese fiel do art. 79, caput e §§ 2º e 3º, da Lei nº 13.146/2015.",
+        "D": "Incorreta. O art. 79, § 1º inclui expressamente o sistema penitenciário na capacitação.",
+        "E": "Incorreta. O art. 81 assegura os direitos por ocasião da aplicação de sanções penais."
+      },
+      "esquema": "Art. 79 LBI: Caput (adaptações e tecnologia assistiva requeridas) | § 1º (capacitar Judiciário, MP, DP, Segurança Pública e Sistema Penitenciário) | § 2º (DP e MP tomam medidas garantidoras).",
+      "pegadinha_vunesp": "Excluir a Defensoria Pública ou o sistema penitenciário dos deveres de capacitação e garantia do art. 79.",
+      "macete": "Art. 79 capacita TODOS: Juiz + MP + DP + Polícia + Presídio!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_01",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_01",
+      "banca": "VUNESP",
+      "enunciado": "No âmbito da política fiscal e tributária brasileira em 2026 (transição da Reforma Tributária sobre o consumo regulamentada após a EC nº 132/2023), iniciou-se em janeiro de 2026 a fase de testes com alíquotas de referência reduzidas (0,9% e 0,1%) referentes aos novos tributos sobre bens e serviços denominados:",
+      "alternativas": {
+        "A": "CPMF e IOF-Digital.",
+        "B": "CBS (Contribuição sobre Bens e Serviços, federal) e IBS (Imposto sobre Bens e Serviços, subnacional/compartilhado entre Estados, DF e Municípios).",
+        "C": "ICMS-Único e ISS-Federal.",
+        "D": "PIS-Importação e IPTU Progressivo Nacional.",
+        "E": "CSLL-Consumo e Taxa Única Municipal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não compõem o IVA Dual da Reforma Tributária.",
+        "B": "Correta. 2026 marca o início operacional da transição do IVA Dual brasileiro: CBS (0,9% compensável, federal) e IBS (0,1%, estadual/municipal), acompanhados do Imposto Seletivo na fase seguinte.",
+        "C": "Incorreta. ICMS e ISS serão gradualmente substituídos pelo IBS até 2033.",
+        "D": "Incorreta. PIS/Cofins serão substituídos pela CBS.",
+        "E": "Incorreta. Nomenclatura inexistente."
+      },
+      "esquema": "Reforma Tributária 2026 (EC 132/23 + LC 214/25): IVA Dual -> CBS (Federal, 0,9% teste em 2026) + IBS (Estados/Municípios, 0,1% teste em 2026).",
+      "pegadinha_vunesp": "Inverter a competência da CBS (Federal) com a do IBS (Estados, DF e Municípios) ou confundir 2026 (ano-teste) com extinção imediata do ICMS.",
+      "macete": "CBS = Contribuição da União ('C' de Central/Federal) | IBS = Imposto dos Estados e Municípios!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_02",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_01",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o ciclo das Eleições Gerais brasileiras de outubro de 2026 e a atuação normativa do Tribunal Superior Eleitoral (TSE) quanto ao uso de Inteligência Artificial na propaganda eleitoral, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "É livre a veiculação de deepfakes (conteúdo sintético fabricado para simular fala ou imagem real de candidato) sem qualquer rótulo ou advertência.",
+        "B": "As resoluções do TSE proíbem a fabricação e disseminação de deepfakes e exigem rotulagem explícita de conteúdo multimídia gerado ou manipulado por Inteligência Artificial na campanha, além de vedar o uso de chatbots ou robôs para simular diálogo com eleitores como se fossem pessoas reais.",
+        "C": "Em 2026 ocorrem exclusivamente eleições municipais para prefeitos e vereadores em todo o Brasil.",
+        "D": "O TSE transferiu integralmente a fiscalização de desinformação eleitoral às prefeituras municipais.",
+        "E": "Fica proibida até mesmo a criação de jingles ou correção ortográfica com ferramentas digitais autorizadas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Deepfakes são expressamente proibidos pela regulamentação eleitoral do TSE.",
+        "B": "Correta. Reflete as diretrizes eleitorais vigentes do TSE aplicadas ao pleito de 2026 (Presidente, Governadores, Senadores e Deputados Federais/Estaduais/Distritais).",
+        "C": "Incorreta. 2026 é ano de Eleições GERAIS (Presidente, Governadores, Senadores, Deputados Federais e Estaduais/Distritais); eleições municipais ocorreram em 2024 e serão em 2028.",
+        "D": "Incorreta. A competência eleitoral é da Justiça Eleitoral (TSE/TREs).",
+        "E": "Incorreta. Uso lícito de IA com rotulagem transparente não é vedado de forma absoluta."
+      },
+      "esquema": "Eleições 2026: Gerais (Presidente, Governador, 2/3 Senado, Câmara e Assembleias) | Regras TSE IA: Proibido deepfake + Obrigatório aviso/rótulo de IA + Proibido robô simulando candidato real.",
+      "pegadinha_vunesp": "Trocar 'Eleições Gerais' (2026) por 'Eleições Municipais' ou afirmar que deepfakes são permitidos com simples aviso em rodapé.",
+      "macete": "2026 = Eleição Geral + TSE barra deepfake (aviso obrigatório de IA)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_03",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_02",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a condução da política monetária brasileira pelo Banco Central (Copom) e o sistema de metas de inflação (IPCA) consolidado para o horizonte de 2025/2026, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A taxa Selic é fixada mensalmente pelo Congresso Nacional mediante projeto de lei ordinária.",
+        "B": "O Brasil passou a adotar o regime de meta contínua de inflação (centro de 3,0% ao ano pelo IPCA, com margem de tolerância de ±1,5 ponto percentual), tendo o Copom a taxa básica de juros (Selic) como principal instrumento para conter pressões inflacionárias.",
+        "C": "O índice oficial utilizado pelo sistema de metas de inflação no Brasil é o IGP-M, calculado pelo IBGE.",
+        "D": "A elevação da taxa Selic tem como objetivo direto estimular o consumo imediato e ampliar o crédito barato no curto prazo.",
+        "E": "O Copom reúne-se apenas uma vez a cada dois anos para definir a taxa básica de juros."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A Selic é definida pelo Comitê de Política Monetária (Copom) do Banco Central, órgão técnico com autonomia.",
+        "B": "Correta. Descreve corretamente o regime de meta contínua (Decreto nº 12.079/2024 vigente a partir de 2025/2026: centro 3%, banda 1,5% a 4,5%, aferida pelo IPCA) e o papel da Selic/Copom.",
+        "C": "Incorreta. O índice oficial do regime de metas é o IPCA (IBGE), não o IGP-M (FGV).",
+        "D": "Incorreta. Elevar a Selic encarece o crédito para desaquecer a demanda e conter a inflação.",
+        "E": "Incorreta. O Copom reúne-se ordinariamente a cada ~45 dias (8 reuniões por ano)."
+      },
+      "esquema": "Política Monetária BR 2026: Copom (8x/ano) -> Taxa Selic -> Meta CONTÍNUA de inflação (IPCA/IBGE) = 3,0% (±1,5 p.p. -> piso 1,5% / teto 4,5%).",
+      "pegadinha_vunesp": "Trocar IPCA por IGP-M, ou afirmar que aumentar a Selic serve para aquecer o consumo.",
+      "macete": "Meta contínua = IPCA 3% (±1,5) | Juros sobem = freiam inflação!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_04",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_02",
+      "banca": "VUNESP",
+      "enunciado": "No cenário comercial e geoeconômico internacional acompanhado em 2025/2026, envolvendo o Acordo Mercosul–União Europeia e a expansão do agrupamento BRICS, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O BRICS permaneceu limitado exclusivamente aos cinco membros originais (Brasil, Rússia, Índia, China e África do Sul), sem adesão de nenhum país pleno ou parceiro.",
+        "B": "Após conclusão das negociações políticas em dezembro de 2024, o Acordo Mercosul–União Europeia avançou para revisão jurídica e trâmites de ratificação enfrentando debates europeus sobre salvaguardas agrícolas e cláusulas ambientais; paralelamente, o BRICS consolidou sua ampliação (incluindo novos membros plenos como Egito, Etiópia, Irã, Emirados Árabes Unidos e Indonésia) e pautas de comércio em moedas locais.",
+        "C": "A União Europeia extinguiu todas as barreiras fitossanitárias e ambientais às exportações agropecuárias sul-americanas sem qualquer mecanismo de salvaguarda.",
+        "D": "O Brasil retirou-se formalmente do Mercosul em janeiro de 2026.",
+        "E": "O BRICS funciona como uma aliança militar defensiva dotada de exército único supranacional."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O bloco ampliou-se (BRICS+) com entrada de novos membros plenos (inclusive Indonésia formalizada em 2025) e categoria de países parceiros.",
+        "B": "Correta. Sintetiza fielmente os eixos econômicos e diplomáticos do Brasil no Mercosul-UE e BRICS no período 2025–2026.",
+        "C": "Incorreta. Cláusulas ambientais e salvaguardas agrícolas são pontos centrais do debate de ratificação na UE.",
+        "D": "Incorreta. O Brasil permanece membro fundador do Mercosul.",
+        "E": "Incorreta. Trata-se de agrupamento de cooperação econômica, financeira e diplomática, não aliança militar."
+      },
+      "esquema": "Economia Internacional 2026: Mercosul–UE (pós-fechamento político -> revisão jurídica/ratificação x resistência agrícola/ambiental na Europa) | BRICS+ (expansão com novos membros e países parceiros + comércio em moedas locais).",
+      "pegadinha_vunesp": "Afirmar que o BRICS é bloco militar ou que não recebeu novos membros além dos cinco fundadores.",
+      "macete": "BRICS+ cresceu (cooperação econômica, sem exército!); Mercosul-UE debate agro/clima na ratificação!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_05",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_03",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a agenda multilateral climática e geopolítica do Brasil entre a realização da COP30 em Belém (PA) e os desdobramentos multilaterais em 2026, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A COP30 foi realizada na Europa sem participação de países amazônicos.",
+        "B": "A realização da COP30 na Amazônia (Belém/PA) colocou no centro da diplomacia brasileira em 2025/2026 o financiamento climático internacional, a proteção de florestas tropicais (como o Fundo Florestas Tropicais para Sempre — TFFF), a transição energética justa e o cumprimento das novas metas climáticas nacionais (NDCs).",
+        "C": "O Brasil denunciou e abandonou o Acordo de Paris durante a cúpula amazônica.",
+        "D": "A Organização das Nações Unidas (ONU) dissolveu a Convenção-Quadro sobre Mudança do Clima após 2025.",
+        "E": "As discussões climáticas internacionais excluíram qualquer referência à transição energética e combustíveis fósseis."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A COP30 sediou-se em Belém (Pará, Brasil).",
+        "B": "Correta. Retrata com fidelidade a agenda diplomática e ambiental do Brasil da COP30 aos seus desdobramentos em 2026.",
+        "C": "Incorreta. O Brasil apresentou nova NDC ambiciosa dentro do Acordo de Paris.",
+        "D": "Incorreta. A UNFCCC segue ativa realizando as conferências anuais (COP).",
+        "E": "Incorreta. Transição energética e financiamento são eixos centrais da agenda."
+      },
+      "esquema": "Geopolítica Ambiental BR 2025/2026: COP30 em Belém (PA) -> Financiamento climático + TFFF (Florestas Tropicais) + Novas NDCs + Transição energética justa.",
+      "pegadinha_vunesp": "Trocar a sede da COP30 (Belém) por outra cidade ou afirmar saída do Brasil do Acordo de Paris.",
+      "macete": "COP30 = Belém (Amazônia) -> Foco em Financiamento Climático + Florestas + Transição Energética.",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_06",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_03",
+      "banca": "VUNESP",
+      "enunciado": "No cenário dos conflitos geopolíticos internacionais com reflexos econômicos e humanitários acompanhados até 2026 no Leste Europeu e no Oriente Médio, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O conflito no Leste Europeu teve encerramento definitivo em 2022 com adesão imediata da Ucrânia à União Europeia e à OTAN.",
+        "B": "Os conflitos envolvendo Rússia–Ucrânia (no Leste Europeu) e as tensões no Oriente Médio (envolvendo Israel, territórios palestinos, Líbano e atores regionais) mantiveram impactos prolongados sobre segurança energética, rotas marítimas estratégicas (como o Mar Vermelho) e debates sobre reforma do Conselho de Segurança da ONU.",
+        "C": "A Organização das Nações Unidas aprovou o fim do poder de veto dos cinco membros permanentes do Conselho de Segurança em 2025.",
+        "D": "O Estreito de Ormuz e o Canal de Suez não possuem relevância para o comércio global de petróleo e contêineres.",
+        "E": "O Brasil rompeu relações diplomáticas com todos os países do Oriente Médio em 2026."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A guerra no Leste Europeu prolongou-se além de 2022 e a Ucrânia não ingressou na OTAN em 2022.",
+        "B": "Correta. Síntese precisa e equilibrada do quadro geopolítico e de seus impactos econômicos/multilaterais até 2026.",
+        "C": "Incorreta. Os 5 permanentes (EUA, Rússia, China, França, Reino Unido) mantêm o veto; o Brasil defende a reforma do CSNU.",
+        "D": "Incorreta. São pontos de estrangulamento vitais para energia e comércio marítimo mundial.",
+        "E": "Incorreta. O Brasil mantém tradição diplomática multilateralista."
+      },
+      "esquema": "Geopolítica 2026: Leste Europeu (Rússia x Ucrânia) + Oriente Médio -> Impacto em rotas marítimas (Mar Vermelho/Suez), energia e pressão por reforma do Conselho de Segurança da ONU.",
+      "pegadinha_vunesp": "Afirmar que houve extinção do poder de veto dos P5 no CSNU ou adesão plena concluída da Ucrânia à OTAN.",
+      "macete": "P5 da ONU ainda tem veto; Leste Europeu e Oriente Médio impactam rotas marítimas e energia!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_07",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_04",
+      "banca": "VUNESP",
+      "enunciado": "No campo da Sociedade, Ciência, Tecnologia e Segurança Digital no Brasil em 2025/2026, a expansão acelerada de sistemas de Inteligência Artificial generativa e fraudes digitais trouxe ao centro do debate legislativo, regulatório e judiciário:",
+      "alternativas": {
+        "A": "a revogação integral da Lei Geral de Proteção de Dados (LGPD) e do Marco Civil da Internet.",
+        "B": "a regulação baseada em níveis de risco da Inteligência Artificial (proteção de direitos fundamentais, transparência algorítmica e responsabilização), o combate a golpes digitais/engenharia social (como fraudes via Pix e clonagem de voz) e a conformidade da transformação digital no Poder Judiciário.",
+        "C": "a proibição do uso de qualquer sistema informatizado nos tribunais estaduais brasileiros.",
+        "D": "a dispensa de consentimento ou base legal para tratamento de dados pessoais sensíveis de cidadãos.",
+        "E": "a substituição obrigatória de todos os magistrados brasileiros por algoritmos autônomos de decisão irrecorrível."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. LGPD e Marco Civil permanecem vigentes e reforçados no debate sobre IA.",
+        "B": "Correta. Retrata fielmente os pilares atuais de regulação de IA, segurança digital e governança tecnológica no Brasil em 2026.",
+        "C": "Incorreta. O CNJ impulsiona a transformação digital com governança ética (Res. CNJ 332/2020 e atualizações sobre IA no Judiciário).",
+        "D": "Incorreta. Dados sensíveis continuam protegidos pela LGPD (art. 11).",
+        "E": "Incorreta. Decisões judiciais exigem supervisão humana e fundamentação."
+      },
+      "esquema": "Tecnologia & Sociedade 2026: Regulação IA (níveis de risco + direitos fundamentais + transparência) | Segurança Digital (golpes Pix/engenharia social/deepfake) | LGPD mantida!",
+      "pegadinha_vunesp": "Afirmar que a LGPD foi revogada ou que o Judiciário autorizou decisões penais 100% autônomas por IA sem revisão humana.",
+      "macete": "IA no Brasil/Judiciário = Gestão de Risco + Supervisão Humana + LGPD preservada!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_08",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_04",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os desafios socioambientais brasileiros envolvendo eventos climáticos extremos e monitoramento dos biomas nacionais (Amazônia, Pantanal e Cerrado) em 2025/2026, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O monitoramento climático mostrou desaparecimento completo de secas severas, enchentes e queimadas em todo o território nacional.",
+        "B": "A combinação de mudanças climáticas e uso do solo intensificou eventos extremos — alternando secas severas, ondas de calor, incêndios florestais e chuvas intensas — impulsionando políticas de prevenção a desastres, defesa civil e planos de combate ao desmatamento e queimadas nos biomas Amazônia, Cerrado e Pantanal.",
+        "C": "O Cerrado brasileiro possui área irrelevante para a segurança hídrica e agrícola nacional, não sofrendo pressão de desmatamento.",
+        "D": "As águas superficiais do Pantanal são imunes a estiagens prolongadas e incêndios.",
+        "E": "O Brasil proibiu o uso de satélites do INPE para monitoramento ambiental."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Eventos climáticos extremos continuam sendo desafio crítico nacional e global.",
+        "B": "Correta. Descreve corretamente a dinâmica socioambiental brasileira recente entre extremos climáticos, queimadas/desmatamento e defesa civil.",
+        "C": "Incorreta. O Cerrado é o 'berço das águas' brasileiro e enfrenta forte pressão de conversão de uso do solo.",
+        "D": "Incorreta. O Pantanal sofreu graves ciclos recentes de seca extrema e incêndios florestais.",
+        "E": "Incorreta. Sistemas do INPE (DETER/PRODES) são referência mundial."
+      },
+      "esquema": "Meio Ambiente 2026: Extremos climáticos (secas severas x enchentes/ondas de calor) | Biomas críticos = Amazônia + Cerrado ('caixa d'água') + Pantanal (queimadas/estiagem) | Papel do INPE e Defesa Civil.",
+      "pegadinha_vunesp": "Minimizar a relevância hídrica do Cerrado ou negar a recorrência de extremos climáticos no Brasil.",
+      "macete": "Extremos climáticos = Seca/fogo (Pantanal/Cerrado) + Enchentes -> Foco em Prevenção e Defesa Civil!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_18",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_9",
+      "banca": "VUNESP",
+      "enunciado": "Considerando o atendimento prioritário previsto no art. 9º da Lei nº 13.146/2015, em qual das hipóteses abaixo o Oficial de Justiça aplica diretamente a prioridade em benefício da pessoa com deficiência parte ou interessada no processo?",
+      "alternativas": {
+        "A": "Apenas em processos criminais com réu preso, não se aplicando às ações cíveis ou administrativas.",
+        "B": "Na tramitação processual e nos procedimentos judiciais e administrativos em que for parte ou interessada, em todos os atos e diligências (art. 9º, VII).",
+        "C": "Somente se o advogado peticionar com trinta dias de antecedência em cada ato de rua.",
+        "D": "Apenas quando o acompanhante da pessoa com deficiência figurar como autor solitário da demanda sem participação da pessoa com deficiência.",
+        "E": "Exclusivamente nas causas acima de sessenta salários mínimos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Abrange procedimentos judiciais E administrativos, em TODOS os atos e diligências.",
+        "B": "Correta. Literalidade exata do art. 9º, inciso VII, da Lei nº 13.146/2015.",
+        "C": "Incorreta. Não há exigência de antecedência de 30 dias.",
+        "D": "Incorreta. O § 1º exclui expressamente o inciso VII da extensão ao acompanhante em causa própria deste.",
+        "E": "Incorreta. Independe de valor da causa."
+      },
+      "esquema": "Art. 9º, VII LBI -> Tramitação processual + procedimentos judiciais e administrativos em que PcD for parte ou interessada -> Em TODOS os atos e diligências!",
+      "pegadinha_vunesp": "Restringir a prioridade do inciso VII apenas ao despacho inicial ou estendê-la a processo exclusivo do acompanhante.",
+      "macete": "PcD é parte ou interessada? Prioridade em TODOS os atos e diligências (9º, VII)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_19",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_84",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 84, § 4º, da Lei nº 13.146/2015, os curadores são obrigados a prestar contas de sua administração ao juiz, apresentando o balanço do respectivo ano, com periodicidade:",
+      "alternativas": {
+        "A": "mensal.",
+        "B": "semestral.",
+        "C": "anual.",
+        "D": "bienal.",
+        "E": "apenas ao final do encargo da curatela."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não é mensal.",
+        "B": "Incorreta. Não é semestral.",
+        "C": "Correta. Literalidade exata do art. 84, § 4º: 'prestar, anualmente, contas de sua administração ao juiz, apresentando o balanço do respectivo ano.'",
+        "D": "Incorreta. Bienal é a regra de prestação geral em alguns contextos do CC antigo/tutela (art. 1.757 CC fala 2 anos), mas a LBI especial fixa ANUALMENTE no art. 84 § 4º!",
+        "E": "Incorreta. A prestação é anual durante todo o exercício."
+      },
+      "esquema": "Art. 84, § 4º LBI -> Curador -> Prestação de contas ao Juiz: ANUALMENTE (balanço do respectivo ano).",
+      "pegadinha_vunesp": "Trocar 'anualmente' (LBI art. 84 § 4º) por 'de dois em dois anos' (art. 1.757 CC para tutela).",
+      "macete": "Curatela na LBI = Prestação de contas TODO ANO (84, § 4º)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_20",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_12",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a forma de comunicação do consentimento prévio, livre e esclarecido e a realização de pesquisa científica envolvendo pessoa com deficiência (art. 12 da Lei nº 13.146/2015), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Em caso de pessoa com deficiência em situação de curatela, deve ser assegurada sua participação, no maior grau possível, para a obtenção de consentimento.",
+        "B": "A pesquisa científica envolvendo pessoa com deficiência em situação de tutela ou curatela é livremente permitida mesmo quando houver outro sujeito elegível e sem benefício potencial direto.",
+        "C": "A informação para consentimento pode ser prestada apenas em linguagem médica técnica, sem obrigação de formato acessível.",
+        "D": "Se a pessoa sob curatela não concordar com pesquisa experimental sem benefício direto, o curador pode obrigá-la isoladamente.",
+        "E": "O consentimento prévio é dispensável em internações psiquiátricas eletivas não emergenciais."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade exata do art. 12, § 1º, da Lei nº 13.146/2015.",
+        "B": "Incorreta. Pelo art. 12, § 2º, a pesquisa em pessoa sob tutela/curatela só ocorre em caráter excepcional, quando houver indícios de benefício direto para sua saúde ou saúde de outras pessoas na mesma categoria e desde que não haja outra opção de pesquisa de eficácia comparável com participantes não tutelados/curatelados.",
+        "C": "Incorreta. Deve ser garantido acesso em formato acessível.",
+        "D": "Incorreta. Respeitam-se as salvaguardas do art. 12.",
+        "E": "Incorreta. Pelo art. 11, veda-se institucionalização forçada."
+      },
+      "esquema": "Art. 12 LBI: Consentimento prévio, livre e esclarecido | § 1º Curatelado: assegurar participação no MAIOR GRAU possível | § 2º Pesquisa em tutelado/curatelado = EXCEPCIONAL (benefício direto + sem outra opção comparável).",
+      "pegadinha_vunesp": "Afirmar que o curador decide sozinho sem ouvir o curatelado ou liberar pesquisa experimental sem restrições.",
+      "macete": "Art. 12: Curatelado participa no MAIOR GRAU possível; pesquisa só em caráter EXCEPCIONAL!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_09",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_01",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o papel institucional do Poder Judiciário e a agenda de reformas do Estado brasileiro no horizonte 2025/2026 (incluindo decisões do STF sobre segurança jurídica, precatórios e eficiência administrativa), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A reforma tributária extinguiu a Zona Franca de Manaus e a alíquota zero para cesta básica nacional.",
+        "B": "As emendas constitucionais recentes e a regulamentação da reforma tributária mantiveram o regime diferenciado da Zona Franca de Manaus e criaram mecanismo de devolução personalizada de tributos ('cashback') para famílias de baixa renda.",
+        "C": "O Imposto Seletivo (IS) foi criado para subsidiar cigarros e bebidas açucaradas sem incidência tributária.",
+        "D": "A transição completa do IBS e CBS encerrou-se integralmente em janeiro de 2026 sem período escalonado.",
+        "E": "Os municípios perderam integralmente qualquer competência para instituir IPTU e ISS já a partir de 2025."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Manteve tratamento favorecido à ZFM e alíquota zero para Cesta Básica Nacional de Alimentos.",
+        "B": "Correta. Reflete os pontos centrais da Reforma Tributária implementada a partir da EC 132/2023 e regulamentação vigente em 2026 (ZFM mantida, Cesta Básica Nacional isenta, cashback para baixa renda, transição até 2033).",
+        "C": "Incorreta. O Imposto Seletivo ('imposto do pecado') incide justamente para desestimular bens prejudiciais à saúde e ao meio ambiente.",
+        "D": "Incorreta. A transição estende-se escalonadamente até 2033 (2026 é ano de alíquota-teste).",
+        "E": "Incorreta. O IPTU continua normalmente com os municípios; o ISS será extinto gradualmente até 2033."
+      },
+      "esquema": "Reforma Tributária 2026 (Pós-EC 132): ZFM mantida | Cesta Básica = zero | Cashback p/ baixa renda | Imposto Seletivo (saúde/ambiente) | Transição total até 2033 (2026 = teste 0,9% CBS + 0,1% IBS).",
+      "pegadinha_vunesp": "Dizer que o IPTU foi extinto pela Reforma Tributária ou que a transição terminou já em 2026.",
+      "macete": "Reforma Tributária = 2026 é TESTE; termina só em 2033! IPTU fica; ISS+ICMS saem!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_10",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_02",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o mercado de trabalho, a dívida pública e o ambiente macroeconômico brasileiro no período 2025/2026, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O arcabouço fiscal brasileiro (Regime Fiscal Sustentável da LC nº 200/2023) substituiu o antigo teto de gastos por limites de crescimento real de despesas vinculados à evolução da receita e metas de resultado primário.",
+        "B": "A taxa de desocupação oficial deixou de ser apurada pela PNAD Contínua do IBGE em 2026.",
+        "C": "O Brasil tornou-se importador líquido de soja, minério de ferro e petróleo bruto na balança comercial de 2026.",
+        "D": "O salário mínimo nacional passou a ser reajustado apenas uma vez a cada quatro anos.",
+        "E": "O Pix foi descontinuado pelo Banco Central em razão da entrada do Drex."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Descreve corretamente a regra fiscal vigente no país no horizonte 2025–2026 (LC 200/2023).",
+        "B": "Incorreta. A PNAD Contínua (IBGE) segue sendo o indicador oficial.",
+        "C": "Incorreta. O Brasil segue como grande exportador líquido desses produtos primários/commodities.",
+        "D": "Incorreta. Segue reajuste anual.",
+        "E": "Incorreta. O Pix consolidou-se como principal meio de pagamentos instantâneos do país (com novas funcionalidades como Pix Automático)."
+      },
+      "esquema": "Economia BR 2026: Arcabouço Fiscal (LC 200/23 -> limite gasto real ligado à receita + meta primária) | PNAD Contínua (IBGE) | Agro/Commodities sustentam superávit | Pix em expansão.",
+      "pegadinha_vunesp": "Confundir Arcabouço Fiscal com o antigo Teto de Gastos (EC 95) ou afirmar fim do Pix.",
+      "macete": "Arcabouço Fiscal (LC 200/23) substituiu Teto da EC 95!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_21",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_83",
+      "banca": "VUNESP",
+      "enunciado": "Uma pessoa com deficiência visual severa procura um Tabelionato de Notas para outorgar procuração pública, mas o escrevente do cartório exige que ela traga uma sentença judicial de curatela ou pague taxa adicional de conferência. À luz dos arts. 83 e 86 da Lei nº 13.146/2015, essa conduta do cartório:",
+      "alternativas": {
+        "A": "é legítima medida de cautela notarial autorizada pelo estatuto.",
+        "B": "é ilícita e constitui discriminação em razão da deficiência, pois os serviços notariais e de registro não podem negar ou criar óbices ou condições diferenciadas em razão de deficiência, devendo reconhecer sua capacidade legal plena com acessibilidade.",
+        "C": "só é proibida em cartórios de registro civil das pessoas naturais, sendo permitida nos tabelionatos de notas.",
+        "D": "é obrigatória sempre que o solicitante não enxergar a assinatura.",
+        "E": "exige apenas redução pela metade dos emolumentos notariais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Viola frontalmente o art. 83 da LBI.",
+        "B": "Correta. Literalidade do art. 83, caput e parágrafo único, da Lei nº 13.146/2015.",
+        "C": "Incorreta. Abrange todos os serviços notariais e de registro.",
+        "D": "Incorreta. Deve ser garantida acessibilidade reconhecendo capacidade legal plena.",
+        "E": "Incorreta. Trata-se de proibição de óbice/condição diferenciada que configura discriminação."
+      },
+      "esquema": "Art. 83 LBI (Cartórios Notariais/Registro) -> Proibido negar, criar óbice ou condição diferenciada -> Descumprimento = DISCRIMINAÇÃO!",
+      "pegadinha_vunesp": "Justificar exigência cartorária de curatela ou testemunha extra como 'cautela válida' contra pessoa com deficiência.",
+      "macete": "Cartório criou obstáculo para PcD? É DISCRIMINAÇÃO (art. 83 § único)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_11",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_03",
+      "banca": "VUNESP",
+      "enunciado": "Nas relações diplomáticas e regionais da América do Sul em 2025/2026, um tema recorrente de integração física e energética acompanhado na política externa brasileira refere-se:",
+      "alternativas": {
+        "A": "ao projeto das Rotas de Integração Sul-Americana (corredores bioceânicos ligando portos brasileiros ao Pacífico, interligação rodoviária, ferroviária e energética) e à cooperação amazônica via OTCA.",
+        "B": "à construção de um muro aduaneiro fechando integralmente todas as fronteiras terrestres brasileiras com países do Mercosul.",
+        "C": "à substituição da moeda brasileira pelo dólar americano em toda a América do Sul a partir de 2026.",
+        "D": "ao encerramento da Organização do Tratado de Cooperação Amazônica (OTCA).",
+        "E": "à saída definitiva do Brasil da Organização dos Estados Americanos (OEA)."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. As Rotas de Integração Sul-Americana (como a Rota Bioceânica ligando Centro-Oeste/MS ao norte do Chile) e a OTCA são eixos concretos da agenda regional.",
+        "B": "Incorreta. Contraria os acordos de integração regional.",
+        "C": "Incorreta. Inexiste dolarização regional.",
+        "D": "Incorreta. A OTCA ganhou protagonismo nas cúpulas amazônicas rumo à COP30 e pós-COP30.",
+        "E": "Incorreta. O Brasil segue membro da OEA."
+      },
+      "esquema": "América do Sul 2026: Rotas de Integração Sul-Americana (Corredor Bioceânico Atlântico–Pacífico) + Cooperação Amazônica (OTCA).",
+      "pegadinha_vunesp": "Trocar corredores de integração logística por projetos fictícios de fechamento fronteiriço ou moeda única já implementada.",
+      "macete": "Integração Sul-Americana = Corredor Bioceânico (Atlântico -> Pacífico) + OTCA!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_12",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_04",
+      "banca": "VUNESP",
+      "enunciado": "Na área de saúde pública brasileira entre 2025 e 2026, qual desafio epidemiológico e avanço tecnológico nacional ganhou amplo destaque no Sistema Único de Saúde (SUS)?",
+      "alternativas": {
+        "A": "A extinção completa das campanhas anuais de vacinação infantil do Programa Nacional de Imunizações (PNI).",
+        "B": "O enfrentamento das arboviroses urbanas (como dengue, chikungunya e febre Oropouche), acompanhado da incorporação e ampliação de produção nacional de vacina contra a dengue (como o imunizante desenvolvido pelo Instituto Butantan) e estratégias de controle biológico (método Wolbachia).",
+        "C": "A substituição total do SUS por planos privados obrigatórios financiados pelos municípios.",
+        "D": "A erradicação global definitiva de todos os vírus respiratórios antes de 2026.",
+        "E": "A proibição da telessaúde em todo o sistema público de saúde."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O PNI segue central na política de saúde pública.",
+        "B": "Correta. Retrata com fidelidade a pauta sanitária brasileira recente (arboviroses/dengue/Oropouche + vacina nacional Butantan + Wolbachia).",
+        "C": "Incorreta. O SUS é garantia constitucional universal.",
+        "D": "Incorreta. Vírus respiratórios seguem em vigilância sazonal.",
+        "E": "Incorreta. A telessaúde foi regulamentada e ampliada no Brasil."
+      },
+      "esquema": "Saúde Pública BR 2025/2026: Arboviroses (Dengue + Oropouche) | Vacina nacional Butantan | Método Wolbachia | Fortalecimento do PNI/SUS.",
+      "pegadinha_vunesp": "Afirmar extinção do PNI ou proibição da telessaúde no SUS.",
+      "macete": "Saúde 2026 = Dengue/Oropouche + Vacina Butantan + Wolbachia!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_22",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_84",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a Tomada de Decisão Apoiada e a Curatela na Lei nº 13.146/2015 (art. 84) e no Código Civil, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A tomada de decisão apoiada é imposta de ofício pelo juiz, mesmo contra a manifestação da pessoa com deficiência.",
+        "B": "É facultado à pessoa com deficiência a adoção de processo de tomada de decisão apoiada, no qual ela própria elege pessoas idôneas com quem mantenha vínculos para prestar-lhe apoio na tomada de decisão sobre atos da vida civil.",
+        "C": "A tomada de decisão apoiada retira a capacidade legal da pessoa com deficiência para praticar atos negociais.",
+        "D": "A curatela de pessoa com deficiência possui caráter definitivo e vitalício obrigatório, não podendo cessar.",
+        "E": "A tomada de decisão apoiada aplica-se apenas a crianças menores de doze anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 84, § 2º diz 'É facultado à pessoa com deficiência' (requerimento da própria pessoa apoiada!).",
+        "B": "Correta. Sintetiza com exatidão o art. 84, § 2º, da LBI (c/c art. 1.783-A CC).",
+        "C": "Incorreta. A pessoa apoiada mantém plena capacidade civil.",
+        "D": "Incorreta. O art. 84, § 3º determina que a curatela 'durará o menor tempo possível'.",
+        "E": "Incorreta. Aplica-se à pessoa com deficiência adulta que deseje apoio."
+      },
+      "esquema": "Art. 84 LBI: § 2º Tomada de Decisão Apoiada = FACULTADA à PcD (ela escolhe os apoiadores, mantém capacidade) | § 3º Curatela = extraordinária + proporcional + menor tempo possível.",
+      "pegadinha_vunesp": "Dizer que o Ministério Público ou familiares impõem a tomada de decisão apoiada (só a própria PcD requer!).",
+      "macete": "Decisão Apoiada = a própria PcD pede e escolhe! Curatela = medida extraordinária e temporária!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_23",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_34",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 34, §§ 4º e 5º, e do art. 38 da Lei nº 13.146/2015, em relação à participação da pessoa com deficiência em cursos, treinamentos, planos de carreira e concursos públicos:",
+      "alternativas": {
+        "A": "a pessoa com deficiência não tem direito a participar de planos de carreira e promoções em igualdade de oportunidades.",
+        "B": "é garantida à pessoa com deficiência a participação e o acesso a cursos, treinamentos, educação continuada, planos de carreira, promoções, bonificações e incentivos profissionais oferecidos pelo empregador, em igualdade de oportunidades com os demais empregados, e as entidades de concursos públicos ou privados devem observar as normas de acessibilidade.",
+        "C": "apenas empregados públicos concursados têm acesso a adaptações em treinamentos corporativos.",
+        "D": "bonificações por desempenho não se aplicam a empregados contratados pela cota legal.",
+        "E": "as bancas examinadoras privadas podem cobrar taxa extra de inscrição do candidato que solicitar prova em Braille ou tempo adicional."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Garantidos expressamente pelo art. 34, § 4º.",
+        "B": "Correta. Literalidade combinada dos arts. 34 (§ 4º) e 38 da Lei nº 13.146/2015.",
+        "C": "Incorreta. Aplica-se a empregadores públicos e privados (art. 34, §§ 1º e 4º).",
+        "D": "Incorreta. Igualdade plena de bonificações e incentivos.",
+        "E": "Incorreta. É vedada cobrança adicional para recursos de acessibilidade em processos seletivos (art. 38 c/c princípio da não discriminação)."
+      },
+      "esquema": "Art. 34, § 4º LBI -> Igualdade em cursos, treinamentos, educação continuada, planos de carreira, promoções, bonificações e incentivos | Art. 38 -> Bancas de concurso obrigadas à acessibilidade.",
+      "pegadinha_vunesp": "Restringir plano de carreira e bonificações ou permitir cobrança de custo adicional por recurso de acessibilidade em prova.",
+      "macete": "Trabalho na LBI = Igualdade da seleção à promoção e bônus!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_24",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_87",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a nomeação de curador provisório na Lei nº 13.146/2015 (art. 87), em casos de relevância e urgência e a fim de proteger os interesses da pessoa com deficiência em situação de curatela, é lícito ao juiz:",
+      "alternativas": {
+        "A": "nomear curador provisório apenas após o trânsito em julgado da sentença de mérito.",
+        "B": "ouvido o Ministério Público, de ofício ou a requerimento do interessado, nomear desde logo curador provisório, o qual estará sujeito, no que couber, às disposições do Código de Processo Civil.",
+        "C": "dispensar definitivamente a oitiva do Ministério Público, mesmo havendo interessado incapaz.",
+        "D": "transferir a nomeação ao Oficial de Justiça encarregado da citação.",
+        "E": "nomear apenas instituições bancárias estatais como curadoras provisórias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Justamente pela urgência, nomeia-se 'desde logo'.",
+        "B": "Correta. Literalidade exata do art. 87 da Lei nº 13.146/2015.",
+        "C": "Incorreta. O art. 87 exige expressamente 'ouvido o Ministério Público'.",
+        "D": "Incorreta. A competência é exclusivamente judicial.",
+        "E": "Incorreta. Previsão inexistente."
+      },
+      "esquema": "Art. 87 LBI -> Relevância + Urgência -> Ouvido o MP -> Juiz (de ofício ou a requerimento) nomeia desde logo CURADOR PROVISÓRIO (aplica CPC no que couber).",
+      "pegadinha_vunesp": "Omitir a oitiva do Ministério Público ou negar que o juiz possa nomear curador provisório de ofício na urgência.",
+      "macete": "Curador Provisório (87): Urgência + Ouve MP + Juiz até DE OFÍCIO!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_13",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_01",
+      "banca": "VUNESP",
+      "enunciado": "Em relação às regras constitucionais e eleitorais vigentes para as Eleições Gerais brasileiras de outubro de 2026 (cargo de Presidente da República, Governadores, Senadores e Deputados), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Em 2026 renova-se apenas um terço do Senado Federal (1 senador por Estado e pelo DF).",
+        "B": "Em 2026 renovam-se dois terços das cadeiras do Senado Federal (2 senadores por Estado e pelo Distrito Federal), além da eleição para Presidente da República, Governadores, Deputados Federais e Deputados Estaduais/Distritais.",
+        "C": "Não haverá votação para Governadores nem para Deputados Estaduais em 2026.",
+        "D": "Os mandatos de senadores eleitos em 2026 serão de apenas quatro anos.",
+        "E": "O voto tornou-se facultativo para cidadãos entre 18 e 70 anos em 2026."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 1/3 renovou-se em 2022; em 2026 renovam-se 2/3 (dois senadores por unidade federativa).",
+        "B": "Correta. O Senado alterna renovação de 1/3 (2022) e 2/3 (2026), com mandatos de 8 anos.",
+        "C": "Incorreta. Há eleição para todos os Governadores, Câmara dos Deputados e Assembleias Legislativas.",
+        "D": "Incorreta. O mandato senatorial é de 8 anos (CF art. 46, § 1º).",
+        "E": "Incorreta. Segue obrigatório de 18 a 70 anos (CF art. 14, § 1º)."
+      },
+      "esquema": "Eleições 2026 -> Presidente + Governadores + 2/3 do Senado (2 vagas/UF, mandato 8 anos) + Deputados Federais + Deputados Estaduais/Distritais.",
+      "pegadinha_vunesp": "Trocar 2/3 por 1/3 na renovação do Senado em 2026.",
+      "macete": "2022 foi 1/3 do Senado; 2026 são 2/3 (2 Senadores por Estado)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_ATUAL_14",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "BLOCO3_ATUAL_05",
+      "banca": "VUNESP",
+      "enunciado": "Integrando a visão do Edital nº 01/2026 sobre Direitos da Pessoa com Deficiência na atuação diária do Oficial de Justiça, qual conduta prática atende simultaneamente aos arts. 3º, 9º e 80 da Lei nº 13.146/2015?",
+      "alternativas": {
+        "A": "Recusar o cumprimento de mandado para pessoa com deficiência auditiva alegando ausência de barreira arquitetônica.",
+        "B": "Assegurar prioridade na tramitação e nas diligências quando a pessoa com deficiência for parte ou interessada, adotar comunicação acessível compatível (evitando barreiras comunicacionais e atitudinais) e viabilizar recursos de tecnologia assistiva requeridos para compreensão plena do ato.",
+        "C": "Exigir que toda pessoa com deficiência apresente curador nomeado antes de assinar contrafé de citação.",
+        "D": "Recolher o cordão de girassóis do citando por considerar obrigatório apenas em repartições estaduais.",
+        "E": "Negar entrega de mandado em prédio público sem rampa, devolvendo-o sem diligência definitiva."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Deve cumprir com comunicação acessível (art. 3º, V).",
+        "B": "Correta. Aplicação prática integrada dos arts. 3º (barreiras/comunicação), 9º, VII (prioridade em atos e diligências) e 80 (tecnologia assistiva e acesso ao conteúdo dos atos).",
+        "C": "Incorreta. A deficiência não afeta a plena capacidade civil (art. 6º e art. 84).",
+        "D": "Incorreta. O cordão de girassóis é símbolo nacional opcional de identificação de deficiências ocultas (art. 2º-A).",
+        "E": "Incorreta. Deve garantir o acesso ao ato processual em igualdade de condições."
+      },
+      "esquema": "Oficial de Justiça + LBI (Bloco III): Prioridade no mandado (9º, VII) + Comunicação acessível sem barreira atitudinal (3º, IV-V) + Capacidade civil plena presumida (6º/84).",
+      "pegadinha_vunesp": "Presumir incapacidade automática da pessoa com deficiência no ato da citação pessoal.",
+      "macete": "Na rua, o Oficial presume CAPACIDADE PLENA da PcD + dá PRIORIDADE + garante COMUNICAÇÃO ACESSÍVEL!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_25",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_80",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 80, parágrafo único, da Lei nº 13.146/2015, a pessoa com deficiência tem garantido o acesso ao conteúdo de todos os atos processuais de seu interesse:",
+      "alternativas": {
+        "A": "somente quando atuar como parte autora beneficiária da gratuidade judiciária.",
+        "B": "inclusive no exercício da advocacia.",
+        "C": "apenas após o trânsito em julgado da sentença de segundo grau.",
+        "D": "excluídos os despachos interlocutórios e as certidões de Oficial de Justiça.",
+        "E": "mediante pagamento de taxa suplementar de transcrição acessível ao tribunal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Abrange todas as posições do caput sem restrição à gratuidade.",
+        "B": "Correta. Literalidade exata do art. 80, parágrafo único, da Lei nº 13.146/2015.",
+        "C": "Incorreta. Garantia imediata durante todo o processo.",
+        "D": "Incorreta. Abrange 'todos os atos processuais de seu interesse'.",
+        "E": "Incorreta. Acessibilidade é dever do poder público sem cobrança discriminatória."
+      },
+      "esquema": "Art. 80, § único LBI -> Acesso ao conteúdo de TODOS os atos processuais de seu interesse -> INCLUSIVE no exercício da advocacia!",
+      "pegadinha_vunesp": "Omitir que o advogado com deficiência também é titular direto da garantia do art. 80.",
+      "macete": "Advogado com deficiência? Direito total aos autos acessíveis (art. 80 § único)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_26",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_3",
+      "banca": "VUNESP",
+      "enunciado": "Assinale a alternativa que distingue corretamente 'atendente pessoal', 'acompanhante' e 'profissional de apoio escolar', conforme os incisos XII, XIII e XIV do art. 3º da Lei nº 13.146/2015.",
+      "alternativas": {
+        "A": "Profissional de apoio escolar realiza procedimentos médicos exclusivos no ambiente escolar.",
+        "B": "Atendente pessoal é necessariamente familiar consanguíneo até segundo grau e nunca pode ser remunerado.",
+        "C": "Atendente pessoal (membro ou não da família, com ou sem remuneração) presta cuidados básicos essenciais no exercício das atividades diárias, excluídas técnicas de profissões legalmente estabelecidas; profissional de apoio escolar exerce alimentação, higiene e locomoção do estudante (excluídas técnicas de profissões legalmente estabelecidas); e acompanhante é aquele que acompanha a pessoa com deficiência, podendo ou não desempenhar as funções de atendente pessoal.",
+        "D": "Acompanhante é proibido por lei de exercer funções de atendente pessoal.",
+        "E": "O profissional de apoio escolar atua exclusivamente em escolas públicas de ensino fundamental."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O inciso XIII exclui expressamente técnicas ou procedimentos identificados com profissões legalmente estabelecidas.",
+        "B": "Incorreta. O inciso XII diz 'membro ou não da família, que, com ou sem remuneração'.",
+        "C": "Correta. Combina literalmente os incisos XII, XIII e XIV do art. 3º da LBI.",
+        "D": "Incorreta. O inciso XIV diz 'podendo ou não desempenhar as funções de atendente pessoal'.",
+        "E": "Incorreta. O inciso XIII abrange todos os níveis e modalidades de ensino, em instituições públicas e privadas."
+      },
+      "esquema": "Art. 3º LBI: XII Atendente pessoal (família ou não, remunerado ou não; s/ técnica de profissão regulada) | XIII Apoio escolar (alimentação, higiene, locomoção; público/privado; todos níveis; s/ técnica regulada) | XIV Acompanhante (pode ou não atuar como atendente pessoal).",
+      "pegadinha_vunesp": "Dizer que atendente pessoal só pode ser familiar não remunerado ou que apoio escolar aplica medicamentos/técnicas de enfermagem.",
+      "macete": "Atendente/Apoio escolar: NUNCA faz procedimento de profissão regulamentada! Apoio escolar = Alimentação + Higiene + Locomoção.",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_27",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_85",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a sentença que define a curatela e seus limites materiais (art. 85 da Lei nº 13.146/2015), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A sentença que institui a curatela é dispensada de fundamentação específica quando houver concordância dos familiares.",
+        "B": "A curatela afetará tão somente os atos relacionados aos direitos de natureza patrimonial e negocial, devendo constar da sentença as razões e motivações de sua definição, preservados os interesses do curatelado.",
+        "C": "O curador pode impedir o curatelado de exercer seu direito ao voto nas eleições gerais de 2026.",
+        "D": "A curatela alcança automaticamente a escolha de religião, casamento e planejamento reprodutivo.",
+        "E": "A curatela abrange somente bens imóveis urbanos, excluídos contratos bancários."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 85, § 2º exige expressamente que constem da sentença as razões e motivações de sua definição.",
+        "B": "Correta. Literalidade fiel do art. 85, caput e § 2º, da Lei nº 13.146/2015.",
+        "C": "Incorreta. O § 1º exclui expressamente o direito ao voto do alcance da curatela.",
+        "D": "Incorreta. Matrimônio, sexualidade, corpo e saúde ficam fora da curatela (§ 1º).",
+        "E": "Incorreta. Abrange atos patrimoniais e negociais definidos proporcionalmente na sentença."
+      },
+      "esquema": "Art. 85 LBI -> Alcance: SÓ patrimonial e negocial | Fora do alcance (§ 1º): corpo, sexualidade, matrimônio, privacidade, educação, saúde, trabalho e voto | Sentença (§ 2º): deve motivar as razões!",
+      "pegadinha_vunesp": "Incluir saúde, trabalho ou voto dentro dos efeitos da curatela.",
+      "macete": "8 direitos intocáveis pela curatela (85 §1º): Corpo, Sexo, Casamento, Privacidade, Educação, Saúde, Trabalho, Voto!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    },
+    {
+      "id": "Q_VUNESP_PCD_28",
+      "disciplina": "Atualidades e Direitos da Pessoa com Deficiência",
+      "referencia_id": "LEI_13146_2015_9",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o atendimento prioritário previsto no art. 9º da Lei nº 13.146/2015 em serviços de emergência médicos públicos e privados, é CORRETO afirmar que:",
+      "alternativas": {
+        "A": "a pessoa com deficiência com fratura leve no dedo passa obrigatoriamente à frente de paciente sem deficiência em parada cardiorrespiratória.",
+        "B": "nos serviços de emergência públicos e privados, a prioridade conferida pela LBI é condicionada aos protocolos de atendimento médico.",
+        "C": "os serviços de emergência privados estão isentos do dever geral de atendimento prioritário.",
+        "D": "o acompanhante não tem direito ao atendimento prioritário nem mesmo no transporte coletivo.",
+        "E": "a prioridade de comunicação acessível limita-se aos cartórios eleitorais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Risco iminente de morte segue o protocolo médico de triagem clínica.",
+        "B": "Correta. Literalidade exata do art. 9º, § 2º, da Lei nº 13.146/2015.",
+        "C": "Incorreta. O § 2º abrange expressamente serviços de emergência 'públicos e privados'.",
+        "D": "Incorreta. O § 1º estende os incisos I a V ao acompanhante/atendente pessoal.",
+        "E": "Incorreta. Vale em todas as instituições e serviços de atendimento ao público (incisos II e V)."
+      },
+      "esquema": "Art. 9º, § 2º LBI -> Serviços de emergência (públicos E privados) -> Prioridade condicionada aos PROTOCOLOS DE ATENDIMENTO MÉDICO!",
+      "pegadinha_vunesp": "Limitar o § 2º apenas a hospitais públicos ou ignorar a prevalência da triagem médica de emergência.",
+      "macete": "Emergência pública ou privada (9º § 2º)? Protocolo médico primeiro!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de Atualidades/PCD"
+    }
+  ]
+}

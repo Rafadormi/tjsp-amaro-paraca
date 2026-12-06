@@ -19,6 +19,18 @@ import matRlm from './base/02_MATRIZ_BLOCO3_MAT-RLM.json';
 
 import lote00 from '../../lotes_importacao/LOTE_00_AMOSTRA_INICIAL.json';
 import lote01 from '../../lotes_importacao/LOTE_01_BASE_INICIAL_TJSP_2026.json';
+import lote02 from '../../lotes_importacao/LOTE_02_BLOCO1_PORTUGUES.json';
+import lote03 from '../../lotes_importacao/LOTE_03_BLOCO2_NSCGJ.json';
+import lote04 from '../../lotes_importacao/LOTE_04_BLOCO2_CPC.json';
+import lote05 from '../../lotes_importacao/LOTE_05_BLOCO2_CPP.json';
+import lote06 from '../../lotes_importacao/LOTE_06_BLOCO2_PENAL.json';
+import lote07 from '../../lotes_importacao/LOTE_07_BLOCO2_CONSTITUCIONAL.json';
+import lote08 from '../../lotes_importacao/LOTE_08_BLOCO2_ADMINISTRATIVO.json';
+import lote09 from '../../lotes_importacao/LOTE_09_BLOCO2_CIVIL.json';
+import lote10 from '../../lotes_importacao/LOTE_10_BLOCO2_LEG_ESPECIAL.json';
+import lote11 from '../../lotes_importacao/LOTE_11_BLOCO3_ATUAL_PCD.json';
+import lote12 from '../../lotes_importacao/LOTE_12_BLOCO3_MAT_RLM.json';
+import lote13 from '../../lotes_importacao/LOTE_13_BLOCO3_INFORMATICA.json';
 
 export type BlocoId = 'Bloco I' | 'Bloco II' | 'Bloco III';
 export type RoutineBlockId = 'I' | 'II' | 'III';
@@ -368,46 +380,65 @@ interface RawBatchFile {
 }
 
 function tagBatch(raw: RawBatchFile, fallbackId: string): {
+  loteId: string;
+  descricao?: string;
   questions: VunespQuestion[];
   materials: VisualMaterial[];
 } {
   const loteId = raw.lote_id || fallbackId;
-  const questions = (raw.questoes_objetivas || []).map((q) => ({ ...q, loteId }));
+  const questions = (raw.questoes_objetivas || []).map((q) => ({
+    ...q,
+    bloco: q.bloco || 'Bloco II',
+    professor: q.professor || 'Equipe ΛMΛRO | PΛRΛCΛ',
+    comentarios_alternativas: q.comentarios_alternativas || {},
+    esquema: q.esquema || '',
+    pegadinha_vunesp: q.pegadinha_vunesp || '',
+    macete: q.macete || '',
+    loteId,
+  }));
   const materials = (raw.materiais_visuais || []).map((m) => ({ ...m, loteId }));
-  return { questions, materials };
+  return { loteId, descricao: raw.descricao, questions, materials };
 }
 
-const native00 = tagBatch(lote00 as unknown as RawBatchFile, 'LOTE_00_AMOSTRA_INICIAL');
-const native01 = tagBatch(lote01 as unknown as RawBatchFile, 'LOTE_01_BASE_INICIAL_TJSP_2026');
-
-export const NATIVE_QUESTIONS: VunespQuestion[] = [
-  ...native00.questions,
-  ...native01.questions,
+const NATIVE_BATCH_INPUTS: Array<{ raw: RawBatchFile; fallbackId: string }> = [
+  { raw: lote00 as unknown as RawBatchFile, fallbackId: 'LOTE_00_AMOSTRA_INICIAL' },
+  { raw: lote01 as unknown as RawBatchFile, fallbackId: 'LOTE_01_BASE_INICIAL_TJSP_2026' },
+  { raw: lote02 as unknown as RawBatchFile, fallbackId: 'LOTE_02_BLOCO1_PORTUGUES' },
+  { raw: lote03 as unknown as RawBatchFile, fallbackId: 'LOTE_03_BLOCO2_NSCGJ' },
+  { raw: lote04 as unknown as RawBatchFile, fallbackId: 'LOTE_04_BLOCO2_CPC' },
+  { raw: lote05 as unknown as RawBatchFile, fallbackId: 'LOTE_05_BLOCO2_CPP' },
+  { raw: lote06 as unknown as RawBatchFile, fallbackId: 'LOTE_06_BLOCO2_PENAL' },
+  { raw: lote07 as unknown as RawBatchFile, fallbackId: 'LOTE_07_BLOCO2_CONSTITUCIONAL' },
+  { raw: lote08 as unknown as RawBatchFile, fallbackId: 'LOTE_08_BLOCO2_ADMINISTRATIVO' },
+  { raw: lote09 as unknown as RawBatchFile, fallbackId: 'LOTE_09_BLOCO2_CIVIL' },
+  { raw: lote10 as unknown as RawBatchFile, fallbackId: 'LOTE_10_BLOCO2_LEG_ESPECIAL' },
+  { raw: lote11 as unknown as RawBatchFile, fallbackId: 'LOTE_11_BLOCO3_ATUAL_PCD' },
+  { raw: lote12 as unknown as RawBatchFile, fallbackId: 'LOTE_12_BLOCO3_MAT_RLM' },
+  { raw: lote13 as unknown as RawBatchFile, fallbackId: 'LOTE_13_BLOCO3_INFORMATICA' },
 ];
 
-export const NATIVE_MATERIALS: VisualMaterial[] = [
-  ...native00.materials,
-  ...native01.materials,
-];
+const taggedNativeBatches = NATIVE_BATCH_INPUTS.map(({ raw, fallbackId }) =>
+  tagBatch(raw, fallbackId)
+);
 
-export const NATIVE_BATCH_SUMMARIES: ImportedBatchSummary[] = [
-  {
-    lote_id: 'LOTE_00_AMOSTRA_INICIAL',
-    descricao: (lote00 as RawBatchFile).descricao,
+export const NATIVE_QUESTIONS: VunespQuestion[] = taggedNativeBatches.flatMap(
+  (b) => b.questions
+);
+
+export const NATIVE_MATERIALS: VisualMaterial[] = taggedNativeBatches.flatMap(
+  (b) => b.materials
+);
+
+export const NATIVE_BATCH_SUMMARIES: ImportedBatchSummary[] = taggedNativeBatches.map(
+  (b) => ({
+    lote_id: b.loteId,
+    descricao: b.descricao,
     importedAt: 'Base nativa do projeto',
-    totalQuestions: native00.questions.length,
-    totalMaterials: native00.materials.length,
+    totalQuestions: b.questions.length,
+    totalMaterials: b.materials.length,
     unlinkedRefs: [],
-  },
-  {
-    lote_id: 'LOTE_01_BASE_INICIAL_TJSP_2026',
-    descricao: (lote01 as RawBatchFile).descricao,
-    importedAt: 'Base nativa do projeto',
-    totalQuestions: native01.questions.length,
-    totalMaterials: native01.materials.length,
-    unlinkedRefs: [],
-  },
-];
+  })
+);
 
 export function parseAndValidateBatchJson(rawText: string): {
   ok: true;

@@ -1,0 +1,1144 @@
+{
+  "lote_id": "LOTE_12_BLOCO3_MAT_RLM",
+  "titulo": "Matemática e Raciocínio Lógico — Padrão VUNESP Edital TJSP 2026",
+  "disciplina": "Matemática e Raciocínio Lógico",
+  "bloco": "Bloco III",
+  "candidata": "Cristina Amaro Begosso",
+  "orgao": "TJSP — Oficial de Justiça (Edital 01/2026)",
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_MAT_01",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_01",
+      "banca": "VUNESP",
+      "enunciado": "Em um lote de mandados judiciais, 2/5 foram cumpridos na segunda-feira e 1/3 do restante foi cumprido na terça-feira. Se ainda restaram 36 mandados para quarta-feira, o total inicial de mandados desse lote era igual a:",
+      "alternativas": {
+        "A": "72",
+        "B": "80",
+        "C": "90",
+        "D": "105",
+        "E": "120"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Se total = 72, 2/5 não gera número inteiro.",
+        "B": "Incorreta. De 80, sobram 48 após 2/5; 2/3 de 48 = 32 (diferente de 36).",
+        "C": "Correta. Após cumprir 2/5 na segunda, restam 3/5 do total. Na terça cumpriu-se 1/3 desse restante, logo sobraram 2/3 de 3/5 = 2/5 do total. Como 2/5 · T = 36, temos T = (36 · 5)/2 = 90.",
+        "D": "Incorreta. 2/5 de 105 = 42.",
+        "E": "Incorreta. 2/5 de 120 = 48."
+      },
+      "esquema": "Fração do restante: Restou1 = 3/5 -> Terça cumpriu 1/3 de 3/5 = 1/5 -> Restou2 = 2/5 = 36 -> Total = 90.",
+      "pegadinha_vunesp": "Somar 2/5 + 1/3 diretamente sobre o total inicial, esquecendo que '1/3' incidiu sobre o RESTANTE.",
+      "macete": "Sempre multiplique o que SOBROU: sobrou 3/5 e depois sobrou 2/3 -> (3/5) × (2/3) = 2/5!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_02",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_01",
+      "banca": "VUNESP",
+      "enunciado": "Calcule o valor exato da expressão numérica: (3/4 + 0,5) ÷ (2² − 1,5) + √0,25.",
+      "alternativas": {
+        "A": "0,5",
+        "B": "1,0",
+        "C": "1,25",
+        "D": "1,5",
+        "E": "2,0"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 0,5 é apenas o valor da divisão (1,25 / 2,5 = 0,5), esquecendo de somar √0,25.",
+        "B": "Correta. 3/4 + 0,5 = 0,75 + 0,5 = 1,25. No divisor: 2² − 1,5 = 4 − 1,5 = 2,5. Divisão: 1,25 ÷ 2,5 = 0,5. Por fim, √0,25 = 0,5. Logo: 0,5 + 0,5 = 1,0.",
+        "C": "Incorreta. Erra ao não efetuar a divisão por 2,5.",
+        "D": "Incorreta. Erro ao calcular √0,25 como 1,0.",
+        "E": "Incorreta. Erro na prioridade das operações."
+      },
+      "esquema": "1º parênteses e potências/raízes -> 2º divisão -> 3º soma: (1,25 ÷ 2,5) + 0,5 = 0,5 + 0,5 = 1,0.",
+      "pegadinha_vunesp": "Calcular √0,25 como 0,05 em vez de 0,5 (0,5 × 0,5 = 0,25).",
+      "macete": "0,25 = 25/100 -> raiz = 5/10 = 0,5!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_03",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_01",
+      "banca": "VUNESP",
+      "enunciado": "Um processo digital possui tamanho equivalente a 3/8 de gigabyte. Após anexação de documentos, aumentou em 5/12 de gigabyte e, em seguida, teve 1/6 de gigabyte compactado/reduzido. O tamanho final do arquivo, em gigabytes, é:",
+      "alternativas": {
+        "A": "1/2",
+        "B": "5/8",
+        "C": "2/3",
+        "D": "3/4",
+        "E": "7/12"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 1/2 = 12/24.",
+        "B": "Correta. MMC(8, 12, 6) = 24. Convertendo: 3/8 = 9/24; 5/12 = 10/24; 1/6 = 4/24. Operação: (9 + 10 − 4)/24 = 15/24 = 5/8.",
+        "C": "Incorreta. 2/3 = 16/24.",
+        "D": "Incorreta. 3/4 = 18/24.",
+        "E": "Incorreta. 7/12 = 14/24."
+      },
+      "esquema": "Denominador comum MMC(8,12,6) = 24 -> (9 + 10 − 4)/24 = 15/24 -> simplifica por 3 = 5/8.",
+      "pegadinha_vunesp": "Esquecer de simplificar 15/24 para 5/8 ou somar denominadores diretamente.",
+      "macete": "MMC e simplifica no final dividindo pelo MDC!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_04",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_02",
+      "banca": "VUNESP",
+      "enunciado": "Três Oficiais de Justiça saem em rotas periódicas a partir da Central de Mandados de Ribeirão Preto: o primeiro retorna a cada 12 dias, o segundo a cada 15 dias e o terceiro a cada 20 dias. Se os três se encontraram hoje na Central, voltarão a se encontrar juntos novamente após quantos dias?",
+      "alternativas": {
+        "A": "30 dias",
+        "B": "45 dias",
+        "C": "60 dias",
+        "D": "90 dias",
+        "E": "120 dias"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 30 não é múltiplo de 12 nem de 20.",
+        "B": "Incorreta. 45 não é múltiplo de 12 nem de 20.",
+        "C": "Correta. Problema clássico de encontros periódicos = MMC(12, 15, 20) = 2² × 3 × 5 = 60 dias.",
+        "D": "Incorreta. 90 não é múltiplo de 12 nem de 20.",
+        "E": "Incorreta. 120 é múltiplo comum, mas não o MÍNIMO."
+      },
+      "esquema": "Encontros periódicos -> MMC(12, 15, 20) -> 12 = 2²·3; 15 = 3·5; 20 = 2²·5 -> MMC = 4·3·5 = 60.",
+      "pegadinha_vunesp": "Calcular o MDC (que seria 1) ou escolher um múltiplo maior como 120 em vez do mínimo.",
+      "macete": "Encontros no futuro (juntos de novo) = MMC!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_05",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_02",
+      "banca": "VUNESP",
+      "enunciado": "Um setor de arquivo precisa dividir 108 processos cíveis e 144 processos criminais em caixas idênticas, com a MAIOR quantidade possível de processos em cada caixa, sem misturar cíveis com criminais e sem sobrar nenhum processo. Quantas caixas serão utilizadas ao todo?",
+      "alternativas": {
+        "A": "7",
+        "B": "12",
+        "C": "18",
+        "D": "21",
+        "E": "36"
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Máximo divisor comum MDC(108, 144) = 36 processos por caixa. Quantidade de caixas: 108/36 = 3 caixas cíveis + 144/36 = 4 caixas criminais -> Total = 3 + 4 = 7 caixas!",
+        "B": "Incorreta. 12 é um divisor comum menor que 36.",
+        "C": "Incorreta. 18 também não é o máximo divisor comum.",
+        "D": "Incorreta. Seria resultado usando divisor 12 (9+12=21), não o máximo.",
+        "E": "Incorreta. 36 é a quantidade de processos POR CAIXA, não o número de caixas pedido!"
+      },
+      "esquema": "Dividir no MAIOR tamanho igual -> MDC(108, 144) = 36/caixa -> Caixas = (108+144)/36 = 252/36 = 7 caixas.",
+      "pegadinha_vunesp": "Responder 36 (processos por caixa) na pressa em vez do TOTAL DE CAIXAS (7)!",
+      "macete": "Dividir em grupos máximos = MDC; sempre releia se pede o tamanho do grupo (36) ou a quantidade de grupos (7)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_06",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_02",
+      "banca": "VUNESP",
+      "enunciado": "Sabendo que o produto de dois números naturais é 432 e o máximo divisor comum (MDC) entre eles é 6, qual é o mínimo múltiplo comum (MMC) desses dois números?",
+      "alternativas": {
+        "A": "36",
+        "B": "54",
+        "C": "72",
+        "D": "108",
+        "E": "144"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 36 × 6 = 216 ≠ 432.",
+        "B": "Incorreta. 54 × 6 = 324 ≠ 432.",
+        "C": "Correta. Propriedade fundamental: a · b = MDC(a,b) · MMC(a,b). Logo, 432 = 6 · MMC => MMC = 432 ÷ 6 = 72.",
+        "D": "Incorreta. 108 × 6 = 648 ≠ 432.",
+        "E": "Incorreta. 144 × 6 = 864 ≠ 432."
+      },
+      "esquema": "Propriedade: A × B = MDC(A,B) × MMC(A,B) -> 432 = 6 × MMC -> MMC = 72.",
+      "pegadinha_vunesp": "Tentar descobrir quais são os dois números isolados sem usar a relação direta A·B = MDC·MMC.",
+      "macete": "Produto = MDC × MMC!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_07",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_03",
+      "banca": "VUNESP",
+      "enunciado": "Uma gratificação extraordinária de R$ 6.300,00 será repartida entre três servidores de forma DIRETAMENTE proporcional ao tempo de serviço de cada um na comarca: 2 anos, 3 anos e 4 anos. Quanto receberá o servidor com maior tempo de serviço?",
+      "alternativas": {
+        "A": "R$ 1.400,00",
+        "B": "R$ 2.100,00",
+        "C": "R$ 2.400,00",
+        "D": "R$ 2.800,00",
+        "E": "R$ 3.150,00"
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. R$ 1.400,00 recebe o de 2 anos (2 × 700).",
+        "B": "Incorreta. R$ 2.100,00 recebe o de 3 anos (3 × 700).",
+        "C": "Incorreta. Cálculo incorreto da constante k.",
+        "D": "Correta. Soma das partes: 2 + 3 + 4 = 9 partes. Constante k = 6.300 ÷ 9 = 700. Maior tempo (4 anos) recebe 4 × 700 = R$ 2.800,00.",
+        "E": "Incorreta. Metade do prêmio sem respeitar a razão."
+      },
+      "esquema": "Divisão Direta: 2k + 3k + 4k = 6.300 -> 9k = 6.300 -> k = 700 -> Maior (4k) = R$ 2.800,00.",
+      "pegadinha_vunesp": "Responder o valor da constante k (700) ou o quinhão do menor servidor.",
+      "macete": "Diretamente proporcional -> Soma as partes e divide o total para achar 1 parte (k)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_08",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_03",
+      "banca": "VUNESP",
+      "enunciado": "Agora, um bônus de R$ 4.400,00 será dividido entre dois setores de forma INVERSAMENTE proporcional à quantidade de atrasos registrados no semestre: Setor A teve 2 atrasos e Setor B teve 3 atrasos. Quanto caberá ao Setor A?",
+      "alternativas": {
+        "A": "R$ 1.760,00",
+        "B": "R$ 2.200,00",
+        "C": "R$ 2.640,00",
+        "D": "R$ 2.933,33",
+        "E": "R$ 3.300,00"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. R$ 1.760,00 é o valor do Setor B (menos atrasos ganha mais!).",
+        "B": "Incorreta. Divisão igualitária ignora a proporcionalidade inversa.",
+        "C": "Correta. Divisão inversamente proporcional a 2 e 3 equivale a diretamente proporcional a 1/2 e 1/3 (= 3/6 e 2/6 -> proporção 3 partes para A e 2 partes para B). Total = 5 partes: k = 4.400 ÷ 5 = 880. Setor A = 3 × 880 = R$ 2.640,00.",
+        "D": "Incorreta. Razão equivocada.",
+        "E": "Incorreta. Valor excedente."
+      },
+      "esquema": "Inversamente proporcional a 2 e 3 -> k/2 + k/3 = 4.400 -> (5k)/6 = 4.400 -> k = 5.280 -> Setor A = 5.280/2 = R$ 2.640,00.",
+      "pegadinha_vunesp": "Fazer divisão diretamente proporcional e dar o menor valor (R$ 1.760) ao Setor A.",
+      "macete": "Inversa a 2 e 3: quem errou MENOS (2) ganha MAIS (3/5 do prêmio)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_09",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_03",
+      "banca": "VUNESP",
+      "enunciado": "No mapa de uma zona de diligências construído na escala 1 : 25.000, a distância em linha reta entre o Fórum e um imóvel a ser penhorado mede 8 cm. Qual é a distância real correspondente, em quilômetros?",
+      "alternativas": {
+        "A": "0,2 km",
+        "B": "2,0 km",
+        "C": "20 km",
+        "D": "200 m",
+        "E": "2,5 km"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Errou uma casa decimal ao converter cm para km.",
+        "B": "Correta. Distância real = 8 cm × 25.000 = 200.000 cm. Como 1 m = 100 cm, temos 2.000 m; como 1 km = 1.000 m, temos 2,0 km.",
+        "C": "Incorreta. 20 km equivaleriam a 80 cm nesse mapa.",
+        "D": "Incorreta. 200 m = 20.000 cm.",
+        "E": "Incorreta. 2,5 km corresponderiam a 10 cm."
+      },
+      "esquema": "Escala 1:25.000 -> 1 cm no papel = 25.000 cm = 250 m = 0,25 km -> 8 cm × 0,25 km/cm = 2,0 km.",
+      "pegadinha_vunesp": "Errar a conversão de centímetros para quilômetros (1 km = 100.000 cm, cortar 5 zeros!).",
+      "macete": "De cm para km: corta 5 ZEROS! 200.000 cm -> corta 5 zeros -> 2 km!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_10",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_04",
+      "banca": "VUNESP",
+      "enunciado": "Um equipamento de informática sofreu um aumento de 20% em janeiro e, em fevereiro, recebeu um desconto de 20% sobre o novo preço. Comparando o preço final de fevereiro com o preço inicial antes do aumento, houve:",
+      "alternativas": {
+        "A": "manutenção exatamente do mesmo preço inicial.",
+        "B": "aumento líquido de 4%.",
+        "C": "redução líquida de 4%.",
+        "D": "redução líquida de 2%.",
+        "E": "aumento líquido de 2%."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. +20% e depois −20% nunca volta ao valor inicial, pois o desconto incide sobre base maior!",
+        "B": "Incorreta. Há redução, não aumento.",
+        "C": "Correta. Tomando base 100: +20% -> 120; −20% de 120 = −24 -> 120 − 24 = 96. Comparando 96 com 100, houve redução de 4%!",
+        "D": "Incorreta. 20% de 120 é 24, não 22.",
+        "E": "Incorreta. Sinal invertido."
+      },
+      "esquema": "Variações sucessivas: (1 + 0,20) × (1 − 0,20) = 1,2 × 0,8 = 0,96 -> 96% -> Queda de 4%.",
+      "pegadinha_vunesp": "Achar que +20% seguido de −20% se anulam e voltam ao valor original.",
+      "macete": "Subiu x% e caiu x%? Sempre CAI (x²/100)%! 20×20/100 = cai 4%!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_11",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_04",
+      "banca": "VUNESP",
+      "enunciado": "Após um reajuste de 25% no valor de uma taxa administrativa, o montante pago passou a ser de R$ 450,00. Qual era o valor original antes desse reajuste?",
+      "alternativas": {
+        "A": "R$ 337,50",
+        "B": "R$ 350,00",
+        "C": "R$ 360,00",
+        "D": "R$ 375,00",
+        "E": "R$ 425,00"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta! R$ 337,50 corresponde a tirar 25% de 450 (0,75 × 450) — erro clássico de reversão percentual!",
+        "B": "Incorreta. 125% de 350 = 437,50.",
+        "C": "Correta. Valor novo = 1,25 × V_original = 450 -> V_original = 450 ÷ 1,25 = R$ 360,00 (conferindo: 25% de 360 = 90; 360 + 90 = 450!).",
+        "D": "Incorreta. 125% de 375 = 468,75.",
+        "E": "Incorreta. Subtraiu R$ 25,00 diretamente."
+      },
+      "esquema": "Reversão percentual: V_final = (1 + i)·V_inicial -> V_inicial = 450 / 1,25 = 360.",
+      "pegadinha_vunesp": "Calcular 25% sobre 450 e subtrair (112,50 -> 337,50) — o aumento de 25% incidiu sobre o valor ANTERIOR, não sobre 450!",
+      "macete": "Voltar antes do aumento de 25%? NÃO tira 25%, DIVIDE por 1,25!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_12",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_04",
+      "banca": "VUNESP",
+      "enunciado": "Em 2025, uma vara judicial recebeu 800 processos; em 2026, recebeu 1.000 processos. Se em 2027 voltar a receber 800 processos, o aumento percentual de 2025 para 2026 e a redução percentual de 2026 para 2027 serão, respectivamente, de:",
+      "alternativas": {
+        "A": "25% e 25%",
+        "B": "20% e 20%",
+        "C": "25% e 20%",
+        "D": "20% e 25%",
+        "E": "125% e 80%"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Na volta de 1.000 para 800 a base é 1.000, logo cai 20%.",
+        "B": "Incorreta. Na ida de 800 para 1.000 a base é 800 (+200/800 = +25%).",
+        "C": "Correta. Ida: (1.000 − 800)/800 = 200/800 = +25%. Volta: (1.000 − 800)/1.000 = 200/1.000 = −20%.",
+        "D": "Incorreta. Valores invertidos.",
+        "E": "Incorreta. Representa a razão direta, não a variação percentual."
+      },
+      "esquema": "Variação = (Novo − Antigo) / Antigo | Ida: +200/800 = +25% | Volta: −200/1000 = −20%.",
+      "pegadinha_vunesp": "Achar que o mesmo salto absoluto de 200 unidades gera a mesma porcentagem na subida e na descida.",
+      "macete": "Porcentagem SEMPRE divide pelo ponto de PARTIDA!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_13",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_05",
+      "banca": "VUNESP",
+      "enunciado": "Se 6 impressoras idênticas, trabalhando juntas 4 horas por dia, imprimem 3.600 folhas em 5 dias, quantos dias serão necessários para que 8 dessas impressoras, trabalhando 3 horas por dia, imprimam 4.320 folhas?",
+      "alternativas": {
+        "A": "5 dias",
+        "B": "6 dias",
+        "C": "7 dias",
+        "D": "8 dias",
+        "E": "10 dias"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Corresponderia a menos dias do que o volume de 4.320 folhas exige.",
+        "B": "Correta. Pelo método Processo/Produto: (6 × 4 × 5) / 3.600 = (8 × 3 × D) / 4.320. Simplificando: 120 / 3.600 = 24D / 4.320 -> 1 / 30 = 24D / 4.320 -> 24D = 144 -> D = 6 dias exatos.",
+        "C": "Incorreta. 7 dias produziriam 8 × 3 × 7 × 30 = 5.040 folhas, acima das 4.320 solicitadas.",
+        "D": "Incorreta. Resultado superestimado por inversão incorreta da jornada de trabalho.",
+        "E": "Incorreta. Resultado obtido ao inverter erroneamente todas as razões da regra de três composta."
+      },
+      "esquema": "Regra de Três Composta (Processo / Produto constante): (Impressoras × Horas/dia × Dias) / Folhas = constante -> 120 / 3.600 = 24D / 4.320 -> D = 6.",
+      "pegadinha_vunesp": "Inverter o produto (folhas) como se fosse parte do processo ou errar o sentido proporcional entre horas/dia e dias.",
+      "macete": "Processo em cima (quem trabalha × tempo), Produto embaixo (o que é produzido) e iguala as frações!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_14",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_05",
+      "banca": "VUNESP",
+      "enunciado": "Viajando a uma velocidade média constante de 60 km/h, um Oficial de Justiça percorre o trajeto entre duas comarcas em 2 horas e 30 minutos. Se realizar o mesmo percurso a 75 km/h, em quanto tempo fará a viagem?",
+      "alternativas": {
+        "A": "1 hora e 45 minutos",
+        "B": "2 horas",
+        "C": "2 horas e 15 minutos",
+        "D": "3 horas e 7 minutos",
+        "E": "1 hora e 50 minutos"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 75 × 1,75 = 131,25 km (a distância é 150 km).",
+        "B": "Correta. Velocidade e tempo são inversamente proporcionais. Distância = 60 km/h × 2,5 h = 150 km. A 75 km/h: tempo = 150 ÷ 75 = 2 horas exatas.",
+        "C": "Incorreta. 75 × 2,25 = 168,75 km.",
+        "D": "Incorreta. Fez regra de três direta (60/75 = 2,5/x), aumentando o tempo ao aumentar a velocidade!",
+        "E": "Incorreta. Tempo inferior ao real."
+      },
+      "esquema": "Velocidade × Tempo = Distância constante (INVERSAMENTE proporcionais): 60 × 2,5 = 75 × t -> 150 = 75t -> t = 2h.",
+      "pegadinha_vunesp": "Aplicar regra de três direta e obter um tempo maior quando a velocidade aumenta!",
+      "macete": "Mais velocidade = MENOS tempo (multiplica em linha, não em cruz!).",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_15",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_05",
+      "banca": "VUNESP",
+      "enunciado": "Com 5 digitadores trabalhando 6 horas por dia, um relatório completo de 1.200 páginas é transcrito em 8 dias. Mantendo o mesmo ritmo, em quantos dias 4 digitadores, trabalhando 5 horas por dia, transcreverão um relatório de 1.500 páginas?",
+      "alternativas": {
+        "A": "10 dias",
+        "B": "12 dias",
+        "C": "15 dias",
+        "D": "16 dias",
+        "E": "18 dias"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 4 × 5 × 10 = 200 h-homem (produziria 1.000 páginas).",
+        "B": "Incorreta. 4 × 5 × 12 = 240 h-homem (produziria 1.200 páginas).",
+        "C": "Correta. Método Processo/Produto: (5 · 6 · 8) / 1.200 = (4 · 5 · D) / 1.500 => 240 / 1.200 = 20D / 1.500 => 1/5 = 20D / 1.500 => 20D = 300 => D = 15 dias.",
+        "D": "Incorreta. Valor excedente.",
+        "E": "Incorreta. Valor excedente."
+      },
+      "esquema": "Processo / Produto: (5·6·8)/1200 = (4·5·D)/1500 -> 240/1200 = 1/5 = 20D/1500 -> D = 15 dias.",
+      "pegadinha_vunesp": "Inverter páginas (produto) com horas/digitadores (processo).",
+      "macete": "Método Processo/Produto: Tudo que trabalha (pessoas × horas × dias) em cima; o resultado (páginas/obra) embaixo!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_16",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_06",
+      "banca": "VUNESP",
+      "enunciado": "A média aritmética das idades de 5 servidores de um setor é 38 anos. Ao ingressar um novo servidor nesse setor, a média aritmética das idades dos 6 servidores passa a ser 36 anos. Qual é a idade do novo servidor?",
+      "alternativas": {
+        "A": "24 anos",
+        "B": "26 anos",
+        "C": "28 anos",
+        "D": "30 anos",
+        "E": "34 anos"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 190 + 24 = 214 (média 35,66).",
+        "B": "Correta. Soma inicial (5 servidores) = 5 × 38 = 190 anos. Nova soma (6 servidores) = 6 × 36 = 216 anos. Idade do novo servidor = 216 − 190 = 26 anos.",
+        "C": "Incorreta. 190 + 28 = 218.",
+        "D": "Incorreta. 190 + 30 = 220.",
+        "E": "Incorreta. Média aritmética simples entre 38 e 36 não resolve."
+      },
+      "esquema": "Soma = Média × Quantidade -> S5 = 5×38 = 190 | S6 = 6×36 = 216 | Novo = 216 − 190 = 26.",
+      "pegadinha_vunesp": "Tentar tirar a média simples de 38 e 36 ou esquecer de atualizar o denominador de 5 para 6.",
+      "macete": "Questão de Média? Transforme tudo em SOMA (Soma = Média × Quantidade)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_17",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_06",
+      "banca": "VUNESP",
+      "enunciado": "Em um concurso com prova objetiva (peso 3) e prova discursiva (peso 2), Cristina obteve nota 8,0 na objetiva e nota 9,0 na discursiva. Qual foi a sua média ponderada final?",
+      "alternativas": {
+        "A": "8,2",
+        "B": "8,4",
+        "C": "8,5",
+        "D": "8,6",
+        "E": "8,8"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Erro no numerador ponderado.",
+        "B": "Correta. Média ponderada = (8,0 × 3 + 9,0 × 2) / (3 + 2) = (24 + 18) / 5 = 42 / 5 = 8,4.",
+        "C": "Incorreta. 8,5 seria a média simples (8+9)/2, ignorando os pesos 3 e 2!",
+        "D": "Incorreta. Seria caso os pesos estivessem invertidos (peso 2 e peso 3).",
+        "E": "Incorreta. Cálculo incorreto."
+      },
+      "esquema": "MP = (8×3 + 9×2) / (3 + 2) = 42 / 5 = 8,4.",
+      "pegadinha_vunesp": "Dividir por 2 (quantidade de provas) em vez de dividir por 5 (soma dos pesos), ou inverter os pesos.",
+      "macete": "Média Ponderada sempre divide pela SOMA DOS PESOS!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_18",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_06",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça cumpriu mandados em 4 dias com média de 15 mandados por dia. Se no 5º dia cumprir 25 mandados, qual passará a ser a média diária nos 5 dias?",
+      "alternativas": {
+        "A": "16",
+        "B": "17",
+        "C": "18",
+        "D": "19",
+        "E": "20"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 16×5 = 80 ≠ 85.",
+        "B": "Correta. Soma dos 4 primeiros dias = 4 × 15 = 60 mandados. Com o 5º dia: 60 + 25 = 85 mandados. Média nos 5 dias = 85 ÷ 5 = 17 mandados/dia.",
+        "C": "Incorreta. 18×5 = 90.",
+        "D": "Incorreta. 19×5 = 95.",
+        "E": "Incorreta. 20 é a média simples entre 15 e 25, erro clássico por pesos diferentes (4 dias vs 1 dia)."
+      },
+      "esquema": "S4 = 4×15 = 60 | S5 = 60+25 = 85 | M5 = 85/5 = 17.",
+      "pegadinha_vunesp": "Tirar a média simples de 15 e 25 dando 20.",
+      "macete": "Nunca faça média de médias sem multiplicar pelas quantidades!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_19",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_07",
+      "banca": "VUNESP",
+      "enunciado": "Um capital de R$ 4.000,00 foi aplicado a juros simples durante 1 ano e 3 meses, à taxa de 2% ao mês. Qual foi o montante resgatado ao final da aplicação?",
+      "alternativas": {
+        "A": "R$ 4.240,00",
+        "B": "R$ 4.960,00",
+        "C": "R$ 5.200,00",
+        "D": "R$ 5.440,00",
+        "E": "R$ 6.000,00"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Usou t = 3 meses em vez de 15 meses.",
+        "B": "Incorreta. Usou t = 12 meses.",
+        "C": "Correta. Tempo = 1 ano e 3 meses = 15 meses. J = C · i · t = 4.000 × 0,02 × 15 = R$ 1.200,00. Montante = 4.000 + 1.200 = R$ 5.200,00.",
+        "D": "Incorreta. Erro na multiplicação de juros.",
+        "E": "Incorreta. 50% de juros exigiria 25 meses."
+      },
+      "esquema": "1 ano e 3 meses = 15 meses | J = 4000 × 0,02 × 15 = 1200 | M = C + J = 5.200.",
+      "pegadinha_vunesp": "Esquecer de converter '1 ano e 3 meses' em 15 meses ou responder só os Juros (R$ 1.200) quando pergunta o Montante!",
+      "macete": "Taxa a.m. -> Tempo em MESES! Sempre confira se pediu Juros ou Montante!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_20",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_07",
+      "banca": "VUNESP",
+      "enunciado": "A que taxa mensal de juros simples um capital de R$ 2.500,00 deve ser aplicado para render R$ 600,00 de juros em 8 meses?",
+      "alternativas": {
+        "A": "2,0% ao mês",
+        "B": "2,5% ao mês",
+        "C": "3,0% ao mês",
+        "D": "3,5% ao mês",
+        "E": "4,0% ao mês"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 2500 × 0,02 × 8 = 400.",
+        "B": "Incorreta. 2500 × 0,025 × 8 = 500.",
+        "C": "Correta. 600 = 2.500 × i × 8 => 600 = 20.000 × i => i = 600 / 20.000 = 0,03 = 3,0% ao mês.",
+        "D": "Incorreta. 2500 × 0,035 × 8 = 700.",
+        "E": "Incorreta. 2500 × 0,04 × 8 = 800."
+      },
+      "esquema": "J = C·i·t -> 600 = 2.500 · i · 8 -> i = 600 / 20.000 = 0,03 = 3% a.m.",
+      "pegadinha_vunesp": "Errar as casas decimais ao converter 0,03 para 0,3% ou 30%.",
+      "macete": "Achou i decimal? Multiplica por 100 para virar %! 0,03 × 100 = 3%.",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_21",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_07",
+      "banca": "VUNESP",
+      "enunciado": "Em quanto tempo um capital aplicado a juros simples à taxa de 18% ao ano triplica de valor (ou seja, o montante atinge o triplo do capital inicial)?",
+      "alternativas": {
+        "A": "10 anos",
+        "B": "11 anos e 1 mês e 10 dias (aprox.)",
+        "C": "16 anos e 8 meses",
+        "D": "5 anos e 6 meses",
+        "E": "15 anos"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Em 10 anos rende 180% -> M = 2,8C.",
+        "B": "Correta. Para triplicar (M = 3C), os juros devem ser J = 2C (200%). Com taxa 18% a.a.: t = 200 / 18 = 100/9 = 11 anos + 1/9 de ano. Como 1/9 de 12 meses = 4/3 mês = 1 mês + 1/3 mês (= 10 dias no mês comercial de 30d) -> 11 anos, 1 mês e 10 dias!",
+        "C": "Incorreta. 16 anos e 8 meses daria 300% de juros (quadruplicaria!).",
+        "D": "Incorreta. 5,55 anos dobraria o capital (J = 100%).",
+        "E": "Incorreta. 15 anos rende 270% (M = 3,7C)."
+      },
+      "esquema": "Triplicar -> M = 3C -> J = 2C (200%) | t = 200% / 18% = 11,111... anos = 11 anos, 1 mês e 10 dias.",
+      "pegadinha_vunesp": "Usar J = 3C em vez de J = 2C na fórmula (M = C + J => se M = 3C, J = 2C!).",
+      "macete": "Dobrar -> J = 100% | Triplicar -> J = 200% | Quadruplicar -> J = 300%!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_22",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_08",
+      "banca": "VUNESP",
+      "enunciado": "A soma da metade de um número com a sua terça parte é igual a esse número diminuído de 4 unidades. Qual é o dobro desse número?",
+      "alternativas": {
+        "A": "12",
+        "B": "24",
+        "C": "36",
+        "D": "48",
+        "E": "60"
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta.",
+        "B": "Incorreta. 24 é o valor de x, mas o enunciado pediu o DOBRO desse número!",
+        "C": "Incorreta.",
+        "D": "Correta. x/2 + x/3 = x − 4 => 5x/6 = x − 4 => x − 5x/6 = 4 => x/6 = 4 => x = 24. Logo, o dobro de x é 2 × 24 = 48.",
+        "E": "Incorreta."
+      },
+      "esquema": "x/2 + x/3 = x − 4 -> 5x/6 = x − 4 -> x/6 = 4 -> x = 24 -> Dobro = 48.",
+      "pegadinha_vunesp": "Marcar x = 24 sem ler a pergunta final ('qual é o DOBRO desse número?').",
+      "macete": "Achou x? Releia a última frase do enunciado antes de marcar!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_23",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_08",
+      "banca": "VUNESP",
+      "enunciado": "A área de uma sala retangular de arquivos é 54 m², e seu comprimento mede 3 metros a mais que a largura. Qual é o perímetro dessa sala, em metros?",
+      "alternativas": {
+        "A": "15 m",
+        "B": "24 m",
+        "C": "30 m",
+        "D": "36 m",
+        "E": "42 m"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 15 m é apenas o semiperímetro (6 + 9).",
+        "B": "Incorreta. Dimensões 6 e 6 dariam 36 m².",
+        "C": "Correta. Seja x a largura e (x + 3) o comprimento: x(x + 3) = 54 => x² + 3x − 54 = 0. Por soma e produto: raízes 6 e −9 (descarta −9). Logo, largura = 6 m e comprimento = 9 m. Perímetro = 2(6 + 9) = 30 m.",
+        "D": "Incorreta. Cálculo equivocado.",
+        "E": "Incorreta. Cálculo equivocado."
+      },
+      "esquema": "x(x+3) = 54 -> x² + 3x − 54 = 0 -> x = 6 m; comp. = 9 m -> Perímetro = 6+6+9+9 = 30 m.",
+      "pegadinha_vunesp": "Marcar 15 m (soma de apenas dois lados) ou esquecer de calcular o perímetro após achar os lados 6 e 9.",
+      "macete": "Retângulo 6 × 9 = 54 e diferença 3 -> Perímetro = 2 × (6 + 9) = 30!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_24",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_08",
+      "banca": "VUNESP",
+      "enunciado": "Dada a equação do 2º grau x² − 11x + 28 = 0, a soma dos quadrados de suas duas raízes reais é igual a:",
+      "alternativas": {
+        "A": "49",
+        "B": "65",
+        "C": "77",
+        "D": "121",
+        "E": "149"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 49 é apenas o quadrado da maior raiz (7²).",
+        "B": "Correta. Soma = 11 e Produto = 28 -> raízes são 4 e 7 (4+7=11; 4×7=28). Soma dos quadrados = 4² + 7² = 16 + 49 = 65.",
+        "C": "Incorreta. Erro algébrico.",
+        "D": "Incorreta. 121 é (4 + 7)² = 11², que é o quadrado da soma, diferente da soma dos quadrados!",
+        "E": "Incorreta. Erro de sinal em (x1 + x2)² + 2x1x2."
+      },
+      "esquema": "x² − 11x + 28 = 0 -> Raízes 4 e 7 -> 4² + 7² = 16 + 49 = 65 (ou S² − 2P = 121 − 56 = 65).",
+      "pegadinha_vunesp": "Confundir 'soma dos quadrados' (x1² + x2²) com 'quadrado da soma' ((x1 + x2)² = 121).",
+      "macete": "x1² + x2² = S² − 2P = 11² − 2(28) = 121 − 56 = 65!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_25",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_09",
+      "banca": "VUNESP",
+      "enunciado": "Um cartório arquivou 42 caixas, sendo algumas do tipo A (com 20 processos cada) e outras do tipo B (com 35 processos cada), totalizando exatamente 1.050 processos arquivados. Quantas caixas do tipo B foram utilizadas?",
+      "alternativas": {
+        "A": "14",
+        "B": "18",
+        "C": "20",
+        "D": "24",
+        "E": "28"
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Sistema: A + B = 42 => A = 42 − B; e 20A + 35B = 1.050. Substituindo: 20(42 − B) + 35B = 1.050 => 840 − 20B + 35B = 1.050 => 15B = 210 => B = 14 caixas (e A = 28). Conferindo: 28×20 + 14×35 = 560 + 490 = 1.050.",
+        "B": "Incorreta. 24×20 + 18×35 = 480 + 630 = 1.110.",
+        "C": "Incorreta. 22×20 + 20×35 = 440 + 700 = 1.140.",
+        "D": "Incorreta. 18×20 + 24×35 = 360 + 840 = 1.200.",
+        "E": "Incorreta. 28 é o número de caixas do tipo A, não do tipo B!"
+      },
+      "esquema": "Sistema 2×2: A + B = 42 | 20A + 35B = 1050 -> 15B = 1050 − 840 = 210 -> B = 14.",
+      "pegadinha_vunesp": "Responder 28 (quantidade do tipo A) quando pediu o tipo B.",
+      "macete": "Truque rápido: suponha todas as 42 do tipo menor (42×20 = 840). Falta 210 ÷ diferença (15) = 14 do tipo maior (B)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_26",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_09",
+      "banca": "VUNESP",
+      "enunciado": "Na papelaria do fórum, 3 pastas e 2 canetas custam juntas R$ 34,00, enquanto 2 pastas e 5 canetas custam juntas R$ 41,00. Quanto custa 1 pasta mais 1 caneta?",
+      "alternativas": {
+        "A": "R$ 11,00",
+        "B": "R$ 12,00",
+        "C": "R$ 13,00",
+        "D": "R$ 14,00",
+        "E": "R$ 15,00"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Subestima o valor unitário de ao menos um dos itens.",
+        "B": "Incorreta. Não satisfaz simultaneamente as duas equações do sistema.",
+        "C": "Correta. Sistema: 3P + 2C = 34 (×2 -> 6P + 4C = 68) e 2P + 5C = 41 (×3 -> 6P + 15C = 123). Subtraindo: 11C = 55 -> C = R$ 5,00. Substituindo: 3P + 10 = 34 -> 3P = 24 -> P = R$ 8,00. Logo, P + C = 8 + 5 = R$ 13,00.",
+        "D": "Incorreta. Soma incompatível com o sistema dado.",
+        "E": "Incorreta. Superestima o preço unitário da pasta ou da caneta."
+      },
+      "esquema": "Sistema 2×2: { 3P + 2C = 34 | 2P + 5C = 41 } -> 11C = 55 -> C = 5 e P = 8 -> P + C = 13.",
+      "pegadinha_vunesp": "Parar ao descobrir C = 5 ou P = 8 sem responder à soma P + C solicitada no enunciado.",
+      "macete": "Iguale o coeficiente da variável mais fácil (aqui P virou 6P), subtraia as equações e ache o par exato!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_27",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_09",
+      "banca": "VUNESP",
+      "enunciado": "Em uma garagem judicial há carros (4 rodas) e motocicletas (2 rodas), totalizando 30 veículos e 92 rodas. A diferença entre a quantidade de carros e a quantidade de motocicletas nessa garagem é:",
+      "alternativas": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8",
+        "E": "14"
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. C + M = 30 e 4C + 2M = 92 => dividindo por 2: 2C + M = 46. Subtraindo (C + M = 30): C = 16 carros; logo M = 30 − 16 = 14 motos. Diferença = 16 − 14 = 2.",
+        "B": "Incorreta.",
+        "C": "Incorreta.",
+        "D": "Incorreta.",
+        "E": "Incorreta. 14 é o número de motos (não a diferença)."
+      },
+      "esquema": "C + M = 30 | 2C + M = 46 -> C = 16, M = 14 -> C − M = 2.",
+      "pegadinha_vunesp": "Responder 16 (carros) ou 14 (motos) em vez da DIFERENÇA entre eles.",
+      "macete": "Subtraindo as duas equações após dividir as rodas por 2: Carros = Metade das rodas − Veículos = 46 − 30 = 16!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_28",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_10",
+      "banca": "VUNESP",
+      "enunciado": "Uma tabela mostra os mandados distribuídos a um setor em 4 meses: Janeiro = 180; Fevereiro = 210; Março = 240; Abril = 170. Em um gráfico de setores (pizza) representando exatamente esses 4 meses, o ângulo central correspondente ao mês de Março mede:",
+      "alternativas": {
+        "A": "72°",
+        "B": "90°",
+        "C": "108°",
+        "D": "120°",
+        "E": "144°"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 72° equivale a 20% (160 mandados).",
+        "B": "Incorreta. 90° equivale a 25% (200 mandados).",
+        "C": "Correta. Total dos 4 meses = 180 + 210 + 240 + 170 = 800 mandados. Fração de Março = 240 / 800 = 3 / 10 = 30%. Em 360°: 30% × 360° = 108°.",
+        "D": "Incorreta. 120° equivale a 1/3.",
+        "E": "Incorreta. 144° equivale a 40%."
+      },
+      "esquema": "Total = 800 -> Março = 240/800 = 30% -> Ângulo no gráfico de pizza = 0,30 × 360° = 108°.",
+      "pegadinha_vunesp": "Usar 100° em vez de 360° como círculo completo do gráfico de setores.",
+      "macete": "Gráfico de pizza = fração × 360°!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_29",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_10",
+      "banca": "VUNESP",
+      "enunciado": "Em uma tabela de dupla entrada de 200 candidatos presentes à prova prática, 110 são mulheres; dentre os homens, 60 obtiveram aprovação. Sabendo que o total geral de reprovados na tabela foi de 75 candidatos, quantas mulheres foram aprovadas?",
+      "alternativas": {
+        "A": "45",
+        "B": "55",
+        "C": "65",
+        "D": "75",
+        "E": "80"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 45 são as mulheres REPROVADAS (110 − 65).",
+        "B": "Incorreta. Erro ao preencher a linha dos homens.",
+        "C": "Correta. Total de aprovados = 200 − 75 = 125. Como 60 aprovados são homens, as mulheres aprovadas são 125 − 60 = 65!",
+        "D": "Incorreta. 75 é o total geral de reprovados.",
+        "E": "Incorreta. Excede o total de aprovados somado aos homens."
+      },
+      "esquema": "Tabela 2×2: Total = 200 | Reprovados = 75 -> Aprovados = 125 | Homens aprovados = 60 -> Mulheres aprovadas = 125 − 60 = 65.",
+      "pegadinha_vunesp": "Calcular o total de homens (90), reprovados homens (30), mulheres reprovadas (45) e responder 45 sem notar que pediu APROVADAS!",
+      "macete": "Monte a tabela 2×2 com os totais marginais — tudo fecha rápido!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_30",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_10",
+      "banca": "VUNESP",
+      "enunciado": "Um gráfico de linhas registra o estoque de processos físicos em um ofício: Jan = 400; Fev = 340; Mar = 280; Abr = 220. Mantida exatamente essa tendência linear de redução mensal, em qual mês o estoque atingirá 40 processos?",
+      "alternativas": {
+        "A": "Maio",
+        "B": "Junho",
+        "C": "Julho",
+        "D": "Agosto",
+        "E": "Setembro"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Maio = 160.",
+        "B": "Incorreta. Junho = 100.",
+        "C": "Correta. Redução constante de 60 processos/mês: Abr = 220 -> Mai = 160 -> Jun = 100 -> Jul = 40 processos!",
+        "D": "Incorreta. Agosto zeraria antes.",
+        "E": "Incorreta. Muito além do ponto."
+      },
+      "esquema": "PA com razão −60/mês: Jan(400) -> Fev(340) -> Mar(280) -> Abr(220) -> Mai(160) -> Jun(100) -> Jul(40).",
+      "pegadinha_vunesp": "Contar Abril como mês zero ou errar um passo na subtração.",
+      "macete": "Conte mês a mês nos dedos quando forem poucos passos: Mai(160), Jun(100), Jul(40)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_31",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_11",
+      "banca": "VUNESP",
+      "enunciado": "Um reservatório em forma de paralelepípedo reto-retângulo possui dimensões internas de 2,5 m de comprimento, 1,2 m de largura e 80 cm de profundidade. Estando com 75% de sua capacidade preenchida com água, quantos LITROS de água há nesse reservatório?",
+      "alternativas": {
+        "A": "1.800 L",
+        "B": "2.400 L",
+        "C": "1.600 L",
+        "D": "180 L",
+        "E": "3.200 L"
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Convertendo tudo para metros: 80 cm = 0,8 m. Volume total = 2,5 × 1,2 × 0,8 = 2,4 m³. Como 1 m³ = 1.000 litros, capacidade total = 2.400 L. Em 75% (3/4): 0,75 × 2.400 = 1.800 L.",
+        "B": "Incorreta. 2.400 L é a capacidade TOTAL (100%), esquecendo os 75%!",
+        "C": "Incorreta. Erro na multiplicação.",
+        "D": "Incorreta. Erro de conversão (1 m³ = 1.000 L, não 100 L).",
+        "E": "Incorreta. Valor superior à capacidade máxima."
+      },
+      "esquema": "80 cm = 0,8 m | V = 2,5 × 1,2 × 0,8 = 2,4 m³ = 2.400 L | 75% de 2.400 = 1.800 L.",
+      "pegadinha_vunesp": "Misturar metros com centímetros na fórmula do volume ou responder 100% (2.400 L) em vez de 75% (1.800 L).",
+      "macete": "1 m³ = 1.000 Litros | 1 dm³ = 1 Litro | 1 cm³ = 1 mL!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_32",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_11",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça iniciou uma rota externa às 8h 42min 35s e a encerrou às 11h 18min 10s do mesmo dia. Qual foi a duração exata dessa rota?",
+      "alternativas": {
+        "A": "2h 24min 25s",
+        "B": "2h 35min 35s",
+        "C": "2h 36min 25s",
+        "D": "3h 35min 35s",
+        "E": "2h 45min 35s"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Fez subtração decimal em base 100.",
+        "B": "Correta. Sistema sexagesimal (base 60): 11h 18min 10s = 11h 17min 70s -> 70s − 35s = 35s. Agora 17min − 42min: empresta 1h (60min) => 10h 77min -> 77min − 42min = 35min. Horas: 10h − 8h = 2h. Total: 2h 35min 35s.",
+        "C": "Incorreta. Erro ao emprestar 60 segundos.",
+        "D": "Incorreta. Esqueceu de descontar a hora emprestada.",
+        "E": "Incorreta. Erro nos minutos."
+      },
+      "esquema": "11h 18min 10s = 10h 77min 70s menos 8h 42min 35s = 2h 35min 35s.",
+      "pegadinha_vunesp": "Pedir emprestado '100' nos minutos/segundos em vez de '60'!",
+      "macete": "Relógio = BASE 60! Emprestou 1 unidade da esquerda? Soma +60 na direita!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_33",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_11",
+      "banca": "VUNESP",
+      "enunciado": "Um lote quadrado de terreno urbano mede 250 m de lado. Qual é a sua área em quilômetros quadrados (km²)?",
+      "alternativas": {
+        "A": "62,5 km²",
+        "B": "6,25 km²",
+        "C": "0,625 km²",
+        "D": "0,0625 km²",
+        "E": "0,00625 km²"
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Erro de escala de área.",
+        "B": "Incorreta. Corresponderia a 6,25 hectares (62.500 m² = 6,25 hm²).",
+        "C": "Incorreta. Dividiu por 100.000 em vez de 1.000.000.",
+        "D": "Correta. 250 m = 0,25 km. Área = 0,25 × 0,25 = 0,0625 km² (ou em m²: 250×250 = 62.500 m² ÷ 1.000.000 = 0,0625 km²).",
+        "E": "Incorreta. Uma casa decimal a menos."
+      },
+      "esquema": "1 km = 1.000 m -> 1 km² = 1.000 × 1.000 = 1.000.000 m² | 0,25 km × 0,25 km = 0,0625 km².",
+      "pegadinha_vunesp": "Dividir m² por 1.000 (como se fosse comprimento) em vez de 1.000.000 para achar km²!",
+      "macete": "Área anda de 2 EM 2 casas decimais! Melhor ainda: converta os lados para km ANTES de multiplicar!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_34",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_12",
+      "banca": "VUNESP",
+      "enunciado": "Em um terreno retangular com 12 m de frente por 16 m de lateral, o Oficial de Justiça precisa atravessar exatamente pela diagonal de um canto ao outro. Qual é a medida dessa diagonal?",
+      "alternativas": {
+        "A": "18 m",
+        "B": "20 m",
+        "C": "22 m",
+        "D": "24 m",
+        "E": "28 m"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 18² = 324 ≠ 400.",
+        "B": "Correta. Triângulo pitagórico 3-4-5 multiplicado por 4: catetos 12 (=3×4) e 16 (=4×4) -> hipotenusa (diagonal) = 5 × 4 = 20 m (confira: 12² + 16² = 144 + 256 = 400 = 20²).",
+        "C": "Incorreta. 22² = 484.",
+        "D": "Incorreta. 24² = 576.",
+        "E": "Incorreta. 28 é apenas a soma 12 + 16."
+      },
+      "esquema": "Pitágoras: d² = 12² + 16² = 144 + 256 = 400 -> d = 20 m (trio 3-4-5 × 4).",
+      "pegadinha_vunesp": "Somar diretamente os lados (12 + 16 = 28).",
+      "macete": "Triângulo 3-4-5 (e múltiplos 6-8-10, 9-12-15, 12-16-20) aparece em 80% das provas VUNESP!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_35",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_12",
+      "banca": "VUNESP",
+      "enunciado": "Um terreno em formato de trapézio possui base maior medindo 18 m, base menor medindo 10 m e altura igual a 6 m. Qual é a área total desse terreno?",
+      "alternativas": {
+        "A": "54 m²",
+        "B": "68 m²",
+        "C": "84 m²",
+        "D": "108 m²",
+        "E": "168 m²"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 54 seria 18×6÷2.",
+        "B": "Incorreta. Erro na soma das bases.",
+        "C": "Correta. Área do trapézio = [(B + b) · h] / 2 = [(18 + 10) × 6] / 2 = (28 × 6) / 2 = 84 m².",
+        "D": "Incorreta. Erro de cálculo.",
+        "E": "Incorreta. 168 m² esqueceu de dividir por 2!"
+      },
+      "esquema": "A_trapézio = (B + b) × h / 2 = (18 + 10) × 6 / 2 = 28 × 3 = 84 m².",
+      "pegadinha_vunesp": "Esquecer de dividir por 2 na fórmula da área do trapézio (ou do triângulo).",
+      "macete": "Trapézio = (Base maior + Base menor) × altura ÷ 2!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_36",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_12",
+      "banca": "VUNESP",
+      "enunciado": "A soma de dois ângulos suplementares é 180°. Se a medida de um ângulo é igual ao triplo da medida de seu complemento, quanto mede esse ângulo?",
+      "alternativas": {
+        "A": "22,5°",
+        "B": "45°",
+        "C": "67,5°",
+        "D": "120°",
+        "E": "135°"
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 22,5° é o complemento de 67,5°.",
+        "B": "Incorreta. 45° seria caso igual ao triplo do suplemento? Não: 45° é igual ao próprio complemento.",
+        "C": "Correta. Seja x o ângulo; seu complemento é (90° − x). Equação: x = 3(90° − x) => x = 270° − 3x => 4x = 270° => x = 67,5°. (Conferindo: complemento = 22,5°; 3 × 22,5° = 67,5°!).",
+        "D": "Incorreta. 120° é o dobro de seu suplemento.",
+        "E": "Incorreta. 135° é o triplo de seu SUPLEMENTO (45°), não do seu complemento!"
+      },
+      "esquema": "Complemento = 90° − x | Suplemento = 180° − x -> x = 3(90° − x) -> 4x = 270° -> x = 67,5°.",
+      "pegadinha_vunesp": "Trocar complemento (90°) por suplemento (180°), obtendo 135°.",
+      "macete": "C de Complemento = 90° (Canto reto); S de Suplemento = 180° (Semi-círculo)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_37",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_13",
+      "banca": "VUNESP",
+      "enunciado": "Para cumprir 45 mandados, um Oficial de Justiça recebe ajuda de um colega e juntos cumprem o lote em exatamente 3 horas. Se o primeiro Oficial cumprisse sozinho todo o lote de 45 mandados em 5 horas, em quantas horas o segundo colega cumpriria sozinho os mesmos 45 mandados?",
+      "alternativas": {
+        "A": "6 horas",
+        "B": "7 horas e 30 minutos",
+        "C": "8 horas",
+        "D": "9 horas",
+        "E": "10 horas"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 1/5 + 1/6 = 11/30 ≠ 1/3.",
+        "B": "Correta. O primeiro faz 45/5 = 9 mandados/hora. Juntos fazem 45/3 = 15 mandados/hora. Logo, o colega faz 15 − 9 = 6 mandados/hora. Sozinho, para 45 mandados levará 45 ÷ 6 = 7,5 horas = 7 horas e 30 minutos.",
+        "C": "Incorreta. Subtraiu 5 + 3 = 8 diretamente.",
+        "D": "Incorreta. 9 é a taxa por hora do primeiro oficial.",
+        "E": "Incorreta. 45/10 = 4,5 mandados/hora."
+      },
+      "esquema": "Vazão/Produtividade: Juntos = 45/3 = 15/h | 1º Oficial = 45/5 = 9/h | 2º Colega = 15 − 9 = 6/h -> Tempo = 45/6 = 7,5h = 7h30min.",
+      "pegadinha_vunesp": "Converter 7,5 horas em '7 horas e 50 minutos' em vez de '7 horas e 30 minutos'!",
+      "macete": "0,5 hora = meia hora = 30 minutos (nunca 50 minutos)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_38",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_13",
+      "banca": "VUNESP",
+      "enunciado": "Um servidor leu 2/5 de um processo na manhã de segunda, mais 35 páginas à tarde, e ainda faltam exatamente 1/4 do total de páginas para concluir a leitura. Quantas páginas tem esse processo?",
+      "alternativas": {
+        "A": "60",
+        "B": "75",
+        "C": "80",
+        "D": "100",
+        "E": "120"
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 2/5 de 60 + 35 + 1/4 de 60 = 24 + 35 + 15 = 74 ≠ 60.",
+        "B": "Incorreta. 75 não é divisível por 4 para gerar número inteiro de páginas restantes.",
+        "C": "Incorreta. Se P = 80: 32 + 35 + 20 = 87 ≠ 80.",
+        "D": "Correta. Ambas as frações incidem sobre o total P: (2/5)P + 35 + (1/4)P = P. Somando as frações: 2/5 + 1/4 = 8/20 + 5/20 = 13/20. Logo, 35 páginas equivalem a 1 − 13/20 = 7/20 do total. Assim, P = 35 × 20 / 7 = 100 páginas (40 + 35 + 25 = 100).",
+        "E": "Incorreta. Se P = 120: 48 + 35 + 30 = 113 ≠ 120."
+      },
+      "esquema": "Frações sobre o total: 2/5 + 1/4 = 13/20 -> Restante numérico = 7/20 do total = 35 páginas -> Total = 100.",
+      "pegadinha_vunesp": "Calcular a segunda fração sobre o \"restante\" quando o enunciado afirma explicitamente \"1/4 do total\".",
+      "macete": "Sempre leia se a fração é \"do total\" ou \"do restante\"; sendo do total, some direto com MMC (20)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_39",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_14",
+      "banca": "VUNESP",
+      "enunciado": "Considere a proposição composta: 'Se o Oficial de Justiça encontra o réu, então realiza a citação pessoal'. Qual alternativa apresenta uma proposição LOGICAMENTE EQUIVALENTE à frase dada?",
+      "alternativas": {
+        "A": "Se o Oficial de Justiça não encontra o réu, então não realiza a citação pessoal.",
+        "B": "Se o Oficial de Justiça realiza a citação pessoal, então encontra o réu.",
+        "C": "O Oficial de Justiça não encontra o réu ou realiza a citação pessoal.",
+        "D": "O Oficial de Justiça encontra o réu e não realiza a citação pessoal.",
+        "E": "O Oficial de Justiça realiza a citação pessoal se, e somente se, encontra o réu."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. ~P → ~Q (inversa) NÃO é equivalente a P → Q!",
+        "B": "Incorreta. Q → P (recíproca) NÃO é equivalente a P → Q!",
+        "C": "Correta. Equivalência disjuntiva clássica da condicional: (P → Q) ≡ (~P ∨ Q), ou seja, 'Não encontra o réu OU realiza a citação pessoal'!",
+        "D": "Incorreta. P ∧ ~Q é a NEGAÇÃO da condicional, não sua equivalência!",
+        "E": "Incorreta. Bicondicional altera o valor lógico original."
+      },
+      "esquema": "Equivalências de P → Q: 1) Contrapositiva: ~Q → ~P (inverte e nega) | 2) Disjuntiva ('NEyMAr'): ~P ∨ Q (Nega a 1ª ou Mantém a 2ª).",
+      "pegadinha_vunesp": "Confundir a EQUIVALÊNCIA (~P ∨ Q ou ~Q → ~P) com a NEGAÇÃO (P ∧ ~Q) ou com ~P → ~Q.",
+      "macete": "Equivalência do SE...ENTÃO = NE-Y-MA (~P ou Q) ou Volta Negando (~Q → ~P)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_40",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_14",
+      "banca": "VUNESP",
+      "enunciado": "Qual é a NEGAÇÃO lógica correta da proposição: 'Todo Oficial de Justiça estuda legislação e cumpre mandados'?",
+      "alternativas": {
+        "A": "Nenhum Oficial de Justiça estuda legislação ou cumpre mandados.",
+        "B": "Todo Oficial de Justiça não estuda legislação e não cumpre mandados.",
+        "C": "Existe pelo menos um Oficial de Justiça que não estuda legislação ou não cumpre mandados.",
+        "D": "Algum Oficial de Justiça não estuda legislação e não cumpre mandados.",
+        "E": "Se alguém é Oficial de Justiça, então não estuda legislação."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A negação de 'Todo A é B' nunca é 'Nenhum A é B' (ambas podem ser falsas!).",
+        "B": "Incorreta. Permaneceu com 'Todo' e 'e'.",
+        "C": "Correta. Nega-se 'Todo X tem (P ∧ Q)' usando 'Existe pelo menos um X que (não P OU não Q)' — combina negação do quantificador universal (PEA+: Pelo menos um / Existe / Algum + não) com Lei de De Morgan no conectivo 'e' (~(P ∧ Q) ≡ ~P ∨ ~Q)!",
+        "D": "Incorreta. Esqueceu de trocar o 'e' pelo 'ou' (Lei de De Morgan!).",
+        "E": "Incorreta. Condicional negativa indevida."
+      },
+      "esquema": "Negar 'Todo A faz (P e Q)' -> 'Existe pelo menos um A que (não P OU não Q)'!",
+      "pegadinha_vunesp": "Negar 'Todo' com 'Nenhum' ou esquecer a Lei de De Morgan deixando 'e' na negação interna.",
+      "macete": "Negar TODO = PEA+ (Pelo menos um, Existe, Algum) + NÃO + troca E por OU!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_41",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_14",
+      "banca": "VUNESP",
+      "enunciado": "Considere as premissas verdadeiras: (1) Se chove, então o trânsito atrasa; (2) Se o trânsito atrasa, então a audiência começa tarde; (3) A audiência NÃO começou tarde. Conclui-se logicamente que:",
+      "alternativas": {
+        "A": "choveu, mas o trânsito não atrasou.",
+        "B": "o trânsito atrasou e não choveu.",
+        "C": "não choveu e o trânsito não atrasou.",
+        "D": "se não choveu, a audiência começou tarde.",
+        "E": "nada se pode concluir sobre a chuva."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Se chovesse, por (1) e (2) a audiência teria começado tarde, contradizendo (3).",
+        "B": "Incorreta. Contraria a conclusão de (2) por modus tollens.",
+        "C": "Correta. De (3) 'não começou tarde', aplicado em (2) 'Atraso → Tarde' (contrapositiva ~Tarde → ~Atraso), conclui-se 'o trânsito NÃO atrasou'. Aplicado em (1) 'Chuva → Atraso' (~Atraso → ~Chuva), conclui-se 'NÃO choveu'.",
+        "D": "Incorreta. Contraria a premissa (3).",
+        "E": "Incorreta. O encadeamento lógico garante a conclusão necessária."
+      },
+      "esquema": "Argumentação (Modus Tollens em cadeia): P3 (~Tarde) -> ~Atraso -> ~Chuva.",
+      "pegadinha_vunesp": "Começar supondo a premissa 1 verdadeira ou afirmar que de '~Chuva' não se conclui nada quando se partiu do consequente negado.",
+      "macete": "Comece sempre pela premissa simples certa ('A audiência NÃO começou tarde') e volte negando na condicional!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    },
+    {
+      "id": "Q_VUNESP_MAT_42",
+      "disciplina": "Matemática e Raciocínio Lógico",
+      "referencia_id": "BLOCO3_MATRLM_14",
+      "banca": "VUNESP",
+      "enunciado": "Observe a sequência cíclica de letras: T - J - S - P - O - J - T - J - S - P - O - J - T - J - ... Mantendo exatamente esse padrão de repetição, qual letra ocupará a 2026ª posição?",
+      "alternativas": {
+        "A": "T",
+        "B": "J",
+        "C": "S",
+        "D": "P",
+        "E": "O"
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Posição 1 (resto 1).",
+        "B": "Incorreta. Posições 2 e 6 (restos 2 e 0).",
+        "C": "Incorreta. Posição 3 (resto 3).",
+        "D": "Correta. O bloco repetitivo é T-J-S-P-O-J, com tamanho = 6 letras. Dividindo 2026 por 6: 2026 = 6 × 337 + 4 (resto 4!). A 4ª letra do ciclo T(1)-J(2)-S(3)-P(4)-O(5)-J(6) é a letra P (alternativa D)!",
+        "E": "Incorreta. Posição 5 (resto 5)."
+      },
+      "esquema": "Ciclo de 6 letras: 1:T, 2:J, 3:S, 4:P, 5:O, 0(6):J | 2026 ÷ 6 = 337 e RESTO 4 -> 4ª letra = P!",
+      "pegadinha_vunesp": "Em sequências cíclicas, contar o resto 0 como o 1º termo do ciclo em vez do último (6º termo = J), ou confundir a letra do ciclo (\"P\") com a letra da alternativa (\"D\").",
+      "macete": "Sequência cíclica = Divide a posição pelo tamanho do ciclo e olha o RESTO (resto 0 = último termo)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. de RLM/Matemática"
+    }
+  ]
+}

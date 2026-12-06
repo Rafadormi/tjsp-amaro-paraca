@@ -501,7 +501,7 @@ export default function App() {
       </p>
 
       <div className="flex flex-wrap gap-1.5">
-        {availableQuestionRefs.map((ref) => (
+        {availableQuestionRefs.slice(0, 12).map((ref) => (
           <button
             key={ref.referencia_id}
             type="button"

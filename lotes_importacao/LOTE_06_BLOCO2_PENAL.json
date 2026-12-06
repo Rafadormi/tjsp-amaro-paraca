@@ -1,0 +1,1519 @@
+{
+  "lote_id": "LOTE_06_BLOCO2_PENAL",
+  "descricao": "40 questões inéditas padrão VUNESP de Direito Penal (CP — DL 2.848/40, incluindo Lei 14.994/2024 e crimes funcionais/administração da justiça)",
+  "materiais_visuais": [],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_CP_10_01",
+      "referencia_id": "DL_2848_1940_10",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 10 do Código Penal, na contagem do prazo penal (ex.: cumprimento de pena, decadência, prescrição):",
+      "alternativas": {
+        "A": "exclui-se o dia do começo e inclui-se o do vencimento.",
+        "B": "o dia do começo inclui-se no cômputo do prazo, contando-se os dias, os meses e os anos pelo calendário comum.",
+        "C": "computam-se apenas os dias úteis.",
+        "D": "prorroga-se o término que cair em domingo ou feriado.",
+        "E": "desprezam-se as frações de mês, mas incluem-se as horas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Essa é a regra do prazo processual (art. 798 CPP).",
+        "B": "Correta. Literalidade do art. 10 do CP.",
+        "C": "Incorreta. Prazos penais são corridos (calendário comum).",
+        "D": "Incorreta. Prazo penal não prorroga se terminar em domingo/feriado.",
+        "E": "Incorreta. Art. 11: desprezam-se nas penas privativas de liberdade as frações de dia, e na de multa as frações de cruzeiro/real."
+      },
+      "esquema": "Prazo Penal (art. 10 CP): INCLUI o dia do começo + calendário comum + NÃO prorroga em feriado/domingo.",
+      "pegadinha_vunesp": "Aplicar a regra do art. 798 do CPP (exclui início) para prazo de direito penal material.",
+      "macete": "Prazo PENAL (CP art. 10) = Preso já dorme na cadeia no 1º dia → INCLUI o começo!"
+    },
+    {
+      "id": "Q_VUNESP_CP_121A_01",
+      "referencia_id": "DL_2848_1940_121_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Com a Lei nº 14.994/2024, que inseriu o art. 121-A no Código Penal, o feminicídio (matar mulher por razões da condição do sexo feminino) passou a constituir crime autônomo com pena de:",
+      "alternativas": {
+        "A": "reclusão, de 12 a 30 anos.",
+        "B": "reclusão, de 20 a 40 anos.",
+        "C": "reclusão, de 6 a 20 anos.",
+        "D": "detenção, de 15 a 30 anos.",
+        "E": "reclusão, de 10 a 25 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 12 a 30 anos era a pena antiga do homicídio qualificado antes da Lei 14.994/24.",
+        "B": "Correta. Literalidade do art. 121-A do CP (Lei nº 14.994/2024): reclusão de 20 a 40 anos.",
+        "C": "Incorreta. 6 a 20 anos é homicídio simples.",
+        "D": "Incorreta. Pena é de reclusão.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 121-A CP (Lei 14.994/2024): Feminicídio = crime autônomo | Pena = RECLUSÃO de 20 a 40 ANOS!",
+      "pegadinha_vunesp": "Cobrar a pena antiga (12 a 30 anos) ou tratar como simples qualificadora do art. 121.",
+      "macete": "Novo Feminicídio (Lei 14.994/24) = Crime autônomo, 20 a 40 anos!"
+    },
+    {
+      "id": "Q_VUNESP_CP_121A_02",
+      "referencia_id": "DL_2848_1940_121_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 121-A, § 2º, do Código Penal (Lei nº 14.994/2024), a pena do feminicídio é aumentada de 1/3 até a metade se o crime for praticado durante a gestação ou nos:",
+      "alternativas": {
+        "A": "6 meses posteriores ao parto.",
+        "B": "3 meses posteriores ao parto.",
+        "C": "12 meses posteriores ao parto.",
+        "D": "30 dias posteriores ao parto.",
+        "E": "2 anos posteriores ao parto."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo errado.",
+        "B": "Correta. Art. 121-A, § 2º, I: durante a gestação, nos 3 meses posteriores ao parto ou se a vítima é mãe/responsável por criança, adolescente ou PcD.",
+        "C": "Incorreta. Prazo errado.",
+        "D": "Incorreta. Prazo errado.",
+        "E": "Incorreta. Prazo errado."
+      },
+      "esquema": "Aumento 1/3 a 1/2 no Feminicídio (art. 121-A, § 2º): Gestação + 3 meses pós-parto + mãe/responsável por criança/adolescente/PcD + <14, >60 ou PcD/doença degenerativa.",
+      "pegadinha_vunesp": "Trocar '3 meses posteriores ao parto' por '6 meses'.",
+      "macete": "Feminicídio pós-parto = 3 meses (e aumento de 1/3 a 1/2)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_297_01",
+      "referencia_id": "DL_2848_1940_297",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 297, § 1º, do CP, se o agente falsifica no todo ou em parte documento público, ou altera documento público verdadeiro, sendo funcionário público que comete o crime prevalecendo-se do cargo, a pena:",
+      "alternativas": {
+        "A": "aumenta-se de metade.",
+        "B": "aumenta-se de sexta parte.",
+        "C": "aumenta-se de um terço.",
+        "D": "aplica-se em dobro.",
+        "E": "permanece inalterada, absorvida pela pena base."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Metade não se aplica aqui.",
+        "B": "Correta. Art. 297, § 1º (e art. 299, P.Ú.): aumento de SEXTA PARTE.",
+        "C": "Incorreta. 1/3 aplica-se em outros crimes (ex.: art. 317, § 1º ou 327, § 2º).",
+        "D": "Incorreta. Sem dobra.",
+        "E": "Incorreta. Há causa de aumento expressa."
+      },
+      "esquema": "Falsificação Doc. Público / Falsidade Ideológica (arts. 297, § 1º e 299, PU): Funcionário prevalecendo-se do cargo → + 1/6 (SEXTA PARTE).",
+      "pegadinha_vunesp": "Trocar 1/6 (sexta parte) por 1/3 (terça parte).",
+      "macete": "Falsidade por funcionário no cargo = +1/6!"
+    },
+    {
+      "id": "Q_VUNESP_CP_297_02",
+      "referencia_id": "DL_2848_1940_297",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 297, § 2º, e o art. 298, parágrafo único, do CP, equiparam-se a DOCUMENTO PÚBLICO para efeitos penais, EXCETO:",
+      "alternativas": {
+        "A": "o documento emanado de entidade paraestatal.",
+        "B": "o título ao portador ou transmissível por endosso.",
+        "C": "as ações de sociedade comercial e os livros mercantis.",
+        "D": "o testamento particular.",
+        "E": "o cartão de crédito ou débito."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta equiparação a público (art. 297, § 2º).",
+        "B": "Correta equiparação a público (art. 297, § 2º).",
+        "C": "Correta equiparação a público (art. 297, § 2º).",
+        "D": "Correta equiparação a público (art. 297, § 2º).",
+        "E": "Incorreta na lista (gabarito — exceção). Pelo art. 298, parágrafo único, o cartão de crédito ou débito equipara-se a DOCUMENTO PARTICULAR!"
+      },
+      "esquema": "Equiparado a Público (297, § 2º): Paraestatal + Título portador/endosso + Ações comerciais + Livros mercantis + Testamento particular | Equiparado a Particular (298, PU): Cartão crédito/débito.",
+      "pegadinha_vunesp": "Inverter Testamento Particular (= PÚBLICO) com Cartão de Crédito (= PARTICULAR)!",
+      "macete": "Testamento Particular é PÚBLICO no CP; Cartão de Crédito é PARTICULAR!"
+    },
+    {
+      "id": "Q_VUNESP_CP_299_01",
+      "referencia_id": "DL_2848_1940_299",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um Oficial de Justiça insere intencionalmente em certidão de citação informação falsa de que entrevistou pessoalmente o réu no endereço, quando sequer compareceu ao local, visando alterar a verdade sobre fato juridicamente relevante. Nos termos do CP, tal conduta configura:",
+      "alternativas": {
+        "A": "falsificação de documento público (art. 297).",
+        "B": "falsidade ideológica (art. 299), com aumento de pena de sexta parte por ser funcionário público prevalecendo-se do cargo.",
+        "C": "peculato mediante erro de outrem (art. 313).",
+        "D": "prevaricação simples (art. 319).",
+        "E": "condescendência criminosa (art. 320)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A falsidade material (art. 297) altera a forma física do documento; aqui a forma é verdadeira (certidão autêntica), mas o conteúdo é falso.",
+        "B": "Correta. Art. 299, caput e parágrafo único: inserir declaração falsa em documento público verdadeiro (conteúdo falso) + +1/6 por cargo.",
+        "C": "Incorreta. Não envolve apropriação de dinheiro/bem.",
+        "D": "Incorreta. Há falsidade documental específica.",
+        "E": "Incorreta. Condescendência é deixar de responsabilizar subordinado."
+      },
+      "esquema": "Falsidade Material (297): documento/assinatura falsificada | Falsidade Ideológica (299): documento autêntico, CONTEÚDO mentiroso (+ 1/6 se funcionário público no cargo).",
+      "pegadinha_vunesp": "Confundir falsidade material (forma) com falsidade ideológica (conteúdo/ideia).",
+      "macete": "Mentira na certidão autêntica do Oficial = Falsidade IDEOLÓGICA (art. 299)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_301_01",
+      "referencia_id": "DL_2848_1940_301",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 301 do Código Penal, atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem constitui o crime de:",
+      "alternativas": {
+        "A": "falsidade de atestado médico.",
+        "B": "certidão ou atestado ideologicamente falso (com acréscimo de multa se praticado com fim de lucro).",
+        "C": "supressão de documento público.",
+        "D": "concussão funcional.",
+        "E": "corrupção ativa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Atestado médico falso é o art. 302 (específico de médico).",
+        "B": "Correta. Art. 301, caput e § 2º do CP.",
+        "C": "Incorreta. Supressão é o art. 305.",
+        "D": "Incorreta. Concussão é exigir vantagem indevida.",
+        "E": "Incorreta. Corrupção ativa é do particular."
+      },
+      "esquema": "Art. 301 CP: Certidão/atestado falso p/ obter cargo, isenção ou vantagem pública | § 2º: Fim de lucro = soma pena de MULTA.",
+      "pegadinha_vunesp": "Confundir art. 301 (certidão/atestado p/ vantagem pública) com art. 302 (exclusivo de médico).",
+      "macete": "Art. 301: Certidão falsa p/ cargo ou isenção → se tiver lucro, leva multa junto!"
+    },
+    {
+      "id": "Q_VUNESP_CP_312_01",
+      "referencia_id": "DL_2848_1940_312",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 312, §§ 2º e 3º, do Código Penal, no PECULATO CULPOSO, se o funcionário público reparar o dano:",
+      "alternativas": {
+        "A": "reduz a pena de 1/3 se antes da denúncia, e de 1/6 se depois.",
+        "B": "se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+        "C": "extingue a punibilidade em qualquer momento, mesmo após o trânsito em julgado.",
+        "D": "gera apenas arrependimento posterior (redução de 1/3 a 2/3) antes do recebimento da denúncia.",
+        "E": "não produz qualquer efeito na pena ou punibilidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não são essas frações.",
+        "B": "Correta. Literalidade do art. 312, § 3º, do CP.",
+        "C": "Incorreta. Após sentença irrecorrível não extingue, reduz pela metade.",
+        "D": "Incorreta. Arrependimento posterior (art. 16) é regra geral; no peculato culposo há regra especial mais benéfica até a sentença irrecorrível.",
+        "E": "Incorreta. Há benefício expresso."
+      },
+      "esquema": "Peculato Culposo (art. 312, § 3º CP): Repara dano ANTES da sentença irrecorrível = EXTINGUE punibilidade | DEPOIS = REDUZ de METADE!",
+      "pegadinha_vunesp": "Aplicar o benefício do § 3º ao peculato DOLOSO (só vale para o CULPOSO!) ou confundir sentença irrecorrível com recebimento da denúncia.",
+      "macete": "Peculato CULPOSO reparado: Antes do trânsito = ZERA; Depois = METADE!"
+    },
+    {
+      "id": "Q_VUNESP_CP_312_02",
+      "referencia_id": "DL_2848_1940_312",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um Oficial de Justiça recebe um bem móvel particular apreendido em diligência (posse em razão do cargo) e passa a utilizá-lo ou vendê-lo como se fosse seu, em proveito próprio. Tal conduta tipifica:",
+      "alternativas": {
+        "A": "peculato-furto (art. 312, § 1º).",
+        "B": "peculato-apropriação (art. 312, caput), pois tinha a posse do bem em razão do cargo, pouco importando que o bem seja particular.",
+        "C": "apropriação indébita comum (art. 168), por ser bem particular.",
+        "D": "concussão (art. 316).",
+        "E": "corrupção passiva (art. 317)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. No peculato-furto o agente NÃO tem a posse do bem e o subtrai valendo-se da facilidade do cargo.",
+        "B": "Correta. Art. 312, caput: dinheiro, valor ou bem móvel, PÚBLICO OU PARTICULAR, de que tem a posse em razão do cargo.",
+        "C": "Incorreta. A posse em razão do cargo transforma em peculato mesmo quando o bem é particular.",
+        "D": "Incorreta. Concussão é exigir vantagem.",
+        "E": "Incorreta. Corrupção é solicitar/receber vantagem indevida."
+      },
+      "esquema": "Art. 312 caput: TEM posse em razão do cargo → Peculato-apropriação/desvio (bem público OU particular!) | § 1º: NÃO tem posse → subtrai usando facilidade = Peculato-furto.",
+      "pegadinha_vunesp": "Desclassificar para crime patrimonial comum sob o argumento de que o bem apreendido pertence a um particular.",
+      "macete": "Oficial tem a posse pelo cargo e pegou (mesmo bem particular) = Peculato!"
+    },
+    {
+      "id": "Q_VUNESP_CP_313A_01",
+      "referencia_id": "DL_2848_1940_313_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 313-A do CP, inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano configura:",
+      "alternativas": {
+        "A": "invasão de dispositivo informático (art. 154-A).",
+        "B": "inserção de dados falsos em sistema de informações (conhecido como peculato eletrônico).",
+        "C": "modificação ou alteração não autorizada de sistema de informações (art. 313-B).",
+        "D": "falsidade ideológica simples (art. 299).",
+        "E": "prevaricação eletrônica."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 154-A envolve invasão mediante violação de mecanismo de segurança.",
+        "B": "Correta. Literalidade do art. 313-A do CP (exige funcionário autorizado + dolo específico de vantagem indevida ou dano; pena 2 a 12 anos).",
+        "C": "Incorreta. Art. 313-B é modificar/alterar o sistema ou programa sem autorização (sem o fim específico de vantagem indevida no tipo simples).",
+        "D": "Incorreta. Tipo especial do art. 313-A prevalece.",
+        "E": "Incorreta. Tipo inexistente."
+      },
+      "esquema": "Art. 313-A (Peculato Eletrônico): Funcionário AUTORIZADO + dados falsos/exclui corretos + fim de vantagem indevida ou dano (2–12a) | Art. 313-B: modifica/altera sistema SEM autorização (3m–2a).",
+      "pegadinha_vunesp": "Confundir art. 313-A (funcionário autorizado + dados + fim de vantagem/dano) com art. 313-B (sem autorização + altera sistema/programa).",
+      "macete": "313-A = Autorizado mexendo em Dados (2–12a) | 313-B = Sem autorização mexendo no Sistema!"
+    },
+    {
+      "id": "Q_VUNESP_CP_316_01",
+      "referencia_id": "DL_2848_1940_316",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um Oficial de Justiça EXIGE pagamento indevido de R$ 500,00 do executado sob ameaça de penhorar bens impenhoráveis caso não pague. Conforme o Código Penal, o crime praticado (e sua pena atual após a Lei nº 13.964/2019) é:",
+      "alternativas": {
+        "A": "corrupção passiva (art. 317), pena de reclusão de 2 a 8 anos.",
+        "B": "concussão (art. 316), pena de reclusão de 2 a 12 anos, e multa.",
+        "C": "excesso de exação (art. 316, § 1º).",
+        "D": "extorsão simples (art. 158).",
+        "E": "prevaricação (art. 319)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Corrupção passiva tem verbos 'solicitar, receber ou aceitar promessa'; nunca 'exigir'.",
+        "B": "Correta. Art. 316: EXIGIR vantagem indevida em razão da função = Concussão (pena aumentada pelo Pacote Anticrime para 2 a 12 anos, igualando-a à corrupção passiva).",
+        "C": "Incorreta. Excesso de exação exige TRIBUTO ou contribuição social indevida/vexatória.",
+        "D": "Incorreta. A exigência em razão da função pública tipifica concussão (crime funcional).",
+        "E": "Incorreta. Prevaricação busca satisfazer interesse/sentimento pessoal sem exigência econômica."
+      },
+      "esquema": "Concussão (art. 316) = EXIGIR vantagem indevida (2–12a) | Corrupção Passiva (art. 317) = SOLICITAR, RECEBER ou ACEITAR PROMESSA (2–12a) | Excesso de Exação (316, § 1º) = exigir TRIBUTO indevido/vexatório.",
+      "pegadinha_vunesp": "Confundir o verbo EXIGIR (concussão) com SOLICITAR (corrupção passiva).",
+      "macete": "ConcuSSão = Exige (impõe medo) | CorruPção = Pede (solicita/recebe/aceita promessa)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_317_01",
+      "referencia_id": "DL_2848_1940_317",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 317, § 2º, do Código Penal, se o funcionário público pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem (sem vantagem econômica), pratica:",
+      "alternativas": {
+        "A": "prevaricação comum (art. 319).",
+        "B": "corrupção passiva privilegiada (art. 317, § 2º).",
+        "C": "advocacia administrativa (art. 321).",
+        "D": "concussão (art. 316).",
+        "E": "condescendência criminosa (art. 320)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Na prevaricação o agente age para satisfazer interesse ou sentimento PESSOAL próprio; na corrupção passiva privilegiada cede a PEDIDO/INFLUÊNCIA DE OUTREM.",
+        "B": "Correta. Literalidade do art. 317, § 2º, do CP (detenção de 3 meses a 1 ano, ou multa).",
+        "C": "Incorreta. Advocacia administrativa é patrocinar interesse privado perante a Administração.",
+        "D": "Incorreta. Não há exigência.",
+        "E": "Incorreta. Condescendência é deixar de responsabilizar subordinado por indulgência."
+      },
+      "esquema": "Comparativo Vital VUNESP: Cedeu a PEDIDO/INFLUÊNCIA DE OUTREM = Corrupção Passiva Privilegiada (317, § 2º) | Agiu por SENTIMENTO PESSOAL (preguiça/amizade própria sem pedido) = Prevaricação (319)!",
+      "pegadinha_vunesp": "Chamar 'ceder a pedido de outrem' de prevaricação!",
+      "macete": "Pedido de OUTREM = Corrupção Privilegiada (317, § 2º) | Interesse PESSOAL próprio = Prevaricação (319)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_319_01",
+      "referencia_id": "DL_2848_1940_319",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um servidor deixa de cumprir intencionalmente um mandado de intimação contra um antigo desafeto apenas por vingança pessoal (sem receber pedido de terceiros nem vantagem econômica). Segundo o CP, trata-se de:",
+      "alternativas": {
+        "A": "corrupção passiva privilegiada (art. 317, § 2º).",
+        "B": "prevaricação (art. 319).",
+        "C": "desobediência (art. 330).",
+        "D": "condescendência criminosa (art. 320).",
+        "E": "peculato-desvio (art. 312)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não houve pedido ou influência de outrem.",
+        "B": "Correta. Art. 319 CP: retardar ou deixar de praticar ato de ofício para satisfazer interesse ou sentimento pessoal.",
+        "C": "Incorreta. Desobediência é crime de particular contra a administração.",
+        "D": "Incorreta. Não envolve subordinado infrator.",
+        "E": "Incorreta. Não envolve bem móvel/dinheiro."
+      },
+      "esquema": "Prevaricação (art. 319): Retardar / Deixar de praticar / Praticar contra lei → Dolo específico = satisfazer interesse ou sentimento pessoal.",
+      "pegadinha_vunesp": "Confundir vingança pessoal própria (prevaricação) com pedido de terceiro (317, § 2º).",
+      "macete": "Sentimento PESSOAL (vingança, preguiça, afeto próprio) = PREVARICAÇÃO!"
+    },
+    {
+      "id": "Q_VUNESP_CP_321_01",
+      "referencia_id": "DL_2848_1940_321",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário (art. 321 do CP), configura o crime de:",
+      "alternativas": {
+        "A": "tráfico de influência (art. 332).",
+        "B": "advocacia administrativa (com pena agravada se o interesse for ilegítimo).",
+        "C": "exploração de prestígio (art. 357).",
+        "D": "concussão funcional (art. 316).",
+        "E": "usurpação de função pública (art. 328)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Tráfico de influência é crime de particular que solicita vantagem a pretexto de influir em ato funcional.",
+        "B": "Correta. Literalidade do art. 321, caput e parágrafo único, do CP.",
+        "C": "Incorreta. Exploração de prestígio envolve juiz, jurado, promotor, perito, tradutor ou testemunha (art. 357).",
+        "D": "Incorreta. Não há exigência.",
+        "E": "Incorreta. Usurpação é exercida por quem não tem a função."
+      },
+      "esquema": "Art. 321 CP (Advocacia Administrativa): Funcionário defende interesse privado na Administração usando o cargo → Mesmo se interesse for LEGÍTIMO é crime! (Ilegítimo = qualifica no parágrafo único).",
+      "pegadinha_vunesp": "Achar que só é crime se o interesse privado patrocinado for ilegal.",
+      "macete": "Advocacia Administrativa (321): Interesse legítimo já é crime; ilegítimo aumenta a pena!"
+    },
+    {
+      "id": "Q_VUNESP_CP_327_01",
+      "referencia_id": "DL_2848_1940_327",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 327 do Código Penal, sobre o conceito de funcionário público para efeitos penais, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Não abrange quem exerce função pública transitoriamente ou sem remuneração (como o jurado).",
+        "B": "Considera-se funcionário público quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública, equiparando-se quem trabalha para empresa prestadora de serviço contratada ou conveniada para execução de atividade típica da Administração Pública.",
+        "C": "Ocupantes de cargo em comissão têm a pena reduzida de sexta parte.",
+        "D": "Funcionário de empresa terceirizada de atividade típica da Administração nunca responde por peculato.",
+        "E": "Estagiários de órgãos públicos jamais podem se enquadrar no conceito penal, mesmo exercendo função pública."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Abrange expressamente quem atua transitoriamente ou sem remuneração.",
+        "B": "Correta. Literalidade do art. 327, caput e § 1º, do CP.",
+        "C": "Incorreta. § 2º: pena é AUMENTADA DA TERÇA PARTE (1/3) para cargos em comissão ou direção/assessoramento.",
+        "D": "Incorreta. Equipara-se pelo § 1º!",
+        "E": "Incorreta. Se exercer função pública, ainda que transitoriamente ou sem remuneração, equipara-se."
+      },
+      "esquema": "Art. 327 CP: Funcionário público penal = cargo/emprego/função (mesmo transitório ou gratuito) + equiparado (paraestatal ou contratada/conveniada de atividade típica) | Comissão/Direção/Assessoramento = +1/3 (§ 2º).",
+      "pegadinha_vunesp": "Excluir servidor sem remuneração (jurado/mesário) ou trocar o aumento de 1/3 (§ 2º) por 1/6.",
+      "macete": "Art. 327 CP: Até de graça e temporário vale! E chefia/comissão aumenta +1/3!"
+    },
+    {
+      "id": "Q_VUNESP_CP_329_01",
+      "referencia_id": "DL_2848_1940_329",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Durante uma diligência de penhora legalmente ordenada, o executado empurra com força o Oficial de Justiça e ameaça agredi-lo fisicamente para impedir a constrição do veículo, que acaba NÃO sendo realizada em razão desse ato. Conforme o Código Penal, o executado responderá por:",
+      "alternativas": {
+        "A": "desobediência simples (art. 330).",
+        "B": "resistência qualificada (art. 329, § 1º), sem prejuízo das penas correspondentes à violência.",
+        "C": "desacato (art. 331), que absorve eventual lesão corporal.",
+        "D": "coação no curso do processo (art. 344) apenas.",
+        "E": "fato atípico por proteção ao patrimônio privado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Desobediência NÃO envolve violência nem grave ameaça.",
+        "B": "Correta. Art. 329, caput, § 1º (ato não se executa: reclusão 1 a 3 anos) e § 2º (soma pena da violência em concurso material!).",
+        "C": "Incorreta. Desacato é ofender/humilhar; resistência é opor-se com violência/ameaça à execução de ato legal.",
+        "D": "Incorreta. A resistência específica à execução do ato legal é o art. 329.",
+        "E": "Incorreta. Conduta típica grave."
+      },
+      "esquema": "Art. 329 CP (Resistência): Opor-se a ato LEGAL c/ VIOLÊNCIA ou AMEAÇA | § 1º: Ato NÃO se executou = qualificada (1–3a) | § 2º: Soma pena da violência!",
+      "pegadinha_vunesp": "Aplicar resistência quando a ordem do agente é ILEGAL (o tipo exige 'ato legal'!) ou absolver pela violência separada.",
+      "macete": "Empurrou/ameaçou o Oficial cumprindo ato legal = RESISTÊNCIA (soma lesão se machucar)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_330_01",
+      "referencia_id": "DL_2848_1940_330",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 330 do Código Penal, desobedecer a ordem legal de funcionário público constitui crime de desobediência. Para sua caracterização típica:",
+      "alternativas": {
+        "A": "basta o descumprimento de ordem ilegal, desde que escrita.",
+        "B": "exige-se que a ordem seja legal, emanada de funcionário público competente e dirigida diretamente ao destinatário sem violência ou ameaça.",
+        "C": "a resistência com violência física absorve o crime sem alterar a tipificação.",
+        "D": "exige que o agente seja também funcionário público.",
+        "E": "é necessário que ocorra dentro de prédio público."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ordem ilegal não obriga obediência (não há crime).",
+        "B": "Correta. Art. 330 CP: ordem legal de funcionário público, sem violência/ameaça (se houver violência/ameaça vira art. 329).",
+        "C": "Incorreta. Com violência/ameaça configura resistência (art. 329).",
+        "D": "Incorreta. É crime praticado por particular (ou servidor fora da função).",
+        "E": "Incorreta. Pode ocorrer na rua durante diligência."
+      },
+      "esquema": "Desobediência (art. 330) = não cumprir ORDEM LEGAL (sem violência/ameaça) | Resistência (art. 329) = opor-se COM violência/ameaça.",
+      "pegadinha_vunesp": "Tipificar como desobediência o descumprimento de dever legal genérico quando a lei já prevê apenas sanção administrativa/civil exclusiva sem ressalva penal.",
+      "macete": "Não obedeceu sem bater = 330 | Bateu/ameaçou para impedir = 329!"
+    },
+    {
+      "id": "Q_VUNESP_CP_331_01",
+      "referencia_id": "DL_2848_1940_331",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Durante o cumprimento de um mandado de intimação em via pública, o destinatário ofende gravemente a honra e a dignidade do Oficial de Justiça, na sua presença e em razão da função exercida. Tal conduta configura:",
+      "alternativas": {
+        "A": "injúria qualificada comum apenas (art. 140).",
+        "B": "desacato (art. 331 do CP).",
+        "C": "desobediência (art. 330).",
+        "D": "denunciação caluniosa (art. 339).",
+        "E": "fraude processual (art. 347)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ofensa na presença do funcionário no exercício da função ou em razão dela é crime contra a Administração Pública (desacato).",
+        "B": "Correta. Art. 331 CP: desacatar funcionário público no exercício da função ou em razão dela.",
+        "C": "Incorreta. Não houve apenas descumprimento de ordem.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Desacato (art. 331 CP): Ofender/humilhar funcionário público NA FUNÇÃO ou EM RAZÃO DELA (exige presença do funcionário).",
+      "pegadinha_vunesp": "Tipificar desacato quando a ofensa foi enviada por e-mail/carta sem presença física do funcionário (para a doutrina majoritária/STJ, desacato exige presença; à distância é injúria/difamação c/ aumento do art. 141, II).",
+      "macete": "Xingou na frente do Oficial durante a diligência = DESACATO (art. 331)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_333_01",
+      "referencia_id": "DL_2848_1940_333",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um executado oferece R$ 1.000,00 em dinheiro ao Oficial de Justiça para que ele certifique falsamente que o devedor mudou de endereço e devolva o mandado sem cumprir a penhora. O Oficial recusa imediatamente e dá voz de prisão. O executado praticou:",
+      "alternativas": {
+        "A": "crime impossível pela recusa do oficial.",
+        "B": "corrupção ativa consumada (art. 333), pois basta oferecer ou prometer vantagem indevida.",
+        "C": "corrupção ativa tentada, pois o oficial recusou.",
+        "D": "concussão ativa.",
+        "E": "mero ato preparatório impunível."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Crime formal: consuma-se com a simples oferta/promessa.",
+        "B": "Correta. Art. 333 CP: oferecer ou prometer vantagem indevida; a recusa do servidor não afasta a consumação (e se o servidor aceitasse e retardasse/infringisse dever, aumentava +1/3 no parágrafo único).",
+        "C": "Incorreta. Não exige aceitação para consumar.",
+        "D": "Incorreta. Não existe concussão ativa.",
+        "E": "Incorreta. Já é o núcleo do tipo."
+      },
+      "esquema": "Corrupção Ativa (art. 333) = Crime FORMAL (particular oferece/promete vantagem indevida → consumou na hora!). Se o servidor realmente retardar/infringir = +1/3.",
+      "pegadinha_vunesp": "Dizer que a recusa do Oficial torna a corrupção ativa tentada ou atípica.",
+      "macete": "Ofereceu propina pro Oficial? Já CONSUMOU Corrupção Ativa, mesmo se o Oficial recusar!"
+    },
+    {
+      "id": "Q_VUNESP_CP_339_01",
+      "referencia_id": "DL_2848_1940_339",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 339 do Código Penal (redação da Lei nº 14.110/2020), dar causa à instauração de inquérito policial, de procedimento investigatório criminal, de processo judicial, de processo administrativo disciplinar, de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-lhe crime, infração ético-disciplinar ou ato ímprobo de que o sabe inocente configura:",
+      "alternativas": {
+        "A": "comunicação falsa de crime ou de contravenção (art. 340).",
+        "B": "denunciação caluniosa (com pena aumentada de 1/6 se servir de anonimato/nome suposto, e diminuída de metade se imputação de contravenção).",
+        "C": "autoacusação falsa (art. 341).",
+        "D": "calúnia simples contra a honra (art. 138).",
+        "E": "falso testemunho (art. 342)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. No art. 340 não há imputação contra pessoa certa determinada.",
+        "B": "Correta. Literalidade do art. 339, caput, §§ 1º e 2º do CP.",
+        "C": "Incorreta. Autoacusação falsa é assumir culpa própria de crime inexistente/alheio.",
+        "D": "Incorreta. Quando movimenta investigação/processo contra inocente ciente da inocência, é art. 339.",
+        "E": "Incorreta. Falso testemunho é mentir como testemunha/perito."
+      },
+      "esquema": "Art. 339 (Denunciação Caluniosa): Pessoa CERTA que sabe inocente + instaura IP/PAD/Processo/Improbidade | Anonimato = +1/6 | Contravenção = -1/2.",
+      "pegadinha_vunesp": "Confundir art. 339 (pessoa certa que sabe inocente) com art. 340 (crime que não existiu, sem acusar ninguém).",
+      "macete": "Inventou crime sem culpar ninguém = 340 | Acusou inocente e gerou IP/PAD = 339!"
+    },
+    {
+      "id": "Q_VUNESP_CP_342_01",
+      "referencia_id": "DL_2848_1940_342",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 342, § 2º, do CP, no crime de falso testemunho ou falsa perícia, o fato deixa de ser punível se o agente se retratar ou declarar a verdade:",
+      "alternativas": {
+        "A": "apenas durante a fase policial, antes da denúncia.",
+        "B": "antes da sentença no processo em que ocorreu o ilícito.",
+        "C": "até o trânsito em julgado em grau recursal no tribunal.",
+        "D": "somente se o juiz aceitar acordo civil.",
+        "E": "em momento nenhum; o crime é irretratável."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pode retratar-se inclusive na instrução judicial, antes da sentença.",
+        "B": "Correta. Literalidade do art. 342, § 2º, do CP ('antes da sentença no processo em que ocorreu o ilícito').",
+        "C": "Incorreta. Após a sentença no processo onde mentiu, não extingue mais.",
+        "D": "Incorreta. Independe de acordo.",
+        "E": "Incorreta. Há retratação expressa."
+      },
+      "esquema": "Falso Testemunho (art. 342 CP): Testemunha, perito, contador, tradutor ou intérprete | Suborno / Processo Penal / Ente Público = +1/6 a +1/3 | Retratação ANTES da sentença no processo do ilícito = NÃO punível.",
+      "pegadinha_vunesp": "Dizer que a retratação pode ocorrer até o trânsito em julgado (a lei exige ANTES DA SENTENÇA!).",
+      "macete": "Mentiu como testemunha? Se arrependeu ANTES da sentença = escapou da pena!"
+    },
+    {
+      "id": "Q_VUNESP_CP_347_01",
+      "referencia_id": "DL_2848_1940_347",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 347 do Código Penal, inovar artificiosamente, na pendência de processo civil ou administrativo, o estado de lugar, de coisa ou de pessoa, com o fim de induzir a erro o juiz ou o perito configura fraude processual. Se a inovação se destinar a produzir efeito em PROCESSO PENAL, ainda que não iniciado:",
+      "alternativas": {
+        "A": "o fato torna-se atípico se ainda não houver ação penal.",
+        "B": "as penas aplicam-se em dobro.",
+        "C": "a pena aumenta-se de um terço.",
+        "D": "aplica-se apenas pena de multa.",
+        "E": "exige-se que o juiz efetivamente erre na sentença para a consumação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O parágrafo único inclui expressamente 'ainda que não iniciado' o processo penal.",
+        "B": "Correta. Literalidade do art. 347, parágrafo único, do CP.",
+        "C": "Incorreta. Não é 1/3, é em DOBRO.",
+        "D": "Incorreta. Pena de detenção + multa dobradas.",
+        "E": "Incorreta. É crime formal (basta o fim de induzir a erro)."
+      },
+      "esquema": "Fraude Processual (art. 347 CP): Inovar estado de lugar/coisa/pessoa p/ enganar juiz ou perito | Civil/Adm = simples (exige pendência) | Processo Penal (mesmo NÃO iniciado!) = Pena em DOBRO.",
+      "pegadinha_vunesp": "Exigir que o processo penal já esteja em curso (na esfera penal vale mesmo antes de iniciado!).",
+      "macete": "Fraude Processual no Penal = vale até antes do processo e DOBRA a pena!"
+    },
+    {
+      "id": "Q_VUNESP_CP_299_02",
+      "referencia_id": "DL_2848_1940_299",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 299, caput, do Código Penal, a falsidade ideológica pode ser praticada tanto por conduta comissiva quanto omissiva ('omitir declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa'), e possui pena mais grave quando o documento for:",
+      "alternativas": {
+        "A": "particular com firma reconhecida em cartório.",
+        "B": "público (reclusão de 1 a 5 anos e multa, contra 1 a 3 anos no particular).",
+        "C": "assinado apenas por testemunha eletrônica.",
+        "D": "cartão de débito bancário.",
+        "E": "particular com assinatura de duas testemunhas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Reconhecimento de firma não transforma documento particular em público.",
+        "B": "Correta. Art. 299 CP: público (1–5a) vs. particular (1–3a), além de +1/6 se funcionário prevalecendo-se do cargo ou registro civil.",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Cartão equipara-se a particular (art. 298 PU).",
+        "E": "Incorreta. Continua particular."
+      },
+      "esquema": "Art. 299 CP: Documento público (1–5a) > Documento particular (1–3a) | +1/6 se funcionário no cargo ou assentamento de registro civil.",
+      "pegadinha_vunesp": "Dizer que documento particular com firma reconhecida vira documento público.",
+      "macete": "Falsidade ideológica = Pública (1–5) vs Particular (1–3) | Registro Civil/Servidor = +1/6!"
+    },
+    {
+      "id": "Q_VUNESP_CP_316_02",
+      "referencia_id": "DL_2848_1940_316",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 316, §§ 1º e 2º, do CP, se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso que a lei não autoriza, comete o crime de:",
+      "alternativas": {
+        "A": "peculato-desvio.",
+        "B": "excesso de exação.",
+        "C": "concussão simples.",
+        "D": "corrupção passiva agravada.",
+        "E": "emprego irregular de verbas públicas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Peculato apropria bem em posse.",
+        "B": "Correta. Literalidade do art. 316, § 1º, do CP: excesso de exação (e se desviar o recebido para si/outrem: § 2º, 2–12a).",
+        "C": "Incorreta. Concussão simples é exigir vantagem indevida privada; tributo/contribuição é o excesso de exação.",
+        "D": "Incorreta. Verbo é exigir tributo, não solicitar vantagem.",
+        "E": "Incorreta. Art. 315 trata de dar aplicação diversa da lei às verbas públicas."
+      },
+      "esquema": "Excesso de Exação (art. 316, § 1º): Tributo/contribuição indevido (sabe ou deveria saber) OU meio vexatório/gravoso (3–8a) | Se desviar p/ si (§ 2º): 2–12a.",
+      "pegadinha_vunesp": "Dizer que se o tributo for DEVIDO nunca há excesso de exação (há crime se o meio de cobrança for vexatório/gravoso não autorizado!).",
+      "macete": "Tributo indevido OU cobrança vexatória = Excesso de Exação!"
+    },
+    {
+      "id": "Q_VUNESP_CP_317_02",
+      "referencia_id": "DL_2848_1940_317",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 317, caput e § 1º, do Código Penal, a corrupção passiva consuma-se quando o funcionário solicita, recebe ou aceita promessa de vantagem indevida em razão da função. A pena é aumentada de 1/3 se, em consequência da vantagem ou promessa:",
+      "alternativas": {
+        "A": "o particular oferecer quantia superior a cem salários mínimos.",
+        "B": "o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional (exaurimento qualificador).",
+        "C": "o crime ocorrer fora do horário de expediente.",
+        "D": "houver concurso de mais de duas testemunhas.",
+        "E": "a vantagem for destinada à instituição pública."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há critério de valor.",
+        "B": "Correta. Literalidade do art. 317, § 1º, do CP (corrupção passiva própria exaurida).",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Sem previsão.",
+        "E": "Incorreta. Tipo exige vantagem indevida para si ou outrem."
+      },
+      "esquema": "Art. 317 CP: Solicitou/Recebeu/Aceitou promessa = Consumou! | Efetivamente retardou/deixou/infringiu dever (§ 1º) = + 1/3!",
+      "pegadinha_vunesp": "Exigir que o servidor efetivamente atrase ou infrinja o ato para que haja corrupção passiva (isso é apenas causa de aumento de 1/3!).",
+      "macete": "Pediu propina = consumou 317 | Cumpriu a falcatrua = +1/3 (§ 1º)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_322_01",
+      "referencia_id": "DL_2848_1940_322",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre o crime de violação de sigilo funcional (art. 325 do CP), revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação, tem pena agravada se:",
+      "alternativas": {
+        "A": "o fato for apenas administrativo sem dano.",
+        "B": "da ação ou omissão resulta dano à Administração Pública ou a outrem (pena de reclusão de 2 a 6 anos, e multa).",
+        "C": "for praticado após a aposentadoria do servidor (nesse caso deixa de ser crime).",
+        "D": "envolver apenas solicitação de advogado constituído nos autos públicos.",
+        "E": "ocorrer por culpa leve sem previsão de sanção."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O § 2º qualifica pelo resultado danoso.",
+        "B": "Correta. Art. 325, § 2º, do CP (e o § 1º equipara quem permite acesso indevido ou empresta senha de sistemas restritos da Administração!).",
+        "C": "Incorreta. Sem tal isenção automática quando cometido no cargo.",
+        "D": "Incorreta. Autos públicos não configuram sigilo.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 325 CP (Sigilo Funcional): Revelar segredo do cargo ou emprestar senha/acesso restrito (§ 1º) | Resulta dano (§ 2º) = Reclusão 2–6a + multa.",
+      "pegadinha_vunesp": "Esquecer que emprestar senha ou facilitar acesso indevido a sistema restrito configura o § 1º do art. 325.",
+      "macete": "Emprestou a senha do sistema restrito = Violação de Sigilo Funcional (art. 325, § 1º)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_150_01",
+      "referencia_id": "DL_2848_1940_150",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 150, §§ 3º e 4º, do Código Penal (Violação de Domicílio), a expressão 'casa' compreende qualquer compartimento habitado, aposento ocupado de habitação coletiva e compartimento não aberto ao público onde alguém exerce profissão ou atividade. NÃO se compreende na expressão 'casa':",
+      "alternativas": {
+        "A": "a residência habitual da família.",
+        "B": "o quarto ocupado de hotel ou pousada.",
+        "C": "o consultório fechado ao público onde o profissional atende.",
+        "D": "a hospedaria, estalagem ou qualquer outra habitação coletiva, enquanto aberta, bem como taverna, casa de jogo e outras do mesmo gênero.",
+        "E": "a sala de jantar da residência."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É casa (art. 150, § 4º, I).",
+        "B": "Incorreta. Aposento ocupado de habitação coletiva é casa (art. 150, § 4º, II).",
+        "C": "Incorreta. Compartimento não aberto ao público de atividade profissional é casa (art. 150, § 4º, III).",
+        "D": "Correta. Literalidade do art. 150, § 5º, I e II, do CP (partes abertas de hospedaria, taverna, casa de jogo não são 'casa').",
+        "E": "Incorreta. Integra o compartimento habitado."
+      },
+      "esquema": "Art. 150 CP: É CASA (§ 4º) = habitado + quarto ocupado de hotel + escritório fechado ao público | NÃO É CASA (§ 5º) = hospedaria aberta + taverna/casa de jogo.",
+      "pegadinha_vunesp": "Dizer que quarto ocupado de hotel não é casa ou que escritório fechado ao público não tem proteção domiciliar.",
+      "macete": "Quarto ocupado de hotel = CASA; Balcão/bar/taverna aberta = NÃO é casa!"
+    },
+    {
+      "id": "Q_VUNESP_CP_154A_01",
+      "referencia_id": "DL_2848_1940_154_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 154-A do CP (Invasão de Dispositivo Informático — redação da Lei nº 14.155/2021), invadir dispositivo informático de uso alheio, conectado ou não à rede de computadores, com o fim de obter, adulterar ou destruir dados ou informações sem autorização expressa ou tácita do usuário:",
+      "alternativas": {
+        "A": "só é crime se o dispositivo estiver conectado à internet.",
+        "B": "tem pena de reclusão de 1 a 4 anos e multa, não exigindo mais a antiga 'violação indevida de mecanismo de segurança' nem conexão obrigatória à internet.",
+        "C": "é infração de ação penal pública incondicionada em todas as hipóteses, salvo contra o Presidente.",
+        "D": "exige que o agente seja funcionário público.",
+        "E": "tem pena exclusiva de multa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Conectado OU NÃO à rede.",
+        "B": "Correta. Alteração trazida pela Lei nº 14.155/2021 no art. 154-A do CP (conectado ou não, sem exigir quebra de senha, e reclusão de 1 a 4 anos + multa).",
+        "C": "Incorreta. Pelo art. 154-B, procede-se mediante REPRESENTAÇÃO (salvo se contra administração pública direta/indireta ou concessionária).",
+        "D": "Incorreta. Crime comum.",
+        "E": "Incorreta. Reclusão 1 a 4 anos e multa."
+      },
+      "esquema": "Art. 154-A CP (Lei 14.155/21): Conectado ou não à rede + NÃO exige mais quebra de senha + Reclusão 1–4a | Ação penal (154-B): Representação (salvo Adm. Pública/concessionária = incondicionada).",
+      "pegadinha_vunesp": "Cobrar o texto antigo de 2012 exigindo 'violação indevida de mecanismo de segurança'.",
+      "macete": "Lei 14.155/21 tirou a trava da senha: até celular desbloqueado invadido é crime do 154-A!"
+    },
+    {
+      "id": "Q_VUNESP_CP_1_01",
+      "referencia_id": "DL_2848_1940_1",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 2º, caput e parágrafo único, do Código Penal, sobre a lei penal no tempo:",
+      "alternativas": {
+        "A": "a lei posterior mais benéfica nunca alcança fatos já decididos por sentença condenatória transitada em julgado.",
+        "B": "ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória (abolitio criminis), e a lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.",
+        "C": "a abolitio criminis extingue tanto os efeitos penais quanto os efeitos civis (obrigação de indenizar) da condenação.",
+        "D": "a lei penal mais grave aplica-se retroativamente se ainda não houver sentença.",
+        "E": "a lei penal excepcional ou temporária jamais se aplica após decorrido o seu período de duração."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Lei posterior benéfica retroage mesmo após o trânsito em julgado!",
+        "B": "Correta. Literalidade do art. 2º, caput e parágrafo único, do CP.",
+        "C": "Incorreta. Cessa execução e efeitos PENAIS; efeitos civis (dever de indenizar) permanecem!",
+        "D": "Incorreta. Irretroatividade da lei penal mais severa.",
+        "E": "Incorreta. Art. 3º: leis excepcionais/temporárias são ultrativas (aplicam-se aos fatos praticados durante sua vigência mesmo depois de encerrado o prazo)."
+      },
+      "esquema": "Art. 2º CP: Abolitio criminis / Novatio legis in mellius → RETROAGEM até após trânsito em julgado (efeitos civis permanecem!) | Art. 3º: Temporária/Excepcional = ULTRATIVA.",
+      "pegadinha_vunesp": "Dizer que abolitio criminis apaga obrigação civil de indenizar ou que lei temporária perde efeito sobre crimes feitos durante sua vigência.",
+      "macete": "Lei boa = Retroage sempre (mas não apaga dívida civil!) | Temporária = Ultrativa!"
+    },
+    {
+      "id": "Q_VUNESP_CP_4_01",
+      "referencia_id": "DL_2848_1940_4",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme os arts. 4º e 6º do Código Penal, quanto ao TEMPO do crime e ao LUGAR do crime, o Código Penal brasileiro adotou, respectivamente, as teorias:",
+      "alternativas": {
+        "A": "do resultado (tempo) e da atividade (lugar).",
+        "B": "da atividade (tempo) e da ubiquidade/mista (lugar).",
+        "C": "da ubiquidade (tempo) e da atividade (lugar).",
+        "D": "ambas adotaram exclusivamente a teoria do resultado.",
+        "E": "da atividade (tempo) e do resultado (lugar)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Invertidas/incorretas.",
+        "B": "Correta. Art. 4º (Tempo): momento da ação ou omissão = ATIVIDADE | Art. 6º (Lugar): lugar da ação/omissão OU onde se produziu/deveria produzir o resultado = UBIQUIDADE.",
+        "C": "Incorreta. Invertidas.",
+        "D": "Incorreta. Resultado é usado no CPP para competência territorial (art. 70 CPP).",
+        "E": "Incorreta. Art. 6º é ubiquidade, não apenas resultado."
+      },
+      "esquema": "Mnemônico LUTA: LUgar = Ubiquidade (art. 6º CP) | Tempo = Atividade (art. 4º CP).",
+      "pegadinha_vunesp": "Inverter Tempo e Lugar ou confundir com a regra de competência do art. 70 CPP (resultado).",
+      "macete": "LUTA no CP: LUgar = Ubiquidade | Tempo = Atividade!"
+    },
+    {
+      "id": "Q_VUNESP_CP_7_01",
+      "referencia_id": "DL_2848_1940_7",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 7º, I e § 1º, do Código Penal, ficam sujeitos à lei brasileira, embora cometidos no estrangeiro (extraterritorialidade INCONDICIONADA), os crimes:",
+      "alternativas": {
+        "A": "praticados por qualquer brasileiro no exterior contra patrimônio privado local.",
+        "B": "contra a vida ou a liberdade do Presidente da República; contra o patrimônio ou a fé pública da União, DF, Estado, Território, Município, empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público; contra a administração pública, por quem está a seu serviço; e de genocídio (por brasileiro ou domiciliado no Brasil).",
+        "C": "praticados em aeronaves estrangeiras privadas em voo sobre o exterior.",
+        "D": "de injúria simples praticados por turista brasileiro fora do país.",
+        "E": "que dependem sempre do ingresso do agente no Brasil e não ter sido julgado lá fora."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Crime de brasileiro no exterior é extraterritorialidade condicionada (inciso II, 'b').",
+        "B": "Correta. Literalidade das alíneas 'a' a 'd' do inciso I do art. 7º do CP (aplicação mesmo se absolvido ou condenado no estrangeiro — § 1º).",
+        "C": "Incorreta. Hipótese condicionada ou alheia.",
+        "D": "Incorreta. Condicionada.",
+        "E": "Incorreta. Esses são requisitos da extraterritorialidade CONDICIONADA (§ 2º)."
+      },
+      "esquema": "Extraterritorialidade Incondicionada (art. 7º, I + § 1º): Presidente (vida/liberdade) + Patrimônio/Fé Pública de entes públicos + Adm. Pública (a seu serviço) + Genocídio (brasileiro/domiciliado) → Pune no Brasil MESMO absolvido/condenado lá fora!",
+      "pegadinha_vunesp": "Exigir entrada no território nacional para os crimes do inciso I (só se exige no inciso II — condicionada!).",
+      "macete": "Incondicionada (art. 7º, I): Presidente + Fé/Patrimônio Público + Adm. Pública + Genocídio (não depende de nada!)."
+    },
+    {
+      "id": "Q_VUNESP_CP_107_01",
+      "referencia_id": "DL_2848_1940_107",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 107 do Código Penal, extingue-se a punibilidade pelas causas abaixo, EXCETO:",
+      "alternativas": {
+        "A": "pela morte do agente.",
+        "B": "pela anistia, graça ou indulto.",
+        "C": "pela retroatividade de lei que não mais considera o fato como criminoso (abolitio criminis).",
+        "D": "pela prescrição, decadência ou perempção.",
+        "E": "pelo casamento do agente com a vítima ou desta com terceiro nos crimes contra os costumes."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta causa extintiva (art. 107, I).",
+        "B": "Correta causa extintiva (art. 107, II).",
+        "C": "Correta causa extintiva (art. 107, III).",
+        "D": "Correta causa extintiva (art. 107, IV).",
+        "E": "Incorreta na lei vigente (gabarito — exceção). Os antigos incisos VII e VIII (casamento com a vítima ou terceiro) foram REVOGADOS pela Lei nº 11.106/2005!"
+      },
+      "esquema": "Art. 107 CP: Morte + Anistia/Graça/Indulto + Abolitio criminis + Prescrição/Decadência/Perempção + Renúncia/Perdão (ação privada) + Retratação (quando lei admite) + Perdão judicial. (Casamento = REVOGADO!).",
+      "pegadinha_vunesp": "Inserir os revogados incisos VII e VIII (casamento da vítima com o agressor ou terceiro) como causa extintiva vigente.",
+      "macete": "Casamento NÃO extingue mais crime nenhum (revogado desde 2005)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_293_01",
+      "referencia_id": "DL_2848_1940_293",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 296 do Código Penal, falsificar, fabricando-os ou alterando-os, selo público destinado a autenticar atos oficiais da União, de Estado ou de Município, ou selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião configura:",
+      "alternativas": {
+        "A": "falsificação de papel público (art. 293).",
+        "B": "falsificação do selo ou sinal público (art. 296).",
+        "C": "falsificação de documento particular (art. 298).",
+        "D": "supressão de documento (art. 305).",
+        "E": "falsa identidade (art. 307)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 293 trata de papéis públicos específicos (vale postal, cautela de penhor, talão/guia fiscal, bilhete de transporte público etc.).",
+        "B": "Correta. Literalidade do art. 296, I e II, do CP.",
+        "C": "Incorreta. Sem relação.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 296 CP: Selo público de autenticação oficial + Sinal público de tabelião (+ § 1º quem faz uso indevido do selo/sinal verdadeiro!).",
+      "pegadinha_vunesp": "Confundir selo de autenticação/tabelião (art. 296) com papéis de arrecadação/transporte (art. 293).",
+      "macete": "Sinal de tabelião ou selo de autenticar = Art. 296!"
+    },
+    {
+      "id": "Q_VUNESP_CP_304_01",
+      "referencia_id": "DL_2848_1940_304",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 304 e do art. 307 do CP, quem faz uso de documento falso exibindo CNH falsificada durante blitz policial, e quem atribui a si mesmo falsa identidade para obter vantagem ou causar dano, cometem respectivamente:",
+      "alternativas": {
+        "A": "falsa identidade (art. 307) e estelionato.",
+        "B": "uso de documento falso (art. 304) e falsa identidade (art. 307 — crime formal que se consuma mesmo para tentar ocultar antecedentes na delegacia).",
+        "C": "falsidade ideológica e uso de documento falso.",
+        "D": "ambos praticam apenas falsa identidade.",
+        "E": "autodefesa atípica no segundo caso (Súmula 522 STJ afasta o crime)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Exibir documento materialmente falso é art. 304.",
+        "B": "Correta. Art. 304 (uso de documento falso) + Art. 307 (falsa identidade — Súmula 522 STJ: atribuição de falsa identidade perante autoridade policial é típica, não constituindo autodefesa!).",
+        "C": "Incorreta. CNH falsificada é documento público falso (art. 304 c/c 297).",
+        "D": "Incorreta. Primeiro caso envolve documento físico falso.",
+        "E": "Incorreta. Súmula 522 STJ afirma exatamente o contrário: É TÍPICA a conduta de atribuir-se falsa identidade perante autoridade policial!"
+      },
+      "esquema": "Art. 304 (Uso de doc. falso): Pena da falsificação (ex.: se CNH falsa = pena do 297!) | Art. 307 (Falsa identidade): Típica mesmo para esconder antecedentes (Súmula 522 STJ).",
+      "pegadinha_vunesp": "Dizer que mentir o próprio nome para o policial é direito constitucional ao silêncio/autodefesa.",
+      "macete": "Súmula 522 STJ: Mentiu o nome pro policial? Falsa Identidade (art. 307)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_305_01",
+      "referencia_id": "DL_2848_1940_305",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um particular rasga e destrói mandado judicial original ou certidão de dívida pública verdadeira que não podia dispor, em benefício próprio ou de outrem ou em prejuízo alheio. Conforme o art. 305 do Código Penal, trata-se de:",
+      "alternativas": {
+        "A": "dano qualificado simples.",
+        "B": "supressão de documento (art. 305), punido com reclusão de 2 a 6 anos e multa se o documento for público.",
+        "C": "extravio de autos por funcionário (art. 314) ainda que particular.",
+        "D": "falsidade material (art. 297).",
+        "E": "desobediência simples (art. 330)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há tipo específico no art. 305.",
+        "B": "Correta. Art. 305 CP: destruir, suprimir ou ocultar documento público ou particular verdadeiro de que não podia dispor (público: 2–6a; particular: 1–5a).",
+        "C": "Incorreta. Art. 314 exige funcionário público tendo guarda em razão do cargo; e sonegação de autos (art. 356) é para advogado/procurador.",
+        "D": "Incorreta. Documento destruído era verdadeiro.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 305 CP (Supressão de Documento): Destruir/Suprimir/Ocultar documento VERDADEIRO de que não podia dispor (em benefício ou prejuízo).",
+      "pegadinha_vunesp": "Confundir supressão de documento por qualquer pessoa (305) com extravio/sonegação por funcionário (314) ou sonegação de autos por advogado (356).",
+      "macete": "Rasgou documento verdadeiro? Art. 305 (Supressão de Documento)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_313B_01",
+      "referencia_id": "DL_2848_1940_313_B",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 313-B do CP (Modificação ou alteração não autorizada de sistema de informações), se o funcionário modifica ou altera, sem autorização ou solicitação de autoridade competente, sistema de informações ou programa de informática da Administração Pública, e da alteração ou modificação resulta DANO para a Administração Pública ou para o administrado, a pena é:",
+      "alternativas": {
+        "A": "reduzida de metade.",
+        "B": "aumentada de um terço até a metade.",
+        "C": "aumentada de sexta parte.",
+        "D": "aplicada em dobro.",
+        "E": "convertida em multa isolada."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É causa de aumento.",
+        "B": "Correta. Literalidade do art. 313-B, parágrafo único, do CP.",
+        "C": "Incorreta. Fração errada.",
+        "D": "Incorreta. Não dobra.",
+        "E": "Incorreta. Sem conversão."
+      },
+      "esquema": "Art. 313-B CP: Modificar/alterar sistema/programa SEM autorização (detenção 3m–2a + multa) | Parágrafo único (resulta DANO): + 1/3 até 1/2!",
+      "pegadinha_vunesp": "Trocar o aumento de '1/3 até 1/2' por '1/6' ou 'dobro'.",
+      "macete": "313-B deu dano? Aumenta de 1/3 a 1/2!"
+    },
+    {
+      "id": "Q_VUNESP_CP_314_01",
+      "referencia_id": "DL_2848_1940_314",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um escrevente ou oficial de justiça extravia propositalmente livro oficial ou mandado de processo físico de que tem a guarda em razão do cargo, ou o sonega ou inutiliza, total ou parcialmente. Nos termos do art. 314 do Código Penal, comete o crime de:",
+      "alternativas": {
+        "A": "sonegação de papel ou objeto de valor probatório (art. 356).",
+        "B": "extravio, sonegação ou inutilização de livro ou documento (art. 314).",
+        "C": "prevaricação imprópria (art. 319).",
+        "D": "concussão (art. 316).",
+        "E": "exercício funcional ilegalmente antecipado (art. 324)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 356 é crime próprio de advogado ou procurador que recebe autos com vista e não devolve!",
+        "B": "Correta. Literalidade do art. 314 do CP (reclusão de 1 a 4 anos, se o fato não constitui crime mais grave).",
+        "C": "Incorreta. Sem relação.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 314 CP: FUNCIONÁRIO PÚBLICO que extravia/sonega/inutiliza livro/documento sob sua guarda pelo cargo (1–4a) | Art. 356 CP: ADVOGADO/PROCURADOR que sonega autos/documento recebido com vista!",
+      "pegadinha_vunesp": "Trocar o sujeito ativo entre art. 314 (Funcionário Público) e art. 356 (Advogado/Procurador).",
+      "macete": "Sumiu documento sob guarda do Servidor = 314 | Advogado não devolveu autos = 356!"
+    },
+    {
+      "id": "Q_VUNESP_CP_319A_01",
+      "referencia_id": "DL_2848_1940_319_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 319-A do Código Penal, deixar o Diretor de Penitenciária e/ou agente público de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo, configura:",
+      "alternativas": {
+        "A": "condescendência criminosa culposa.",
+        "B": "prevaricação imprópria (detenção de 3 meses a 1 ano).",
+        "C": "crime atípico, sujeito apenas a punição administrativa disciplinar.",
+        "D": "corrupção passiva qualificada.",
+        "E": "favorecimento real simples (art. 349)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É tipo doloso autônomo do art. 319-A (não há modalidade culposa).",
+        "B": "Correta. Art. 319-A do CP (prevaricação imprópria — não exige especial fim de agir de interesse ou sentimento pessoal!).",
+        "C": "Incorreta. É crime expresso no CP.",
+        "D": "Incorreta. Não há vantagem indevida.",
+        "E": "Incorreta. Art. 349-A é crime do particular que ingressa com celular em presídio sem autorização."
+      },
+      "esquema": "Celular no presídio: Diretor/Agente que deixa de vedar = Art. 319-A (Prevaricação Imprópria, sem precisar de sentimento pessoal) | Particular/visitante que entra c/ aparelho = Art. 349-A!",
+      "pegadinha_vunesp": "Exigir 'interesse ou sentimento pessoal' no art. 319-A (não exige!) ou confundir com art. 349-A.",
+      "macete": "Agente deixou celular passar = 319-A (não pede sentimento pessoal) | Visitante entrou c/ celular = 349-A!"
+    },
+    {
+      "id": "Q_VUNESP_CP_320_01",
+      "referencia_id": "DL_2848_1940_320",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um chefe de seção descobre que seu subordinado cometeu infração no exercício do cargo, mas, por pena e indulgência, deixa de responsabilizá-lo ou de levar o fato ao conhecimento da autoridade competente (quando lhe falte competência). Nos termos do art. 320 do CP, trata-se de:",
+      "alternativas": {
+        "A": "prevaricação (art. 319).",
+        "B": "condescendência criminosa (art. 320).",
+        "C": "abandono de função (art. 323).",
+        "D": "advocacia administrativa (art. 321).",
+        "E": "concussão (art. 316)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Condescendência criminosa é tipo específico para não responsabilização de subordinado por indulgência.",
+        "B": "Correta. Literalidade do art. 320 do CP.",
+        "C": "Incorreta. Abandono de função é largar o cargo fora dos casos permitidos.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 320 CP (Condescendência Criminosa): Deixar, por INDULGÊNCIA, de responsabilizar SUBORDINADO que cometeu infração no cargo (ou não comunicar autoridade competente).",
+      "pegadinha_vunesp": "Aplicar art. 320 quando um servidor acoberta colega de MESMA hierarquia (o tipo exige SUBORDINADO!).",
+      "macete": "Passou a mão na cabeça de SUBORDINADO por pena (indulgência) = Condescendência Criminosa (320)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_323_01",
+      "referencia_id": "DL_2848_1940_323",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Abandonar cargo público, fora dos casos permitidos em lei (art. 323 do CP), tem sua pena agravada se do fato resulta prejuízo público, ou se o fato ocorre:",
+      "alternativas": {
+        "A": "após o servidor completar 30 anos de serviço.",
+        "B": "em lugar compreendido na faixa de fronteira.",
+        "C": "em comarca com menos de 50 mil habitantes.",
+        "D": "por motivo de doença comprovada em perícia oficial.",
+        "E": "durante o recesso forense de janeiro."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Sem relação.",
+        "B": "Correta. Literalidade do art. 323, § 2º, do CP (detenção de 1 a 3 anos e multa).",
+        "C": "Incorreta. Não há critério populacional.",
+        "D": "Incorreta. Doença comprovada é caso permitido/justificado.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Art. 323 CP (Abandono de Função): Simples (15d–1m) | Prejuízo público (§ 1º: 3m–1a) | Faixa de fronteira (§ 2º: 1–3a!).",
+      "pegadinha_vunesp": "Esquecer a qualificadora de faixa de fronteira do § 2º do art. 323.",
+      "macete": "Abandonou cargo na FAIXA DE FRONTEIRA = pena salta para 1 a 3 anos!"
+    },
+    {
+      "id": "Q_VUNESP_CP_328_01",
+      "referencia_id": "DL_2848_1940_328",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um cidadão que nunca prestou concurso público veste-se de terno, porta crachá falso e passa a cumprir mandados judiciais falsos na rua para intimidar moradores, auferindo vantagem pecuniária indevida de uma das vítimas. Conforme o art. 328 do CP, configura:",
+      "alternativas": {
+        "A": "exercício funcional ilegalmente antecipado ou prolongado (art. 324).",
+        "B": "usurpação de função pública qualificada (art. 328, parágrafo único — reclusão de 2 a 5 anos e multa, por ter auferido vantagem).",
+        "C": "advocacia administrativa (art. 321).",
+        "D": "tráfico de influência (art. 332).",
+        "E": "prevaricação (art. 319)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 324 é de quem já tem vínculo/nomeação mas entra antes ou fica após exoneração.",
+        "B": "Correta. Literalidade do art. 328, caput e parágrafo único (se aufere vantagem = reclusão 2 a 5 anos e multa!).",
+        "C": "Incorreta. Advocacia administrativa é do verdadeiro funcionário.",
+        "D": "Incorreta. Sem promessa de influir sobre servidor.",
+        "E": "Incorreta. Prevaricação é de servidor."
+      },
+      "esquema": "Art. 328 CP (Usurpação de Função Pública): Particular finge ser servidor e pratica atos do cargo | Auferiu vantagem (parágrafo único) = Reclusão 2–5a + multa!",
+      "pegadinha_vunesp": "Confundir usurpação (art. 328 — nunca foi nomeado) com exercício antecipado/prolongado (art. 324 — servidor antes da posse/após exoneração).",
+      "macete": "Fingiu ser Oficial e ainda lucrou = Usurpação Qualificada (art. 328 PU)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_332_01",
+      "referencia_id": "DL_2848_1940_332",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função (art. 332 do CP) configura tráfico de influência. Caso a pretexto de influir o agente diga dirigir-se especificamente a JUIZ, JURADO, ÓRGÃO DO MINISTÉRIO PÚBLICO, FUNCIONÁRIO DE JUSTIÇA, PERITO, TRADUTOR, INTÉRPRETE OU TESTEMUNHA (art. 357), o crime será:",
+      "alternativas": {
+        "A": "advocacia administrativa.",
+        "B": "exploração de prestígio (art. 357 do CP, com aumento de 1/3 se o agente alega que o dinheiro se destina a essas pessoas).",
+        "C": "concussão judicial.",
+        "D": "corrupção ativa privilegiada.",
+        "E": "denunciação caluniosa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Advocacia administrativa é patrocínio por funcionário.",
+        "B": "Correta. Art. 357, caput e parágrafo único: contra a Administração da Justiça (juiz, jurado, MP, funcionário da justiça, perito, tradutor, intérprete ou testemunha) = Exploração de Prestígio (+1/3 se alegar que dinheiro vai para eles).",
+        "C": "Incorreta. Não existe esse tipo.",
+        "D": "Incorreta. Não existe corrupção ativa privilegiada.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Tráfico de Influência (art. 332) = funcionário público em geral | Exploração de Prestígio (art. 357) = Juiz, Jurado, MP, Funcionário de Justiça, Perito, Tradutor, Intérprete, Testemunha (+1/3 se disser que o dinheiro vai pra eles em ambos!).",
+      "pegadinha_vunesp": "Trocar 332 por 357 quando a vítima é enganada com suposta influência sobre Juiz, MP ou Oficial de Justiça (funcionário de justiça).",
+      "macete": "Vendeu fumaça de influência na JUSTIÇA (juiz/MP/oficial/testemunha) = Exploração de Prestígio (357)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_343_01",
+      "referencia_id": "DL_2848_1940_343",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 343 do Código Penal, dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação:",
+      "alternativas": {
+        "A": "é impunível se a vantagem não for aceita.",
+        "B": "constitui crime autônomo mesmo que a oferta não seja aceita (e as penas aumentam-se de 1/6 a 1/3 se destinado a processo penal ou processo civil com entidade pública).",
+        "C": "configura coautoria de corrupção ativa (art. 333) apenas.",
+        "D": "só se consuma após a sentença definitiva.",
+        "E": "aplica-se exclusivamente a processos criminais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Crime formal: basta oferecer ou prometer, ainda que a oferta não seja aceita.",
+        "B": "Correta. Literalidade do art. 343, caput e parágrafo único, do CP.",
+        "C": "Incorreta. Tipo especial de corrupção ativa de testemunha/perito (art. 343).",
+        "D": "Incorreta. Consuma-se com a oferta/promessa.",
+        "E": "Incorreta. Aplica-se a processo judicial, administrativo, IP ou arbitral (aumento no penal ou civil c/ ente público)."
+      },
+      "esquema": "Art. 343 CP: Suborno de testemunha/perito/contador/tradutor/intérprete → 'ainda que a oferta não seja aceita' → +1/6 a +1/3 se processo penal ou civil c/ Adm. Pública.",
+      "pegadinha_vunesp": "Dizer que o art. 343 depende de aceitação pela testemunha ou da efetiva mentira no depoimento.",
+      "macete": "Subornou testemunha? Mesmo se ela recusar, já é crime do art. 343!"
+    },
+    {
+      "id": "Q_VUNESP_CP_344_01",
+      "referencia_id": "DL_2848_1940_344",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 344 do Código Penal, usar de violência ou grave ameaça, com o fim de favorecer interesse próprio ou alheio, contra autoridade, parte, ou qualquer outra pessoa que funciona ou é chamada a intervir em processo judicial, policial ou administrativo, ou em juízo arbitral configura coação no curso do processo. Se o processo envolver crime contra a dignidade sexual (parágrafo único, Lei nº 14.245/2021 — Lei Mariana Ferrer):",
+      "alternativas": {
+        "A": "a pena reduz-se de 1/3.",
+        "B": "a pena aumenta-se de 1/3 até a metade.",
+        "C": "a pena aplica-se em dobro.",
+        "D": "o crime torna-se de menor potencial ofensivo.",
+        "E": "exige-se resultado lesivo físico para o aumento."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Aumenta a pena.",
+        "B": "Correta. Art. 344, parágrafo único (incluído pela Lei nº 14.245/2021): aumento de 1/3 até a metade se envolver crime contra a dignidade sexual.",
+        "C": "Incorreta. Fração é 1/3 até metade.",
+        "D": "Incorreta. Pena base já é 1 a 4 anos (+ violência).",
+        "E": "Incorreta. Basta envolver processo de crime contra a dignidade sexual."
+      },
+      "esquema": "Coação no Curso do Processo (art. 344): Violência/grave ameaça contra quem atua/intervém em processo | Crime contra dignidade sexual (Lei Mariana Ferrer) = +1/3 a 1/2!",
+      "pegadinha_vunesp": "Esquecer o parágrafo único da Lei nº 14.245/2021 no art. 344.",
+      "macete": "Coação no processo (art. 344) + Dignidade Sexual = + 1/3 a 1/2!"
+    },
+    {
+      "id": "Q_VUNESP_CP_345_01",
+      "referencia_id": "DL_2848_1940_345",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um credor decide invadir o apartamento de seu inquilino inadimplente e trocar a fechadura para reaver a posse e tomar móveis para abater o aluguel devido, fazendo justiça pelas próprias mãos fora dos casos em que a lei permite. Nos termos do art. 345 do CP, trata-se de:",
+      "alternativas": {
+        "A": "roubo qualificado.",
+        "B": "exercício arbitrário das próprias razões (que, se não há emprego de violência, somente se procede mediante queixa).",
+        "C": "apropriação indébita simples.",
+        "D": "coação no curso do processo.",
+        "E": "concussão privada."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Quando o agente acredita exercer pretensão legítima (mesmo que não possa fazê-lo por conta própria), o crime é art. 345.",
+        "B": "Correta. Literalidade do art. 345, caput e parágrafo único, do CP.",
+        "C": "Incorreta. Não tinha posse prévia lícita dos móveis.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 345 CP (Exercício Arbitrário das Próprias Razões): Fazer justiça pelas próprias mãos p/ satisfazer pretensão (legítima ou supostamente legítima) | Sem violência = Ação Penal PRIVADA (queixa)!",
+      "pegadinha_vunesp": "Dizer que o art. 345 é sempre de ação penal pública incondicionada (sem violência é mediante QUEIXA!).",
+      "macete": "Justiça com as próprias mãos (345) sem violência = só mediante QUEIXA!"
+    },
+    {
+      "id": "Q_VUNESP_CP_346_01",
+      "referencia_id": "DL_2848_1940_346",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "O executado, nomeado depositário judicial de um veículo penhorado por Oficial de Justiça, vende clandestinamente o automóvel a terceiro para frustrar a execução judicial, tirando ou destruindo coisa própria que se acha em poder de terceiro ou sob constrição judicial por ordem de justiça. Conforme o art. 346 do Código Penal, pratica o crime de:",
+      "alternativas": {
+        "A": "furto de coisa comum.",
+        "B": "exercício arbitrário das próprias razões — subtração/supressão de coisa própria em poder de terceiro por convenção ou determinação judicial (art. 346).",
+        "C": "peculato-apropriação.",
+        "D": "estelionato judiciário.",
+        "E": "fato atípico na esfera penal por ser proprietário do bem."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há furto de coisa própria nesse sentido (salvo se em poder legítimo de terceiro por convenção/ordem judicial → art. 346).",
+        "B": "Correta. Art. 346 CP pune quem tira, suprime, destrói ou danifica coisa própria que se acha em poder de terceiro por determinação judicial ou convenção.",
+        "C": "Incorreta. Depositário judicial particular não é funcionário público para fins penais (STJ).",
+        "D": "Incorreta. Tipo específico do art. 346.",
+        "E": "Incorreta. A constrição judicial torna típica a conduta do art. 346."
+      },
+      "esquema": "Art. 346 CP: Dono tira/destrói/suprime coisa PRÓPRIA que estava sob poder de terceiro por convenção ou ORDEM JUDICIAL.",
+      "pegadinha_vunesp": "Classificar o depositário particular infiel como autor de peculato ou furto.",
+      "macete": "Sumiu/vendeu coisa própria penhorada sob ordem judicial = Art. 346!"
+    },
+    {
+      "id": "Q_VUNESP_CP_359_01",
+      "referencia_id": "DL_2848_1940_359",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 359 do Código Penal, exercer função, atividade, direito, autoridade ou múnus de que foi suspenso ou privado por decisão judicial configura o crime de:",
+      "alternativas": {
+        "A": "usurpação de função pública (art. 328).",
+        "B": "desobediência a decisão judicial sobre perda ou suspensão de direito (art. 359).",
+        "C": "desobediência comum (art. 330).",
+        "D": "exercício ilegal de profissão (LCP art. 47).",
+        "E": "fraude processual (art. 347)."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Usurpação é para quem nunca teve a função pública.",
+        "B": "Correta. Literalidade do art. 359 do CP (reclusão/detenção de 3 meses a 2 anos, ou multa).",
+        "C": "Incorreta. Art. 359 é especial em relação ao art. 330 quando envolve suspensão/privação judicial.",
+        "D": "Incorreta. Tipo penal específico do CP prevalece.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 359 CP: Juiz suspendeu/privou direito, função ou atividade → agente continuou exercendo = Desobediência a decisão judicial (art. 359).",
+      "pegadinha_vunesp": "Tipificar como desobediência genérica (art. 330) ou usurpação (art. 328).",
+      "macete": "Decisão judicial suspendeu seu direito/função e você exerceu? Art. 359!"
+    },
+    {
+      "id": "Q_VUNESP_CP_336_01",
+      "referencia_id": "DL_2848_1940_336",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um Oficial de Justiça lacra um depósito de mercadorias penhoradas por determinação judicial e apõe o selo oficial de interdição. Na mesma noite, o executado rasga o lacre oficial para retirar os bens. Conforme o art. 336 do Código Penal, o executado comete:",
+      "alternativas": {
+        "A": "inutilização de edital ou de sinal (art. 336).",
+        "B": "exercício arbitrário das próprias razões.",
+        "C": "peculato-furto.",
+        "D": "resistência qualificada.",
+        "E": "dano simples sem tipicidade contra a Administração."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 336 CP: rasgar ou, de qualquer forma, inutilizar ou conspurcar edital afixado por ordem de funcionário público; violar ou inutilizar selo ou sinal empregado, por determinação legal ou ordem de funcionário público, para identificar ou cerrar qualquer objeto.",
+        "B": "Incorreta. Tipo específico de violação de selo/sinal de fechamento.",
+        "C": "Incorreta. Particular sem cargo.",
+        "D": "Incorreta. Sem violência/ameaça contra o servidor.",
+        "E": "Incorreta. Crime contra a Administração Pública."
+      },
+      "esquema": "Art. 336 CP: Rasgar edital oficial OU violar selo/lacre oficial de fechamento/identificação = Inutilização de edital ou de sinal.",
+      "pegadinha_vunesp": "Tipificar rompimento de lacre judicial apenas como dano comum.",
+      "macete": "Rompeu lacre/selo ou rasgou edital do fórum = Art. 336 CP!"
+    },
+    {
+      "id": "Q_VUNESP_CP_337_01",
+      "referencia_id": "DL_2848_1940_337",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 337 do Código Penal, subtrair ou inutilizar, total ou parcialmente, livro oficial, processo ou documento confiado à custódia de funcionário (em razão de ofício) ou de particular em serviço público configura:",
+      "alternativas": {
+        "A": "extravio de documento por funcionário (art. 314).",
+        "B": "subtração ou inutilização de livro ou documento (art. 337 — crime praticado por particular contra a Administração).",
+        "C": "furto simples (art. 155).",
+        "D": "sonegação de autos (art. 356).",
+        "E": "prevaricação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 314 é crime funcional (praticado pelo próprio funcionário que tem a guarda).",
+        "B": "Correta. Literalidade do art. 337 do CP (reclusão de 2 a 5 anos, se não constituir crime mais grave).",
+        "C": "Incorreta. Tipo especial contra a Administração Pública.",
+        "D": "Incorreta. Art. 356 é do advogado.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Diferença dos 3 crimes de autos/documentos: Art. 314 = Funcionário que tem a guarda | Art. 337 = Particular (ou terceiro) subtrai/inutiliza sob custódia | Art. 356 = Advogado não devolve autos.",
+      "pegadinha_vunesp": "Trocar art. 314 (funcionário) por art. 337 (particular que subtrai do balcão/cartório).",
+      "macete": "Funcionário sumiu = 314 | Particular roubou do cartório = 337 | Advogado reteve = 356!"
+    },
+    {
+      "id": "Q_VUNESP_CP_340_01",
+      "referencia_id": "DL_2848_1940_340",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um indivíduo liga para a polícia e registra boletim de ocorrência narrando um roubo de veículo fictício (que jamais existiu) apenas para tentar receber o seguro, sem imputar o crime a nenhuma pessoa determinada. Nos termos do CP, trata-se de:",
+      "alternativas": {
+        "A": "denunciação caluniosa (art. 339).",
+        "B": "comunicação falsa de crime ou de contravenção (art. 340).",
+        "C": "autoacusação falsa (art. 341).",
+        "D": "falso testemunho (art. 342).",
+        "E": "calúnia."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Denunciação caluniosa exige imputação contra pessoa determinada que sabe inocente.",
+        "B": "Correta. Art. 340 CP: provocar a ação de autoridade comunicando-lhe a ocorrência de crime ou de contravenção que sabe não se ter verificado (em concurso eventual com tentativa de fraude de seguro).",
+        "C": "Incorreta. Autoacusação falsa é assumir culpa por crime.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem vítima determinada de calúnia."
+      },
+      "esquema": "Art. 340 CP (Comunicação Falsa): Inventa crime/contravenção que NÃO aconteceu, sem acusar pessoa certa (detenção 1–6m ou multa).",
+      "pegadinha_vunesp": "Classificar o 'trote/boletim falso sem acusado certo' como denunciação caluniosa (art. 339).",
+      "macete": "Sem vítima acusada = 340 (Comunicação Falsa) | Com inocente acusado = 339 (Denunciação Caluniosa)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_341_01",
+      "referencia_id": "DL_2848_1940_341",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Para proteger o filho verdadeiro autor do delito, o pai comparece espontaneamente à delegacia e acusa a si mesmo perante a autoridade policial de ter praticado o crime. Conforme o Código Penal (art. 341), sua conduta:",
+      "alternativas": {
+        "A": "é atípica por escusa absolutória familiar.",
+        "B": "configura o crime de autoacusação falsa (art. 341).",
+        "C": "configura favorecimento pessoal com isenção automática de pena (art. 348, § 2º).",
+        "D": "configura falso testemunho.",
+        "E": "configura denunciação caluniosa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A escusa absolutória de parente (cônjuge/ascendente/descendente/irmão) existe no art. 348, § 2º (FAVORECIMENTO PESSOAL), NÃO no art. 341!",
+        "B": "Correta. Art. 341 CP: acusar-se perante a autoridade de crime inexistente ou praticado por outrem (não admite isenção para parentes!).",
+        "C": "Incorreta. Quem se autoacusa responde pelo art. 341, sem isenção familiar.",
+        "D": "Incorreta. Réu/autoacusado não é testemunha.",
+        "E": "Incorreta. Sem acusação de terceiro."
+      },
+      "esquema": "Comparativo clássico: Autoacusação Falsa (art. 341) = NÃO tem isenção para parente! | Favorecimento Pessoal (art. 348, § 2º: esconder o criminoso) = TEM isenção para ascendente, descendente, cônjuge ou irmão!",
+      "pegadinha_vunesp": "Aplicar a isenção de pena do parente (art. 348, § 2º) para o crime de autoacusação falsa (art. 341)!",
+      "macete": "Escondeu o filho (348) = isento | Assumiu a culpa pelo filho (341) = PODE SER PRESO (não tem isenção)!"
+    },
+    {
+      "id": "Q_VUNESP_CP_327_02",
+      "referencia_id": "DL_2848_1940_327",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 327, § 2º, do Código Penal, a pena será aumentada da TERÇA PARTE quando os autores dos crimes praticados por funcionário público contra a Administração em geral forem:",
+      "alternativas": {
+        "A": "servidores em estágio probatório.",
+        "B": "ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.",
+        "C": "contratados temporariamente para fins eleitorais.",
+        "D": "aposentados há menos de cinco anos.",
+        "E": "exclusivamente membros do Poder Legislativo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Estágio probatório não agrava pena.",
+        "B": "Correta. Literalidade do art. 327, § 2º, do CP (atenção: autarquia não foi literalmente citada no texto do § 2º, embora na jurisprudência se discuta; na literalidade da VUNESP memorizar o texto exato!).",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Sem previsão.",
+        "E": "Incorreta. Não se limita ao Legislativo."
+      },
+      "esquema": "Art. 327, § 2º CP (+1/3): Cargo em comissão / Função de direção ou assessoramento → Adm. Direta + SEM + Empresa Pública + Fundação instituída pelo PP.",
+      "pegadinha_vunesp": "Trocar 'terça parte (1/3)' por 'sexta parte (1/6)' ou 'metade (1/2)'.",
+      "macete": "Chefia / Comissão no Cap. I dos Crimes Funcionais (327, § 2º) = +1/3!"
+    },
+    {
+      "id": "Q_VUNESP_CP_339_02",
+      "referencia_id": "DL_2848_1940_339",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 339, §§ 1º e 2º, do Código Penal, na denunciação caluniosa, se o agente se serve de anonimato ou de nome suposto, a pena é _______; e se a imputação for de prática de contravenção penal, a pena é _______:",
+      "alternativas": {
+        "A": "aumentada de um terço / diminuída de um terço.",
+        "B": "aumentada de sexta parte / diminuída de metade.",
+        "C": "aplicada em dobro / reduzida de dois terços.",
+        "D": "aumentada de metade / mantida integralmente.",
+        "E": "inalterada / extinta por atipicidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Frações erradas.",
+        "B": "Correta. Art. 339, § 1º (+1/6 por anonimato/nome suposto) e § 2º (-1/2 se imputação de contravenção).",
+        "C": "Incorreta. Frações erradas.",
+        "D": "Incorreta. Frações erradas.",
+        "E": "Incorreta. Ambas têm alteração expressa."
+      },
+      "esquema": "Art. 339 CP: Anonimato ou nome suposto = + 1/6 (§ 1º) | Imputação de Contravenção = - 1/2 (§ 2º).",
+      "pegadinha_vunesp": "Inverter as frações ou dizer que imputar contravenção no art. 339 não configura crime.",
+      "macete": "Anônimo = +1/6 | Contravenção = -1/2!"
+    },
+    {
+      "id": "Q_VUNESP_CP_121A_03",
+      "referencia_id": "DL_2848_1940_121_A",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 121-A, § 1º, do CP (Lei nº 14.994/2024), considera-se que há razões da condição do sexo feminino no feminicídio quando o crime envolve:",
+      "alternativas": {
+        "A": "exclusivamente ciúmes em discussão financeira fora do âmbito familiar.",
+        "B": "violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher.",
+        "C": "qualquer crime patrimonial cometido em via pública contra vítima mulher.",
+        "D": "apenas agressão praticada por cônjuge formalmente casado em cartório.",
+        "E": "homicídio culposo no trânsito com vítima do sexo feminino."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não basta o sexo feminino da vítima sem a motivação legal.",
+        "B": "Correta. Literalidade do art. 121-A, § 1º, I e II, do CP.",
+        "C": "Incorreta. Latrocínio contra mulher não é automaticamente feminicídio.",
+        "D": "Incorreta. Não exige casamento formal.",
+        "E": "Incorreta. Feminicídio é crime doloso."
+      },
+      "esquema": "Art. 121-A, § 1º CP: Razões da condição do sexo feminino = (I) Violência doméstica e familiar OU (II) Menosprezo/discriminação à condição de mulher.",
+      "pegadinha_vunesp": "Equiparar qualquer morte dolosa de mulher a feminicídio (exige os incisos I ou II!).",
+      "macete": "Feminicídio ≠ femicídio: exige Violência doméstica/familiar OU Menosprezo/discriminação!"
+    },
+    {
+      "id": "Q_VUNESP_CP_312_03",
+      "referencia_id": "DL_2848_1940_312",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um servidor público municipal não tem a posse direta de computadores da repartição, mas aproveita-se da facilidade de seu crachá funcional para entrar à noite e subtrair dois notebooks do almoxarifado para vendê-los. Segundo o art. 312, § 1º, do CP, praticou:",
+      "alternativas": {
+        "A": "furto qualificado comum (art. 155, § 4º).",
+        "B": "peculato-furto (art. 312, § 1º).",
+        "C": "peculato culposo (art. 312, § 2º).",
+        "D": "peculato mediante erro de outrem (art. 313).",
+        "E": "apropriação indébita."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O uso da facilidade proporcionada pela qualidade de funcionário tipifica peculato-furto.",
+        "B": "Correta. Literalidade do art. 312, § 1º, do CP.",
+        "C": "Incorreta. A conduta foi dolosa.",
+        "D": "Incorreta. Peculato-estelionato (art. 313) ocorre quando a vítima entrega por erro espontâneo.",
+        "E": "Incorreta. Não tinha posse prévia."
+      },
+      "esquema": "Peculato-Furto (art. 312, § 1º): NÃO tem a posse → Subtrai (ou concorre) valendo-se da FACILIDADE do cargo!",
+      "pegadinha_vunesp": "Classificar como furto comum porque o servidor não era o guardião direto do bem.",
+      "macete": "Sem posse + usou a chave/crachá do cargo pra subtrair = Peculato-Furto!"
+    },
+    {
+      "id": "Q_VUNESP_CP_329_02",
+      "referencia_id": "DL_2848_1940_329",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Penal",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre os crimes praticados por particular contra a Administração em geral (arts. 328 a 337-A do CP), assinale a afirmação INCORRETA:",
+      "alternativas": {
+        "A": "A resistência exige oposição mediante violência ou ameaça à execução de ato legal.",
+        "B": "A corrupção ativa exige a efetiva aceitação da propina pelo funcionário público para consumar-se.",
+        "C": "O desacato configura-se ao ofender funcionário público no exercício da função ou em razão dela.",
+        "D": "Na usurpação de função pública, a obtenção de vantagem aumenta a pena e muda a espécie para reclusão de 2 a 5 anos.",
+        "E": "A desobediência consiste em desobedecer a ordem legal de funcionário público."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Correta na lei (art. 329).",
+        "B": "Incorreta na lei (gabarito). Corrupção ativa é crime formal: consuma-se no instante da oferta ou promessa, independentemente da aceitação do servidor.",
+        "C": "Correta na lei (art. 331).",
+        "D": "Correta na lei (art. 328, parágrafo único).",
+        "E": "Correta na lei (art. 330)."
+      },
+      "esquema": "Crimes do Particular (328–333): Todos independentes de crime bilateral (corrupção ativa não depende de corrupção passiva!).",
+      "pegadinha_vunesp": "Tratar corrupção ativa e passiva como crimes de concurso necessário (bilaterais).",
+      "macete": "Corrupção Ativa e Passiva são autônomas: um pode cometer sem o outro!"
+    }
+  ]
+}

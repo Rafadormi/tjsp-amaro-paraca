@@ -1,0 +1,1438 @@
+{
+  "lote_id": "LOTE_07_BLOCO2_CONSTITUCIONAL",
+  "descricao": "40 questões inéditas padrão VUNESP de Direito Constitucional (CF/88 — Texto Permanente Arts. 5º, 12, 14, 37–41, 92–135 e normas literais do ADCT vinculadas ao catálogo)",
+  "materiais_visuais": [],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_CF_05_01",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, inciso XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, SALVO:",
+      "alternativas": {
+        "A": "a qualquer hora, por determinação judicial ou administrativa para citação.",
+        "B": "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+        "C": "apenas com autorização judicial, inclusive à noite para busca e apreensão.",
+        "D": "por ordem de delegado de polícia durante o dia, independentemente de flagrante ou decisão judicial.",
+        "E": "em nenhuma hipótese sem a presença de duas testemunhas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Determinação judicial só autoriza entrada forçada DURANTE O DIA.",
+        "B": "Correta. Literalidade exata do art. 5º, XI, da CF/88.",
+        "C": "Incorreta. Determinação judicial nunca autoriza entrada noturna sem consentimento.",
+        "D": "Incorreta. Cláusula de reserva jurisdicional exige ordem de JUIZ (não delegado).",
+        "E": "Incorreta. Art. 5º, XI não impõe testemunhas no texto constitucional."
+      },
+      "esquema": "Art. 5º, XI CF/88: Sem consentimento do morador → Dia ou Noite = Flagrante / Desastre / Socorro | SÓ DE DIA = Determinação Judicial!",
+      "pegadinha_vunesp": "Permitir cumprimento noturno de mandado judicial ou entrada sem mandado por ordem policial.",
+      "macete": "FDS entra a qualquer hora (Flagrante, Desastre, Socorro) | JUIZ só entra de DIA!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_02",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 5º, inciso LXIX, da CF/88, conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for:",
+      "alternativas": {
+        "A": "exclusivamente particular sem delegação pública.",
+        "B": "autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+        "C": "somente membro do Poder Legislativo Federal.",
+        "D": "apenas o Presidente da República.",
+        "E": "qualquer cidadão que lese patrimônio privado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Particular sem delegação pública não é autoridade coatora.",
+        "B": "Correta. Literalidade do art. 5º, LXIX, da CF/88.",
+        "C": "Incorreta. Abrange qualquer autoridade pública.",
+        "D": "Incorreta. Restrição absurda.",
+        "E": "Incorreta. Dano ao patrimônio público por ato lesivo cabe Ação Popular (LXXIII)."
+      },
+      "esquema": "Mandado de Segurança (CF art. 5º, LXIX): Direito líquido e certo + não cabe HC/HD + Autoridade pública ou agente de PJ no exercício de atribuições do Poder Público.",
+      "pegadinha_vunesp": "Dizer que cabe MS para retificar dados pessoais em banco público (isso é Habeas Data!).",
+      "macete": "MS é residual: não coube HC (ir e vir) nem HD (dados pessoais), entra o MS!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_03",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Segundo o art. 5º, inciso LXXIII, da CF/88, quem tem legitimidade ativa para propor AÇÃO POPULAR visando anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural?",
+      "alternativas": {
+        "A": "Qualquer pessoa física residente no Brasil, inclusive estrangeiros.",
+        "B": "Qualquer cidadão (brasileiro no pleno gozo dos direitos políticos), ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência.",
+        "C": "Exclusivamente o Ministério Público e a Defensoria Pública.",
+        "D": "Qualquer associação constituída há pelo menos 1 ano.",
+        "E": "Apenas partidos políticos com representação no Congresso Nacional."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Estrangeiro não é cidadão (exige título de eleitor).",
+        "B": "Correta. Literalidade do art. 5º, LXXIII, da CF/88.",
+        "C": "Incorreta. MP propõe Ação Civil Pública; Ação Popular é do cidadão.",
+        "D": "Incorreta. Associação é legitimada para MS coletivo e ACP.",
+        "E": "Incorreta. Partido político é legitimado para MS coletivo e ADI/ADC/ADPF."
+      },
+      "esquema": "Ação Popular (CF art. 5º, LXXIII): Legitimado = CIDADÃO (título de eleitor) | Isento de custas e sucumbência (SALVO comprovada má-fé!).",
+      "pegadinha_vunesp": "Dizer que qualquer pessoa (ou estrangeiro, ou pessoa jurídica) pode propor Ação Popular, ou omitir a ressalva 'salvo comprovada má-fé'.",
+      "macete": "Ação Popular = Cidadão (com título de eleitor) + Grátis (salvo má-fé)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_04",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, incisos XLII, XLIII e XLIV, da CF/88, constituem crimes IMPRESCRITÍVEIS segundo a Constituição Federal:",
+      "alternativas": {
+        "A": "racismo e tortura apenas.",
+        "B": "a prática do racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático.",
+        "C": "tráfico ilícito de entorpecentes, terrorismo e crimes hediondos.",
+        "D": "homicídio qualificado e peculato doloso.",
+        "E": "tortura, tráfico e ação de grupos armados."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Tortura é inafiançável e insuscetível de graça/anistia, mas NÃO é constitucionalmente imprescritível.",
+        "B": "Correta. Art. 5º, XLII (Racismo) e XLIV (Ação de grupos armados) — mnemônico RAÇÃO!",
+        "C": "Incorreta. 3Ts + Hediondos = inafiançáveis e insuscetíveis de graça ou anistia (mas prescritíveis no texto da CF).",
+        "D": "Incorreta. Não são imprescritíveis na CF.",
+        "E": "Incorreta. Tortura e tráfico não compõem o rol de imprescritíveis da CF."
+      },
+      "esquema": "RAÇÃO (Imprescritíveis + Inafiançáveis): RAcismo + aÇÃO de grupos armados | 3TH (Inafiançáveis + Sem graça/anistia): Tortura, Tráfico, Terrorismo + Hediondos.",
+      "pegadinha_vunesp": "Colocar Tortura/Tráfico/Hediondos como imprescritíveis na CF!",
+      "macete": "RAÇÃO não prescreve (RAcismo + aÇÃO grupos armados); 3TH não têm graça/anistia/fiança!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_05",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 5º, inciso XII, da CF/88, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, SALVO, no último caso (comunicações telefônicas):",
+      "alternativas": {
+        "A": "por ordem do delegado de polícia em inquérito civil.",
+        "B": "por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal.",
+        "C": "por determinação de CPI estadual para instrução de processo cível.",
+        "D": "por decisão administrativa da Receita Federal.",
+        "E": "para instrução de ação de improbidade administrativa diretamente pelo MP."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Delegado não decreta interceptação telefônica.",
+        "B": "Correta. Literalidade do art. 5º, XII, da CF/88.",
+        "C": "Incorreta. CPI não pode decretar interceptação telefônica (só quebra de dados bancários/fiscais/registros).",
+        "D": "Incorreta. Receita não intercepta telefone.",
+        "E": "Incorreta. A CF exige ordem judicial + fins de investigação criminal ou instrução processual PENAL!"
+      },
+      "esquema": "Interceptação Telefônica (CF art. 5º, XII): Ordem JUDICIAL (CPI não!) + Lei + Investigação criminal OU Instrução processual PENAL (não cabe em ação cível!).",
+      "pegadinha_vunesp": "Permitir que CPI decrete escuta telefônica ou autorizar interceptação para ação cível/trabalhista.",
+      "macete": "Grampo telefônico = Só JUIZ + Só esfera PENAL!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_06",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, inciso LXX, da CF/88, o mandado de segurança COLETIVO pode ser impetrado por:",
+      "alternativas": {
+        "A": "qualquer cidadão isoladamente.",
+        "B": "partido político com representação no Congresso Nacional; e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+        "C": "associação constituída há pelo menos seis meses, independentemente de pertinência temática.",
+        "D": "partido político sem representação no Congresso, desde que tenha diretório estadual.",
+        "E": "apenas pela Defensoria Pública e OAB."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Cidadão impetra Ação Popular ou MS individual.",
+        "B": "Correta. Literalidade das alíneas 'a' e 'b' do art. 5º, LXX, da CF/88.",
+        "C": "Incorreta. Associação exige funcionamento há pelo menos UM ANO (sindicato e entidade de classe não têm essa trava temporal de 1 ano).",
+        "D": "Incorreta. Exige representação no Congresso Nacional.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "MS Coletivo (CF art. 5º, LXX): (a) Partido político c/ representação no Congresso | (b) Sindicato / Entidade de classe / Associação (Associação = 1 ano de funcionamento).",
+      "pegadinha_vunesp": "Exigir 1 ano de funcionamento para partido político ou sindicato (o prazo de 1 ano na CF é só para a ASSOCIAÇÃO!).",
+      "macete": "MS Coletivo: Partido no Congresso + Sindicato/Classe + Associação (1 ano)."
+    },
+    {
+      "id": "Q_VUNESP_CF_05_07",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] De acordo com o art. 5º, incisos LX e LXXVIII, da CF/88, sobre a publicidade e a duração dos atos processuais:",
+      "alternativas": {
+        "A": "a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem; e a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação.",
+        "B": "a publicidade dos processos judiciais é restrita por regra, só sendo pública quando o juiz autorizar.",
+        "C": "a razoável duração do processo aplica-se exclusivamente aos processos judiciais penais, não alcançando processos administrativos.",
+        "D": "a defesa da intimidade nunca justifica restrição à publicidade.",
+        "E": "todos os inquéritos policiais têm publicidade irrestrita constitucionalmente assegurada a terceiros curiosos."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade exata dos incisos LX e LXXVIII do art. 5º da CF/88.",
+        "B": "Incorreta. Regra é publicidade.",
+        "C": "Incorreta. Aplica-se no âmbito JUDICIAL e ADMINISTRATIVO.",
+        "D": "Incorreta. Defesa da intimidade é hipótese expressa.",
+        "E": "Incorreta. Inquérito pode ter sigilo."
+      },
+      "esquema": "Art. 5º CF: LX (Restrição à publicidade) = Defesa da intimidade OU Interesse social | LXXVIII (Celeridade/duração razoável) = Judicial + Administrativo.",
+      "pegadinha_vunesp": "Excluir o processo administrativo do inciso LXXVIII ou omitir 'interesse social' no inciso LX.",
+      "macete": "Fecha publicidade = Intimidade ou Interesse social | Processo rápido = Judicial + Administrativo!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_08",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, incisos LXXI e LXXII, da CF/88, o remédio constitucional cabível para assegurar o conhecimento de informações relativas à pessoa do impetrante constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, e o cabível sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais são, respectivamente:",
+      "alternativas": {
+        "A": "mandado de segurança e ação popular.",
+        "B": "habeas data e mandado de injunção.",
+        "C": "mandado de injunção e habeas data.",
+        "D": "habeas corpus e mandado de segurança.",
+        "E": "direito de petição e habeas data."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Funções diversas.",
+        "B": "Correta. Habeas Data (inciso LXXII: dados pessoais + retificação) e Mandado de Injunção (inciso LXXI: falta de norma regulamentadora).",
+        "C": "Incorreta. Ordem invertida.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "LXXI = Mandado de Injunção (falta norma regulamentadora) | LXXII = Habeas Data (acessar/retificar dados pessoais).",
+      "pegadinha_vunesp": "Trocar Habeas Data por Mandado de Segurança quando o pedido é de certidão de terceiros (certidão negada = MS; dado próprio = HD após negativa administrativa).",
+      "macete": "Faltou norma = Injunção | Dado próprio = Habeas Data | Negou certidão/ato ilegal = MS!"
+    },
+    {
+      "id": "Q_VUNESP_CF_12_01",
+      "referencia_id": "CF_1988_12",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 12, § 3º, da CF/88, são privativos de brasileiro NATO os seguintes cargos, EXCETO:",
+      "alternativas": {
+        "A": "de Presidente e Vice-Presidente da República.",
+        "B": "de Presidente da Câmara dos Deputados e do Senado Federal.",
+        "C": "de Ministro do Supremo Tribunal Federal e da carreira diplomática.",
+        "D": "de oficial das Forças Armadas e de Ministro de Estado da Defesa.",
+        "E": "de Ministro do Superior Tribunal de Justiça e de Senador da República."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta na lista (MP3.COM).",
+        "B": "Correta na lista (MP3.COM).",
+        "C": "Correta na lista (MP3.COM).",
+        "D": "Correta na lista (MP3.COM).",
+        "E": "Incorreta na lista (gabarito — exceção). Ministro do STJ e Senador (salvo Presidente do Senado) podem ser brasileiros NATURALIZADOS!"
+      },
+      "esquema": "Cargos privativos de NATO (MP3.COM): Ministro STF | Presidente e Vice da República | Presidente Câmara | Presidente Senado | Carreira diplomática | Oficial Forças Armadas | Ministro da Defesa.",
+      "pegadinha_vunesp": "Incluir Ministro do STJ, Juiz Federal, Senador comum ou Governador como privativos de brasileiro nato.",
+      "macete": "MP3.COM! (STJ e Senador comum ficam de fora: naturalizado pode!)."
+    },
+    {
+      "id": "Q_VUNESP_CF_12_02",
+      "referencia_id": "CF_1988_12",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 12, § 4º, da CF/88 (com a redação da Emenda Constitucional nº 131/2023), será declarada a perda da nacionalidade do brasileiro que:",
+      "alternativas": {
+        "A": "adquirir outra nacionalidade voluntariamente, em qualquer hipótese, mesmo sem pedido expresso de perda.",
+        "B": "tiver cancelada sua naturalização por sentença judicial (fraude/atentado contra ordem constitucional) OU fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia.",
+        "C": "residir no exterior por mais de 10 anos ininterruptos.",
+        "D": "casar-se com cidadão estrangeiro.",
+        "E": "prestar concurso público em outro país sem comunicação prévia."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A EC 131/2023 acabou com a perda automática por mera aquisição voluntária de outra nacionalidade!",
+        "B": "Correta. Literalidade da EC nº 131/2023 no art. 12, § 4º, da CF/88.",
+        "C": "Incorreta. Residência no exterior não gera perda.",
+        "D": "Incorreta. Casamento não gera perda.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "EC 131/2023 (Art. 12, § 4º CF): Perda da nacionalidade SÓ por (1) Cancelamento de naturalização por sentença (fraude/atentado) OU (2) Pedido expresso de perda (se não gerar apatridia).",
+      "pegadinha_vunesp": "Cobrar a regra antiga pré-EC 131/2023 dizendo que adquirir outra nacionalidade faz perder a brasileira!",
+      "macete": "EC 131/23: Brasileiro só perde nacionalidade se PEDIR expressamente (ou fraude na naturalização)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_14_01",
+      "referencia_id": "CF_1988_14",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 14, § 3º, VI, da CF/88, as idades mínimas exigidas como condição de elegibilidade para Presidente/Vice/Senador, Governador/Vice, Deputado/Prefeito e Vereador são, respectivamente:",
+      "alternativas": {
+        "A": "35, 30, 21 e 18 anos.",
+        "B": "30, 25, 21 e 18 anos.",
+        "C": "35, 30, 18 e 18 anos.",
+        "D": "35, 25, 21 e 16 anos.",
+        "E": "40, 35, 21 e 18 anos."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 14, § 3º, VI, CF/88: 35 (Pres/Vice/Senador), 30 (Gov/Vice), 21 (Dep. Fed/Est/Dist, Prefeito/Vice, Juiz de paz) e 18 (Vereador).",
+        "B": "Incorreta. Pres/Senador é 35; Gov é 30.",
+        "C": "Incorreta. Deputado e Prefeito são 21 anos.",
+        "D": "Incorreta. 16 é facultativo para votar, não para ser eleito.",
+        "E": "Incorreta. Idade máxima não existe e 40 não é mínima."
+      },
+      "esquema": "Telefone da Elegibilidade (Art. 14, § 3º, VI): 35-30-21-18! (Pres/Sen 35 | Gov 30 | Dep/Pref 21 | Ver 18).",
+      "pegadinha_vunesp": "Colocar 18 anos para Prefeito ou 21 anos para Governador.",
+      "macete": "35-30-21-18!"
+    },
+    {
+      "id": "Q_VUNESP_CF_37_01",
+      "referencia_id": "CF_1988_37",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 37, caput e incisos I a V, da CF/88, sobre a Administração Pública, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "As funções de confiança podem ser preenchidas por pessoas estranhas ao quadro efetivo da administração.",
+        "B": "As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+        "C": "O prazo de validade do concurso público será de até 2 anos, improrrogável.",
+        "D": "Os cargos públicos são absolutamente inacessíveis aos estrangeiros.",
+        "E": "A lei não pode reservar percentual de cargos e empregos públicos para pessoas com deficiência."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Função de confiança = EXCLUSIVAMENTE servidor efetivo (cargo em comissão tem percentual mínimo de carreira).",
+        "B": "Correta. Literalidade exata do art. 37, V, da CF/88.",
+        "C": "Incorreta. Prazo de até 2 anos, PRORROGÁVEL uma vez por igual período (inciso III).",
+        "D": "Incorreta. Acessíveis aos estrangeiros na forma da lei (inciso I).",
+        "E": "Incorreta. O inciso VIII determina reserva de percentual para PcD."
+      },
+      "esquema": "Art. 37, V CF: Função de Confiança = SÓ servidor efetivo | Cargo em Comissão = Livre nomeação (c/ % mínimo p/ carreira) | Ambos = SÓ Direção, Chefia e Assessoramento (DCA).",
+      "pegadinha_vunesp": "Trocar Função de Confiança por Cargo em Comissão quanto à exclusividade de servidor efetivo.",
+      "macete": "Função de Confiança = SÓ efetivo | Ambos = DCA (Direção, Chefia, Assessoramento)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_37_02",
+      "referencia_id": "CF_1988_37",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 37, inciso XVI, da CF/88, é VEDADA a acumulação remunerada de cargos públicos, EXCETO quando houver compatibilidade de horários, observado o teto constitucional, nos seguintes casos:",
+      "alternativas": {
+        "A": "dois cargos de oficial de justiça em comarcas vizinhas.",
+        "B": "dois cargos de professor; um cargo de professor com outro técnico ou científico; ou dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
+        "C": "três cargos de professor desde que em redes diferentes (federal, estadual e municipal).",
+        "D": "dois cargos administrativos de nível médio em tribunais distintos.",
+        "E": "qualquer cargo técnico cumulado com outro cargo técnico."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Cargo de Oficial de Justiça não é acumulável com outro cargo de Oficial.",
+        "B": "Correta. Literalidade do art. 37, XVI, 'a', 'b' e 'c', da CF/88.",
+        "C": "Incorreta. Máximo de DOIS cargos.",
+        "D": "Incorreta. Não há exceção para dois cargos técnicos.",
+        "E": "Incorreta. Técnico só acumula com 1 de professor."
+      },
+      "esquema": "Acumulação lícita c/ compatibilidade de horários (Art. 37, XVI): 2 Professor | 1 Professor + 1 Técnico/Científico | 2 Saúde (profissões regulamentadas).",
+      "pegadinha_vunesp": "Permitir acumulação de dois cargos técnicos ou três cargos de professor.",
+      "macete": "Regra do 2: 2 Prof | 1 Prof + 1 Técnico | 2 Saúde!"
+    },
+    {
+      "id": "Q_VUNESP_CF_37_03",
+      "referencia_id": "CF_1988_37",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 37, § 6º, da CF/88 (Responsabilidade Civil do Estado), as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
+      "alternativas": {
+        "A": "subjetivamente, exigindo-se da vítima prova de dolo ou culpa do Estado.",
+        "B": "objetivamente (independentemente de culpa), assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+        "C": "apenas subsidiariamente, devendo a vítima acionar primeiro o servidor pessoalmente.",
+        "D": "objetivamente, inclusive com direito de regresso objetivo contra o servidor mesmo sem dolo ou culpa.",
+        "E": "excluindo-se as concessionárias de serviço público."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A responsabilidade do Estado é OBJETIVA (risco administrativo).",
+        "B": "Correta. Literalidade do art. 37, § 6º, da CF/88: Estado responde objetivamente; regresso contra o agente é SUBJETIVO (dolo ou culpa).",
+        "C": "Incorreta. Tema 940 STF: ação deve ser proposta contra o Estado (vedada diretamente contra o servidor).",
+        "D": "Incorreta. O regresso contra o agente depende de dolo ou culpa!",
+        "E": "Incorreta. Abrange PJ de direito privado prestadoras de serviços públicos."
+      },
+      "esquema": "Art. 37, § 6º CF: Vítima → Estado/Concessionária (OBJETIVA, s/ provar culpa) | Estado → Agente (REGRESSO SUBJETIVO: exige Dolo ou Culpa).",
+      "pegadinha_vunesp": "Dizer que o direito de regresso contra o servidor também é objetivo ou que empresas privadas prestadoras de serviço público respondem subjetivamente.",
+      "macete": "Estado = Objetivo | Agente no regresso = Subjetivo (dolo ou culpa)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_37_04",
+      "referencia_id": "CF_1988_37",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Segundo o art. 37, §§ 1º e 4º, da CF/88, os atos de improbidade administrativa importarão, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível:",
+      "alternativas": {
+        "A": "cassação definitiva de direitos políticos e perda de aposentadoria.",
+        "B": "a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário.",
+        "C": "prisão perpétua e confisco total do patrimônio familiar.",
+        "D": "apenas advertência administrativa e multa simples.",
+        "E": "demissão automática sem direito ao contraditório."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. CF veda cassação de direitos políticos (art. 15); improbidade gera SUSPENSÃO.",
+        "B": "Correta. Literalidade exata do art. 37, § 4º, da CF/88 (SP-IR).",
+        "C": "Incorreta. Vedadas pela CF.",
+        "D": "Incorreta. Sanções graves previstas na CF.",
+        "E": "Incorreta. Exige devido processo legal."
+      },
+      "esquema": "Art. 37, § 4º CF (Improbidade = SP-IR): Suspensão direitos políticos + Perda função pública + Indisponibilidade bens + Ressarcimento erário.",
+      "pegadinha_vunesp": "Trocar 'suspensão' por 'perda' ou 'cassação' dos direitos políticos.",
+      "macete": "Improbidade na CF = SP-IR (Suspensão, Perda função, Indisponibilidade, Ressarcimento)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_38_01",
+      "referencia_id": "CF_1988_38",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 38 da CF/88, ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo de VEREADOR:",
+      "alternativas": {
+        "A": "será obrigatoriamente afastado do cargo efetivo em qualquer hipótese, perdendo a remuneração do cargo.",
+        "B": "havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo; não havendo compatibilidade, será afastado, sendo-lhe facultado optar pela sua remuneração.",
+        "C": "acumula obrigatoriamente o cargo mesmo sem compatibilidade de horários.",
+        "D": "não conta o tempo de serviço para aposentadoria por antiguidade.",
+        "E": "perde a estabilidade adquirida no cargo efetivo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Afastamento compulsório sem acumulação ocorre no mandato federal/estadual/distrital; no de Prefeito também afasta, mas pode optar pela remuneração.",
+        "B": "Correta. Literalidade do art. 38, III, da CF/88.",
+        "C": "Incorreta. Sem compatibilidade de horários, afasta-se e opta pela remuneração.",
+        "D": "Incorreta. Inciso IV: conta tempo de serviço para todos os efeitos, exceto promoção por merecimento.",
+        "E": "Incorreta. Mantém o vínculo efetivo."
+      },
+      "esquema": "Mandato Eletivo (art. 38 CF): Fed/Est/Dist = Afasta + subsídio eletivo | Prefeito = Afasta + OPÇÃO | Vereador = c/ compatibilidade ACUMULA os 2; s/ compatibilidade = Afasta + OPÇÃO! (Tempo conta tudo, EXCETO promoção por merecimento).",
+      "pegadinha_vunesp": "Dizer que o tempo de afastamento conta para promoção por merecimento.",
+      "macete": "Vereador compatível = soma os dois; Prefeito = afasta e escolhe; Deputado/Senador = afasta e recebe do mandato!"
+    },
+    {
+      "id": "Q_VUNESP_CF_40_01",
+      "referencia_id": "CF_1988_40",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 41 da CF/88, são estáveis após _______ de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público, sendo condição para a aquisição da estabilidade a avaliação especial de desempenho por comissão instituída para essa finalidade:",
+      "alternativas": {
+        "A": "2 anos.",
+        "B": "3 anos.",
+        "C": "5 anos.",
+        "D": "1 ano.",
+        "E": "4 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 2 anos era antes da EC 19/1998.",
+        "B": "Correta. Art. 41, caput e § 4º, da CF/88: 3 anos + avaliação especial de desempenho por comissão.",
+        "C": "Incorreta. Prazo errado.",
+        "D": "Incorreta. Prazo errado.",
+        "E": "Incorreta. Prazo errado."
+      },
+      "esquema": "Estabilidade CF (art. 41): Concurso + Cargo Efetivo + 3 ANOS de efetivo exercício + Avaliação especial de desempenho por comissão.",
+      "pegadinha_vunesp": "Trocar 3 anos por 2 anos ou dizer que servidor em cargo em comissão adquire estabilidade após 3 anos.",
+      "macete": "Estabilidade = 3 anos + avaliação especial + só cargo efetivo!"
+    },
+    {
+      "id": "Q_VUNESP_CF_41_01",
+      "referencia_id": "CF_1988_41",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 41, § 1º, da CF/88, o servidor público estável SÓ perderá o cargo:",
+      "alternativas": {
+        "A": "por livre exoneração do chefe do Executivo.",
+        "B": "em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa; ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.",
+        "C": "por mera decisão de comissão de sindicância sem ampla defesa.",
+        "D": "sempre que houver redução orçamentária imediata, sem observância dos limites do art. 169.",
+        "E": "exclusivamente por sentença judicial, vedada a demissão administrativa."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Só cargo em comissão é de livre exoneração.",
+        "B": "Correta. Literalidade do art. 41, § 1º, I a III, da CF/88 (além da hipótese excepcional de corte de despesas do art. 169, § 4º).",
+        "C": "Incorreta. Sindicância investigativa não demite; exige PAD com ampla defesa.",
+        "D": "Incorreta. Art. 169 exige etapas prévias antes de atingir estável.",
+        "E": "Incorreta. Cabe perda por PAD e por avaliação periódica de desempenho."
+      },
+      "esquema": "Perda do cargo pelo Estável (art. 41, § 1º CF): (1) Sentença judicial transitada em julgado | (2) PAD c/ ampla defesa | (3) Avaliação periódica de desempenho (lei complementar, c/ ampla defesa) [+ Art. 169, § 4º].",
+      "pegadinha_vunesp": "Exigir 'lei ordinária' para a avaliação periódica de desempenho (a CF exige LEI COMPLEMENTAR!).",
+      "macete": "Estável sai por: Sentença definitiva + PAD + Avaliação periódica (Lei COMPLEMENTAR)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_92_01",
+      "referencia_id": "CF_1988_92",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 92 da CF/88, são órgãos do Poder Judiciário, EXCETO:",
+      "alternativas": {
+        "A": "o Supremo Tribunal Federal e o Conselho Nacional de Justiça.",
+        "B": "o Superior Tribunal de Justiça e o Tribunal Superior do Trabalho.",
+        "C": "os Tribunais Regionais Federais e Juízes Federais.",
+        "D": "os Tribunais e Juízes dos Estados e do Distrito Federal e Territórios.",
+        "E": "o Tribunal de Contas da União e os Tribunais de Contas dos Estados."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta na lista (art. 92, I e I-A).",
+        "B": "Correta na lista (art. 92, II e II-A).",
+        "C": "Correta na lista (art. 92, III).",
+        "D": "Correta na lista (art. 92, VII).",
+        "E": "Incorreta na lista (gabarito — exceção). Os Tribunais de Contas auxiliam o Poder Legislativo no controle externo (arts. 70–75 CF), NÃO integram o Poder Judiciário!"
+      },
+      "esquema": "Órgãos do Judiciário (art. 92 CF): STF + CNJ + STJ + TST + TRFs/JF + TRTs/JT + TSE/TREs/JE + STM/JM + TJs/Juízes Estaduais e DF. (NÃO entram: MP, Defensoria, Adv. Pública, Tribunais de Contas, Juizado Arbitral).",
+      "pegadinha_vunesp": "Incluir Tribunal de Contas ou Ministério Público no rol do art. 92.",
+      "macete": "Tribunal de Contas NÃO é Poder Judiciário — é auxiliar do Legislativo!"
+    },
+    {
+      "id": "Q_VUNESP_CF_93_01",
+      "referencia_id": "CF_1988_93",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 93, incisos I, IX e X, da CF/88, o Estatuto da Magistratura (lei complementar de iniciativa do STF) observará os seguintes princípios, EXCETO:",
+      "alternativas": {
+        "A": "ingresso na carreira por concurso público de provas e títulos, com participação da OAB em todas as fases, exigindo-se do bacharel em direito, no mínimo, 3 anos de atividade jurídica.",
+        "B": "todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade.",
+        "C": "as decisões administrativas dos tribunais serão motivadas e em sessão pública, sendo as disciplinares tomadas pelo voto da maioria absoluta de seus membros.",
+        "D": "o juiz titular residirá na respectiva comarca, salvo autorização do tribunal.",
+        "E": "os servidores do Judiciário nunca podem receber delegação para a prática de atos de administração e atos de mero expediente sem caráter decisório."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta (art. 93, I).",
+        "B": "Correta (art. 93, IX).",
+        "C": "Correta (art. 93, X).",
+        "D": "Correta (art. 93, VII).",
+        "E": "Incorreta na CF (gabarito — exceção). O art. 93, XIV autoriza EXPRESSAMENTE que os servidores recebam delegação para atos de administração e atos de mero expediente sem caráter decisório!"
+      },
+      "esquema": "Art. 93 CF: Concurso c/ OAB + 3 anos atividade jurídica | Julgamentos públicos + Decisões fundamentadas (nulidade) | Decisão disciplinar = MAIORIA ABSOLUTA | Servidores PODEM receber delegação p/ mero expediente (XIV).",
+      "pegadinha_vunesp": "Proibir a delegação de atos de mero expediente aos servidores ou trocar maioria absoluta por 2/3 nas decisões disciplinares.",
+      "macete": "Art. 93, XIV CF = Servidor pode fazer ato de mero expediente sem caráter decisório!"
+    },
+    {
+      "id": "Q_VUNESP_CF_95_01",
+      "referencia_id": "CF_1988_95",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 95 da CF/88, os juízes gozam das garantias de vitaliciedade, inamovibilidade e irredutibilidade de subsídio. Quanto à vitaliciedade e às vedações constitucionais da magistratura:",
+      "alternativas": {
+        "A": "a vitaliciedade no primeiro grau adquire-se após 3 anos de exercício, podendo o juiz perder o cargo por processo administrativo disciplinar.",
+        "B": "no primeiro grau, a vitaliciedade só será adquirida após 2 anos de exercício (perdendo o cargo depois apenas por sentença judicial transitada em julgado); e é vedado ao juiz exercer a advocacia no juízo ou tribunal do qual se afastou, antes de decorridos 3 anos do afastamento por aposentadoria ou exoneração (quarentena).",
+        "C": "a quarentena de saída para advocacia após aposentadoria do magistrado é de 5 anos.",
+        "D": "é permitido ao juiz exercer outro cargo ou função pública administrativa cumulativamente.",
+        "E": "a inamovibilidade proíbe remoção até mesmo por motivo de interesse público pelo voto da maioria absoluta do tribunal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Juiz no 1º grau = 2 anos (não 3!), e vitalício só perde por sentença judicial transitada em julgado!",
+        "B": "Correta. Art. 95, I e parágrafo único, V, da CF/88.",
+        "C": "Incorreta. Quarentena constitucional é de 3 ANOS (não 5).",
+        "D": "Incorreta. Só pode acumular COM UM DE MAGISTÉRIO (art. 95, PU, I).",
+        "E": "Incorreta. Pode ser removido por interesse público (maioria absoluta do tribunal ou do CNJ — art. 93, VIII)."
+      },
+      "esquema": "Juiz (art. 95 CF): Vitaliciedade 1º grau = 2 ANOS (só perde por sentença transitada) | Acumulação = só 1 de magistério | Quarentena = 3 ANOS sem advogar no juízo/tribunal de origem.",
+      "pegadinha_vunesp": "Trocar 2 anos (vitaliciedade do juiz) por 3 anos (estabilidade do servidor comum) ou 3 anos (quarentena) por 2!",
+      "macete": "Juiz: 2 anos pra ficar vitalício, 3 anos de quarentena pra advogar onde saiu!"
+    },
+    {
+      "id": "Q_VUNESP_CF_98_01",
+      "referencia_id": "CF_1988_98",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 103-B da CF/88, o Conselho Nacional de Justiça (CNJ) compõe-se de _______ membros com mandato de _______, admitida uma recondução:",
+      "alternativas": {
+        "A": "11 membros / 4 anos.",
+        "B": "15 membros / 2 anos.",
+        "C": "13 membros / 2 anos.",
+        "D": "15 membros / 3 anos, vedada recondução.",
+        "E": "9 membros / 5 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 11 é composição do STF.",
+        "B": "Correta. Art. 103-B, caput, da CF/88: 15 membros, mandato de 2 anos, admitida 1 recondução (presidido pelo Presidente do STF).",
+        "C": "Incorreta. 13 é inexistente (era composição reduzida de outro conselho? CNMP tem 14!).",
+        "D": "Incorreta. Admite uma recondução e mandato é 2 anos.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "CNJ (art. 103-B CF): 15 membros | Mandato 2 anos (+1 recondução) | Presidido pelo Presidente do STF | Corregedor Nacional = Ministro do STJ.",
+      "pegadinha_vunesp": "Trocar a composição do CNJ (15 membros) pela do STF (11) ou CNMP (14).",
+      "macete": "CNJ = 15 membros (2 anos) | CNMP = 14 membros | STF = 11!"
+    },
+    {
+      "id": "Q_VUNESP_CF_127_01",
+      "referencia_id": "CF_1988_127",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 127, § 1º, da CF/88, são princípios institucionais do Ministério Público:",
+      "alternativas": {
+        "A": "a legalidade, a publicidade e a irrevogabilidade.",
+        "B": "a unidade, a indivisibilidade e a independência funcional.",
+        "C": "a hierarquia absoluta, a vinculação ao Executivo e a vitaliciedade imediata.",
+        "D": "a inamovibilidade, a colegialidade e o sigilo absoluto.",
+        "E": "a unidade, a divisibilidade e a subordinação ao Poder Judiciário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Princípios da administração pública (LIMPE).",
+        "B": "Correta. Literalidade do art. 127, § 1º, da CF/88 (aplicáveis também à Defensoria Pública no art. 134, § 4º!).",
+        "C": "Incorreta. MP tem independência funcional, não subordinação hierárquica na atuação fim.",
+        "D": "Incorreta. Inamovibilidade é garantia dos membros, não princípio institucional.",
+        "E": "Incorreta. É indivisibilidade e independência, sem subordinação ao Judiciário."
+      },
+      "esquema": "Princípios Institucionais do MP (art. 127, § 1º) e da Defensoria (art. 134, § 4º): UNI + INDI + INDE = Unidade, Indivisibilidade e Independência Funcional.",
+      "pegadinha_vunesp": "Misturar garantias dos membros (vitaliciedade, inamovibilidade, irredutibilidade) com princípios institucionais.",
+      "macete": "Princípios MP e Defensoria = U-I-I (Unidade, Indivisibilidade, Independência funcional)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_134_01",
+      "referencia_id": "CF_1988_134",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] De acordo com o art. 134 da CF/88, a Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados. Aos seus membros são asseguradas:",
+      "alternativas": {
+        "A": "vitaliciedade e inamovibilidade idênticas às do Judiciário.",
+        "B": "inamovibilidade, vedado o exercício da advocacia fora das atribuições institucionais (e aplicação de autonomia funcional e administrativa).",
+        "C": "livre exoneração após 5 anos de exercício.",
+        "D": "autorização para advogar particularmente nos fins de semana.",
+        "E": "subordinação funcional direta ao Procurador-Geral de Justiça."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Defensor Público NÃO tem vitaliciedade constitucional (tem estabilidade após 3 anos), apenas inamovibilidade (§ 1º).",
+        "B": "Correta. Art. 134, §§ 1º e 2º, da CF/88.",
+        "C": "Incorreta. Após 3 anos adquire estabilidade.",
+        "D": "Incorreta. É vedado o exercício da advocacia fora das atribuições institucionais.",
+        "E": "Incorreta. Tem autonomia funcional e administrativa."
+      },
+      "esquema": "Defensoria Pública (art. 134 CF): Garantia expressa = INAMOVIBILIDADE (NÃO tem vitaliciedade!) + Proibição absoluta de advogar fora do cargo + Autonomia funcional/administrativa.",
+      "pegadinha_vunesp": "Atribuir 'vitaliciedade' aos Defensores Públicos no art. 134, § 1º (só Juízes e Membros do MP têm vitaliciedade!).",
+      "macete": "Juiz e MP = Vitaliciedade | Defensor Público = Inamovibilidade + Estabilidade (SEM vitaliciedade)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_10_01",
+      "referencia_id": "CF_1988_10",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — ADCT literal constante da base] Nos termos do art. 10, inciso II, alínea 'b', do Ato das Disposições Constitucionais Transitórias (ADCT), fica vedada a dispensa arbitrária ou sem justa causa da empregada gestante:",
+      "alternativas": {
+        "A": "apenas a partir da comunicação formal por escrito ao empregador até 60 dias após o parto.",
+        "B": "desde a confirmação da gravidez até cinco meses após o parto.",
+        "C": "desde o terceiro mês de gestação até três meses após o parto.",
+        "D": "apenas durante os 120 dias da licença-maternidade.",
+        "E": "exclusivamente para servidoras públicas estatutárias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não depende de comunicação prévia ao empregador nem termina em 60 dias.",
+        "B": "Correta. Literalidade do art. 10, II, 'b', do ADCT.",
+        "C": "Incorreta. Prazos errados.",
+        "D": "Incorreta. Vai até 5 meses após o parto.",
+        "E": "Incorreta. Aplica-se também às empregadas celetistas."
+      },
+      "esquema": "Art. 10, II, 'b' ADCT: Estabilidade da gestante = Da CONFIRMAÇÃO da gravidez até 5 MESES após o parto.",
+      "pegadinha_vunesp": "Trocar 'cinco meses após o parto' por '120 dias' ou exigir aviso prévio ao patrão.",
+      "macete": "Gestante no ADCT: Confirmação da gravidez até 5 MESES após o parto!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_10_02",
+      "referencia_id": "CF_1988_10",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — ADCT literal constante da base] De acordo com o art. 10, inciso II, alínea 'a', do ADCT, é vedada a dispensa arbitrária ou sem justa causa do empregado eleito para cargo de direção de comissões internas de prevenção de acidentes (CIPA):",
+      "alternativas": {
+        "A": "apenas durante o exercício do mandato, encerrando-se no último dia.",
+        "B": "desde o registro de sua candidatura até um ano após o final de seu mandato.",
+        "C": "somente após a posse até seis meses depois do mandato.",
+        "D": "inclusive se o empregado for representante indicado pelo empregador.",
+        "E": "até dois anos após o término do mandato."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Estende-se por 1 ano após o fim do mandato.",
+        "B": "Correta. Literalidade do art. 10, II, 'a', do ADCT.",
+        "C": "Incorreta. Começa no registro da candidatura e vai até 1 ano após.",
+        "D": "Incorreta. Somente o eleito pelos empregados (cargo de direção da CIPA).",
+        "E": "Incorreta. É 1 ano após o final do mandato."
+      },
+      "esquema": "Art. 10, II, 'a' ADCT (Cipeiro eleito): Registro da candidatura → Até 1 ANO após o fim do mandato.",
+      "pegadinha_vunesp": "Trocar 'um ano' por 'seis meses' ou começar na 'posse' em vez do 'registro da candidatura'.",
+      "macete": "CIPA no ADCT: do Registro até +1 ANO depois do mandato!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_10_03",
+      "referencia_id": "CF_1988_10",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — ADCT literal constante da base] Nos termos do art. 10, § 1º, do ADCT, até que a lei venha a disciplinar o disposto no art. 7º, XIX, da Constituição, o prazo da licença-paternidade a que se refere o inciso é de:",
+      "alternativas": {
+        "A": "3 dias.",
+        "B": "5 dias.",
+        "C": "7 dias.",
+        "D": "15 dias.",
+        "E": "20 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo errado.",
+        "B": "Correta. Literalidade do art. 10, § 1º, do ADCT: 5 dias (regra constitucional transitória ainda vigente no texto).",
+        "C": "Incorreta. Prazo errado.",
+        "D": "Incorreta. Prazo errado.",
+        "E": "Incorreta. 20 dias é prorrogação facultativa do Programa Empresa Cidadã (lei ordinária), não a regra geral do ADCT."
+      },
+      "esquema": "Art. 10, § 1º ADCT: Licença-paternidade constitucional = 5 DIAS.",
+      "pegadinha_vunesp": "Confundir o prazo constitucional de 5 dias com prorrogações estatutárias ou do Programa Empresa Cidadã.",
+      "macete": "Licença-paternidade na CF/ADCT = 5 DIAS!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_98_01",
+      "referencia_id": "CF_1988_98",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — ADCT literal constante da base] Segundo o art. 98, caput e § 1º, do ADCT (EC nº 80/2014), o número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população, devendo a União, os Estados e o Distrito Federal contar com defensores públicos em todas as unidades jurisdicionais no prazo de:",
+      "alternativas": {
+        "A": "5 anos.",
+        "B": "8 anos.",
+        "C": "10 anos.",
+        "D": "15 anos.",
+        "E": "20 anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo errado.",
+        "B": "Correta. Literalidade do art. 98, § 1º, do ADCT: prazo de 8 anos.",
+        "C": "Incorreta. Prazo errado.",
+        "D": "Incorreta. Prazo errado.",
+        "E": "Incorreta. Prazo errado."
+      },
+      "esquema": "Art. 98 ADCT: Defensores proporcionais à demanda e população → Prazo de 8 ANOS para atender todas as unidades jurisdicionais.",
+      "pegadinha_vunesp": "Trocar 8 anos por 5 ou 10 anos.",
+      "macete": "Defensoria em todas as comarcas no ADCT (EC 80) = 8 ANOS!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_18_01",
+      "referencia_id": "CF_1988_18",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — ADCT literal constante da base] Nos termos do art. 18 do ADCT, a partir da instalação da Assembleia Nacional Constituinte, ficaram extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo que tivesse por objeto:",
+      "alternativas": {
+        "A": "a realização de concursos públicos para o Poder Judiciário.",
+        "B": "a concessão de estabilidade a servidor admitido sem concurso público, da administração direta ou indireta, inclusive das fundações instituídas e mantidas pelo Poder Público.",
+        "C": "a aposentadoria compulsória aos 70 anos.",
+        "D": "a cobrança de taxa judiciária estadual.",
+        "E": "a criação de juizados especiais estaduais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Concursos foram exigidos.",
+        "B": "Correta. Literalidade do art. 18 do ADCT (enquanto o art. 19 deu estabilidade excepcional apenas a quem já tinha pelo menos 5 anos continuados em 05/10/1988).",
+        "C": "Incorreta. Sem relação.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 18 ADCT: Extintos os efeitos de atos pós-instalação da ANC que dessem estabilidade sem concurso.",
+      "pegadinha_vunesp": "Confundir art. 18 (extinção de estabilidades pós-ANC) com art. 19 (estabilidade excepcional de 5 anos antes de 05/10/88).",
+      "macete": "Art. 18 ADCT = anulou trens da alegria pós-Constituinte!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_125_01",
+      "referencia_id": "CF_1988_125",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — ADCT literal constante da base] Conforme o art. 125 do ADCT (introduzido pela EC nº 132/2023 — Reforma Tributária), em 2026 (ano de teste da transição), o imposto previsto no art. 156-A (IBS) e a contribuição prevista no art. 195, V (CBS) serão cobrados, respectivamente, às alíquotas de:",
+      "alternativas": {
+        "A": "0,5% estadual e 0,5% federal.",
+        "B": "0,1% (um décimo por cento) estadual e 0,9% (nove décimos por cento) federal.",
+        "C": "1,0% estadual e 1,0% federal.",
+        "D": "0,05% estadual e 0,05% municipal.",
+        "E": "2,0% estadual e 0,5% federal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Percentuais errados.",
+        "B": "Correta. Literalidade do art. 125 do ADCT: em 2026, IBS = 0,1% estadual e CBS = 0,9% federal (total 1% compensável com PIS/Cofins).",
+        "C": "Incorreta. Soma 1% (0,1% + 0,9%).",
+        "D": "Incorreta. 0,05% estadual + 0,05% municipal aplicam-se em 2027 e 2028 (art. 127 ADCT).",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Transição Reforma Tributária no ADCT: 2026 (art. 125) = 0,1% IBS + 0,9% CBS | 2027–2028 (art. 127) = 0,05% IBS estadual + 0,05% IBS municipal.",
+      "pegadinha_vunesp": "Confundir as alíquotas de teste de 2026 (art. 125) com as de 2027–2028 (art. 127).",
+      "macete": "2026 (art. 125) = 0,1% + 0,9% = 1% | 2027/28 (art. 127) = 0,05% + 0,05%!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_09",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, inciso XXXIV, da CF/88, são a todos assegurados, INDEPENDENTEMENTE DO PAGAMENTO DE TAXAS:",
+      "alternativas": {
+        "A": "todas as ações cíveis e recursos de apelação no Tribunal de Justiça.",
+        "B": "o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder; e a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal.",
+        "C": "o mandado de segurança e o mandado de injunção em qualquer instância.",
+        "D": "o registro de imóveis e escrituras públicas em cartórios extrajudiciais.",
+        "E": "a interposição de recurso especial e extraordinário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ações e apelações cobram taxa judiciária (salvo justiça gratuita).",
+        "B": "Correta. Literalidade do art. 5º, XXXIV, 'a' e 'b', da CF/88.",
+        "C": "Incorreta. MS e MI têm custas; gratuitos na CF são APENAS Habeas Corpus, Habeas Data e atos necessários ao exercício da cidadania (inciso LXXVII).",
+        "D": "Incorreta. Só registro civil de nascimento e certidão de óbito para reconhecidamente pobres (LXXVI).",
+        "E": "Incorreta. Exigem preparo."
+      },
+      "esquema": "Gratuidade CF/88 (Art. 5º): XXXIV (sem taxas para todos) = Direito de Petição + Certidões (defesa de direitos/interesse pessoal) | LXXVII = HC + HD + Cidadania | LXXVI (pobres) = Nascimento + Óbito.",
+      "pegadinha_vunesp": "Incluir Mandado de Segurança no inciso LXXVII de gratuidade constitucional.",
+      "macete": "Grátis p/ todos: Petição + Certidão (XXXIV) e HC + HD (LXXVII). MS paga custas!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_10",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 5º, inciso LXVII, da CF/88, não haverá prisão civil por dívida, SALVO a do:",
+      "alternativas": {
+        "A": "depositário infiel e do devedor de tributos.",
+        "B": "responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel (com a ressalva de que o STF, pela Súmula Vinculante 25, declarou ilícita a prisão civil do depositário infiel).",
+        "C": "devedor de contrato bancário em mora há mais de 180 dias.",
+        "D": "fiador de contrato de locação residencial.",
+        "E": "devedor de honorários advocatícios contratuais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Devedor de tributos nunca sofre prisão civil.",
+        "B": "Correta. Traz tanto a literalidade constitucional do art. 5º, LXVII (alimentos + depositário infiel) quanto a ressalva obrigatória da Súmula Vinculante 25 do STF.",
+        "C": "Incorreta. Dívida bancária não gera prisão.",
+        "D": "Incorreta. Fiador não sofre prisão.",
+        "E": "Incorreta. Honorários não geram prisão civil."
+      },
+      "esquema": "Letra CF (art. 5º, LXVII): Alimentos + Depositário infiel | Súmula Vinculante 25 STF: Ilícita a prisão do depositário infiel → Na prática SÓ ALIMENTOS!",
+      "pegadinha_vunesp": "Misturar texto literal da CF com entendimento jurisprudencial sem diferenciar.",
+      "macete": "Na letra da CF: Alimentos + Depositário; na SV 25 STF: SÓ Alimentos!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_11",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, incisos XVII a XXI, da CF/88, sobre a liberdade de associação, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "A criação de associações e cooperativas depende de autorização prévia do Poder Executivo.",
+        "B": "As associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso (dissolução), o trânsito em julgado.",
+        "C": "Qualquer cidadão pode ser obrigado a permanecer associado a entidade sindical.",
+        "D": "As entidades associativas podem representar seus filiados judicialmente mesmo sem autorização expressa.",
+        "E": "A dissolução compulsória de associação exige apenas portaria do Ministério da Justiça."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inciso XVIII: independe de autorização, vedada interferência estatal.",
+        "B": "Correta. Literalidade exata do art. 5º, XIX, da CF/88.",
+        "C": "Incorreta. Inciso XX: ninguém poderá ser compelido a associar-se ou permanecer associado.",
+        "D": "Incorreta. Inciso XXI: associação exige autorização EXPRESSA (diferente de sindicato — art. 8º, III, que é substituição processual).",
+        "E": "Incorreta. Exige decisão judicial transitada em julgado."
+      },
+      "esquema": "Associações (art. 5º CF): Independe de autorização (XVIII) | Suspender = Decisão judicial | Dissolver = Decisão judicial TRANSITADA EM JULGADO (XIX) | Representar = Autorização expressa (XXI).",
+      "pegadinha_vunesp": "Exigir trânsito em julgado para simples SUSPENSÃO das atividades (só é exigido na DISSOLUÇÃO!).",
+      "macete": "Suspender = Juiz | Dissolver = Juiz + Trânsito em Julgado!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_12",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Segundo o art. 5º, §§ 2º e 3º, da CF/88, os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes:",
+      "alternativas": {
+        "A": "às leis ordinárias federais.",
+        "B": "às emendas constitucionais.",
+        "C": "às leis complementares.",
+        "D": "aos decretos legislativos supralegais apenas.",
+        "E": "às resoluções do Senado Federal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Tratados comuns têm status de lei ordinária.",
+        "B": "Correta. Literalidade do art. 5º, § 3º, da CF/88 (ex.: Convenção sobre os Direitos das Pessoas com Deficiência).",
+        "C": "Incorreta. Não são leis complementares.",
+        "D": "Incorreta. Supralegalidade é o status dos tratados de DH aprovados por rito comum (sem 2 turnos de 3/5).",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Tratados Internacionais no Brasil: Comum (não DH) = Lei ordinária | DH s/ rito qualificado = Supralegal | DH em 2 turnos x 3/5 nas duas Casas = EMENDA CONSTITUCIONAL!",
+      "pegadinha_vunesp": "Trocar o quórum '2 turnos por 3/5' por '2/3' ou 'maioria absoluta'.",
+      "macete": "DH + 2 turnos + 3/5 = Emenda Constitucional (mesmo rito da EC — art. 60)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_13",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] De acordo com o art. 5º, inciso LI, da CF/88, sobre a extradição de brasileiro:",
+      "alternativas": {
+        "A": "nenhum brasileiro (nato ou naturalizado) será extraditado em hipótese alguma.",
+        "B": "nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+        "C": "o brasileiro nato pode ser extraditado por crime hediondo cometido no exterior.",
+        "D": "o brasileiro naturalizado pode ser extraditado por crime comum praticado após a naturalização.",
+        "E": "admite-se extradição de estrangeiro por crime político ou de opinião."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há exceção expressa para o naturalizado.",
+        "B": "Correta. Literalidade exata do art. 5º, LI, da CF/88.",
+        "C": "Incorreta. Brasileiro NATO nunca é extraditado!",
+        "D": "Incorreta. Crime comum só se praticado ANTES da naturalização (tráfico pode antes ou depois).",
+        "E": "Incorreta. Inciso LII: não será concedida extradição de estrangeiro por crime político ou de opinião."
+      },
+      "esquema": "Extradição (art. 5º LI e LII): NATO = NUNCA | NATURALIZADO = Crime comum ANTES da naturalização OU Tráfico ilícito (a qualquer tempo) | ESTRANGEIRO = Nunca por crime político/opinião.",
+      "pegadinha_vunesp": "Dizer que o naturalizado pode ser extraditado por crime comum DEPOIS da naturalização.",
+      "macete": "Nato = nunca | Naturalizado = crime comum ANTES ou Tráfico SEMPRE!"
+    },
+    {
+      "id": "Q_VUNESP_CF_37_05",
+      "referencia_id": "CF_1988_37",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 37, § 10, da CF/88, é VEDADA a percepção simultânea de proventos de aposentadoria decorrentes do regime próprio (art. 40) ou militar (arts. 42 e 142) com a remuneração de cargo, emprego ou função pública, RESSALVADOS:",
+      "alternativas": {
+        "A": "todos os cargos efetivos administrativos, independentemente da área.",
+        "B": "os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração.",
+        "C": "apenas os cargos de vereador e secretário estadual.",
+        "D": "os empregos em empresas públicas não acumuláveis.",
+        "E": "nenhum cargo, sendo a proibição absoluta."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Cargos não acumuláveis na ativa também não acumulam com aposentadoria.",
+        "B": "Correta. Literalidade do art. 37, § 10, da CF/88.",
+        "C": "Incorreta. Abrange os três grupos listados na B.",
+        "D": "Incorreta. Emprego não acumulável é vedado.",
+        "E": "Incorreta. Há três ressalvas expressas."
+      },
+      "esquema": "Aposentadoria RPPS + Ativa (art. 37, § 10 CF) → SÓ PODE EM: (1) Cargos acumuláveis na CF | (2) Eletivo | (3) Comissão (livre nomeação/exoneração).",
+      "pegadinha_vunesp": "Proibir aposentado estatutário de assumir cargo em comissão ou mandato eletivo.",
+      "macete": "Aposentou no Estado? Só volta acumulando se for: Acumulável + Eletivo + Comissão!"
+    },
+    {
+      "id": "Q_VUNESP_CF_97_01",
+      "referencia_id": "CF_1988_97",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 97 da CF/88 (Cláusula de Reserva de Plenário) e da Súmula Vinculante 10 do STF, somente pelo voto da _______ de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público:",
+      "alternativas": {
+        "A": "maioria simples.",
+        "B": "maioria absoluta.",
+        "C": "unanimidade.",
+        "D": "dois terços.",
+        "E": "três quintos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Maioria simples não basta.",
+        "B": "Correta. Art. 97 CF/88: maioria absoluta do tribunal ou órgão especial (e SV 10 STF: viola mesmo se órgão fracionário afastar a incidência sem declarar expressamente!).",
+        "C": "Incorreta. Não exige unanimidade.",
+        "D": "Incorreta. Fração errada.",
+        "E": "Incorreta. 3/5 é quórum de EC."
+      },
+      "esquema": "Reserva de Plenário (art. 97 CF + SV 10 STF): Tribunal declara inconstitucionalidade (ou afasta incidência) → MAIORIA ABSOLUTA do Pleno ou Órgão Especial.",
+      "pegadinha_vunesp": "Permitir que Turma ou Câmara isolada declare inconstitucionalidade sem precedente do Pleno/Órgão Especial/STF.",
+      "macete": "Art. 97 CF (Full Bench): MAIORIA ABSOLUTA do Plenário ou Órgão Especial!"
+    },
+    {
+      "id": "Q_VUNESP_CF_102_01",
+      "referencia_id": "CF_1988_99",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 103-A da CF/88, o Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de _______ dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula que terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal:",
+      "alternativas": {
+        "A": "maioria absoluta (6 ministros).",
+        "B": "dois terços (8 ministros).",
+        "C": "unanimidade (11 ministros).",
+        "D": "três quintos (7 ministros).",
+        "E": "maioria simples dos presentes."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Maioria absoluta é para ADI/ADC.",
+        "B": "Correta. Art. 103-A, caput, da CF/88: decisão de 2/3 dos seus membros (8 dos 11 ministros), vinculando Judiciário e Administração Pública (não vincula o Legislativo na função típica de legislar, nem o próprio STF!).",
+        "C": "Incorreta. Não exige unanimidade.",
+        "D": "Incorreta. 3/5 não se aplica.",
+        "E": "Incorreta. Quórum qualificado."
+      },
+      "esquema": "Súmula Vinculante (art. 103-A CF): STF (2/3 = 8 ministros) | Vincula: Judiciário + Adm. Pública | NÃO vincula: Legislativo (legislando) nem próprio STF | Descumprimento = Reclamação ao STF.",
+      "pegadinha_vunesp": "Dizer que Súmula Vinculante impede o Congresso Nacional de editar nova lei sobre o tema ou que é aprovada por maioria absoluta.",
+      "macete": "Súmula Vinculante = 2/3 no STF (8 votos) → Vincula Juiz e Executivo, NÃO engessa o Legislativo!"
+    },
+    {
+      "id": "Q_VUNESP_CF_105_01",
+      "referencia_id": "CF_1988_10",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 105, I, 'a', e art. 102, I, 'a', da CF/88, o julgamento de ações penais originárias por crimes comuns contra Governadores de Estado e contra o Presidente da República compete, respectivamente, ao:",
+      "alternativas": {
+        "A": "Tribunal de Justiça Estadual e Superior Tribunal de Justiça.",
+        "B": "Superior Tribunal de Justiça (STJ) e Supremo Tribunal Federal (STF).",
+        "C": "Supremo Tribunal Federal em ambos os casos.",
+        "D": "Tribunal Regional Federal e Supremo Tribunal Federal.",
+        "E": "Juiz Federal de 1º grau e STJ."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Governador não é julgado pelo TJ em crime comum.",
+        "B": "Correta. Art. 105, I, 'a' (STJ julga Governadores dos Estados e DF) e art. 102, I, 'b' (STF julga Presidente da República nas infrações penais comuns).",
+        "C": "Incorreta. Governador é no STJ.",
+        "D": "Incorreta. TRF julga prefeitos nos crimes federais.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Foro originário (Crimes Comuns): STF = Presidente, Vice, Ministros STF, PGR, Congressistas, Ministros de Estado | STJ = Governadores, Desembargadores TJs/TRFs/TRTs, Conselheiros TCE.",
+      "pegadinha_vunesp": "Jogar Governadores para o STF ou Desembargadores de TJ para julgamento pelo próprio TJ.",
+      "macete": "Governador e Desembargador do TJ = STJ julga!"
+    },
+    {
+      "id": "Q_VUNESP_CF_14_02",
+      "referencia_id": "CF_1988_14",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 14, §§ 1º e 2º, da CF/88, sobre o alistamento eleitoral e o voto, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "São alistáveis os estrangeiros residentes no Brasil há mais de 5 anos e os conscritos durante o serviço militar obrigatório.",
+        "B": "O alistamento eleitoral e o voto são obrigatórios para os maiores de 18 anos e facultativos para os analfabetos, os maiores de 70 anos e os maiores de 16 e menores de 18 anos.",
+        "C": "Os analfabetos são inelegíveis e também inalistáveis.",
+        "D": "O voto é obrigatório até os 65 anos, tornando-se facultativo a partir dos 65.",
+        "E": "Os conscritos podem votar obrigatoriamente durante o serviço militar."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Estrangeiros e conscritos (durante serviço militar obrigatório) são INALISTÁVEIS (§ 2º).",
+        "B": "Correta. Literalidade do art. 14, § 1º, I e II, da CF/88.",
+        "C": "Incorreta. Analfabetos são ALISTÁVEIS (voto facultativo), embora sejam INELEGÍVEIS (§ 4º).",
+        "D": "Incorreta. Facultativo aos maiores de 70 anos.",
+        "E": "Incorreta. Conscritos não podem alistar-se nem votar durante o serviço obrigatório."
+      },
+      "esquema": "Voto CF (art. 14): Obrigatório = 18 a 70 anos | Facultativo = Analfabetos + > 70 anos + 16–18 anos | Proibido (Inalistáveis) = Estrangeiros + Conscritos! (Analfabeto vota, mas é inelegível!).",
+      "pegadinha_vunesp": "Dizer que analfabeto é inalistável ou que o facultativo começa aos 65 anos.",
+      "macete": "Inalistáveis = E-C (Estrangeiros + Conscritos) | Analfabeto = vota se quiser, não se elege!"
+    },
+    {
+      "id": "Q_VUNESP_CF_05_14",
+      "referencia_id": "CF_1988_5",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Nos termos do art. 5º, incisos LXII, LXIII e LXIV, da CF/88, sobre as garantias do preso no momento da prisão:",
+      "alternativas": {
+        "A": "o preso tem direito ao silêncio, mas a ausência de comunicação imediata ao juiz e à família é mera irregularidade sem previsão constitucional.",
+        "B": "a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada; o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado; e tem direito à identificação dos responsáveis por sua prisão ou interrogatório policial.",
+        "C": "o direito ao silêncio implica presunção de culpa contra o preso.",
+        "D": "a identificação dos responsáveis pelo interrogatório policial é sigilosa por segurança funcional.",
+        "E": "o preso não tem direito de comunicar sua prisão a pessoa fora de sua família sanguínea."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É garantia constitucional expressa (LXII).",
+        "B": "Correta. Literalidade exata dos incisos LXII, LXIII e LXIV do art. 5º da CF/88.",
+        "C": "Incorreta. Silêncio não prejudica a defesa.",
+        "D": "Incorreta. Inciso LXIV garante direito à identificação dos responsáveis.",
+        "E": "Incorreta. Pode ser à família OU à pessoa por ele indicada."
+      },
+      "esquema": "Garantias do Preso (art. 5º LXII–LXV): (1) Comunica imediato ao Juiz + Família/Pessoa indicada | (2) Direito ao silêncio + família + advogado | (3) Saber quem o prendeu/interrogou | (4) Prisão ilegal = relaxada imediato pelo juiz!",
+      "pegadinha_vunesp": "Omitir 'pessoa por ele indicada' além da família ou negar identificação dos agentes.",
+      "macete": "Preso: Avisa Juiz + Família/Indicado | Calado | Advogado | Nome de quem prendeu!"
+    },
+    {
+      "id": "Q_VUNESP_CF_37_06",
+      "referencia_id": "CF_1988_37",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 37, § 2º e § 3º, da CF/88, e a regra sobre concurso público (art. 37, III e IV):",
+      "alternativas": {
+        "A": "a não observância do prazo de validade do concurso gera apenas multa administrativa, mantendo válido o ato de nomeação.",
+        "B": "durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira.",
+        "C": "é permitida a contratação sem concurso para cargos efetivos em caso de urgência administrativa definitiva.",
+        "D": "um novo concurso pode nomear aprovados antes dos aprovados no concurso anterior ainda válido.",
+        "E": "o prazo de validade do concurso é de 5 anos, prorrogável uma única vez."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 37, § 2º: implica a NULIDADE DO ATO e a punição da autoridade responsável, nos termos da lei!",
+        "B": "Correta. Literalidade do art. 37, IV, da CF/88.",
+        "C": "Incorreta. Contratação temporária (inciso IX) é por tempo determinado para necessidade temporária de excepcional interesse público, não para cargo efetivo definitivo.",
+        "D": "Incorreta. Viola a prioridade do inciso IV.",
+        "E": "Incorreta. Até 2 anos, prorrogável uma vez por igual período."
+      },
+      "esquema": "Concurso CF (art. 37, II–IV e § 2º): Validade até 2 anos (+1 prorrogação) | Prioridade sobre novos concursados | Sem concurso = ato NULO + punição da autoridade.",
+      "pegadinha_vunesp": "Dizer que o prazo de validade é prorrogável quantas vezes a Administração quiser.",
+      "macete": "Concurso: até 2 + 2 anos; aprovado antigo tem prioridade sobre novo!"
+    },
+    {
+      "id": "Q_VUNESP_CF_39_01",
+      "referencia_id": "CF_1988_39",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente] Conforme o art. 39, §§ 4º e 7º, e o art. 37, XI, da CF/88, o membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, e o teto remuneratório nos Estados para os servidores do Poder Judiciário estadual (e membros da magistratura estadual) limita-se a:",
+      "alternativas": {
+        "A": "subsídio do Prefeito da capital.",
+        "B": "subsídio mensal dos Desembargadores do respectivo Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento (90,25%) do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal (ressalvada a aplicação da simetria decidida pelo STF).",
+        "C": "50% do subsídio dos Ministros do STJ.",
+        "D": "subsídio mensal do Governador do Estado para o Judiciário e Legislativo estaduais.",
+        "E": "não existe teto constitucional para servidores estaduais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Teto do Prefeito aplica-se aos Municípios.",
+        "B": "Correta. Literalidade exata do art. 37, XI, da CF/88 para o Poder Judiciário nos Estados.",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. Nos Estados: Executivo = Governador; Legislativo = Deputados Estaduais; Judiciário = Desembargadores do TJ (90,25% do STF na letra da CF).",
+        "E": "Incorreta. Teto é norma constitucional obrigatória."
+      },
+      "esquema": "Subtetos Estaduais (letra do art. 37, XI CF): Executivo = Governador | Legislativo = Deputados Estaduais | Judiciário = Desembargadores TJ (até 90,25% STF — aplicável também a MP, Procuradores e Defensores!).",
+      "pegadinha_vunesp": "Colocar o subsídio do Governador como subteto dos servidores do Poder Judiciário Estadual.",
+      "macete": "Subteto Judiciário Estadual (letra art. 37, XI) = Desembargador TJ (90,25% STF)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_1_01",
+      "referencia_id": "CF_1988_1",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Princípios Fundamentais] Nos termos dos arts. 1º e 3º da CF/88, constituem FUNDAMENTOS da República Federativa do Brasil (em contraste com os objetivos fundamentais do art. 3º), EXCETO:",
+      "alternativas": {
+        "A": "a soberania e a cidadania.",
+        "B": "a dignidade da pessoa humana.",
+        "C": "os valores sociais do trabalho e da livre iniciativa.",
+        "D": "o pluralismo político.",
+        "E": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correto fundamento (art. 1º, I e II).",
+        "B": "Correto fundamento (art. 1º, III).",
+        "C": "Correto fundamento (art. 1º, IV).",
+        "D": "Correto fundamento (art. 1º, V).",
+        "E": "Incorreta como fundamento (gabarito — exceção). Trata-se de OBJETIVO FUNDAMENTAL da República (art. 3º, III), reconhecível pelos verbos no infinitivo!"
+      },
+      "esquema": "Art. 1º CF (Fundamentos — SOCIDIVAPLU): SOberania + CIdadania + DIgnidade + VAlores sociais do trabalho/livre iniciativa + PLUralismo político | Art. 3º (Objetivos): Verbos no infinitivo (Construir, Garantir, Erradicar, Promover).",
+      "pegadinha_vunesp": "Misturar Fundamentos (art. 1º), Objetivos (art. 3º) e Princípios das Relações Internacionais (art. 4º).",
+      "macete": "Art. 1º = SOCIDIVAPLU (substantivos) | Art. 3º = Verbos (CON-GA-ER-PRO)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_2_01",
+      "referencia_id": "CF_1988_2",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Separação de Poderes e Direitos Sociais] Conforme o art. 2º e o art. 6º da CF/88, são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário; e são direitos sociais constitucionalmente previstos no art. 6º (após a EC nº 90/2015):",
+      "alternativas": {
+        "A": "apenas trabalho, saúde e educação, não incluindo o transporte.",
+        "B": "a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição.",
+        "C": "exclusivamente os direitos trabalhistas individuais da CLT.",
+        "D": "apenas moradia e previdência social.",
+        "E": "somente direitos políticos e nacionalidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Transporte foi incluído pela EC nº 90/2015.",
+        "B": "Correta. Literalidade integral do art. 6º, caput, da CF/88.",
+        "C": "Incorreta. Rol muito mais amplo.",
+        "D": "Incorreta. Incompleto.",
+        "E": "Incorreta. Nacionalidade e direitos políticos estão nos arts. 12–16."
+      },
+      "esquema": "Art. 6º CF (11 Direitos Sociais — EDU-SA-AL-TRA-MO-TRANS-LA-SE-PRE-PRO-AS): Educação, Saúde, Alimentação, Trabalho, Moradia, Transporte, Lazer, Segurança, Previdência, Proteção maternidade/infância, Assistência aos desamparados (+ Renda básica familiar EC 114/21 no PU).",
+      "pegadinha_vunesp": "Excluir alimentação (EC 64/10), moradia (EC 26/00) ou transporte (EC 90/15) do art. 6º.",
+      "macete": "Art. 6º atual: tem Alimentação, Moradia E Transporte!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_4_01",
+      "referencia_id": "CF_1988_4",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Relações Internacionais] Nos termos do art. 4º da CF/88, a República Federativa do Brasil rege-se nas suas relações internacionais pelos seguintes princípios, EXCETO:",
+      "alternativas": {
+        "A": "prevalência dos direitos humanos e autodeterminação dos povos.",
+        "B": "não intervenção e igualdade entre os Estados.",
+        "C": "defesa da paz, solução pacífica dos conflitos e repúdio ao terrorismo e ao racismo.",
+        "D": "concessão de asilo político.",
+        "E": "intervenção militar preventiva unilateral em países vizinhos."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta no art. 4º, II e III.",
+        "B": "Correta no art. 4º, IV e V.",
+        "C": "Correta no art. 4º, VI, VII e VIII.",
+        "D": "Correta no art. 4º, X.",
+        "E": "Incorreta na CF (gabarito — exceção). O Brasil rege-se pela NÃO intervenção e solução pacífica dos conflitos!"
+      },
+      "esquema": "Art. 4º CF (Relações Internacionais): Independência nacional + Prevalência DH + Autodeterminação + Não intervenção + Igualdade Estados + Defesa da paz + Solução pacífica + Repúdio terrorismo/racismo + Cooperação + Asilo político (+ Integração América Latina no PU).",
+      "pegadinha_vunesp": "Trocar 'concessão de asilo político' por 'extradição automática por opinião política'.",
+      "macete": "Brasil no Art. 4º = Paz, Não Intervenção, Asilo Político e Integração Latino-Americana!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_15_01",
+      "referencia_id": "CF_1988_15",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Direitos Políticos] Conforme o art. 15 da CF/88, é VEDADA a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de:",
+      "alternativas": {
+        "A": "analfabetismo superveniente e insolvência civil.",
+        "B": "cancelamento da naturalização por sentença transitada em julgado; incapacidade civil absoluta; condenação criminal transitada em julgado, enquanto durarem seus efeitos; recusa de cumprir obrigação a todos imposta ou prestação alternativa; e improbidade administrativa.",
+        "C": "prisão preventiva cautelar ainda sem sentença condenatória.",
+        "D": "mudança definitiva de domicílio para outro Estado da Federação.",
+        "E": "condenação criminal em primeira instância pendente de recurso."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não geram perda/suspensão.",
+        "B": "Correta. Literalidade exata dos incisos I a V do art. 15 da CF/88.",
+        "C": "Incorreta. Preso provisório NÃO perde nem suspende direitos políticos (vota!).",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Exige trânsito em julgado da condenação criminal."
+      },
+      "esquema": "Art. 15 CF (Perda/Suspensão — NUNCA cassação!): (I) Cancelamento naturalização | (II) Incapacidade civil absoluta | (III) Condenação criminal transitada | (IV) Recusa obrigação a todos imposta + alternativa | (V) Improbidade administrativa.",
+      "pegadinha_vunesp": "Suspender direitos políticos de preso provisório ou falar em 'cassação' de direitos políticos.",
+      "macete": "Preso provisório VOTA; só suspende após condenação criminal TRANSITADA!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_134_01",
+      "referencia_id": "CF_1988_134",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Ordem Judiciária e Segurança] Nos termos do art. 98, I, e § 1º, da CF/88, a União (no DF e Territórios) e os Estados criarão juizados especiais, providos por juízes togados, ou togados e leigos, competentes para a conciliação, o julgamento e a execução de causas cíveis de menor complexidade e infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo, permitidos, nas hipóteses previstas em lei, a transação e o julgamento de recursos por:",
+      "alternativas": {
+        "A": "desembargadores do Tribunal de Justiça em plenário.",
+        "B": "turmas de juízes de primeiro grau.",
+        "C": "câmaras exclusivas do Superior Tribunal de Justiça.",
+        "D": "membros do Ministério Público Estadual.",
+        "E": "árbitros particulares sem jurisdição estatal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Recurso dos Juizados Especiais vai para Turma Recursal de juízes de 1º grau, não ao TJ.",
+        "B": "Correta. Literalidade do art. 98, I, da CF/88 (Turmas Recursais).",
+        "C": "Incorreta. Não cabe sequer Recurso Especial ao STJ contra decisão de Turma Recursal (Súmula 203 STJ).",
+        "D": "Incorreta. MP não julga recursos.",
+        "E": "Incorreta. Juízes togados de 1º grau."
+      },
+      "esquema": "Juizados Especiais (art. 98, I CF): Conciliação/Julgamento/Execução | Oral e Sumaríssimo | Recurso → TURMAS DE JUÍZES DE 1º GRAU.",
+      "pegadinha_vunesp": "Mandar a apelação/recurso inominado do Juizado Especial para o Tribunal de Justiça.",
+      "macete": "Recurso de Juizado = Turma de juízes de 1º grau!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_14_03",
+      "referencia_id": "CF_1988_14",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Direitos Políticos] Conforme o art. 14, §§ 5º e 7º, da CF/88, sobre reeleição e inelegibilidade reflexa:",
+      "alternativas": {
+        "A": "o Presidente da República, os Governadores e os Prefeitos podem ser reeleitos indefinidamente para mandatos sucessivos.",
+        "B": "os chefes do Poder Executivo (Presidente, Governadores e Prefeitos) poderão ser reeleitos para um único período subsequente; e são inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o segundo grau ou por adoção, salvo se já titular de mandato eletivo e candidato à reeleição.",
+        "C": "a inelegibilidade reflexa alcança parentes até o quarto grau (primos).",
+        "D": "Deputados e Senadores só podem ser reeleitos uma única vez.",
+        "E": "o cônjuge do Prefeito é sempre elegível para vereador no mesmo município mesmo não tendo mandato anterior."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Reeleição para Executivo é apenas para UM único período subsequente (§ 5º).",
+        "B": "Correta. Literalidade dos §§ 5º e 7º do art. 14 da CF/88.",
+        "C": "Incorreta. Limita-se ao SEGUNDO grau (pais, filhos, avós, netos, irmãos, sogros, cunhados).",
+        "D": "Incorreta. Legislativo não tem limite constitucional de reeleições.",
+        "E": "Incorreta. Aplica-se a inelegibilidade reflexa no território do município, salvo se já titular de mandato e candidato à reeleição."
+      },
+      "esquema": "Art. 14 CF: Executivo = 1 reeleição subsequente (§ 5º) | Inelegibilidade reflexa (§ 7º) = Cônjuge + Parentes até 2º GRAU (consanguíneo, afim ou adoção) no território do titular (salvo já titular à reeleição).",
+      "pegadinha_vunesp": "Estender inelegibilidade reflexa ao 3º grau (tio/sobrinho) ou 4º grau (primo).",
+      "macete": "Inelegibilidade reflexa = Cônjuge + 2º Grau (no território do chefe do Executivo)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_100_01",
+      "referencia_id": "CF_1988_97",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Precatórios — Art. 100] Nos termos do art. 100, caput e §§ 1º e 2º, da CF/88, os pagamentos devidos pelas Fazendas Públicas em virtude de sentença judiciária far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios (salvo obrigações definidas em lei como de pequeno valor — RPV), tendo preferência de pagamento:",
+      "alternativas": {
+        "A": "os débitos comuns comerciais sobre os alimentares.",
+        "B": "os débitos de natureza alimentícia, cujos titulares (originários ou por sucessão hereditária) tenham 60 anos ou mais, ou sejam portadores de doença grave, ou pessoas com deficiência, pagos com preferência sobre todos os demais até o valor equivalente ao triplo do fixado em lei para RPV.",
+        "C": "apenas créditos acima de mil salários mínimos.",
+        "D": "excluem-se as pessoas com deficiência da superpreferência alimentar.",
+        "E": "é permitida a designação nominal de pessoas na dotação orçamentária."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Alimentares preferem aos comuns.",
+        "B": "Correta. Literalidade do art. 100, §§ 1º e 2º, da CF/88.",
+        "C": "Incorreta. Sem tal critério.",
+        "D": "Incorreta. PcD integra expressamente a superpreferência.",
+        "E": "Incorreta. É proibida designação de casos ou pessoas nas dotações orçamentárias (art. 100, caput)."
+      },
+      "esquema": "Precatórios (art. 100 CF): Ordem cronológica | Superpreferência Alimentar (§ 2º): Idoso (≥ 60) + Doença grave + PcD → Até 3x RPV na frente de todos!",
+      "pegadinha_vunesp": "Excluir a Pessoa com Deficiência ou o sucessor hereditário do § 2º, ou trocar o triplo (3x) por dobro (2x).",
+      "macete": "Superpreferência Precatório = 60+ / Doença Grave / PcD → até 3x RPV!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_144_01",
+      "referencia_id": "CF_1988_13",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Nacionalidade — Art. 12, I] Nos termos do art. 12, inciso I, da CF/88, são brasileiros NATOS, EXCETO:",
+      "alternativas": {
+        "A": "os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país.",
+        "B": "os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil.",
+        "C": "os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente.",
+        "D": "os nascidos no estrangeiro de pai brasileiro ou mãe brasileira que venham a residir no Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira.",
+        "E": "os estrangeiros de qualquer nacionalidade residentes no Brasil há mais de 15 anos ininterruptos e sem condenação penal, que requeiram a nacionalidade brasileira."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correto nato (art. 12, I, 'a' — jus soli).",
+        "B": "Correto nato (art. 12, I, 'b' — jus sanguinis + serviço do Brasil).",
+        "C": "Correto nato (art. 12, I, 'c', 1ª parte — registro em consulado/repartição).",
+        "D": "Correto nato (art. 12, I, 'c', 2ª parte — residência + opção após maioridade).",
+        "E": "Incorreta como nato (gabarito — exceção). Trata-se de hipótese de brasileiro NATURALIZADO — naturalização extraordinária do art. 12, II, 'b'!"
+      },
+      "esquema": "Art. 12 CF: Nato (I): Brasil (salvo pais a serviço do país deles) | Fora a serviço do Brasil | Fora c/ registro consular | Fora + reside + opta após maioridade | Naturalizado Extraordinário (II, 'b'): 15 anos s/ condenação + requerimento.",
+      "pegadinha_vunesp": "Tratar o estrangeiro com mais de 15 anos de residência (naturalizado extraordinário) como brasileiro nato.",
+      "macete": "15 anos no Brasil sem crime = Naturalizado (não nato)!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_103_01",
+      "referencia_id": "CF_1988_16",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Controle de Constitucionalidade — Art. 103] Podem propor a Ação Direta de Inconstitucionalidade (ADI) e a Ação Declaratória de Constitucionalidade (ADC), segundo o art. 103 da CF/88, EXCETO:",
+      "alternativas": {
+        "A": "o Presidente da República e as Mesas do Senado Federal e da Câmara dos Deputados.",
+        "B": "o Procurador-Geral da República e o Conselho Federal da OAB.",
+        "C": "o Governador de Estado ou do Distrito Federal e a Mesa de Assembleia Legislativa ou da Câmara Legislativa do DF.",
+        "D": "partido político com representação no Congresso Nacional e confederação sindical ou entidade de classe de âmbito nacional.",
+        "E": "o Defensor Público-Geral da União e o Prefeito Municipal."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Corretos legitimados (art. 103, I, II, III).",
+        "B": "Corretos legitimados (art. 103, VI, VII).",
+        "C": "Corretos legitimados (art. 103, IV, V — legitimados especiais com pertinência temática).",
+        "D": "Corretos legitimados (art. 103, VIII, IX).",
+        "E": "Incorreta na lista (gabarito — exceção). Nem Defensor Público-Geral nem Prefeito Municipal possuem legitimidade no art. 103 da CF/88!"
+      },
+      "esquema": "Legitimados ADI/ADC/ADPF (art. 103 CF — 9 legitimados): Universais (Pres, Mesas Sen/Câm, PGR, OAB, Partido c/ repr.) | Especiais / Pertinência Temática (Mesa AL/CLDF, Gov, Confed. Sindical / Entidade Classe Nacional). (Prefeito e DPU = NÃO!).",
+      "pegadinha_vunesp": "Incluir Prefeito, Procurador-Geral de Justiça Estadual (MP Estadual) ou Defensor Público-Geral no art. 103.",
+      "macete": "Art. 103 CF: Prefeito, PGJ estadual e DPU NÃO propõem ADI!"
+    },
+    {
+      "id": "Q_VUNESP_CF_ADCT_129_01",
+      "referencia_id": "CF_1988_94",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Constitucional",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "[CF/88 — Texto Permanente: Ministério Público — Art. 128/129] Nos termos do art. 128, § 5º, e art. 129 da CF/88, aos membros do Ministério Público são asseguradas as garantias da vitaliciedade (após dois anos de exercício), inamovibilidade e irredutibilidade de subsídio, sendo-lhes VEDADO:",
+      "alternativas": {
+        "A": "exercer o magistério público em qualquer instituição de ensino.",
+        "B": "receber honorários, percentagens ou custas processuais; exercer a advocacia; participar de sociedade comercial; exercer atividade político-partidária; ou exercer qualquer outra função pública, salvo uma de magistério.",
+        "C": "promover privativamente a ação penal pública.",
+        "D": "promover o inquérito civil e a ação civil pública.",
+        "E": "exercer o controle externo da atividade policial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pode exercer UMA função de magistério.",
+        "B": "Correta. Literalidade das vedações do art. 128, § 5º, II, 'a' a 'e', da CF/88.",
+        "C": "Incorreta. É função institucional do MP (art. 129, I).",
+        "D": "Incorreta. É função institucional do MP (art. 129, III).",
+        "E": "Incorreta. É função institucional do MP (art. 129, VII)."
+      },
+      "esquema": "MP (arts. 128–129 CF): Garantias = 2 anos vitaliciedade + inamovibilidade + irredutibilidade | Vedações = honorários, advogar, sociedade comercial, outra função (salvo 1 magistério), política partidária, auxílio/contribuição.",
+      "pegadinha_vunesp": "Permitir atividade político-partidária ou exigir 3 anos para vitaliciedade do MP.",
+      "macete": "MP: 2 anos vitalício + só 1 magistério + ZERO política/advocacia/comércio!"
+    }
+  ]
+}

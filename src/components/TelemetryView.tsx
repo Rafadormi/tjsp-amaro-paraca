@@ -266,38 +266,40 @@ export function TelemetryView({
           {/* Loaded Batches List */}
           <div className="flex flex-col gap-2 pt-1">
             <h3 className="font-label text-[11px] font-bold uppercase text-light-on-surface-variant">
-              Lotes Ativos no Ecossistema
+              Lotes Ativos no Ecossistema ({nativeBatchSummaries.length + importedBatchSummaries.length})
             </h3>
-            {[...nativeBatchSummaries, ...importedBatchSummaries].map((batch) => {
-              const isCustom = importedBatchSummaries.some(
-                (b) => b.lote_id === batch.lote_id
-              );
-              return (
-                <div
-                  key={batch.lote_id}
-                  className="p-2.5 rounded border border-sage-border bg-paper-ground flex items-center justify-between gap-2"
-                >
-                  <div className="min-w-0">
-                    <p className="font-mono text-[12px] font-bold text-forest-deep truncate">
-                      {batch.lote_id}
-                    </p>
-                    <p className="font-body text-[11px] text-light-on-surface-variant truncate">
-                      {batch.totalQuestions} questões • {batch.totalMaterials} materiais • {batch.importedAt}
-                    </p>
+            <div className="flex flex-col gap-2 max-h-72 overflow-y-auto pr-1">
+              {[...nativeBatchSummaries, ...importedBatchSummaries].map((batch) => {
+                const isCustom = importedBatchSummaries.some(
+                  (b) => b.lote_id === batch.lote_id
+                );
+                return (
+                  <div
+                    key={batch.lote_id}
+                    className="p-2.5 rounded border border-sage-border bg-paper-ground flex items-center justify-between gap-2"
+                  >
+                    <div className="min-w-0">
+                      <p className="font-mono text-[12px] font-bold text-forest-deep truncate">
+                        {batch.lote_id}
+                      </p>
+                      <p className="font-body text-[11px] text-light-on-surface-variant truncate">
+                        {batch.totalQuestions} questões • {batch.totalMaterials} materiais • {batch.importedAt}
+                      </p>
+                    </div>
+                    {isCustom && (
+                      <button
+                        type="button"
+                        onClick={() => onRemoveImportedBatch(batch.lote_id)}
+                        aria-label={`Remover lote ${batch.lote_id}`}
+                        className="p-1.5 rounded text-error hover:bg-error-container cursor-pointer shrink-0"
+                      >
+                        <Trash2 className="w-4 h-4" aria-hidden="true" />
+                      </button>
+                    )}
                   </div>
-                  {isCustom && (
-                    <button
-                      type="button"
-                      onClick={() => onRemoveImportedBatch(batch.lote_id)}
-                      aria-label={`Remover lote ${batch.lote_id}`}
-                      className="p-1.5 rounded text-error hover:bg-error-container cursor-pointer shrink-0"
-                    >
-                      <Trash2 className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                  )}
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
         </section>
 

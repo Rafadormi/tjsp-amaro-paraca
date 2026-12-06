@@ -1,0 +1,1600 @@
+{
+  "lote_id": "LOTE_04_BLOCO2_CPC",
+  "descricao": "40 questões inéditas padrão VUNESP de Direito Processual Civil (CPC — Lei nº 13.105/2015, foco Oficial de Justiça e alterações recentes)",
+  "materiais_visuais": [],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_CPC_82_01",
+      "referencia_id": "LEI_13105_2015_82",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 82, § 3º, do CPC (incluído pela Lei nº 15.109/2025), nas ações de cobrança e nas execuções ou cumprimentos de sentença de honorários advocatícios:",
+      "alternativas": {
+        "A": "o advogado deve adiantar o dobro das custas processuais iniciais.",
+        "B": "o advogado fica dispensado de adiantar o pagamento de custas processuais, cabendo ao réu ou executado suprir o pagamento ao final, se tiver dado causa ao processo.",
+        "C": "a dispensa aplica-se apenas se o advogado for beneficiário de justiça gratuita declarada.",
+        "D": "as despesas de condução ficam extintas em todo o território nacional.",
+        "E": "o Estado arca definitivamente com as custas, vedada a cobrança do executado vencido."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há dispensa de adiantamento, não cobrança dobrada.",
+        "B": "Correta. Literalidade do art. 82, § 3º, do CPC (Lei nº 15.109/2025).",
+        "C": "Incorreta. Independe de gratuidade de justiça.",
+        "D": "Incorreta. Trata-se de dispensa de adiantamento pelo advogado, cabendo ao réu/executado pagar ao final se deu causa.",
+        "E": "Incorreta. O réu/executado paga ao final se deu causa."
+      },
+      "esquema": "Lei 15.109/2025 (CPC art. 82, § 3º): Ação/execução de honorários → advogado NÃO adianta custas → réu/executado paga ao final se deu causa.",
+      "pegadinha_vunesp": "Exigir comprovação de hipossuficiência ou restringir apenas à execução de título extrajudicial.",
+      "macete": "Honorários (Lei 15.109/25): advogado não adianta; quem deu causa paga no fim!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_82_02",
+      "referencia_id": "LEI_13105_2015_82",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 82, § 1º, do CPC, incumbe adiantar as despesas relativas a ato cuja realização o juiz determinar de ofício ou a requerimento do Ministério Público, quando sua intervenção ocorrer como fiscal da ordem jurídica:",
+      "alternativas": {
+        "A": "ao próprio Ministério Público, em qualquer processo cível.",
+        "B": "ao réu, por metade, e ao perito, pela outra metade.",
+        "C": "ao autor.",
+        "D": "ao Oficial de Justiça responsável pela diligência.",
+        "E": "ao cartório judicial, mediante verba própria."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O MP não adianta quando atua como custos legis.",
+        "B": "Incorreta. Não há rateio com perito ou réu nessa hipótese.",
+        "C": "Correta. Literalidade do art. 82, § 1º, do CPC.",
+        "D": "Incorreta. Auxiliar da justiça não custeia ato processual.",
+        "E": "Incorreta. Incumbe ao autor."
+      },
+      "esquema": "Ato de ofício ou requerido pelo MP (fiscal da ordem jurídica) → AUTOR adianta despesas.",
+      "pegadinha_vunesp": "Atribuir o adiantamento ao Ministério Público ou ratear entre autor e réu.",
+      "macete": "MP fiscal pediu ou Juiz mandou de ofício = Autor adianta."
+    },
+    {
+      "id": "Q_VUNESP_CPC_154_01",
+      "referencia_id": "LEI_13105_2015_154",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 154, inciso VI e parágrafo único, do CPC, ao certificar em mandado proposta de autocomposição apresentada por qualquer das partes na ocasião de ato de comunicação, o juiz ordenará a intimação da parte contrária para manifestar-se no prazo de:",
+      "alternativas": {
+        "A": "48 horas, presumindo-se aceita no silêncio.",
+        "B": "5 dias, sem prejuízo do andamento regular do processo, entendendo-se o silêncio como recusa.",
+        "C": "10 dias, suspendendo obrigatoriamente o processo.",
+        "D": "15 dias úteis, presumindo-se a concordância tácita em caso de inércia.",
+        "E": "3 dias, extinguindo o feito em caso de silêncio."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Prazo é de 5 dias e o silêncio equivale a recusa.",
+        "B": "Correta. Literalidade exata do art. 154, parágrafo único, do CPC.",
+        "C": "Incorreta. Não suspende o andamento regular do processo e o prazo é de 5 dias.",
+        "D": "Incorreta. Silêncio = recusa, nunca concordância; prazo = 5 dias.",
+        "E": "Incorreta. Prazo e efeito incorretos."
+      },
+      "esquema": "Proposta de autocomposição no mandado (CPC art. 154, VI e PU): Oficial certifica → Juiz intima parte contrária (5 dias) → SEM suspender processo → Silêncio = RECUSA.",
+      "pegadinha_vunesp": "Trocar 'silêncio como recusa' por 'aceitação tácita' ou '5 dias' por '15 dias'.",
+      "macete": "Autocomposição no mandado: 5 dias + não suspende + calou = recusou!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_154_02",
+      "referencia_id": "LEI_13105_2015_154",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 154, I, do CPC, incumbe ao oficial de justiça fazer pessoalmente citações, prisões, penhoras, arrestos e demais diligências próprias do seu ofício, sempre que possível na presença de:",
+      "alternativas": {
+        "A": "uma testemunha, dispensada a menção de hora na certidão.",
+        "B": "duas testemunhas, certificando no mandado o ocorrido, com menção ao lugar, ao dia e à hora.",
+        "C": "três testemunhas, exigindo-se reconhecimento de firma.",
+        "D": "representante do Ministério Público e escrivão.",
+        "E": "apenas policiais militares, vedada testemunha civil."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. São 2 testemunhas e exige menção ao lugar, dia e hora.",
+        "B": "Correta. Literalidade do art. 154, I, do CPC.",
+        "C": "Incorreta. Não são 3 testemunhas nem exige firma reconhecida.",
+        "D": "Incorreta. Sem exigência de MP ou escrivão.",
+        "E": "Incorreta. Testemunhas são preferencialmente presenciais em geral."
+      },
+      "esquema": "Art. 154, I, CPC: Oficial faz pessoalmente + sempre que possível c/ 2 testemunhas + certidão com LUGAR, DIA e HORA.",
+      "pegadinha_vunesp": "Omitir 'sempre que possível' ou trocar 2 testemunhas por 3.",
+      "macete": "Certidão do Oficial = 2 testemunhas (se possível) + Lugar + Dia + Hora."
+    },
+    {
+      "id": "Q_VUNESP_CPC_180_01",
+      "referencia_id": "LEI_13105_2015_180",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Quanto às prerrogativas de prazo da Fazenda Pública, do Ministério Público e da Defensoria Pública no CPC (arts. 180, 183 e 186), assinale a afirmação CORRETA:",
+      "alternativas": {
+        "A": "Todos gozam de prazo em quádruplo para contestar e em dobro para recorrer.",
+        "B": "Todos gozam de prazo em dobro para todas as manifestações processuais, salvo quando a lei estabelecer, de forma expressa, prazo próprio.",
+        "C": "A contagem do prazo inicia-se da publicação no Diário Oficial, sendo vedada intimação pessoal.",
+        "D": "Os escritórios de prática jurídica das faculdades de Direito não se equiparam à Defensoria Pública para fins de prazo em dobro.",
+        "E": "As empresas públicas e sociedades de economia mista gozam automaticamente de prazo em dobro pelo art. 183."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A regra de quádruplo/dobro era do CPC/73; no CPC/15 é prazo em dobro para todas as manifestações.",
+        "B": "Correta. Arts. 180, 183 e 186 do CPC: prazo em dobro para todas as manifestações, salvo prazo próprio expresso em lei.",
+        "C": "Incorreta. O termo inicial é a intimação pessoal (carga, remessa ou meio eletrônico).",
+        "D": "Incorreta. O art. 186, § 3º estende o prazo em dobro aos escritórios de prática jurídica das faculdades de Direito reconhecidas.",
+        "E": "Incorreta. Art. 183 abrange União, Estados, DF, Municípios e suas autarquias e fundações de direito público (não empresas estatais privadas)."
+      },
+      "esquema": "MP / Fazenda Pública / Defensoria (CPC arts. 180, 183, 186) → Prazo em DOBRO p/ todas manifestações + Intimação pessoal | Exceção: prazo próprio em lei.",
+      "pegadinha_vunesp": "Ressuscitar o 'quádruplo para contestar' do CPC/73 ou incluir empresas públicas no art. 183.",
+      "macete": "CPC/2015 unificou: MP, Fazenda e Defensoria = 2x tudo (salvo prazo próprio) + intimação pessoal."
+    },
+    {
+      "id": "Q_VUNESP_CPC_212_02",
+      "referencia_id": "LEI_13105_2015_212",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Consoante o art. 212, § 2º, do CPC, independentemente de autorização judicial, podem realizar-se no período de férias forenses, nos feriados ou nos dias úteis fora do horário das 6h às 20h (observado o art. 5º, XI, da CF):",
+      "alternativas": {
+        "A": "apenas as audiências de instrução e julgamento urgentes.",
+        "B": "as citações, as intimações e as penhoras.",
+        "C": "exclusivamente os arrestos em imóveis rurais.",
+        "D": "somente as notificações por carta com aviso de recebimento.",
+        "E": "nenhum ato processual externo, exigindo-se prévio alvará judicial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Audiências não estão no § 2º.",
+        "B": "Correta. Literalidade do art. 212, § 2º, do CPC: citações, intimações e penhoras.",
+        "C": "Incorreta. Restringe indevidamente.",
+        "D": "Incorreta. Aplica-se às diligências de citação, intimação e penhora.",
+        "E": "Incorreta. O texto diz expressamente 'independentemente de autorização judicial'."
+      },
+      "esquema": "Regra geral: dias úteis, 6h às 20h | Exceção automática (SEM autorização do juiz): Citação + Intimação + Penhora em feriado/férias/fora do horário (respeitando domicílio — CF art. 5º, XI).",
+      "pegadinha_vunesp": "Exigir autorização expressa do juiz para citação aos sábados/domingos ou após as 20h.",
+      "macete": "CIP sem autorização: Citação, Intimação e Penhora!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_212_03",
+      "referencia_id": "LEI_13105_2015_212",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 212, caput e § 1º, do CPC, os atos processuais serão realizados em dias úteis, das 6 às 20 horas, mas serão concluídos após as 20 horas os atos iniciados antes quando:",
+      "alternativas": {
+        "A": "houver anuência escrita do advogado da parte adversa.",
+        "B": "o adiamento prejudicar a diligência ou causar grave dano.",
+        "C": "tratar-se exclusivamente de processo de execução fiscal.",
+        "D": "o escrivão autorizar verbalmente a prorrogação até as 22 horas.",
+        "E": "não houver testemunhas presenciais no local."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não depende de acordo entre advogados.",
+        "B": "Correta. Literalidade do art. 212, § 1º, do CPC.",
+        "C": "Incorreta. Vale para qualquer processo cível.",
+        "D": "Incorreta. Não exige autorização do escrivão.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 212, § 1º: Iniciado antes das 20h → conclui depois das 20h se o adiamento prejudicar a diligência ou causar grave dano.",
+      "pegadinha_vunesp": "Trocar 'das 6 às 20 horas' por 'das 8 às 18 horas'.",
+      "macete": "Horário do CPC: 6h às 20h (14 horas úteis)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_218_01",
+      "referencia_id": "LEI_13105_2015_218",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 218 do CPC, quando a lei ou o juiz não determinar prazo: I) as intimações somente obrigarão a comparecimento após decorridas _______; II) inexistindo preceito legal ou prazo fixado pelo juiz, será de _______ o prazo para a prática de ato processual a cargo da parte. Assinale a alternativa correta:",
+      "alternativas": {
+        "A": "24 horas / 3 dias.",
+        "B": "48 horas / 5 dias.",
+        "C": "72 horas / 10 dias.",
+        "D": "48 horas / 15 dias.",
+        "E": "24 horas / 5 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ambos os prazos menores que os legais.",
+        "B": "Correta. Art. 218, §§ 2º e 3º do CPC: 48 horas (antecedência mínima de comparecimento) e 5 dias (prazo residual da parte).",
+        "C": "Incorreta. Prazos inexistentes no art. 218.",
+        "D": "Incorreta. 15 dias é prazo de contestação/recursos, não o residual do § 3º.",
+        "E": "Incorreta. Antecedência de intimação é 48h, não 24h."
+      },
+      "esquema": "Art. 218 CPC: Sem prazo fixado → Comparecimento mínimo = 48h | Ato da parte = 5 dias | Ato antes do termo inicial = TEMPESTIVO (§ 4º).",
+      "pegadinha_vunesp": "Dizer que ato praticado antes da intimação formal é intempestivo (prematuro).",
+      "macete": "Comparecer = 48h; Falar nos autos (sem prazo) = 5 dias; Adiantou = Tempestivo!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_219_01",
+      "referencia_id": "LEI_13105_2015_219",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre a contagem de prazos no CPC (art. 219 e art. 224), assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Na contagem de prazo em dias, computam-se dias corridos, incluindo-se sábados e domingos.",
+        "B": "O disposto sobre contagem em dias úteis aplica-se tanto aos prazos processuais quanto aos prazos de direito material (prescrição e decadência).",
+        "C": "Na contagem de prazo em dias, computar-se-ão somente os dias úteis, aplicando-se a regra somente aos prazos processuais, excluindo o dia do começo e incluindo o dia do vencimento.",
+        "D": "Considera-se como data de publicação o próprio dia da disponibilização no Diário da Justiça eletrônico.",
+        "E": "Se o expediente forense encerrar antes da hora normal no dia do começo, o prazo inicia-se normalmente naquele dia."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Contam-se somente os dias úteis.",
+        "B": "Incorreta. Art. 219, parágrafo único: aplica-se SOMENTE aos prazos processuais (não aos materiais).",
+        "C": "Correta. Combinação literal exata dos arts. 219 e 224 do CPC.",
+        "D": "Incorreta. Data da publicação = 1º dia útil SEGUINTE ao da disponibilização (§ 2º); início da contagem = 1º dia útil seguinte ao da publicação (§ 3º).",
+        "E": "Incorreta. Protrai-se para o 1º dia útil seguinte (art. 224, § 1º)."
+      },
+      "esquema": "CPC Prazos: Só dias úteis + Só prazos processuais | DJE: Disponibiliza (Dia 0) → Publica (Dia 1 útil) → Conta (Dia 2 útil).",
+      "pegadinha_vunesp": "Confundir data de disponibilização no DJE com data de publicação.",
+      "macete": "Disponibilizou hoje → Publica amanhã → Começa depois de amanhã (tudo em dias úteis)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_229_01",
+      "referencia_id": "LEI_13105_2015_229",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 229 do CPC, os litisconsortes que tiverem diferentes procuradores, de escritórios de advocacia distintos, terão prazos contados em dobro para todas as suas manifestações, salvo:",
+      "alternativas": {
+        "A": "se o processo tramitar em autos físicos.",
+        "B": "nos processos em autos eletrônicos.",
+        "C": "se forem réus residentes na mesma comarca.",
+        "D": "quando o valor da causa superar quarenta salários mínimos.",
+        "E": "mediante prévio requerimento conjunto aprovado pelo Oficial de Justiça."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Em autos físicos aplica-se o prazo em dobro.",
+        "B": "Correta. Art. 229, § 2º: 'Não se aplica o disposto no caput aos processos em autos eletrônicos'.",
+        "C": "Incorreta. Irrelevante o domicílio.",
+        "D": "Incorreta. Sem limite de valor.",
+        "E": "Incorreta. Independe de requerimento em autos físicos e o Oficial não opina."
+      },
+      "esquema": "Litisconsortes c/ advogados de escritórios distintos (art. 229): Autos Físicos = 2x (salvo se de 2 réus só 1 contesta) | Autos Eletrônicos = NÃO tem dobro!",
+      "pegadinha_vunesp": "Conceder prazo em dobro a litisconsortes em processo eletrônico.",
+      "macete": "Processo eletrônico = todos acessam ao mesmo tempo = SEM dobro no art. 229!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_231_01",
+      "referencia_id": "LEI_13105_2015_231",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 231 do CPC, salvo disposição em sentido diverso, considera-se dia do começo do prazo na citação ou intimação por oficial de justiça:",
+      "alternativas": {
+        "A": "a data da assinatura do mandado pelo juiz.",
+        "B": "a data da entrega da contrafé ao citando pelo oficial de justiça.",
+        "C": "a data da juntada aos autos do mandado cumprido.",
+        "D": "o quinto dia útil após a certidão do oficial de justiça.",
+        "E": "a data da distribuição do mandado pela SADM."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Assinatura judicial não inicia prazo.",
+        "B": "Incorreta. A regra do CPC é a juntada aos autos do mandado cumprido (art. 231, II) — atenção: salvo ato pessoal direto do § 3º ou exceções como cumprimento de obrigação.",
+        "C": "Correta. Art. 231, II e § 4º (inclusive para hora certa): dia do começo = data de juntada aos autos do mandado cumprido.",
+        "D": "Incorreta. 5º dia útil refere-se à confirmação/leitura tácita eletrônica.",
+        "E": "Incorreta. Distribuição interna não inicia prazo."
+      },
+      "esquema": "Dia do começo (art. 231 CPC): Correio = juntada AR | Oficial (inclusive Hora Certa) = juntada mandado cumprido | Múltiplos réus = última juntada (§ 1º).",
+      "pegadinha_vunesp": "Confundir a data da diligência (quando o réu recebeu) com a data da juntada aos autos do mandado cumprido (regra geral do art. 231, II).",
+      "macete": "Oficial citou (ou hora certa) → prazo só começa quando JUNTAR o mandado cumprido! (Inicia contagem no dia útil seguinte)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_231_02",
+      "referencia_id": "LEI_13105_2015_231",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 231, § 1º e § 2º, do CPC, havendo mais de um réu, o dia do começo do prazo para contestar corresponderá à última das datas de juntada/comunicação; já quando houver mais de um intimado:",
+      "alternativas": {
+        "A": "o prazo também aguarda a juntada da última intimação de todos os intimados.",
+        "B": "o prazo para cada um é contado individualmente.",
+        "C": "o prazo corre em dobro automaticamente.",
+        "D": "a contagem inicia-se apenas para o primeiro intimado, dispensando os demais.",
+        "E": "os intimados perdem o direito de recorrer em separado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Isso vale para contestação de múltiplos réus (§ 1º), não para intimados (§ 2º).",
+        "B": "Correta. Art. 231, § 2º: 'Havendo mais de um intimado, o prazo para cada um é contado individualmente'.",
+        "C": "Incorreta. Não há dobra automática.",
+        "D": "Incorreta. Cada um tem seu prazo.",
+        "E": "Incorreta. Direito ao recurso é preservado."
+      },
+      "esquema": "Art. 231: Múltiplos réus (contestar) → ÚLTIMA juntada (§ 1º) | Múltiplos intimados → INDIVIDUAL (§ 2º) | Ato pessoal da parte s/ advogado → data da comunicação (§ 3º).",
+      "pegadinha_vunesp": "Aplicar a regra da 'última data' para simples intimações ou esquecer o § 3º (ato pessoal da parte).",
+      "macete": "Citação de vários réus = espera o último; Intimação de vários = cada um por si!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_242_01",
+      "referencia_id": "LEI_13105_2015_242",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 242, § 3º, do CPC, a citação da União, dos Estados, do Distrito Federal, dos Municípios e de suas respectivas autarquias e fundações de direito público será realizada:",
+      "alternativas": {
+        "A": "exclusivamente na pessoa do chefe do Poder Executivo (Presidente, Governador ou Prefeito).",
+        "B": "por edital publicado no jornal local de maior circulação.",
+        "C": "perante o órgão de Advocacia Pública responsável por sua representação judicial.",
+        "D": "na pessoa de qualquer servidor público lotado na recepção da sede administrativa.",
+        "E": "por hora certa após duas tentativas na residência do procurador."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Regra superada; não se cita o Governador/Prefeito pessoalmente quando há Advocacia Pública.",
+        "B": "Incorreta. Pessoa jurídica de direito público não se cita por edital.",
+        "C": "Correta. Literalidade do art. 242, § 3º, do CPC.",
+        "D": "Incorreta. Servidor comum da recepção não recebe citação de ente público.",
+        "E": "Incorreta. Citação se dá perante o órgão de Advocacia Pública."
+      },
+      "esquema": "Art. 242, § 3º: Ente Público (União, Estado, DF, Município, autarquia, fundação pública) → citado perante órgão de ADVOCACIA PÚBLICA.",
+      "pegadinha_vunesp": "Citar o Prefeito ou Governador pessoalmente ou qualquer funcionário da recepção da Prefeitura.",
+      "macete": "Ente público no polo passivo = cita na Advocacia Pública (Procuradoria)!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_244_01",
+      "referencia_id": "LEI_13105_2015_244",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 244 do CPC, NÃO se fará a citação, salvo para evitar o perecimento do direito:",
+      "alternativas": {
+        "A": "de funcionário público em sua repartição.",
+        "B": "de quem estiver participando de ato de culto religioso; de cônjuge/companheiro ou parente do morto (no dia do falecimento e nos 7 dias seguintes); de noivos nos 3 primeiros dias seguintes ao casamento; de doente, enquanto grave o seu estado.",
+        "C": "de militar em serviço ativo, em qualquer hipótese.",
+        "D": "de pessoa jurídica de direito privado após as 18 horas.",
+        "E": "de preso recolhido em estabelecimento prisional."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há vedação para funcionário público na repartição.",
+        "B": "Correta. Literalidade exata dos quatro incisos do art. 244 do CPC.",
+        "C": "Incorreta. Militar em serviço ativo pode ser citado (art. 243, parágrafo único: na unidade se não for encontrado na residência).",
+        "D": "Incorreta. Inexiste proibição após 18h.",
+        "E": "Incorreta. Preso é citado pessoalmente no estabelecimento."
+      },
+      "esquema": "Proibição de citação (art. 244 — salvo perecimento do direito): (1) Culto religioso | (2) Luto (dia da morte + 7 dias seguintes) | (3) Noivos (3 primeiros dias) | (4) Doente em estado grave.",
+      "pegadinha_vunesp": "Inverter os prazos: 3 dias para luto e 7 dias para noivos.",
+      "macete": "Noivos = 3 dias (lua de mel curta); Luto = 7 dias (missa de 7º dia)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_246_01",
+      "referencia_id": "LEI_13105_2015_246",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 246 do CPC (redação da Lei nº 14.195/2021), a citação será feita preferencialmente por meio eletrônico no prazo de até _______ da decisão que a determinar. Ausente confirmação pelo citando em até _______ do recebimento, proceder-se-á à citação por correio, oficial de justiça, cartório ou edital, e a omissão injustificada configura ato atentatório à dignidade da justiça passível de multa de até _______ do valor da causa.",
+      "alternativas": {
+        "A": "2 dias úteis / 3 dias úteis / 5%.",
+        "B": "3 dias úteis / 5 dias úteis / 2%.",
+        "C": "5 dias corridos / 10 dias úteis / 10%.",
+        "D": "24 horas / 48 horas / 5%.",
+        "E": "5 dias úteis / 3 dias corridos / 20%."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Art. 246, caput, § 1º-A e § 1º-C do CPC: 2 dias úteis, 3 dias úteis e multa de até 5%.",
+        "B": "Incorreta. Números trocados.",
+        "C": "Incorreta. Não são dias corridos nem multa de 10%.",
+        "D": "Incorreta. Prazos em horas inexistentes.",
+        "E": "Incorreta. Prazos e percentual incorretos."
+      },
+      "esquema": "Citação Eletrônica (art. 246): Envio em até 2 dias úteis → Réu confirma em até 3 dias úteis → Não confirmou sem justa causa = Correio/Oficial/Cartório/Edital + Multa até 5% do valor da causa.",
+      "pegadinha_vunesp": "Inverter 2 dias úteis com 3 dias úteis ou alterar a multa de 5% para 2% ou 10%.",
+      "macete": "2-3-5 da Citação Eletrônica: 2 dias úteis p/ enviar, 3 dias úteis p/ confirmar, 5% de multa!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_247_01",
+      "referencia_id": "LEI_13105_2015_247",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 247 do CPC, quando não cumprida por meio eletrônico, a citação será feita pelo correio para qualquer comarca do país, EXCETO:",
+      "alternativas": {
+        "A": "nas ações de cobrança contratual acima de 50 salários mínimos.",
+        "B": "nas ações de estado, quando o citando for incapaz, quando o citando for pessoa de direito público, nos processos de execução, ou quando o citando residir em local não atendido pela entrega domiciliar de correspondência.",
+        "C": "quando o réu for pessoa jurídica com sede em outro Estado.",
+        "D": "nas ações de indenização por acidente de trânsito.",
+        "E": "nos procedimentos de tutela de evidência contra empresa privada."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Admite correio.",
+        "B": "Correta. Art. 247, I a IV do CPC + local sem entrega postal (e quando autor requerer outra forma justificadamente — V).",
+        "C": "Incorreta. A citação pelo correio vale para qualquer comarca do país.",
+        "D": "Incorreta. Admite correio.",
+        "E": "Incorreta. Admite correio."
+      },
+      "esquema": "NÃO cabe citação pelo correio (art. 247 — EPICA + sem correio): Estado / Pública (PJ Dir. Público) / Incapaz / Local sem entrega domiciliar / Execução (+ pedido justificado do autor).",
+      "pegadinha_vunesp": "Incluir ações de alimentos ou execução fiscal (que na Lei 6.830/80 admite correio, mas no CPC execução NÃO vai por correio!).",
+      "macete": "EPICA não vai pelos Correios no CPC: Estado, Pública, Incapaz, Correio inexistente, Ação de Execução!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_248_01",
+      "referencia_id": "LEI_13105_2015_248",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 248, § 4º, do CPC, nos condomínios edilícios ou nos loteamentos com controle de acesso, será válida a entrega do mandado de citação pelo correio:",
+      "alternativas": {
+        "A": "a qualquer morador de bloco vizinho, mesmo sem vínculo com a portaria.",
+        "B": "a funcionário da portaria responsável pelo recebimento de correspondência, que poderá recusar o recebimento se declarar, por escrito, sob as penas da lei, que o destinatário da correspondência está ausente.",
+        "C": "exclusivamente ao síndico, sendo nula a entrega ao porteiro.",
+        "D": "ao porteiro, vedada qualquer recusa por parte deste.",
+        "E": "apenas mediante assinatura do próprio citando no livro de protocolo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Deve ser funcionário da portaria responsável pela correspondência.",
+        "B": "Correta. Literalidade do art. 248, § 4º, do CPC.",
+        "C": "Incorreta. É válida na pessoa do funcionário da portaria.",
+        "D": "Incorreta. O porteiro PODE recusar se declarar por escrito, sob as penas da lei, que o destinatário está ausente.",
+        "E": "Incorreta. A lei valida a entrega ao porteiro responsável."
+      },
+      "esquema": "Condomínio/Loteamento (art. 248, § 4º): Correio entrega ao porteiro → VÁLIDA | Porteiro pode recusar? SIM, se declarar POR ESCRITO (sob as penas da lei) que o destinatário está ausente.",
+      "pegadinha_vunesp": "Proibir a recusa pelo porteiro ou aceitar recusa meramente verbal.",
+      "macete": "Porteiro recebe carta judicial; se recusar, tem que assinar que o morador está ausente."
+    },
+    {
+      "id": "Q_VUNESP_CPC_251_01",
+      "referencia_id": "LEI_13105_2015_251",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 251 do CPC, ao realizar pessoalmente a citação por mandado, incumbe ao oficial de justiça:",
+      "alternativas": {
+        "A": "ler o mandado apenas se o citando for analfabeto.",
+        "B": "ler-lhe o mandado e entregar-lhe a contrafé, portar por fé se recebeu ou recusou a contrafé e obter a nota de ciente ou certificar que o citando não a apôs no mandado.",
+        "C": "exigir a assinatura obrigatória do citando no mandado, sob pena de prisão em flagrante por desobediência.",
+        "D": "entregar o original do mandado ao réu e devolver apenas a contrafé ao cartório.",
+        "E": "aguardar 24 horas antes de redigir a certidão para confirmar se o réu leu a contrafé."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A leitura do mandado é dever em toda citação pessoal.",
+        "B": "Correta. Literalidade dos incisos I, II e III do art. 251 do CPC.",
+        "C": "Incorreta. Se o citando se recusar a assinar, o oficial certifica o ocorrido e a citação é válida.",
+        "D": "Incorreta. A contrafé é entregue ao citando; o mandado volta com a certidão ao cartório.",
+        "E": "Incorreta. Inexiste espera de 24h."
+      },
+      "esquema": "Art. 251 CPC (Checklist da Citação): (1) Ler mandado + entregar contrafé | (2) Portar por fé se recebeu ou recusou | (3) Nota de ciente ou certificar recusa.",
+      "pegadinha_vunesp": "Afirmar que a recusa da contrafé ou da assinatura anula a citação.",
+      "macete": "Leu + entregou contrafé + certificou recusa = citação perfeita!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_252_02",
+      "referencia_id": "LEI_13105_2015_252",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 252 do CPC, para que o oficial de justiça proceda à intimação para citação com hora certa, é necessário que tenha procurado o citando em seu domicílio ou residência sem o encontrar por:",
+      "alternativas": {
+        "A": "3 vezes, em dias alternados, independentemente de suspeita de ocultação.",
+        "B": "2 vezes, havendo suspeita de ocultação, intimando qualquer pessoa da família ou, em sua falta, qualquer vizinho de que, no dia útil imediato, voltará na hora que designar.",
+        "C": "2 vezes, sendo obrigatória autorização prévia do juiz antes de intimar o vizinho.",
+        "D": "1 única vez, caso o porteiro informe que o morador viajou a trabalho.",
+        "E": "3 vezes, no mesmo dia e em horários diferentes."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. No CPC/2015 foram reduzidas de 3 para 2 tentativas e EXIGE suspeita de ocultação.",
+        "B": "Correta. Literalidade do art. 252 do CPC (2x + suspeita de ocultação + dia útil imediato).",
+        "C": "Incorreta. Não precisa de despacho prévio do juiz para a hora certa.",
+        "D": "Incorreta. Exige 2 procuras e suspeita de ocultação (viagem a trabalho não é ocultação).",
+        "E": "Incorreta. São 2 vezes (não 3)."
+      },
+      "esquema": "Hora Certa (CPC art. 252): Procura 2x + Suspeita de ocultação → Intima familiar, vizinho ou porteiro (parágrafo único) → Volta no DIA ÚTIL IMEDIATO na hora marcada.",
+      "pegadinha_vunesp": "Cobrar o número antigo do CPC/73 (3 vezes) em vez das 2 vezes do CPC/2015!",
+      "macete": "CPC/2015 cortou pela metade + 1: são DUAS vezes (2x) + ocultação + dia útil imediato!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_253_01",
+      "referencia_id": "LEI_13105_2015_253",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No cumprimento da citação com hora certa no dia útil imediato e na hora designada (art. 253 do CPC), se a pessoa da família ou o vizinho que houver sido intimado estiver ausente ou se recusar a receber o mandado:",
+      "alternativas": {
+        "A": "a citação com hora certa fica automaticamente frustrada, devendo-se reiniciar as duas procuras.",
+        "B": "a citação com hora certa será efetivada mesmo assim.",
+        "C": "o oficial de justiça deve aguardar autorização do Ministério Público para certificar o ato.",
+        "D": "o processo é suspenso por 30 dias até o retorno do vizinho.",
+        "E": "o oficial deve retornar em novo dia útil escolhido pelo porteiro."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não se reinicia; a citação aperfeiçoa-se.",
+        "B": "Correta. Literalidade do art. 253, § 2º, do CPC.",
+        "C": "Incorreta. Sem intervenção do MP.",
+        "D": "Incorreta. Não há suspensão.",
+        "E": "Incorreta. Efetiva-se no ato."
+      },
+      "esquema": "Art. 253 CPC: Dia e hora marcados (sem novo despacho) → Réu não está: apura razões e dá por CITADO (mesmo se o intimado anterior estiver ausente ou recusar receber — § 2º) + adverte sobre curador especial em caso de revelia (§ 4º).",
+      "pegadinha_vunesp": "Dizer que a ausência do vizinho intimado impede a efetivação da hora certa.",
+      "macete": "Marcou hora certa e voltou? O citando se escondeu ou o vizinho sumiu = CITAÇÃO EFETIVADA!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_254_01",
+      "referencia_id": "LEI_13105_2015_254",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Feita a citação com hora certa, nos termos do art. 254 do CPC, quem enviará ao réu, executado ou interessado carta, telegrama ou correspondência eletrônica dando-lhe de tudo ciência, e em qual prazo?",
+      "alternativas": {
+        "A": "O oficial de justiça, no prazo de 5 dias, contados da diligência.",
+        "B": "O escrivão ou chefe de secretaria, no prazo de 10 dias, contado da data da juntada do mandado aos autos.",
+        "C": "O advogado do autor, no prazo de 15 dias úteis.",
+        "D": "O escrivão, no prazo de 48 horas da entrega da contrafé.",
+        "E": "O juiz, mediante carta precatória em 30 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não é atribuição do oficial de justiça, e sim do escrivão/chefe de secretaria; prazo é 10 dias da juntada.",
+        "B": "Correta. Literalidade do art. 254 do CPC.",
+        "C": "Incorreta. É dever cartorário.",
+        "D": "Incorreta. Prazo errado (10 dias da juntada).",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Pós-Hora Certa (art. 254): ESCRIVÃO (não o Oficial!) envia carta/telegrama/e-mail em 10 DIAS da JUNTADA do mandado.",
+      "pegadinha_vunesp": "Atribuir ao Oficial de Justiça o envio da carta de ciência do art. 254!",
+      "macete": "Oficial faz a hora certa; Escrivão manda a carta (10 dias da juntada)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_256_01",
+      "referencia_id": "LEI_13105_2015_256",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 256, §§ 1º a 3º, do CPC, sobre a citação por edital, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Considera-se em local ignorado ou incerto o réu logo após a primeira diligência negativa do oficial de justiça, dispensadas pesquisas em cadastros públicos.",
+        "B": "Considera-se inacessível, para efeito de citação por edital, o país que recusar o cumprimento de carta rogatória, caso em que a notícia será divulgada também pelo rádio, se houver emissora na comarca.",
+        "C": "A citação por edital é admitida mesmo quando o réu possui endereço certo no território nacional, a critério do autor.",
+        "D": "O réu desconhecido não pode ser citado por edital.",
+        "E": "É vedada a requisição judicial de endereço em cadastros de concessionárias de serviços públicos antes do edital."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O § 3º exige esgotamento das tentativas, inclusive requisição de endereço em órgãos públicos ou concessionárias.",
+        "B": "Correta. Literalidade dos §§ 1º e 2º do art. 256 do CPC.",
+        "C": "Incorreta. Edital é medida excepcional.",
+        "D": "Incorreta. Art. 256, I prevê expressamente citando desconhecido ou incerto.",
+        "E": "Incorreta. É justamente uma das tentativas prévias exigidas pelo § 3º."
+      },
+      "esquema": "Edital (art. 256): Desconhecido/incerto | Local ignorado/incerto/inacessível | País que recusa rogatória = inacessível (divulga também no rádio local!).",
+      "pegadinha_vunesp": "Afirmar que basta uma certidão negativa do Oficial para deferir edital sem busca em cadastros.",
+      "macete": "País recusou rogatória = inacessível = edital + rádio!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_274_01",
+      "referencia_id": "LEI_13105_2015_274",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 274, parágrafo único, do CPC, se a parte ou interessado mudar de endereço temporária ou definitivamente sem comunicar devidamente ao juízo, as intimações dirigidas ao endereço constante dos autos:",
+      "alternativas": {
+        "A": "serão declaradas absolutamente nulas se recebidas por terceiros.",
+        "B": "presumem-se válidas, ainda que não recebidas pessoalmente pelo interessado, fluindo os prazos a partir da juntada do comprovante de entrega no primitivo endereço.",
+        "C": "exigem obrigatoriamente nova citação por hora certa.",
+        "D": "suspendem o curso processual até que o oficial descubra o novo endereço.",
+        "E": "devem ser repetidas por edital antes da contagem do prazo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Presumem-se válidas.",
+        "B": "Correta. Literalidade exata do art. 274, parágrafo único, do CPC.",
+        "C": "Incorreta. Sem hora certa.",
+        "D": "Incorreta. O processo não suspende.",
+        "E": "Incorreta. Não se exige edital."
+      },
+      "esquema": "Mudou sem avisar o juízo (art. 274, PU) → Intimação no endereço antigo = VÁLIDA (mesmo s/ recebimento pessoal); prazo corre da juntada do comprovante.",
+      "pegadinha_vunesp": "Anular a intimação porque o aviso de recebimento foi devolvido com 'mudou-se' quando a parte não atualizou os autos.",
+      "macete": "Dever de atualizar endereço nos autos: mudou e não avisou? Intimação no endereço velho vale!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_275_01",
+      "referencia_id": "LEI_13105_2015_275",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 275 do CPC, a intimação será feita por oficial de justiça quando frustrada a realização por meio eletrônico ou pelo correio. A respectiva certidão de intimação deve conter, EXCETO:",
+      "alternativas": {
+        "A": "a indicação do lugar e a descrição da pessoa intimada.",
+        "B": "a menção, quando possível, do número do documento de identidade e o órgão que o expediu.",
+        "C": "a declaração de entrega da contrafé.",
+        "D": "a nota de ciente ou a certidão de que o interessado não a apôs no mandado.",
+        "E": "a transcrição integral das razões de apelação da parte contrária."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta na lei (art. 275, § 1º, I).",
+        "B": "Correta na lei (art. 275, § 1º, I).",
+        "C": "Correta na lei (art. 275, § 1º, II).",
+        "D": "Correta na lei (art. 275, § 1º, III).",
+        "E": "Incorreta na lei (gabarito — exceção). A certidão do Oficial não transcreve razões recursais da parte."
+      },
+      "esquema": "Certidão de intimação (art. 275, § 1º): Lugar + descrição/RG (se possível) + entrega da contrafé + nota de ciente (ou certidão de recusa).",
+      "pegadinha_vunesp": "Dizer que não cabe intimação com hora certa ou por edital (§ 2º admite ambas!).",
+      "macete": "Art. 275, § 2º: Intimação também admite hora certa e edital!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_782_01",
+      "referencia_id": "LEI_13105_2015_782",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 782, § 1º, do CPC, nos atos executivos determinados pelo juiz, o oficial de justiça poderá cumpri-los também:",
+      "alternativas": {
+        "A": "em qualquer Estado da Federação, independentemente de carta precatória.",
+        "B": "nas comarcas contíguas, de fácil comunicação, e nas que se situem na mesma região metropolitana.",
+        "C": "apenas dentro dos limites do distrito sede da vara, vedado sair para municípios vizinhos.",
+        "D": "somente com autorização expressa do Tribunal de Justiça local em cada mandado.",
+        "E": "exclusivamente na capital do Estado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Limita-se a comarcas contíguas/região metropolitana (mesmo princípio do art. 255).",
+        "B": "Correta. Literalidade exata do art. 782, § 1º, do CPC.",
+        "C": "Incorreta. Pode atuar em comarcas contíguas de fácil comunicação e mesma região metropolitana.",
+        "D": "Incorreta. Decorre da própria lei.",
+        "E": "Incorreta. Aplica-se em todo o país."
+      },
+      "esquema": "Art. 782, § 1º (e art. 255): Oficial cumpre atos fora da comarca em (1) Comarcas contíguas de fácil comunicação OU (2) Mesma região metropolitana.",
+      "pegadinha_vunesp": "Exigir carta precatória para cumprimento em município contíguo da mesma região metropolitana.",
+      "macete": "Comarca vizinha fácil ou mesma Região Metropolitana = Oficial vai direto!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_829_01",
+      "referencia_id": "LEI_13105_2015_829",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na execução por quantia certa de título extrajudicial (art. 829 do CPC), o executado será citado para pagar a dívida no prazo de _______, contado da citação; não ocorrendo o pagamento, o oficial de justiça procederá imediatamente à penhora de bens e à sua avaliação, lavrando-se auto, com intimação do executado:",
+      "alternativas": {
+        "A": "5 dias.",
+        "B": "3 dias.",
+        "C": "10 dias.",
+        "D": "15 dias.",
+        "E": "24 horas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 5 dias é na Lei de Execução Fiscal (Lei 6.830/80).",
+        "B": "Correta. Art. 829, caput e § 1º, do CPC: 3 dias para pagar (da citação — atenção: prazo para embargos é de 15 dias da juntada!).",
+        "C": "Incorreta. Sem previsão no art. 829.",
+        "D": "Incorreta. 15 dias é o prazo no cumprimento de sentença (art. 523) e para embargos à execução.",
+        "E": "Incorreta. Não é 24h."
+      },
+      "esquema": "Execução Título Extrajudicial (art. 829): Pagamento em 3 DIAS (da citação) | Cumprimento de Sentença (art. 523): 15 DIAS | LEF (L. 6.830): 5 DIAS.",
+      "pegadinha_vunesp": "Misturar 3 dias (CPC Título Extrajudicial), 5 dias (LEF) e 15 dias (Cumprimento de Sentença).",
+      "macete": "3-5-15 das Execuções: CPC Extrajudicial = 3d | Fiscal (LEF) = 5d | Sentença = 15d!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_833_01",
+      "referencia_id": "LEI_13105_2015_833",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 833 do CPC, são bens absolutamente impenhoráveis, EXCETO:",
+      "alternativas": {
+        "A": "o seguro de vida.",
+        "B": "os livros, as máquinas, as ferramentas e os utensílios necessários ou úteis ao exercício da profissão do executado.",
+        "C": "a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família.",
+        "D": "a quantia depositada em caderneta de poupança, até o limite de 40 salários mínimos.",
+        "E": "os móveis e pertences domésticos que guarnecem a residência do executado, mesmo quando forem de elevado valor ou ultrapassarem o médio padrão de vida."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta na lista (art. 833, VI — não é a exceção).",
+        "B": "Correta na lista (art. 833, V).",
+        "C": "Correta na lista (art. 833, VIII).",
+        "D": "Correta na lista (art. 833, X).",
+        "E": "Incorreta na lei (gabarito — exceção). O art. 833, II ressalva expressamente 'salvo os de elevado valor ou os que ultrapassem as necessidades comuns correspondentes a um médio padrão de vida'."
+      },
+      "esquema": "Art. 833 CPC: Impenhoráveis móveis/vestuários comuns (SALVO elevado valor/suntuosos!) + Poupança até 40 SM + Seguro de vida + Ferramentas da profissão + Pequena propriedade rural familiar.",
+      "pegadinha_vunesp": "Esquecer a exceção 'salvo os de elevado valor' nos incisos II e III, ou trocar 40 SM por 50 SM na poupança.",
+      "macete": "Móvel e roupa de luxo = PENHORÁVEIS; Poupança = até 40 SM!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_835_01",
+      "referencia_id": "LEI_13105_2015_835",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo a ordem preferencial de penhora prevista no art. 835 do CPC, ocupam, respectivamente, o 1º, o 4º e o 5º lugares:",
+      "alternativas": {
+        "A": "bens imóveis; dinheiro; veículos de via terrestre.",
+        "B": "dinheiro; veículos de via terrestre; bens imóveis.",
+        "C": "títulos da dívida pública; bens móveis; semoventes.",
+        "D": "dinheiro; bens imóveis; veículos de via terrestre.",
+        "E": "navios e aeronaves; dinheiro; ações societárias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Dinheiro é sempre 1º; veículos vêm antes de imóveis.",
+        "B": "Correta. Art. 835 CPC: I-dinheiro; II-títulos da dívida pública; III-títulos e valores mobiliários; IV-veículos de via terrestre; V-bens imóveis.",
+        "C": "Incorreta. Ordem errada.",
+        "D": "Incorreta. Veículos (IV) vêm ANTES de bens imóveis (V) no CPC!",
+        "E": "Incorreta. Navios/aeronaves estão em VIII."
+      },
+      "esquema": "Ordem art. 835 CPC: 1º Dinheiro | 2º Tít. Dív. Pública | 3º Tít. Mobiliários | 4º VEÍCULOS | 5º IMÓVEIS | 6º Móveis | 7º Semoventes.",
+      "pegadinha_vunesp": "Colocar imóveis antes de veículos (no CPC veículo é 4º e imóvel é 5º; na LEF imóvel é 4º e veículo é 6º!).",
+      "macete": "CPC: Dinheiro → Títulos → Veículo → Imóvel (carro anda mais rápido que casa!)."
+    },
+    {
+      "id": "Q_VUNESP_CPC_845_01",
+      "referencia_id": "LEI_13105_2015_845",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 845, § 1º, do CPC, a penhora de imóveis (independentemente de onde se localizem, quando apresentada certidão da respectiva matrícula) e a penhora de veículos automotores (quando apresentada certidão que ateste sua existência) serão realizadas:",
+      "alternativas": {
+        "A": "obrigatoriamente por carta precatória enviada ao foro da situação do bem.",
+        "B": "exclusivamente por dois oficiais de justiça em diligência presencial no cartório de imóveis.",
+        "C": "por termo nos autos.",
+        "D": "somente após avaliação presencial por engenheiro perito.",
+        "E": "por edital publicado por três vezes na imprensa local."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Dispensa carta precatória quando há certidão de matrícula/existência.",
+        "B": "Incorreta. Dois oficiais são para o arrombamento do art. 846.",
+        "C": "Correta. Literalidade do art. 845, § 1º, do CPC.",
+        "D": "Incorreta. Não depende de perito prévio.",
+        "E": "Incorreta. Não se faz penhora por edital."
+      },
+      "esquema": "Art. 845, § 1º: Imóvel (c/ certidão matrícula, em qualquer lugar!) ou Veículo (c/ certidão existência) → Penhora POR TERMO NOS AUTOS (dispensa precatória!).",
+      "pegadinha_vunesp": "Exigir carta precatória para penhorar imóvel situado em outra comarca mesmo com certidão da matrícula.",
+      "macete": "Tem certidão de matrícula do imóvel ou de veículo? Penhora POR TERMO NOS AUTOS!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_846_01",
+      "referencia_id": "LEI_13105_2015_846",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 846 do CPC, se o executado fechar as portas da casa a fim de obstar a penhora dos bens, o oficial de justiça comunicará o fato ao juiz, solicitando ordem de arrombamento. Deferido o pedido:",
+      "alternativas": {
+        "A": "um único oficial de justiça arrombará o imóvel, dispensadas testemunhas.",
+        "B": "dois oficiais de justiça cumprirão o mandado, arrombando cômodos e móveis em que se presuma estarem os bens, lavrando auto circunstanciado assinado por duas testemunhas presentes à diligência.",
+        "C": "o oficial deverá lavrar uma única via do auto, mantendo-a sob sua guarda pessoal.",
+        "D": "é vedada a requisição de força policial em qualquer circunstância.",
+        "E": "a ordem será cumprida exclusivamente pelo escrivão acompanhado do exequente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A lei exige 2 oficiais de justiça e 2 testemunhas.",
+        "B": "Correta. Literalidade do art. 846, § 1º, do CPC.",
+        "C": "Incorreta. § 3º determina lavratura em DUPLICATA (1 via para o escrivão juntar aos autos; 1 via para a autoridade policial apurar desobediência/resistência).",
+        "D": "Incorreta. § 2º prevê requisição de força policial pelo juiz sempre que necessário.",
+        "E": "Incorreta. Cumprimento por 2 oficiais de justiça."
+      },
+      "esquema": "Arrombamento CPC (art. 846): Juiz defere → 2 Oficiais + 2 Testemunhas + Força policial (se necessária) → Auto em DUPLICATA (Autos + Polícia).",
+      "pegadinha_vunesp": "Reduzir para 1 oficial de justiça ou dizer que o próprio oficial decide arrombar sem ordem do juiz.",
+      "macete": "Arrombamento = Regra do 2: 2 Oficiais + 2 Testemunhas + 2 Vias (duplicata)!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_846_02",
+      "referencia_id": "LEI_13105_2015_846",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre o auto de ocorrência lavrado na diligência de arrombamento do art. 846 do CPC (§§ 3º e 4º), é correto afirmar que os oficiais de justiça o lavrarão em duplicata:",
+      "alternativas": {
+        "A": "entregando uma via ao exequente e a outra ao executado.",
+        "B": "entregando uma via ao escrivão ou chefe de secretaria, para ser juntada aos autos, e a outra à autoridade policial a quem couber a apuração criminal dos eventuais delitos de desobediência ou de resistência, constando o rol de testemunhas qualificadas.",
+        "C": "remetendo ambas as vias ao Ministério Público Federal, sem juntada nos autos cíveis.",
+        "D": "dispensando a qualificação das testemunhas por sigilo profissional.",
+        "E": "arquivando uma via na SADM e inutilizando a segunda após 48 horas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não vai para as partes diretamente, mas para os autos e para a polícia.",
+        "B": "Correta. Literalidade dos §§ 3º e 4º do art. 846 do CPC.",
+        "C": "Incorreta. Uma via junta-se aos autos do processo e a outra vai à autoridade policial.",
+        "D": "Incorreta. O § 4º exige expressamente o rol de testemunhas com a respectiva qualificação.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Duplicata do art. 846, §§ 3º e 4º: Via 1 → Escrivão/autos | Via 2 → Autoridade Policial (desobediência/resistência) + Rol de testemunhas qualificadas.",
+      "pegadinha_vunesp": "Trocar 'autoridade policial' por 'SADM' ou dispensar a qualificação das testemunhas.",
+      "macete": "Arrombamento gera crime potencial → 1 via fica no processo, 1 via vai pra Polícia!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_870_01",
+      "referencia_id": "LEI_13105_2015_870",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 870 do CPC, a avaliação dos bens penhorados será feita pelo oficial de justiça. Contudo, se forem necessários conhecimentos especializados e o valor da execução o comportar, o juiz nomeará avaliador, fixando-lhe prazo para entrega do laudo não superior a:",
+      "alternativas": {
+        "A": "5 dias.",
+        "B": "10 dias.",
+        "C": "15 dias.",
+        "D": "20 dias.",
+        "E": "30 dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não é 5 dias.",
+        "B": "Correta. Art. 870, parágrafo único, do CPC: prazo não superior a 10 dias.",
+        "C": "Incorreta. 15 dias é prazo recursal comum.",
+        "D": "Incorreta. Sem previsão de 20 dias.",
+        "E": "Incorreta. Não é 30 dias."
+      },
+      "esquema": "Avaliação (art. 870 CPC): Regra = Oficial de Justiça | Exceção (conhecimento especializado + valor comportar) = Avaliador nomeado com laudo em até 10 DIAS.",
+      "pegadinha_vunesp": "Dizer que o avaliador tem 15 dias ou que a regra é perito em todos os imóveis.",
+      "macete": "Regra: Oficial avalia; Perito avaliador só excepcionalmente em até 10 dias!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_1003_01",
+      "referencia_id": "LEI_13105_2015_1003",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 1.003, § 5º, do CPC, excetuados os embargos de declaração (cujo prazo é de 5 dias), o prazo unificado para interpor os recursos e para responder-lhes é de:",
+      "alternativas": {
+        "A": "8 dias úteis.",
+        "B": "10 dias corridos.",
+        "C": "15 dias.",
+        "D": "20 dias úteis.",
+        "E": "30 dias."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 8 dias é da Justiça do Trabalho.",
+        "B": "Incorreta. 10 dias era o antigo agravo de instrumento no CPC/73.",
+        "C": "Correta. Art. 1.003, § 5º: 15 dias (contados em dias úteis), exceto embargos de declaração (5 dias).",
+        "D": "Incorreta. Sem previsão.",
+        "E": "Incorreta. 30 dias não se aplica (salvo contagem em dobro para entes com prerrogativa)."
+      },
+      "esquema": "Recursos CPC (art. 1.003, § 5º): Todos = 15 dias úteis | Exceção = Embargos de Declaração (5 dias úteis).",
+      "pegadinha_vunesp": "Tentar aplicar 10 dias ao Agravo de Instrumento.",
+      "macete": "CPC unificou recursos em 15 dias — só Embargos de Declaração ficaram em 5!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_528_01",
+      "referencia_id": "LEI_13105_2015_528",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "lei_seca",
+      "enunciado": "Nos termos literais do art. 528 do Código de Processo Civil, no cumprimento de sentença que condene ao pagamento de prestação alimentícia, o juiz, a requerimento do exequente, mandará intimar o executado pessoalmente para, em quantos dias, pagar o débito, provar que o fez ou justificar a impossibilidade de efetuá-lo?",
+      "alternativas": {
+        "A": "24 horas.",
+        "B": "3 dias, sob pena de protesto do pronunciamento judicial e decreto de prisão pelo prazo de 1 a 3 meses, em regime fechado.",
+        "C": "5 dias, sob pena de multa automática de 10% e prisão em regime semiaberto por até 6 meses.",
+        "D": "15 dias, admitindo-se qualquer justificativa de dificuldade financeira ordinária para afastar a prisão civil.",
+        "E": "10 dias, extinguindo-se a obrigação de pagar as prestações vencidas após o cumprimento integral da prisão."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O prazo previsto no art. 528, caput, do CPC é de 3 dias, e não 24 horas.",
+        "B": "Correta. Reproduz literalmente o art. 528, caput, § 1º, § 3º e § 4º do CPC: intimação pessoal para pagar/provar/justificar em 3 dias; não o fazendo, protesto + prisão de 1 a 3 meses em regime fechado (separado dos presos comuns).",
+        "C": "Incorreta. O prazo é de 3 dias (não 5), e a prisão é de 1 a 3 meses em regime fechado (não semiaberto por até 6 meses).",
+        "D": "Incorreta. O prazo não é de 15 dias, e o § 2º exige comprovação de fato que gere impossibilidade absoluta de pagar.",
+        "E": "Incorreta. O prazo é de 3 dias, e o § 5º dispõe expressamente que o cumprimento da pena não exime o executado do pagamento das prestações vencidas e vincendas."
+      },
+      "esquema": "Alimentos (Art. 528 CPC): Intimação PESSOAL -> 3 dias (pagar / provar / justificar impossibilidade absoluta) -> Protesto + Prisão civil (1 a 3 meses, regime fechado) -> Não quita a dívida.",
+      "pegadinha_vunesp": "Trocar o prazo de 3 dias por 15 dias (art. 523) ou afirmar que cumprir a prisão quita as parcelas vencidas.",
+      "macete": "Alimentos = 3-3-13: 3 dias para pagar, até 3 parcelas anteriores, prisão de 1 a 3 meses."
+    },
+    {
+      "id": "Q_VUNESP_CPC_249_01",
+      "referencia_id": "LEI_13105_2015_249",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "lei_seca",
+      "enunciado": "De acordo com o texto expresso do art. 249 do Código de Processo Civil, a citação será feita por meio de oficial de justiça:",
+      "alternativas": {
+        "A": "exclusivamente nas ações de família e nas execuções fiscais, vedada nos demais procedimentos.",
+        "B": "em qualquer processo, como regra absoluta e prioritária sobre o meio eletrônico e o correio.",
+        "C": "nas hipóteses previstas no próprio CPC ou em lei, ou quando frustrada a citação pelo correio.",
+        "D": "apenas mediante requerimento expresso do Ministério Público ou da Defensoria Pública.",
+        "E": "somente depois de esgotada a tentativa de citação por edital."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A lei não restringe a atuação do oficial de justiça a ações de família e execuções fiscais.",
+        "B": "Incorreta. A regra geral no CPC prioriza meio eletrônico/correio, sendo o oficial de justiça cabível nas hipóteses legais ou frustrado o correio.",
+        "C": "Correta. Literalidade exata do art. 249 do CPC: \"A citação será feita por meio de oficial de justiça nas hipóteses previstas neste Código ou em lei, ou quando frustrada a citação pelo correio.\"",
+        "D": "Incorreta. O art. 249 não condiciona o mandado ao requerimento do MP ou da Defensoria.",
+        "E": "Incorreta. A citação por edital é subsidiária (art. 256), ocorrendo depois de frustradas as demais tentativas."
+      },
+      "esquema": "Citação por Oficial de Justiça (Art. 249 CPC): (1) Hipótese prevista no CPC ou em lei; OU (2) Frustrada a citação pelo correio.",
+      "pegadinha_vunesp": "Dizer que o Oficial de Justiça atua apenas após o edital ou que é a regra absoluta acima do meio eletrônico.",
+      "macete": "249 CPC = Previsão Legal + Correio Frustrado -> Oficial na rua."
+    },
+    {
+      "id": "Q_VUNESP_CPC_238_01",
+      "referencia_id": "LEI_13105_2015_238",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 238 e do art. 239 do CPC, citação é o ato pelo qual são convocados o réu, o executado ou o interessado para integrar a relação processual. A falta de citação:",
+      "alternativas": {
+        "A": "é sanada automaticamente pelo silêncio do Oficial de Justiça.",
+        "B": "impede a validade do processo, mas o comparecimento espontâneo do réu ou do executado supre a falta ou a nulidade da citação, fluindo a partir desta data o prazo para apresentação de contestação ou de embargos à execução.",
+        "C": "não admite suprimento pelo comparecimento espontâneo em nenhuma hipótese.",
+        "D": "transfere o polo passivo para a SADM da comarca.",
+        "E": "produz efeito apenas se houver rejeição liminar da petição inicial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Vício gravíssimo.",
+        "B": "Correta. Literalidade dos arts. 238 e 239, caput e § 1º, do CPC.",
+        "C": "Incorreta. Comparecimento espontâneo supre a falta ou nulidade.",
+        "D": "Incorreta. Absurdo.",
+        "E": "Incorreta. Só em improcedência liminar ou indeferimento não se cita antes (salvo recurso)."
+      },
+      "esquema": "Citação (arts. 238–239): Indispensável p/ validade | Comparecimento espontâneo SUPRE falta/nulidade (prazo corre daí!).",
+      "pegadinha_vunesp": "Afirmar que comparecimento espontâneo não supre nulidade da citação.",
+      "macete": "Apareceu espontaneamente nos autos? Supriu a citação!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_242_02",
+      "referencia_id": "LEI_13105_2015_242",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 242, §§ 1º e 2º, do CPC, sobre a citação na ausência do citando, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "É absolutamente proibida a citação na pessoa do administrador, preposto ou gerente, mesmo quando a ação se originar de atos por eles praticados.",
+        "B": "Na ausência do citando, a citação será feita na pessoa de seu mandatário, administrador, preposto ou gerente, quando a ação se originar de atos por eles praticados.",
+        "C": "O locador que se ausentar do Brasil sem deixar procurador informado ao locatário não pode ser citado em hipótese alguma.",
+        "D": "O administrador do imóvel encarregado do recebimento dos aluguéis jamais pode receber citação em nome do locador ausente.",
+        "E": "O porteiro de prédio comercial sempre responde como representante legal de todas as empresas locatárias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É expressamente permitida no § 1º.",
+        "B": "Correta. Literalidade do art. 242, § 1º, do CPC.",
+        "C": "Incorreta. § 2º permite citar na pessoa do administrador do imóvel que recebe aluguéis.",
+        "D": "Incorreta. Contraria o § 2º.",
+        "E": "Incorreta. Não há tal representação."
+      },
+      "esquema": "Citação na ausência (art. 242): Ato praticado por gerente/preposto/administrador → cita neles (§ 1º) | Locador fora do Brasil s/ procurador → cita administrador dos aluguéis (§ 2º).",
+      "pegadinha_vunesp": "Exigir procuração com poderes expressos quando o ato foi praticado pelo próprio gerente/preposto.",
+      "macete": "Gerente fez a besteira e o dono sumiu? Cita o próprio gerente!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_246_02",
+      "referencia_id": "LEI_13105_2015_246",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre o dever de cadastro nos sistemas de processo eletrônico para recebimento de citações e intimações previsto no art. 246, §§ 1º, 2º e 5º, do CPC (Lei nº 14.195/2021), assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Apenas as empresas públicas estão obrigadas a manter cadastro, sendo facultativo para empresas privadas.",
+        "B": "As empresas públicas e privadas são obrigadas a manter cadastro, aplicando-se também à União, Estados, DF, Municípios e entidades da administração indireta; já as microempresas e pequenas empresas somente se sujeitam quando não possuírem e-mail cadastrado na Redesim.",
+        "C": "As microempresas são dispensadas do recebimento eletrônico mesmo tendo e-mail na Redesim.",
+        "D": "Na ação de usucapião de imóvel, os confinantes são citados exclusivamente por e-mail, mesmo em imóveis rurais.",
+        "E": "Não há qualquer obrigação de cadastro para entes públicos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Tanto públicas quanto privadas são obrigadas.",
+        "B": "Correta. Literalidade do art. 246, §§ 1º, 2º e 5º, do CPC.",
+        "C": "Incorreta. Se têm e-mail na Redesim, o sistema compartilha o endereço eletrônico.",
+        "D": "Incorreta. Art. 246, § 3º: confinantes em usucapião são citados pessoalmente (salvo unidade autônoma de condomínio edilício).",
+        "E": "Incorreta. § 2º inclui União, Estados, DF, Municípios e administração indireta."
+      },
+      "esquema": "Art. 246 CPC: Empresas públicas/privadas + Entes Públicos = cadastro obrigatório | ME/EPP = usa e-mail da Redesim | Usucapião = confinantes citados pessoalmente (salvo apartamento em condomínio).",
+      "pegadinha_vunesp": "Esquecer a exceção da usucapião de unidade autônoma de prédio em condomínio (que dispensa citação pessoal dos confinantes).",
+      "macete": "Usucapião: casa/terreno = cita vizinho pessoalmente; apartamento em condomínio = dispensa!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_251_02",
+      "referencia_id": "LEI_13105_2015_251",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em relação às citações realizadas em comarca contígua ou na mesma região metropolitana (art. 255 do CPC), o oficial de justiça poderá efetuar citações, intimações, notificações, interpelações e quaisquer atos executivos:",
+      "alternativas": {
+        "A": "somente após homologação pelo Conselho Superior da Magistratura.",
+        "B": "em qualquer uma delas, independentemente de expedição de carta precatória, desde que de fácil comunicação.",
+        "C": "exclusivamente se o citando for funcionário público estadual.",
+        "D": "apenas por meio eletrônico, sendo vedado o deslocamento físico.",
+        "E": "mediante pagamento de nova taxa judiciária em dobro."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não depende de aprovação do CSM.",
+        "B": "Correta. Art. 255 (combinado com art. 782, § 1º): comarcas contíguas de fácil comunicação e mesma região metropolitana.",
+        "C": "Incorreta. Vale para qualquer citando.",
+        "D": "Incorreta. Justamente autoriza o deslocamento físico do Oficial sem precatória.",
+        "E": "Incorreta. Sem taxa extra."
+      },
+      "esquema": "Art. 255 CPC: Comarcas contíguas (fácil comunicação) e mesma Região Metropolitana → Oficial pratica citações, intimações e atos executivos SEM carta precatória.",
+      "pegadinha_vunesp": "Restringir a autorização apenas a citações, excluindo intimações e atos executivos.",
+      "macete": "Comarca vizinha/metropolitana = Oficial atravessa a divisa sem precatória!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_269_01",
+      "referencia_id": "LEI_13105_2015_269",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 269 e do art. 270 do CPC, intimação é o ato pelo qual se dá ciência a alguém dos atos e dos termos do processo. É facultado aos advogados promover a intimação do advogado da outra parte por meio do correio, juntando aos autos, a seguir, cópia do ofício de intimação e do aviso de recebimento. Quando possível, as intimações realizam-se:",
+      "alternativas": {
+        "A": "prioritariamente por oficial de justiça, sendo o meio eletrônico subsidiário.",
+        "B": "preferencialmente por meio eletrônico.",
+        "C": "exclusivamente por edital afixado no átrio do fórum.",
+        "D": "apenas mediante comparecimento presencial semanal dos advogados em cartório.",
+        "E": "sempre por carta precatória entre varas da mesma comarca."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Oficial de justiça atua quando frustrado o meio eletrônico ou correio (art. 275).",
+        "B": "Correta. Art. 270 CPC: intimações realizam-se, sempre que possível, por meio eletrônico.",
+        "C": "Incorreta. Edital é excepcional.",
+        "D": "Incorreta. Inexiste obrigatoriedade semanal presencial.",
+        "E": "Incorreta. Entre varas da mesma comarca não há precatória."
+      },
+      "esquema": "Hierarquia da Intimação (arts. 270, 274, 275): 1º Meio eletrônico → 2º Correio / Cartório → 3º Oficial de Justiça (se frustrados) → Hora certa/Edital.",
+      "pegadinha_vunesp": "Colocar o Oficial de Justiça como primeira opção obrigatória de intimação.",
+      "macete": "Escadinha da Intimação: Eletrônico → Correio/Cartório → Oficial de Justiça."
+    },
+    {
+      "id": "Q_VUNESP_CPC_829_02",
+      "referencia_id": "LEI_13105_2015_829",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 829, § 2º, e art. 830 do CPC, na execução de título extrajudicial, caso o oficial de justiça NÃO encontre o executado para citá-lo, mas encontre bens penhoráveis:",
+      "alternativas": {
+        "A": "devolverá imediatamente o mandado ao cartório sem qualquer medida constritiva.",
+        "B": "arrestar-lhe-á tantos bens quantos bastem para garantir a execução e, nos 10 dias seguintes à efetivação do arresto, procurará o executado 2 vezes em dias distintos, procedendo à citação com hora certa se houver suspeita de ocultação.",
+        "C": "realizará a penhora definitiva de ofício sem necessidade de futura citação.",
+        "D": "levará os bens diretamente a leilão em 48 horas.",
+        "E": "aplicará multa de 20% por ato atentatório à dignidade da justiça."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Deve efetuar o arresto executivo (pré-penhora).",
+        "B": "Correta. Combinação exata do art. 830, caput e § 1º, do CPC.",
+        "C": "Incorreta. O ato é arresto (que só se converte em penhora após a citação).",
+        "D": "Incorreta. Não se leilão sem citação e penhora.",
+        "E": "Incorreta. Sem previsão."
+      },
+      "esquema": "Não achou o executado, mas achou bens (art. 830 CPC): ARRESTA bens → Nos 10 DIAS seguintes, procura o réu 2x em dias distintos → Ocultou? Hora Certa! Não achou? Exequente pede Edital → Depois converte arresto em PENHORA.",
+      "pegadinha_vunesp": "Chamar a medida do art. 830 de 'penhora imediata' ou esquecer o prazo de 10 dias para procurar 2 vezes.",
+      "macete": "Não achou o devedor + achou o bem = ARRESTA e volta 2x em 10 dias!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_833_02",
+      "referencia_id": "LEI_13105_2015_833",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 833, § 2º, do CPC, a impenhorabilidade dos salários, vencimentos, subsídios, proventos de aposentadoria, pensões e da quantia em caderneta de poupança até 40 salários mínimos NÃO se aplica:",
+      "alternativas": {
+        "A": "em nenhuma hipótese, sendo absoluta mesmo para dívidas alimentícias.",
+        "B": "à hipótese de penhora para pagamento de prestação alimentícia, independentemente de sua origem, bem como às importâncias excedentes a 50 salários-mínimos mensais.",
+        "C": "apenas para dívidas tributárias da União acima de 10 salários mínimos.",
+        "D": "quando o exequente for instituição financeira bancária.",
+        "E": "apenas se o salário for inferior a 2 salários mínimos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há exceção expressa no § 2º.",
+        "B": "Correta. Literalidade do art. 833, § 2º, do CPC.",
+        "C": "Incorreta. Não é dívida tributária a exceção legal.",
+        "D": "Incorreta. Bancos não afastam a regra.",
+        "E": "Incorreta. A regra fala em excedente a 50 SM mensais."
+      },
+      "esquema": "Exceção à impenhorabilidade salarial/poupança (art. 833, § 2º): (1) Pensão alimentícia (qualquer origem) OU (2) Salário que exceder 50 SM/mês (no que exceder).",
+      "pegadinha_vunesp": "Trocar o teto de 50 salários mínimos mensais (salário penhorável no excedente) por 40 salários mínimos (limite da poupança).",
+      "macete": "Poupança = 40 SM | Teto de impenhorabilidade salarial = 50 SM | Alimentos = fura os dois!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_845_02",
+      "referencia_id": "LEI_13105_2015_845",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 845, caput, do CPC, onde se efetuará a penhora quando realizada presencialmente pelo oficial de justiça?",
+      "alternativas": {
+        "A": "Exclusivamente no domicílio fiscal do exequente.",
+        "B": "Onde se encontrem os bens, ainda que sob a posse, a detenção ou a guarda de terceiros.",
+        "C": "Apenas nas dependências internas do fórum da execução.",
+        "D": "Somente se os bens estiverem na residência pessoal do executado, vedada a penhora em poder de terceiros.",
+        "E": "Unicamente por sistema eletrônico, sendo vedada a apreensão física pelo oficial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não é no domicílio do credor.",
+        "B": "Correta. Literalidade do art. 845, caput, do CPC.",
+        "C": "Incorreta. Ocorre onde estiverem os bens.",
+        "D": "Incorreta. Pode ocorrer mesmo sob posse, detenção ou guarda de terceiros.",
+        "E": "Incorreta. Penhora presencial subsiste quando cabível."
+      },
+      "esquema": "Art. 845 caput CPC: Penhora realiza-se ONDE SE ENCONTREM OS BENS (mesmo em posse/detenção/guarda de terceiros).",
+      "pegadinha_vunesp": "Proibir a penhora de bem do executado que esteja em poder de terceiro.",
+      "macete": "Bem é do executado e está com terceiro? Penhora onde o bem estiver!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_154_03",
+      "referencia_id": "LEI_13105_2015_154",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre o regime jurídico dos auxiliares da justiça no CPC, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Os motivos de impedimento e suspeição aplicam-se apenas aos juízes e promotores, não alcançando os oficiais de justiça.",
+        "B": "O oficial de justiça é auxiliar da justiça e a ele se aplicam os motivos de impedimento e de suspeição previstos para o juiz, no que couber.",
+        "C": "O oficial de justiça responde civilmente por atos dolosos, sendo isento de responsabilidade se agir com culpa grave.",
+        "D": "O oficial de justiça pode recusar-se a cumprir ordem judicial sem justificativa quando discordar do mérito da sentença.",
+        "E": "Os atos do oficial de justiça não gozam de fé pública."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Art. 148, II aplica impedimento e suspeição aos auxiliares da justiça.",
+        "B": "Correta. Art. 148, II e art. 149/154 do CPC.",
+        "C": "Incorreta. Art. 155 responsabiliza o oficial civil e regressivamente por dolo ou culpa.",
+        "D": "Incorreta. Deve cumprir as ordens do juiz (art. 154, II).",
+        "E": "Incorreta. As certidões gozam de fé pública."
+      },
+      "esquema": "Auxiliares da Justiça (arts. 148–155 CPC): Impedimento e Suspeição aplicáveis ao Oficial | Responsabilidade civil/regressiva por dolo ou culpa (art. 155).",
+      "pegadinha_vunesp": "Afirmar que impedimento/suspeição não se aplica a auxiliares da justiça.",
+      "macete": "Oficial de Justiça também sofre impedimento e suspeição (parente/amigo/inimigo das partes)!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_218_02",
+      "referencia_id": "LEI_13105_2015_218",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 218, § 4º, do CPC, se um advogado protocolar contestação ou recurso ANTES de ser publicada a intimação ou de ser juntado aos autos o mandado de citação cumprido (ato prematuro):",
+      "alternativas": {
+        "A": "o ato será considerado intempestivo e não conhecido.",
+        "B": "o ato será considerado tempestivo.",
+        "C": "a parte deverá ratificar a petição após a publicação, sob pena de deserção.",
+        "D": "haverá aplicação automática de multa por litigância de má-fé.",
+        "E": "o prazo correrá pela metade para a parte contrária."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Entendimento superado pelo CPC/2015.",
+        "B": "Correta. Art. 218, § 4º: 'Será considerado tempestivo o ato praticado antes do termo inicial do prazo'.",
+        "C": "Incorreta. Dispensa ratificação posterior.",
+        "D": "Incorreta. Não configura má-fé.",
+        "E": "Incorreta. Sem redução de prazo."
+      },
+      "esquema": "Art. 218, § 4º CPC: Petição protocolada ANTES do termo inicial = TEMPESTIVA (dispensa ratificação).",
+      "pegadinha_vunesp": "Exigir ratificação após a intimação formal (regra antiga superada pelo CPC/2015).",
+      "macete": "Chegou antes do apito inicial no CPC? Vale como TEMPESTIVO!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_224_01",
+      "referencia_id": "LEI_13105_2015_224",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Um mandado de citação cumprido pelo Oficial de Justiça foi juntado aos autos eletrônicos em uma sexta-feira útil (não havendo feriado na semana seguinte). Considerando a contagem de prazos no CPC (arts. 219, 224 e 231), o primeiro dia da contagem do prazo de 15 dias úteis para contestação será:",
+      "alternativas": {
+        "A": "a própria sexta-feira da juntada.",
+        "B": "o sábado imediatamente seguinte.",
+        "C": "a segunda-feira útil seguinte.",
+        "D": "a terça-feira útil seguinte.",
+        "E": "o quinto dia útil após a sexta-feira."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Exclui-se o dia do começo (sexta-feira — art. 224).",
+        "B": "Incorreta. Sábado não é dia útil (art. 219 e 224, § 3º).",
+        "C": "Correta. Sexta = dia do começo (excluído); sábado e domingo = não úteis; Dia 1 da contagem = segunda-feira útil seguinte!",
+        "D": "Incorreta. Seria terça apenas se a disponibilização no DJE tivesse sido sexta (onde publicação seria segunda e início terça).",
+        "E": "Incorreta. Regra inexistente."
+      },
+      "esquema": "Juntada de mandado (sexta útil) = Dia do começo (exclui) → Pula fim de semana → Dia 1 = Segunda-feira útil! (Cuidado: não confundir com DJE!).",
+      "pegadinha_vunesp": "Somar 1 dia de publicação do DJE (terça-feira) quando o enunciado fala em JUNTADA DE MANDADO!",
+      "macete": "Mandado juntou sexta? Exclui sexta → sábado/domingo pula → Dia 1 = Segunda!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_252_03",
+      "referencia_id": "LEI_13105_2015_252",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 252, parágrafo único, e do art. 253, §§ 3º e 4º, do CPC, sobre a citação com hora certa em condomínio edilício ou loteamento com controle de acesso, é correto afirmar que:",
+      "alternativas": {
+        "A": "não se admite intimação da hora certa na pessoa de funcionário da portaria, exigindo-se parente dentro do apartamento.",
+        "B": "será válida a intimação feita a funcionário da portaria responsável pelo recebimento de correspondência, e da certidão da ocorrência o oficial deixará contrafé, advertindo no mandado que será nomeado curador especial se houver revelia.",
+        "C": "a citação com hora certa só é válida se o juiz deferir previamente a entrada forçada com força policial.",
+        "D": "não cabe nomeação de curador especial em citação com hora certa, apenas em edital.",
+        "E": "o prazo para voltar ao endereço é de 5 dias úteis após a intimação do porteiro."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 252, parágrafo único valida expressamente a intimação do funcionário da portaria.",
+        "B": "Correta. Combinação literal do art. 252, parágrafo único, e art. 253, §§ 3º e 4º, do CPC.",
+        "C": "Incorreta. Não exige despacho nem força policial.",
+        "D": "Incorreta. Art. 72, II e art. 253, § 4º impõem curador especial ao revel citado por hora certa ou edital.",
+        "E": "Incorreta. O retorno ocorre no 'dia útil imediato'."
+      },
+      "esquema": "Hora Certa Condomínio: Porteiro pode ser intimado (art. 252 PU) → Retorna dia útil imediato → Deixa contrafé + advertência de CURADOR ESPECIAL se revel.",
+      "pegadinha_vunesp": "Afirmar que revel citado com hora certa não tem direito a curador especial.",
+      "macete": "Revel de Hora Certa ou Edital = sempre ganha Curador Especial!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_247_02",
+      "referencia_id": "LEI_13105_2015_247",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 247, inciso V, do CPC, mesmo fora das hipóteses de ação de estado, incapaz, ente público, processo de execução ou ausência de entrega postal, a citação deixará de ser feita pelo correio quando:",
+      "alternativas": {
+        "A": "o escrivão preferir encaminhar diretamente à SADM.",
+        "B": "o autor, justificadamente, a requerer de outra forma.",
+        "C": "o réu residir na zona urbana da mesma comarca do juízo.",
+        "D": "o valor da causa for inferior a dez salários mínimos.",
+        "E": "houver pedido liminar deferido de ofício sem citação prévia."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não depende de preferência do escrivão.",
+        "B": "Correta. Literalidade do art. 247, V, do CPC.",
+        "C": "Incorreta. Residência na mesma comarca não impede citação postal.",
+        "D": "Incorreta. Valor não afasta citação postal.",
+        "E": "Incorreta. Tutela antecipada ainda exige citação posterior."
+      },
+      "esquema": "Art. 247, V, CPC: Autor requer justificadamente outra forma (ex.: Oficial de Justiça) → afasta citação postal.",
+      "pegadinha_vunesp": "Afirmar que o autor nunca pode pedir citação por oficial se houver entrega postal no endereço.",
+      "macete": "Art. 247, V = Autor justificou? Sai do Correio e vai pro Oficial!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_1003_02",
+      "referencia_id": "LEI_13105_2015_1003",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 1.003, § 6º, do CPC (redação dada pela Lei nº 14.939/2024), se o recorrente não comprovar a ocorrência de feriado local no ato de interposição do recurso, o tribunal:",
+      "alternativas": {
+        "A": "declarará imediatamente a intempestividade e não conhecerá do recurso, vedada correção.",
+        "B": "determinará a correção do vício formal, ou poderá desconsiderá-lo caso a informação já conste do processo eletrônico.",
+        "C": "aplicará multa de 10% por litigância de má-fé sem abrir prazo.",
+        "D": "remeterá os autos ao Oficial de Justiça para certificar o feriado.",
+        "E": "suspenderá o processo por 1 ano."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Regra anterior superada pela Lei nº 14.939/2024!",
+        "B": "Correta. Literalidade exata do art. 1.003, § 6º, do CPC atualizado pela Lei nº 14.939/2024.",
+        "C": "Incorreta. Sem multa automática.",
+        "D": "Incorreta. Oficial não certifica feriado recursal em tribunal.",
+        "E": "Incorreta. Sem suspensão anual."
+      },
+      "esquema": "Atualização Lei 14.939/2024 (CPC art. 1.003, § 6º): Faltou comprovar feriado local na interposição → Tribunal manda CORRIGIR o vício (ou desconsidera se já constar do processo eletrônico)!",
+      "pegadinha_vunesp": "Cobrar a antiga jurisprudência/redação rígida dizendo que a falta de comprovação no ato gera inadmissão imediata sem chance de sanar!",
+      "macete": "Lei 14.939/24 salvou o feriado local: não é mais morte súbita; Tribunal manda sanar!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_835_02",
+      "referencia_id": "LEI_13105_2015_835",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "De acordo com o art. 835, §§ 1º e 2º, do CPC, sobre a ordem preferencial de penhora, é correto afirmar que:",
+      "alternativas": {
+        "A": "a ordem prevista nos incisos é absolutamente imutável, proibida qualquer alteração pelo juiz.",
+        "B": "é prioritária a penhora em dinheiro, podendo o juiz, nas demais hipóteses, alterar a ordem prevista no caput de acordo com as circunstâncias do caso concreto, equiparando-se fiança bancária e seguro garantia judicial a dinheiro, desde que em valor não inferior ao do débito constante da inicial, acrescido de 30%.",
+        "C": "a fiança bancária equipara-se a dinheiro desde que no exato valor da dívida, sem acréscimo percentual.",
+        "D": "o juiz pode preterir a penhora em dinheiro em favor de semoventes sem fundamentação.",
+        "E": "ações societárias ocupam o primeiro lugar da ordem legal."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Só o dinheiro é prioritário; as demais ordens podem ser alteradas (§ 1º).",
+        "B": "Correta. Literalidade dos §§ 1º e 2º do art. 835 do CPC.",
+        "C": "Incorreta. Exige valor do débito + 30%.",
+        "D": "Incorreta. Dinheiro é prioritário.",
+        "E": "Incorreta. Ações ocupam o inciso IX."
+      },
+      "esquema": "Art. 835 §§ 1º e 2º: Dinheiro = prioritário (demais flexíveis) | Fiança bancária / Seguro garantia = equiparados a dinheiro se valor ≥ débito + 30%.",
+      "pegadinha_vunesp": "Trocar o acréscimo de 30% por 10% ou 20% na fiança/seguro garantia.",
+      "macete": "Fiança ou Seguro vale como Dinheiro? Sim, se cobrir dívida + 30%!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_154_04",
+      "referencia_id": "LEI_13105_2015_154",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Durante diligência de intimação para audiência de instrução, o réu afirma ao Oficial de Justiça que aceita pagar 70% do valor cobrado de forma parcelada e pede que isso seja levado ao juiz. Diante do art. 154, inciso VI e parágrafo único, do CPC, o Oficial de Justiça deve:",
+      "alternativas": {
+        "A": "recusar o registro da proposta, pois a autocomposição só pode ser apresentada em audiência ou por advogado.",
+        "B": "certificar a proposta de autocomposição no mandado, após o que o juiz ordenará a intimação da parte contrária para manifestar-se em 5 dias, sem suspender o processo.",
+        "C": "homologar imediatamente o acordo na calçada, dando por extinto o processo.",
+        "D": "suspender o cumprimento da intimação até que o autor deposite novo valor de condução.",
+        "E": "cobrar comissão de conciliação diretamente do réu no percentual de 2%."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É atribuição expressa do Oficial certificar proposta de autocomposição (inciso VI).",
+        "B": "Correta. Art. 154, VI e parágrafo único, do CPC.",
+        "C": "Incorreta. Oficial não homologa acordo nem extingue processo.",
+        "D": "Incorreta. Cumpre o mandado normalmente.",
+        "E": "Incorreta. Vedada qualquer cobrança direta."
+      },
+      "esquema": "Oficial Conciliador (art. 154, VI): Parte propôs acordo na diligência → Oficial CERTIFICA no mandado → Juiz intima o outro lado (5d) → Silêncio = recusa.",
+      "pegadinha_vunesp": "Dizer que o Oficial não pode registrar proposta de acordo feita oralmente na diligência.",
+      "macete": "Oficial ouviu proposta na rua? Certifica no mandado (não homologa!)!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_242_03",
+      "referencia_id": "LEI_13105_2015_242",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 243 do CPC, a citação poderá ser feita em qualquer lugar em que se encontre o réu, o executado ou o interessado. Entretanto, o militar em serviço ativo será citado:",
+      "alternativas": {
+        "A": "apenas após baixa definitiva das Forças Armadas.",
+        "B": "na unidade em que estiver servindo, se não for conhecida sua residência ou nela não for encontrado.",
+        "C": "exclusivamente por edital publicado no boletim do Ministério da Defesa.",
+        "D": "sempre na residência do comandante do batalhão.",
+        "E": "somente aos domingos fora do quartel."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pode ser citado normalmente.",
+        "B": "Correta. Literalidade do art. 243, parágrafo único, do CPC.",
+        "C": "Incorreta. Citação é pessoal.",
+        "D": "Incorreta. Na unidade em que estiver servindo.",
+        "E": "Incorreta. Regra inexistente."
+      },
+      "esquema": "Art. 243 CPC: Regra = qualquer lugar onde estiver o citando | Militar em serviço ativo = se não encontrado/desconhecida residência → na UNIDADE onde serve.",
+      "pegadinha_vunesp": "Proibir a citação do militar em serviço ativo dentro da unidade militar.",
+      "macete": "Militar em atividade não achado em casa → cita no quartel (unidade)!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_219_02",
+      "referencia_id": "LEI_13105_2015_219",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Sobre a suspensão do curso do prazo processual no CPC (art. 220), assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive, período em que não se realizarão audiências nem sessões de julgamento, ressalvadas as exceções legais.",
+        "B": "O recesso processual do art. 220 ocorre entre 15 de dezembro e 15 de janeiro.",
+        "C": "Durante a suspensão do art. 220, todos os prazos processuais continuam correndo normalmente, inclusive para advogados particulares.",
+        "D": "Durante o período de 20 de dezembro a 20 de janeiro, os oficiais de justiça ficam impedidos por lei de cumprir mandados urgentes.",
+        "E": "Os juízes, promotores e defensores ficam suspensos do exercício de suas atribuições funcionais no período."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do art. 220, caput e § 2º, do CPC.",
+        "B": "Incorreta. As datas exatas são 20 de dezembro a 20 de janeiro, inclusive.",
+        "C": "Incorreta. O curso dos prazos suspende-se.",
+        "D": "Incorreta. Juízes, MP, Defensoria e auxiliares da justiça exercem suas atribuições normalmente (§ 1º).",
+        "E": "Incorreta. § 1º afirma que continuam exercendo suas atribuições."
+      },
+      "esquema": "Art. 220 CPC: 20/dez a 20/jan (inclusive) → Suspende prazos + Sem audiências/sessões | Servidores/Auxiliares/MP/Defensoria/Juiz TRABALHAM (§ 1º).",
+      "pegadinha_vunesp": "Dizer que de 20/dez a 20/jan os Oficiais de Justiça ficam proibidos de cumprir mandados.",
+      "macete": "20/12 a 20/01: Prazos param para partes/advogados; Justiça e Oficiais continuam trabalhando!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_248_02",
+      "referencia_id": "LEI_13105_2015_248",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Segundo o art. 248, §§ 1º e 2º, do CPC, na citação pelo correio, tratando-se de pessoa jurídica, será válida a entrega do mandado:",
+      "alternativas": {
+        "A": "exclusivamente ao presidente do conselho de administração, mediante procuração pública.",
+        "B": "a pessoa com poderes de gerência geral ou de administração ou, ainda, a funcionário responsável pelo recebimento de correspondências.",
+        "C": "a qualquer cliente que esteja na loja no momento da entrega.",
+        "D": "apenas mediante firma reconhecida do sócio majoritário.",
+        "E": "somente se houver prévia citação eletrônica frustrada de sócio pessoa física."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não exige o presidente do conselho.",
+        "B": "Correta. Literalidade do art. 248, § 2º, do CPC.",
+        "C": "Incorreta. Cliente não recebe pela empresa.",
+        "D": "Incorreta. Não exige firma reconhecida.",
+        "E": "Incorreta. Inexiste essa exigência."
+      },
+      "esquema": "Pessoa Jurídica pelo Correio (art. 248, § 2º) → Válida se entregue a (1) Gerente/Administrador OU (2) Funcionário responsável por correspondência.",
+      "pegadinha_vunesp": "Exigir entrega pessoal ao sócio-administrador quando o recebimento foi por funcionário da recepção/correspondência.",
+      "macete": "PJ no Correio = funcionário da correspondência assinou o AR? Citação válida!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_846_03",
+      "referencia_id": "LEI_13105_2015_846",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Durante o cumprimento de mandado de penhora, o executado fecha as portas de sua residência para obstar a entrada do Oficial de Justiça. Conforme o art. 846 do CPC, a conduta correta do Oficial será:",
+      "alternativas": {
+        "A": "contratar imediatamente um chaveiro por conta própria e arrombar a porta sem avisar o juiz.",
+        "B": "comunicar o fato ao juiz, solicitando-lhe ordem de arrombamento.",
+        "C": "intimar o porteiro para hora certa e dar por penhorado todo o patrimônio residencial presumido.",
+        "D": "encerrar a execução por abandono de causa.",
+        "E": "prender o executado em flagrante por peculato."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É vedado arrombar sem ordem judicial expressa.",
+        "B": "Correta. Literalidade do art. 846, caput, do CPC.",
+        "C": "Incorreta. Hora certa é para citação/intimação, não substitui arrombamento para penhora física.",
+        "D": "Incorreta. Não extingue a execução.",
+        "E": "Incorreta. Peculato é crime de funcionário público."
+      },
+      "esquema": "Porta fechada para obstar penhora (art. 846): Oficial NÃO arromba sozinho → Comunica ao Juiz e solicita ORDEM DE ARROMBAMENTO.",
+      "pegadinha_vunesp": "Permitir que o Oficial chame chaveiro sem autorização prévia do juiz.",
+      "macete": "Fechou a porta na penhora? Pede ordem ao Juiz primeiro; depois voltam 2 Oficiais!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_231_03",
+      "referencia_id": "LEI_13105_2015_231",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 231, § 3º, do CPC, quando o ato tiver de ser praticado DIRETAMENTE PELA PARTE (ex.: cumprir obrigação de fazer ou pagar pensão alimentícia) sem a intermediação de representante judicial, o dia do começo do prazo corresponderá:",
+      "alternativas": {
+        "A": "à data da juntada do mandado aos autos pelo escrivão.",
+        "B": "à data em que se der a comunicação à parte.",
+        "C": "ao décimo dia útil após a expedição do mandado.",
+        "D": "à data da publicação no Diário da Justiça Eletrônico, exclusivamente.",
+        "E": "à data de pagamento das custas finais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A juntada é a regra para atos praticados via advogado; para ato direto da parte aplica-se a exceção do § 3º.",
+        "B": "Correta. Literalidade do art. 231, § 3º, do CPC.",
+        "C": "Incorreta. Sem previsão.",
+        "D": "Incorreta. O § 3º trata da comunicação direta à parte.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Art. 231, § 3º CPC (Exceção clássica!): Ato direto da PARTE (sem advogado) → Dia do começo = data da COMUNICAÇÃO (não espera juntada!).",
+      "pegadinha_vunesp": "Aplicar a regra da 'juntada do mandado aos autos' quando a obrigação personalíssima deve ser cumprida diretamente pela parte.",
+      "macete": "Advogado atua = espera JUNTAR | Parte atua direto (fazer/pagar) = conta da COMUNICAÇÃO!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_154_05",
+      "referencia_id": "LEI_13105_2015_154",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa que NÃO corresponde a uma incumbência do oficial de justiça prevista no art. 154 do CPC:",
+      "alternativas": {
+        "A": "Fazer pessoalmente citações, prisões, penhoras, arrestos e demais diligências próprias do seu ofício.",
+        "B": "Executar as ordens do juiz a que estiver subordinado.",
+        "C": "Entregar o mandado em cartório após seu cumprimento.",
+        "D": "Auxiliar o juiz na manutenção da ordem e efetuar avaliações, quando for o caso.",
+        "E": "Proferir sentenças homologatórias de acordo quando ambas as partes concordarem na diligência."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta na lei (art. 154, I).",
+        "B": "Correta na lei (art. 154, II).",
+        "C": "Correta na lei (art. 154, III).",
+        "D": "Correta na lei (art. 154, IV e V).",
+        "E": "Incorreta na lei (gabarito — não é atribuição). Sentença é ato privativo do juiz; o oficial apenas certifica a proposta no mandado (inciso VI)."
+      },
+      "esquema": "Art. 154 CPC: Diligências pessoais + Ordens do juiz + Devolver mandado + Manter ordem + Avaliar + Certificar proposta de autocomposição.",
+      "pegadinha_vunesp": "Atribuir poder decisório/homologatório de acordo ao Oficial de Justiça.",
+      "macete": "Oficial executa, avalia e certifica — nunca julga ou homologa!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_256_02",
+      "referencia_id": "LEI_13105_2015_256",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o art. 257 do CPC, são requisitos da citação por edital, EXCETO:",
+      "alternativas": {
+        "A": "a afirmação do autor ou a certidão do oficial informando a presença das circunstâncias autorizadoras.",
+        "B": "a publicação do edital na rede mundial de computadores, no sítio do respectivo tribunal e na plataforma de editais do CNJ, certificada nos autos.",
+        "C": "a determinação, pelo juiz, do prazo, que variará entre 20 e 60 dias, fluindo da data da publicação única ou, havendo mais de uma, da primeira.",
+        "D": "a advertência de que será nomeado curador especial em caso de revelia.",
+        "E": "a fixação de prazo máximo de 5 dias para o réu contestar, independentemente de despacho judicial."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta na lei (art. 257, I).",
+        "B": "Correta na lei (art. 257, II).",
+        "C": "Correta na lei (art. 257, III).",
+        "D": "Correta na lei (art. 257, IV).",
+        "E": "Incorreta na lei (gabarito — exceção). O prazo do edital é fixado pelo juiz entre 20 e 60 dias, e só depois corre o prazo de contestação (15 dias)."
+      },
+      "esquema": "Edital CPC (art. 257): Prazo do edital = 20 a 60 dias (fixado pelo juiz) | Site do Tribunal + Plataforma CNJ | Advertência de curador especial.",
+      "pegadinha_vunesp": "Confundir o prazo do edital no CPC (20 a 60 dias) com o do CPP (15 dias) ou LEF (30 dias).",
+      "macete": "Prazo do Edital: CPP = 15d | LEF = 30d | CPC = 20 a 60d!"
+    },
+    {
+      "id": "Q_VUNESP_CPC_845_03",
+      "referencia_id": "LEI_13105_2015_845",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Processual Civil",
+      "professor": "Prof. Dr. André",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Nos termos do art. 838 e do art. 839 do CPC, a penhora será realizada mediante apreensão e depósito dos bens, lavrando-se um só auto se as diligências forem concluídas no mesmo dia. Se houver mais de uma penhora, serão lavrados autos individuais, devendo o auto de penhora conter:",
+      "alternativas": {
+        "A": "apenas o valor total da dívida atualizado, dispensada a descrição individualizada dos bens.",
+        "B": "a indicação do dia, do mês, do ano e do lugar em que foi feita; os nomes do exequente e do executado; a descrição dos bens penhorados, com as suas características; e a nomeação do depositário dos bens.",
+        "C": "somente a assinatura do exequente, dispensada a do executado ou depositário.",
+        "D": "apenas a fotografia dos bens, sem descrição textual.",
+        "E": "a sentença de extinção da execução."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A descrição detalhada dos bens é requisito essencial.",
+        "B": "Correta. Literalidade do art. 838, I a IV, do CPC.",
+        "C": "Incorreta. Os requisitos estão descritos nos incisos I a IV do art. 838.",
+        "D": "Incorreta. Exige descrição escrita das características.",
+        "E": "Incorreta. Absurdo."
+      },
+      "esquema": "Auto de Penhora (art. 838 CPC): (1) Data/lugar | (2) Exequente + Executado | (3) Descrição c/ características | (4) Nomeação do depositário.",
+      "pegadinha_vunesp": "Dispensar a nomeação do depositário no auto de penhora.",
+      "macete": "Auto de Penhora perfeito: Quando/Onde + Quem + O Quê + Quem Guarda (depositário)."
+    }
+  ]
+}

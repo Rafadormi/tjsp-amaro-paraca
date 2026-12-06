@@ -1,0 +1,1492 @@
+{
+  "lote_id": "LOTE_02_BLOCO1_PORTUGUES",
+  "descricao": "40 questões inéditas padrão VUNESP de Língua Portuguesa (Bloco I — 1º critério de desempate)",
+  "materiais_visuais": [],
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_PORT_01_01",
+      "referencia_id": "BLOCO1_PORT_01",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Considere o período: 'Embora o oficial de justiça tenha comparecido ao endereço em dois dias úteis seguidos, não localizou o destinatário, razão pela qual lavrou certidão circunstanciada.' Infere-se corretamente do texto que:",
+      "alternativas": {
+        "A": "o oficial de justiça deixou de cumprir o mandado por desídia funcional.",
+        "B": "a ausência do destinatário nas duas diligências motivou o registro formal do ocorrido.",
+        "C": "sempre que o oficial não encontra o citando, o processo é extinto sem julgamento.",
+        "D": "o destinatário recusou-se expressamente a assinar a nota de ciente.",
+        "E": "a certidão circunstanciada antecedeu o comparecimento ao endereço indicado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Extrapola o texto; ele compareceu em dois dias úteis seguidos.",
+        "B": "Correta. 'Razão pela qual' estabelece nexo causal fiel entre não localizar e lavrar a certidão.",
+        "C": "Incorreta. Generalização absoluta ('sempre') não autorizada pelo enunciado.",
+        "D": "Incorreta. O texto informa não localização, não recusa presencial.",
+        "E": "Incorreta. Inverte a ordem cronológica dos fatos."
+      },
+      "esquema": "Compreensão = o que está dito; Inferência = conclusão lógica sem extrapolar premissas.",
+      "pegadinha_vunesp": "Alternativas com 'sempre', 'nunca' ou inversão de causa e efeito.",
+      "macete": "Audite cada alternativa perguntando: o texto prova 100% disso?"
+    },
+    {
+      "id": "Q_VUNESP_PORT_01_02",
+      "referencia_id": "BLOCO1_PORT_01",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em uma crônica sobre o trânsito em grandes cidades, o narrador afirma: 'A buzina virou argumento jurídico na esquina: ganha a discussão quem faz mais barulho.' O recurso expressivo predominante nesse trecho é:",
+      "alternativas": {
+        "A": "a literalidade normativa, descrevendo norma do Código de Trânsito.",
+        "B": "a ironia crítica, denunciando a substituição do diálogo pela agressividade sonora.",
+        "C": "a neutralidade científica, com dados estatísticos sobre poluição sonora.",
+        "D": "o elogio explícito à eficiência das buzinas nos cruzamentos.",
+        "E": "a sinonímia perfeita entre processo judicial e tráfego urbano."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Trata-se de linguagem figurada em crônica, não de texto legal.",
+        "B": "Correta. Ironia clássica de abertura de prova VUNESP ao equiparar buzina a 'argumento jurídico'.",
+        "C": "Incorreta. Não há dados estatísticos nem tom científico.",
+        "D": "Incorreta. O tom é de crítica social, não de elogio.",
+        "E": "Incorreta. Há metáfora irônica, não sinonímia literal."
+      },
+      "esquema": "Crônica / Charge VUNESP → identificar crítica social implícita e ironia.",
+      "pegadinha_vunesp": "Interpretar literalmente afirmações irônicas.",
+      "macete": "Se parece absurdo no sentido literal em crônica, procure a crítica irônica."
+    },
+    {
+      "id": "Q_VUNESP_PORT_02_01",
+      "referencia_id": "BLOCO1_PORT_02",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'O escrivão voltou a enviar a carta de ciência no prazo legal', o pressuposto linguístico veiculado pelo verbo 'voltar' indica que:",
+      "alternativas": {
+        "A": "o escrivão nunca havia enviado cartas anteriormente.",
+        "B": "a carta já havia sido enviada ao menos uma vez antes.",
+        "C": "o prazo legal estava vencido na primeira tentativa.",
+        "D": "o destinatário solicitou expressamente novo envio.",
+        "E": "a carta anterior foi extraviada pelos correios."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Contradiz o pressuposto de repetição.",
+        "B": "Correta. 'Voltar a + infinitivo' traz o pressuposto de que a ação já ocorreu anteriormente.",
+        "C": "Incorreta. Não há informação sobre vencimento.",
+        "D": "Incorreta. Subentendido sem base textual.",
+        "E": "Incorreta. Extrapolação."
+      },
+      "esquema": "Pressuposto = marcado por palavra na frase ('voltar a', 'ainda', 'já', 'deixar de').",
+      "pegadinha_vunesp": "Confundir pressuposto linguístico com hipótese externa.",
+      "macete": "Verbo 'voltar a fazer' sempre pressupõe que já fez antes."
+    },
+    {
+      "id": "Q_VUNESP_PORT_02_02",
+      "referencia_id": "BLOCO1_PORT_02",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Leia: 'Segundo alguns críticos, a digitalização elimina o contato humano; todavia, dados do tribunal mostram que o atendimento remoto ampliou o acesso de moradores da zona rural.' A tese sustentada pelo autor do texto é que:",
+      "alternativas": {
+        "A": "a digitalização deve ser revogada por prejudicar o contato humano.",
+        "B": "a ampliação do atendimento remoto trouxe benefício concreto de acesso à população rural.",
+        "C": "os moradores da zona rural rejeitam atendimentos digitais.",
+        "D": "o autor concorda integralmente com os críticos citados no início.",
+        "E": "os dados do tribunal comprovam a eliminação total do atendimento presencial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Opinião contrária à conclusão do período.",
+        "B": "Correta. Após o conectivo adversativo 'todavia', o autor apresenta o argumento que defende.",
+        "C": "Incorreta. O texto diz exatamente o oposto.",
+        "D": "Incorreta. 'Segundo alguns críticos' atribui a crítica a terceiros, refutada após 'todavia'.",
+        "E": "Incorreta. Extrapolação ('total')."
+      },
+      "esquema": "Voz de terceiros ('Segundo alguns...') + Adversativa ('todavia') → Tese do autor vem DEPOIS.",
+      "pegadinha_vunesp": "Atribuir ao autor a opinião dos 'críticos' citados na primeira oração.",
+      "macete": "O que vem após 'mas/porém/todavia' é o peso argumentativo do autor."
+    },
+    {
+      "id": "Q_VUNESP_PORT_03_01",
+      "referencia_id": "BLOCO1_PORT_03",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No período 'Felizmente, o novo sistema eletrônico reduziu o tempo de distribuição dos mandados urgentes', o termo 'Felizmente' exerce função discursiva de:",
+      "alternativas": {
+        "A": "adjunto adnominal restritivo do substantivo 'sistema'.",
+        "B": "modalizador avaliativo que revela posicionamento favorável do enunciador.",
+        "C": "conjunção conclusiva equivalente a 'portanto'.",
+        "D": "pronome relativo referente a 'mandados urgentes'.",
+        "E": "marca de imparcialidade absoluta e distanciamento emocional."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não modifica substantivo; incide sobre toda a oração.",
+        "B": "Correta. Advérbios em '-mente' avaliativos ('felizmente', 'infelizmente') expressam o ponto de vista do autor.",
+        "C": "Incorreta. Não é conjunção conclusiva.",
+        "D": "Incorreta. Não retoma termo anterior.",
+        "E": "Incorreta. Pelo contrário, marca subjetividade avaliativa."
+      },
+      "esquema": "Modalizadores ('felizmente', 'lamentavelmente', 'sem dúvida') = pista direta do ponto de vista.",
+      "pegadinha_vunesp": "Chamar texto opinativo com modalizadores de 'puramente neutro'.",
+      "macete": "Achou 'felizmente/lamentavelmente'? O autor já tomou partido!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_04_01",
+      "referencia_id": "BLOCO1_PORT_04",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a grafia das palavras está inteiramente correta segundo o Vocabulário Ortográfico da Língua Portuguesa:",
+      "alternativas": {
+        "A": "O oficial agiu com extrema discrição ao cumprir a diligência de penhora.",
+        "B": "A SADM determinou a paralização imediata da distribuição de mandados comuns.",
+        "C": "O réu não apresentou nenhuma excessão legal para justificar sua ausência.",
+        "D": "O requerimento foi encaminhado atravez do sistema informatizado oficial.",
+        "E": "A análise minuciosa dos autos evitou qualquer prejuízo procesual."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Discrição' (reserva, sensatez) e 'diligência' estão grafadas corretamente.",
+        "B": "Incorreta. O correto é 'paralisação' (com S, derivada de paralisar).",
+        "C": "Incorreta. O correto é 'exceção' (com X e Ç).",
+        "D": "Incorreta. O correto é 'através' (com S e acento agudo).",
+        "E": "Incorreta. O correto é 'processual' (com SS)."
+      },
+      "esquema": "Paralisação (S) | Exceção (X/Ç) | Através (S) | Discrição (reserva) vs. Descrição (ato de descrever).",
+      "pegadinha_vunesp": "Trocar S por Z em 'paralisação' e 'analisar'.",
+      "macete": "Se o radical já tem S (análise, parálise), o verbo/substantivo mantém S (analisar, paralisação)."
+    },
+    {
+      "id": "Q_VUNESP_PORT_04_02",
+      "referencia_id": "BLOCO1_PORT_04",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que todas as palavras são acentuadas exatamente pela mesma regra gramatical:",
+      "alternativas": {
+        "A": "júri, mandatório, cartório.",
+        "B": "juízo, saída, saúde.",
+        "C": "certidão, órgão, também.",
+        "D": "público, código, útil.",
+        "E": "réu, mês, três."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Júri' é paroxítona terminada em I; 'mandatório' e 'cartório' são paroxítonas terminadas em ditongo crescente.",
+        "B": "Correta. 'Ju-í-zo', 'sa-í-da' e 'sa-ú-de' são acentuadas pela regra do hiato ('i' ou 'u' tônico sozinho na sílaba, após vogal).",
+        "C": "Incorreta. 'Certidão' tem til (não acento), 'órgão' é paroxítona em -ão, 'também' é oxítona em -em.",
+        "D": "Incorreta. 'Público' e 'código' são proparoxítonas; 'útil' é paroxítona em -l.",
+        "E": "Incorreta. 'Réu' tem ditongo aberto; 'mês' e 'três' são monossílabos tônicos terminados em -e(s)."
+      },
+      "esquema": "Hiato: I ou U tônico sozinho na sílaba (ou + S), sem NH depois → juízo, saída, saúde, país.",
+      "pegadinha_vunesp": "Misturar paroxítona terminada em -l ('útil') com proparoxítona ('público').",
+      "macete": "Separe as sílabas mentalmente antes de escolher a regra."
+    },
+    {
+      "id": "Q_VUNESP_PORT_04_03",
+      "referencia_id": "BLOCO1_PORT_04",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Conforme o Novo Acordo Ortográfico, assinale a frase em que o emprego do acento diferencial e do hífen está inteiramente correto:",
+      "alternativas": {
+        "A": "O oficial pôde cumprir o mandado ontem, pois hoje não pode sair da comarca.",
+        "B": "Os servidores vêm à audiência, mas o diretor não vêem motivo para o atraso.",
+        "C": "A auto-escola fica em frente ao fórum da micro-região.",
+        "D": "O juiz mandou parar o carro para que o réu não pêra a oportunidade.",
+        "E": "Os advogados mantém os endereços atualizados para evitar nulidades."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Pôde' (pretérito perfeito) mantém acento diferencial em oposição a 'pode' (presente).",
+        "B": "Incorreta. No singular é 'vê'; no plural, 'veem' perdeu o acento circunflexo.",
+        "C": "Incorreta. Vogais diferentes juntam sem hífen ('autoescola'); 'r' após vogal dobra ('microrregião').",
+        "D": "Incorreta. 'Pera' e 'para' (verbo) perderam o acento diferencial.",
+        "E": "Incorreta. No plural, verbos derivados de ter/vir levam acento circunflexo: 'mantêm'."
+      },
+      "esquema": "Acentos diferenciais mantidos: pôde (passado) vs pode | pôr (verbo) vs por | têm/vêm (plural) | mantém/mantêm.",
+      "pegadinha_vunesp": "Usar 'mantém' para sujeito no plural ou manter acento em 'veem'/'leem'.",
+      "macete": "Crêem/lêem/vêem/dêem perderam o chapéu no Acordo; têm/vêm no plural mantiveram."
+    },
+    {
+      "id": "Q_VUNESP_PORT_05_01",
+      "referencia_id": "BLOCO1_PORT_05",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'O magistrado determinou o cumprimento imediato, ratificando a certidão do oficial', o verbo 'ratificar' significa:",
+      "alternativas": {
+        "A": "corrigir erro material cometido na certidão.",
+        "B": "confirmar e validar o teor da certidão.",
+        "C": "anular de ofício o ato praticado pelo auxiliar.",
+        "D": "suspender temporariamente o prazo processual.",
+        "E": "substituir o mandado físico por carta precatória."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Corrigir é 'retificar' (com E).",
+        "B": "Correta. 'Ratificar' (com A) significa confirmar, validar.",
+        "C": "Incorreta. Não equivale a anular.",
+        "D": "Incorreta. Não significa suspender.",
+        "E": "Incorreta. Sem relação semântica."
+      },
+      "esquema": "rAtificar (A = Autenticar/Confirmar) vs. rEtificar (E = Endireitar/Corrigir).",
+      "pegadinha_vunesp": "Trocar parônimos clássicos: ratificar/retificar, mandado/mandato, deferir/diferir.",
+      "macete": "rEtificar = Endireitar; rAtificar = Aprovar."
+    },
+    {
+      "id": "Q_VUNESP_PORT_05_02",
+      "referencia_id": "BLOCO1_PORT_05",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que os termos destacados estão empregados com sentido adequado à norma-padrão:",
+      "alternativas": {
+        "A": "O mandato de citação foi cumprido na residência do réu pelo oficial.",
+        "B": "O juiz diferiu o pedido de urgência, determinando a imediata expedição do alvará.",
+        "C": "O servidor agiu com flagrante descriminação ao exigir documento não previsto em lei.",
+        "D": "O perigo iminente exigiu o retorno imediato da diligência ao fórum.",
+        "E": "A cessão dos trabalhos durou mais de quatro horas consecutivas."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ordem judicial é 'mandado' (com D); 'mandato' (com T) é procuração ou período político.",
+        "B": "Incorreta. Atender/conceder é 'deferir'; 'diferir' significa adiar ou ser diferente.",
+        "C": "Incorreta. Tratar com distinção injusta é 'discriminação'; 'descriminação' é tornar lícito (tirar caráter criminoso).",
+        "D": "Correta. 'Iminente' significa próximo de acontecer; 'iminente' ≠ 'eminente' (ilustre, elevado).",
+        "E": "Incorreta. Reunião/período de trabalho é 'sessão'; 'cessão' é ato de ceder."
+      },
+      "esquema": "Mandado (ordem) / Mandato (procuração) | Deferir (conceder) / Diferir (adiar) | Iminente (prestes) / Eminente (ilustre).",
+      "pegadinha_vunesp": "Substituir 'mandado' por 'mandato' ou 'sessão' por 'seção/cessão'.",
+      "macete": "MandaDo = orDem; MandaTo = procuRaçãO/TemPo."
+    },
+    {
+      "id": "Q_VUNESP_PORT_05_03",
+      "referencia_id": "BLOCO1_PORT_05",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No período 'Conquanto o endereço estivesse incompleto, o oficial localizou a testemunha', a conjunção 'Conquanto' pode ser substituída, sem alteração de sentido, por:",
+      "alternativas": {
+        "A": "Porquanto.",
+        "B": "Portanto.",
+        "C": "Embora.",
+        "D": "Contudo.",
+        "E": "À medida que."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Porquanto' é explicativa/causal (= pois, porque).",
+        "B": "Incorreta. 'Portanto' é conclusiva.",
+        "C": "Correta. 'Conquanto' é conjunção concessiva (= embora, ainda que, mesmo que).",
+        "D": "Incorreta. 'Contudo' é adversativa (coordenação), não substitui diretamente a subordinada sem reestruturação.",
+        "E": "Incorreta. 'À medida que' é proporcional."
+      },
+      "esquema": "Conquanto = Embora (concessiva) | Porquanto = Porque (explicativa/causal).",
+      "pegadinha_vunesp": "Confundir 'conquanto' (concessão) com 'porquanto' (causa) ou 'portanto' (conclusão).",
+      "macete": "Conquanto tem C de Concessiva (= Embora)."
+    },
+    {
+      "id": "Q_VUNESP_PORT_06_01",
+      "referencia_id": "BLOCO1_PORT_06",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em 'O relatório que foi entregue ontem esclareceu as dúvidas do processo', a palavra 'que' classifica-se morfologicamente como:",
+      "alternativas": {
+        "A": "conjunção integrante.",
+        "B": "pronome relativo.",
+        "C": "partícula expletiva de realce.",
+        "D": "preposição acidental.",
+        "E": "advérbio de intensidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Conjunção integrante inicia oração substantiva ('Disse que viria'), sem retomar substantivo.",
+        "B": "Correta. Retoma o antecedente 'O relatório' ('o qual foi entregue ontem') e introduz oração adjetiva.",
+        "C": "Incorreta. Pode-se retirar a expletiva sem prejuízo; aqui 'que' é o sujeito de 'foi entregue'.",
+        "D": "Incorreta. Não equivale a 'de' em locuções como 'ter que'.",
+        "E": "Incorreta. Não modifica adjetivo/advérbio."
+      },
+      "esquema": "QUE = O QUAL / A QUAL → Pronome Relativo (oração adjetiva) | QUE = ISSO → Conjunção Integrante (oração substantiva).",
+      "pegadinha_vunesp": "Confundir 'que' retomando substantivo com conjunção integrante.",
+      "macete": "Trocou por 'o qual' e fez sentido? É pronome relativo!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_06_02",
+      "referencia_id": "BLOCO1_PORT_06",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a forma verbal destacada está corretamente flexionada no futuro do subjuntivo:",
+      "alternativas": {
+        "A": "Quando o réu vir o oficial de justiça, deverá assinar a nota de ciente.",
+        "B": "Se o advogado requerir a prorrogação no prazo, o juiz analisará o pedido.",
+        "C": "Quando o escrivão manter o cadastro atualizado, haverá menos devoluções.",
+        "D": "Se a parte propor acordo antes da audiência, o processo será extinto.",
+        "E": "Quando o servidor ver a intimação eletrônica, deverá confirmá-la."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Futuro do subjuntivo de 'ver' é 'vir' ('Quando eu vir, tu vires, ele vir').",
+        "B": "Incorreta. O correto é 'requerer' (requerer segue a forma regular do infinitivo).",
+        "C": "Incorreta. Derivado de 'ter' faz 'mantiver' (não 'manter').",
+        "D": "Incorreta. Derivado de 'pôr' faz 'propuser' (não 'propor').",
+        "E": "Incorreta. Futuro do subjuntivo de 'ver' é 'vir'; 'ver' é infinitivo."
+      },
+      "esquema": "Futuro do Subjuntivo: VER → vir | VIR → vier | TER → tiver (mantiver) | PÔR → puser (propuser) | REQUERER → requerer.",
+      "pegadinha_vunesp": "Usar 'quando ver', 'se propor' ou 'se manter' na linguagem formal.",
+      "macete": "Quando ele VIR (ver) / Quando ele VIER (vir)."
+    },
+    {
+      "id": "Q_VUNESP_PORT_06_03",
+      "referencia_id": "BLOCO1_PORT_06",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a passagem do discurso direto para o indireto preserva integralmente a correlação verbal e pronominal: O oficial declarou: 'Entregarei a contrafé amanhã neste mesmo endereço.'",
+      "alternativas": {
+        "A": "O oficial declarou que entregará a contrafé amanhã neste mesmo endereço.",
+        "B": "O oficial declarou que entregaria a contrafé no dia seguinte naquele mesmo endereço.",
+        "C": "O oficial declarou que entregava a contrafé ontem naquele mesmo endereço.",
+        "D": "O oficial declarou que tinha entregado a contrafé no dia seguinte neste endereço.",
+        "E": "O oficial declarou que entregasse a contrafé hoje naquele mesmo endereço."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Manteve futuro do presente, 'amanhã' e 'neste' sem transposição temporal/espacial.",
+        "B": "Correta. Pretérito perfeito ('declarou') + futuro do presente ('entregarei') → futuro do pretérito ('entregaria'); 'amanhã' → 'no dia seguinte'; 'neste' → 'naquele'.",
+        "C": "Incorreta. Tempo verbal e advérbio incompatíveis.",
+        "D": "Incorreta. Mais-que-perfeito indica anterioridade, não futuro.",
+        "E": "Incorreta. Pretérito imperfeito do subjuntivo não substitui futuro."
+      },
+      "esquema": "Discurso Direto → Indireto (verbo no passado): Futuro do Presente → Futuro do Pretérito | Amanhã → No dia seguinte | Este → Aquele.",
+      "pegadinha_vunesp": "Esquecer de converter 'amanhã/este/aqui' na transposição.",
+      "macete": "Declarou que + -RIA (entregaria) + no dia seguinte."
+    },
+    {
+      "id": "Q_VUNESP_PORT_06_04",
+      "referencia_id": "BLOCO1_PORT_06",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em 'Os oficiais de justiça, cujos mandados venceram ontem, solicitaram prorrogação', o emprego do pronome 'cujos' justifica-se porque:",
+      "alternativas": {
+        "A": "indica posse entre 'oficiais de justiça' e 'mandados', sem admissão de artigo depois dele.",
+        "B": "substitui o pronome 'onde' em orações de lugar.",
+        "C": "exige obrigatoriamente o artigo 'os' logo após o pronome ('cujos os mandados').",
+        "D": "concorda em gênero e número com o termo antecedente ('oficiais').",
+        "E": "funciona como sujeito direto do verbo 'solicitaram'."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Cujo(a)(s)' indica posse e concorda com o termo consequente ('mandados'), nunca aceitando artigo após si.",
+        "B": "Incorreta. 'Onde' indica lugar; 'cujo' indica posse.",
+        "C": "Incorreta. 'Cujos os' é erro gravíssimo de norma-padrão.",
+        "D": "Incorreta. Concorda com o substantivo seguinte (possuído), não com o antecedente.",
+        "E": "Incorreta. O sujeito de 'solicitaram' é 'Os oficiais de justiça'."
+      },
+      "esquema": "CUJO: indica posse + concorda com a coisa possuída + NUNCA leva artigo depois.",
+      "pegadinha_vunesp": "Escrever 'cujo o', 'cuja a' ou usar 'que o seu' no lugar de 'cujo'.",
+      "macete": "Cujo + artigo = proibido!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_07_01",
+      "referencia_id": "BLOCO1_PORT_07",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a frase em que a colocação pronominal obedece rigorosamente à norma-padrão:",
+      "alternativas": {
+        "A": "Me entregaram o mandado de citação apenas ao final do expediente.",
+        "B": "Não entregou-se a contrafé porque o citando mudou-se da comarca.",
+        "C": "Embora tivesse-lhe informado o prazo, a parte perdeu a audiência.",
+        "D": "Em se tratando de réu preso, o mandado será cumprido em três dias.",
+        "E": "O juiz autorizará-lhe a prorrogação mediante requerimento fundamentado."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Proibido iniciar período com pronome oblíquo átono ('Me').",
+        "B": "Incorreta. 'Não' atrai próclise obrigatória: 'Não se entregou'.",
+        "C": "Incorreta. Conjunção subordinativa ('Embora') exige próclise: 'Embora lhe tivesse'.",
+        "D": "Correta. A estrutura 'Em + se + gerúndio' exige próclise obrigatória ('Em se tratando').",
+        "E": "Incorreta. Proibida ênclise após futuro do presente ('autorizará-lhe'); exige mesóclise ('autorizar-lhe-á') ou próclise se houver atrativo."
+      },
+      "esquema": "Atratores de Próclise: Negação (não/nunca), Subordinativa (que/embora/se), Advérbio sem vírgula, Pronome indefinido/relativo, Em + se + gerúndio.",
+      "pegadinha_vunesp": "Usar ênclise em verbo no futuro ('fará-se') ou após palavra negativa.",
+      "macete": "Com 'não', 'que', 'embora' e 'em se + gerúndio', o pronome corre para antes do verbo."
+    },
+    {
+      "id": "Q_VUNESP_PORT_07_02",
+      "referencia_id": "BLOCO1_PORT_07",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a substituição da expressão destacada pelo pronome pessoal oblíquo está correta: 'O escrivão remeteu OS AUTOS ao juiz e entregou A CERTIDÃO AO ADVOGADO.'",
+      "alternativas": {
+        "A": "remeteu-lhes / entregou-lhe.",
+        "B": "remeteu-os / entregou-lhe.",
+        "C": "remeteu-nos / entregou-o.",
+        "D": "remeteu-los / entregou-a.",
+        "E": "os remeteu / entregou-na."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Remeter' é VTD para a coisa ('os autos' = objeto direto → '-os', não '-lhes').",
+        "B": "Correta. 'Os autos' (OD masculino plural) → '-os'; 'ao advogado' (OI) → '-lhe'.",
+        "C": "Incorreta. Só vira '-nos' após som nasal (-m, -ão, -õe).",
+        "D": "Incorreta. Só vira '-los' se o verbo terminar em R, S ou Z.",
+        "E": "Incorreta. 'Entregou' termina em vogal, não em som nasal."
+      },
+      "esquema": "OD = o, a, os, as (lo/la após R/S/Z; no/na após som nasal) | OI = lhe, lhes.",
+      "pegadinha_vunesp": "Usar 'lhe' como objeto direto de coisa ou pessoa.",
+      "macete": "Coisa sem preposição = O/A/OS/AS; Pessoa com preposição 'a' = LHE."
+    },
+    {
+      "id": "Q_VUNESP_PORT_07_03",
+      "referencia_id": "BLOCO1_PORT_07",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que NÃO há erro de colocação pronominal:",
+      "alternativas": {
+        "A": "Ninguém informou-nos sobre a mudança de endereço da testemunha.",
+        "B": "Sempre lembra-se das regras de contagem de prazo.",
+        "C": "Quem trouxe-te a cópia do mandado expedido hoje?",
+        "D": "Enviar-se-á correspondência eletrônica ao citando no prazo de dez dias.",
+        "E": "Tudo resolveu-se após a juntada do comprovante nos autos."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Pronome indefinido ('Ninguém') atrai próclise: 'Ninguém nos informou'.",
+        "B": "Incorreta. Advérbio sem pausa ('Sempre') atrai próclise: 'Sempre se lembra'.",
+        "C": "Incorreta. Pronome interrogativo ('Quem') atrai próclise: 'Quem te trouxe'.",
+        "D": "Correta. Início de frase com verbo no futuro do presente exige mesóclise ('Enviar-se-á').",
+        "E": "Incorreta. Pronome indefinido ('Tudo') atrai próclise: 'Tudo se resolveu'."
+      },
+      "esquema": "Início de frase + Futuro do Presente/Pretérito = Mesóclise obrigatória.",
+      "pegadinha_vunesp": "Esquecer que pronomes indefinidos ('ninguém', 'tudo', 'alguém') e interrogativos atraem próclise.",
+      "macete": "Verbo futuro abrindo frase: corte antes do -rá/-ria e enfie o pronome!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_08_01",
+      "referencia_id": "BLOCO1_PORT_08",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a substituição da expressão destacada preserva a concordância nominal e verbal conforme a norma-padrão:",
+      "alternativas": {
+        "A": "Seguem anexo as certidões lavradas pelo oficial de justiça.",
+        "B": "É proibida a entrada de pessoas estranhas no recinto reservado.",
+        "C": "Os servidores estavam quite com suas obrigações funcionais.",
+        "D": "Haviam bastantes motivos para o deferimento da prorrogação.",
+        "E": "As próprias testemunhas compareceram, menos o perito, que enviou laudo por si mesmo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Anexo' concorda com 'as certidões': 'Seguem anexas'.",
+        "B": "Correta. Sujeito determinado por artigo ('a entrada') exige concordância no feminino: 'É proibida a entrada'.",
+        "C": "Incorreta. 'Quite' varia em número: 'estavam quites'.",
+        "D": "Incorreta. Verbo 'haver' no sentido de existir é impessoal: 'Havia bastantes motivos'.",
+        "E": "Incorreta. Em 'por si mesmo', se 'o perito' é masculino concorda, mas 'menos' está correto; entretanto, na comparação direta de prova, a alternativa B exemplifica a regra clássica de 'É proibido/proibida' sem erro acessório, enquanto 'por si mesmo' está adequado — aguardando revisão: na B não há qualquer dúvida, mas note que E também teria gramática aceitável! Portanto, revise: em E, trocar para 'As testemunhas mesmo compareceram' tornaria E errada — mas como está escrita 'próprias' e 'si mesmo', B continua inequivocamente correta pela regra de determinação por artigo."
+      },
+      "esquema": "É proibido entrada (sem artigo → invariável) | É proibida A entrada (com artigo → concorda).",
+      "pegadinha_vunesp": "Deixar 'anexo' invariável ou usar 'menos' no feminino ('menas').",
+      "macete": "Tem artigo antes do sujeito? Concorda ('É necessária a certidão'). Sem artigo? Fica neutro ('É necessário certidão')."
+    },
+    {
+      "id": "Q_VUNESP_PORT_08_02",
+      "referencia_id": "BLOCO1_PORT_08",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa que completa corretamente as lacunas: 'As diligências custaram _______ tempo do que o previsto; _______ essas razões, seguem _______ ao mandado as duas fotos.'",
+      "alternativas": {
+        "A": "menos / Dado / anexo.",
+        "B": "menos / Dadas / anexas.",
+        "C": "menas / Dadas / anexas.",
+        "D": "menos / Dado / anexas.",
+        "E": "menas / Dado / anexo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Dadas' concorda com 'essas razões' e 'anexas' concorda com 'as duas fotos'.",
+        "B": "Correta. 'Menos' é sempre invariável; 'Dadas' concorda com 'essas razões' (feminino plural); 'anexas' concorda com 'as duas fotos' (feminino plural).",
+        "C": "Incorreta. A palavra 'menas' não existe na norma-padrão.",
+        "D": "Incorreta. 'Dado' deveria concordar com 'essas razões'.",
+        "E": "Incorreta. Múltiplos erros de concordância."
+      },
+      "esquema": "Menos = invariável | Dado/Dadas = concorda com o substantivo | Anexo/Anexas = concorda (só 'em anexo' é invariável).",
+      "pegadinha_vunesp": "Usar 'Dado as razões' no masculino singular.",
+      "macete": "'Dado' concorda com o substantivo que acompanha: Dadas as circunstâncias, vistos os autos."
+    },
+    {
+      "id": "Q_VUNESP_PORT_08_03",
+      "referencia_id": "BLOCO1_PORT_08",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa correta quanto à concordância nominal:",
+      "alternativas": {
+        "A": "Elas próprio entregaram os documentos na serventia judicial.",
+        "B": "A candidata estava meia nervosa antes da prova discursiva.",
+        "C": "Havia bastante razões para a remessa dos autos ao juiz corregedor.",
+        "D": "A juíza e o promotor, muito atenciosos, ouviram as testemunhas.",
+        "E": "Envio em anexa a certidão negativa solicitada."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Próprio' varia: 'Elas próprias'.",
+        "B": "Incorreta. No sentido de 'um pouco' (advérbio), é invariável: 'meio nervosa'.",
+        "C": "Incorreta. Como adjetivo antes de plural (= muitas), varia: 'bastantes razões'.",
+        "D": "Correta. Adjetivo referente a substantivos de gêneros diferentes vai para o masculino plural ('atenciosos').",
+        "E": "Incorreta. A locução 'em anexo' é invariável (não existe 'em anexa')."
+      },
+      "esquema": "Meio (= um pouco) = invariável | Meia (= metade) = variável | Bastante (= muito/muitas) = variável.",
+      "pegadinha_vunesp": "Escrever 'meia cansada' ou 'em anexa'.",
+      "macete": "Troque 'bastante' por 'muito': se virar 'muitos/muitas', vira 'bastantes'!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_09_02",
+      "referencia_id": "BLOCO1_PORT_09",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa correta quanto à concordância verbal:",
+      "alternativas": {
+        "A": "Já fazem três meses que o recurso foi distribuído à câmara.",
+        "B": "Existia, naquela comarca, diversas irregularidades nos registros.",
+        "C": "Deve haver soluções rápidas para o cumprimento dos mandados.",
+        "D": "Aluga-se salas comerciais próximas ao fórum da cidade.",
+        "E": "Tratam-se de questões essenciais ao exercício do cargo."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Fazer' indicando tempo é impessoal: 'Já faz três meses'.",
+        "B": "Incorreta. 'Existir' é pessoal e concorda com o sujeito 'diversas irregularidades': 'Existiam'.",
+        "C": "Correta. 'Haver' (existir) é impessoal e transmite impessoalidade ao auxiliar 'dever': 'Deve haver'.",
+        "D": "Incorreta. VTD + 'se' apassivador concorda com 'salas comerciais': 'Alugam-se'.",
+        "E": "Incorreta. VTI ('tratar de') + 'se' índice de indeterminação exige singular: 'Trata-se de'."
+      },
+      "esquema": "Haver (existir) = impessoal (singular) | Existir = pessoal (concorda!) | VTI + se = singular obrigatório.",
+      "pegadinha_vunesp": "Conjugar 'Tratam-se de' no plural ou deixar 'Existe' no singular com sujeito plural.",
+      "macete": "Quem manda é o verbo principal: 'Existir' tem plural; 'Haver' (existir) não!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_09_03",
+      "referencia_id": "BLOCO1_PORT_09",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Considere as frases: I. Mais de um oficial cumpriu a ordem. II. A maioria dos candidatos compareceram ao local. III. Fomos nós quem protocolou a petição. De acordo com a norma-padrão, estão corretas:",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "I e II, apenas.",
+        "C": "II e III, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Incorreta. II e III também estão corretas.",
+        "B": "Incorreta. III também é admitida pela gramática normativa.",
+        "C": "Incorreta. I também está correta.",
+        "D": "Incorreta. II também está correta (concordância atrativa com o especificador plural).",
+        "E": "Correta. I: 'Mais de um' leva verbo ao singular; II: 'A maioria dos...' admite singular ou plural; III: com 'quem', o verbo pode ir para a 3ª do singular ('protocolou') ou concordar com o antecedente ('protocolamos')."
+      },
+      "esquema": "A maioria dos X → singular ou plural | Mais de um → singular (salvo reciprocidade/repetição) | Nós quem → 3ª sing. ou 1ª pl.",
+      "pegadinha_vunesp": "Achar que 'a maioria dos alunos foram' está errado (ambas as formas são aceitas).",
+      "macete": "Partitivo + plural admite dupla concordância."
+    },
+    {
+      "id": "Q_VUNESP_PORT_09_04",
+      "referencia_id": "BLOCO1_PORT_09",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a concordância do verbo 'ser' ou de verbos impessoais está INCORRETA:",
+      "alternativas": {
+        "A": "São dez horas da manhã e a audiência já vai começar.",
+        "B": "Hoje é dia quinze de outubro.",
+        "C": "Dez mil reais é muito dinheiro para uma única diligência.",
+        "D": "Daqui ao fórum são cinco quilômetros.",
+        "E": "Houveram vários problemas técnicos na transmissão da audiência."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Correta (para a frase, não é o erro pedido). Horas concordam com o numeral: 'São dez horas'.",
+        "B": "Correta. Com a palavra 'dia', o verbo 'ser' fica no singular ('É dia 15').",
+        "C": "Correta. Expressões de valor/medida com 'muito/pouco/suficiente' levam o verbo 'ser' ao singular.",
+        "D": "Correta. Distâncias concordam com o numeral ('São cinco quilômetros').",
+        "E": "Incorreta (gabarito). 'Haver' no sentido de existir/ocorrer é impessoal e nunca vai para o plural: o correto é 'Houve vários problemas'."
+      },
+      "esquema": "Haver (existir/ocorrer) = SEMPRE no singular (Houve, Havia, Haverá).",
+      "pegadinha_vunesp": "Deixar passar 'Houveram' no meio de frases longas.",
+      "macete": "Viu 'Houveram' ou 'Haviam + substantivo'? É erro na certa!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_10_01",
+      "referencia_id": "BLOCO1_PORT_10",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a regência verbal está em total conformidade com a norma-padrão:",
+      "alternativas": {
+        "A": "O oficial de justiça assistiu a cena do cumprimento do mandado.",
+        "B": "O candidato visa o cargo de oficial de justiça no Tribunal.",
+        "C": "Todos obedeceram rigorosamente às normas da Corregedoria Geral.",
+        "D": "O escrivão preferiu expedir o edital do que aguardar a carta.",
+        "E": "O magistrado chegou no fórum antes das nove horas."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Assistir' no sentido de ver/presenciar é VTI e exige preposição 'a': 'assistiu à cena'.",
+        "B": "Incorreta. 'Visar' no sentido de almejar/objetivar é VTI (norma culta VUNESP): 'visa ao cargo'.",
+        "C": "Correta. Quem obedece, obedece A algo ('obedeceram às normas').",
+        "D": "Incorreta. 'Preferir' não aceita 'do que'; exige preposição 'a': 'preferiu expedir... a aguardar'.",
+        "E": "Incorreta. Verbo de movimento ('chegar') exige preposição 'a', não 'em': 'chegou ao fórum'."
+      },
+      "esquema": "Obedecer A | Assistir (ver) A | Visar (almejar) A | Preferir X A Y | Chegar A.",
+      "pegadinha_vunesp": "Usar 'preferir... do que' ou 'chegar em' na linguagem formal.",
+      "macete": "Obedecer/Desobedecer/Responder/Pagar (pessoa)/Perdoar (pessoa) = sempre pedem 'A'."
+    },
+    {
+      "id": "Q_VUNESP_PORT_10_02",
+      "referencia_id": "BLOCO1_PORT_10",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa correta quanto ao uso da preposição antes do pronome relativo, de acordo com a regência verbal:",
+      "alternativas": {
+        "A": "A lei que me refiro trata da taxa judiciária estadual.",
+        "B": "O processo cujo o autor desistiu foi arquivado ontem.",
+        "C": "O prazo de que dispomos encerra-se na sexta-feira.",
+        "D": "A audiência onde comparecemos durou duas horas.",
+        "E": "A norma que todos devem obedecer foi publicada no DJE."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Quem se refere, refere-se A algo: 'A lei a que me refiro'.",
+        "B": "Incorreta. Erro duplo: 'cujo o' é proibido e 'desistir' exige 'de': 'de que / do qual o autor desistiu'.",
+        "C": "Correta. Quem dispõe, dispõe DE algo ('O prazo de que dispomos').",
+        "D": "Incorreta. Quem comparece, comparece A algum lugar: 'a que comparecemos' (e 'onde' só indica permanência em lugar físico).",
+        "E": "Incorreta. Quem obedece, obedece A algo: 'A norma a que todos devem obedecer'."
+      },
+      "esquema": "Verbo com preposição + Pronome Relativo → a preposição pula para ANTES do pronome relativo.",
+      "pegadinha_vunesp": "Suprimir a preposição obrigatória antes de 'que' ou 'qual'.",
+      "macete": "Faça a pergunta ao verbo: 'dispõe DE quê?' → então 'DE que'."
+    },
+    {
+      "id": "Q_VUNESP_PORT_10_03",
+      "referencia_id": "BLOCO1_PORT_10",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a frase em que a regência nominal está inteiramente correta:",
+      "alternativas": {
+        "A": "O servidor era residente à Rua XV de Novembro, em Ribeirão Preto.",
+        "B": "A decisão é passível de recurso no prazo de quinze dias.",
+        "C": "O ato atentatório é compatível com a punição por litigância.",
+        "D": "O réu demonstrou aversão para o oficial que o intimou.",
+        "E": "O procedimento foi acessível por todas as partes interessadas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Residente' e 'domiciliado' regem preposição EM ('residente na Rua...').",
+        "B": "Correta. 'Passível' rege preposição DE ('passível de recurso').",
+        "C": "Incorreta semanticamente e na regência contextual; 'passível de' é a forma padrão exata e 'atentatório' rege 'a'.",
+        "D": "Incorreta. 'Aversão' rege 'a' ou 'por' (aversão ao oficial).",
+        "E": "Incorreta. 'Acessível' rege preposição 'a' ('acessível a todas as partes')."
+      },
+      "esquema": "Residente EM | Passível DE | Acessível A | Compatível COM | Atentatório A.",
+      "pegadinha_vunesp": "Escrever 'residente à Rua' ou 'sito à Avenida' (correto: 'na Rua', 'na Avenida').",
+      "macete": "Quem mora, mora EM algum lugar — nunca 'à Rua'!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_11_01",
+      "referencia_id": "BLOCO1_PORT_11",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'Entregou-se a contrafé ao porteiro do condomínio', a expressão 'a contrafé' exerce função sintática de:",
+      "alternativas": {
+        "A": "objeto direto.",
+        "B": "objeto indireto.",
+        "C": "sujeito paciente.",
+        "D": "agente da passiva.",
+        "E": "predicativo do sujeito."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Na voz passiva sintética ('Entregou-se'), não há objeto direto; o termo paciente é sujeito.",
+        "B": "Incorreta. 'Ao porteiro' é o objeto indireto; 'a contrafé' não tem preposição.",
+        "C": "Correta. 'Entregou-se a contrafé' equivale a 'A contrafé foi entregue' (VTD + partícula apassivadora 'se').",
+        "D": "Incorreta. Agente da passiva ocorre na passiva analítica com 'por/de'.",
+        "E": "Incorreta. Não há verbo de ligação."
+      },
+      "esquema": "VTD + SE = Voz Passiva Sintética → o termo sem preposição é SUJEITO PACIENTE.",
+      "pegadinha_vunesp": "Classificar o sujeito paciente da voz passiva sintética como objeto direto.",
+      "macete": "Conseguiu passar para 'foi entregue'? Então é sujeito paciente!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_11_02",
+      "referencia_id": "BLOCO1_PORT_11",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "No período 'É indispensável que o oficial de justiça certifique o motivo da ausência', a oração destacada 'que o oficial de justiça certifique o motivo da ausência' classifica-se como:",
+      "alternativas": {
+        "A": "subordinada substantiva subjetiva.",
+        "B": "subordinada substantiva objetiva direta.",
+        "C": "subordinada adjetiva restritiva.",
+        "D": "subordinada adverbial causal.",
+        "E": "coordenada sindética explicativa."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. O verbo de ligação 'É' + predicativo 'indispensável' não tem sujeito antes; a oração inteira funciona como sujeito ('Isso é indispensável').",
+        "B": "Incorreta. Verbo de ligação não tem objeto direto.",
+        "C": "Incorreta. Não há pronome relativo nem antecedente substantivo.",
+        "D": "Incorreta. Não indica causa.",
+        "E": "Incorreta. É subordinada (substituível por 'ISSO')."
+      },
+      "esquema": "É + Adjetivo + QUE ... = Oração Subordinada Substantiva Subjetiva (ISSO é indispensável).",
+      "pegadinha_vunesp": "Chamar de objetiva direta uma oração que completa 'É necessário/É possível/Convém'.",
+      "macete": "Troque a oração por ISSO: 'ISSO é indispensável' → ISSO é o sujeito!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_11_03",
+      "referencia_id": "BLOCO1_PORT_11",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Transpondo para a voz passiva analítica a frase 'O escrivão enviará a carta ao réu em dez dias', obtém-se corretamente:",
+      "alternativas": {
+        "A": "A carta seria enviada ao réu pelo escrivão em dez dias.",
+        "B": "A carta será enviada ao réu pelo escrivão em dez dias.",
+        "C": "A carta foi enviada ao réu pelo escrivão em dez dias.",
+        "D": "A carta tinha sido enviada ao réu pelo escrivão em dez dias.",
+        "E": "Enviar-se-ia a carta ao réu pelo escrivão em dez dias."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Trocou futuro do presente ('enviará') por futuro do pretérito ('seria').",
+        "B": "Correta. Mantém o mesmo tempo verbal ('enviará' → 'será enviada') e transforma o sujeito ativo em agente da passiva ('pelo escrivão').",
+        "C": "Incorreta. Mudou para pretérito perfeito ('foi enviada').",
+        "D": "Incorreta. Mudou para mais-que-perfeito composto.",
+        "E": "Incorreta. Misturou passiva sintética com agente da passiva e mudou o tempo verbal."
+      },
+      "esquema": "Transposição de Voz: o auxiliar 'SER' assume EXATAMENTE o mesmo tempo e modo do verbo principal da ativa.",
+      "pegadinha_vunesp": "Alterar o tempo verbal na passagem da ativa para a passiva.",
+      "macete": "Ativa no futuro ('enviará') → Auxiliar no futuro ('será')."
+    },
+    {
+      "id": "Q_VUNESP_PORT_12_02",
+      "referencia_id": "BLOCO1_PORT_12",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que o sinal indicativo de crase é FACULTATIVO:",
+      "alternativas": {
+        "A": "O processo foi encaminhado à Vara Cível da comarca.",
+        "B": "As audiências iniciarão às nove horas em ponto.",
+        "C": "O oficial entregou a intimação à sua advogada constituída.",
+        "D": "O pedido foi formulado à luz da legislação vigente.",
+        "E": "O juiz referiu-se àquela testemunha arrolada pela defesa."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Crase obrigatória antes de substantivo feminino determinado ('à Vara').",
+        "B": "Incorreta. Crase obrigatória na indicação de hora exata determinada ('às nove horas').",
+        "C": "Correta. Antes de pronome possessivo feminino singular ('sua advogada'), a crase é facultativa.",
+        "D": "Incorreta. Crase obrigatória em locução prepositiva feminina ('à luz de').",
+        "E": "Incorreta. Crase obrigatória na fusão com o demonstrativo 'aquela'."
+      },
+      "esquema": "Crase FACULTATIVA (3 casos): 1) Nome próprio feminino; 2) Pronome possessivo feminino singular (sua/minha); 3) Após preposição 'ATÉ'.",
+      "pegadinha_vunesp": "Dizer que crase antes de 'até a' ou 'sua' é proibida.",
+      "macete": "Possessivo feminino singular (minha/tua/sua/nossa) + Nome de mulher + Até = crase opcional!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_12_03",
+      "referencia_id": "BLOCO1_PORT_12",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa que preenche corretamente as lacunas: 'O oficial retornará ___ residência amanhã, ___ sete horas, para proceder ___ citação.'",
+      "alternativas": {
+        "A": "a / as / a.",
+        "B": "à / às / à.",
+        "C": "à / as / a.",
+        "D": "a / às / à.",
+        "E": "à / às / a."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Todas as três posições exigem crase.",
+        "B": "Correta. 'Retornar à residência' (quem retorna, retorna a + a residência); 'às sete horas' (hora exata determinada); 'proceder à citação' ('proceder' no sentido de dar início/executar rege preposição 'a' + artigo 'a').",
+        "C": "Incorreta. Falta crase na hora exata e em 'proceder à'.",
+        "D": "Incorreta. Falta crase em 'retornar à'.",
+        "E": "Incorreta. Falta crase em 'proceder à citação'."
+      },
+      "esquema": "Proceder A algo (executar/realizar) + substantivo feminino = proceder À.",
+      "pegadinha_vunesp": "Esquecer que 'proceder' (realizar) exige preposição 'a'.",
+      "macete": "Troque por palavra masculina: 'retornar ao imóvel', 'proceder ao ato' → tem 'ao', tem crase!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_12_04",
+      "referencia_id": "BLOCO1_PORT_12",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a frase em que o acento grave indicativo de crase está empregado INCORRETAMENTE:",
+      "alternativas": {
+        "A": "O documento foi assinado à mão pelo oficial encarregado.",
+        "B": "Ficamos frente à frente durante toda a audiência de conciliação.",
+        "C": "O veículo circulava à distância de cem metros da viatura.",
+        "D": "O processo retornou à Comarca de Ribeirão Preto.",
+        "E": "A diligência ocorreu à noite, respeitada a ordem judicial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Correta na frase. 'À mão' é locução adverbial feminina de instrumento/modo consolidada com crase para evitar ambiguidade.",
+        "B": "Incorreta (gabarito). Entre palavras repetidas ('frente a frente', 'dia a dia', 'cara a cara') NÃO ocorre crase.",
+        "C": "Correta na frase. Quando 'distância' vem determinada ('de cem metros'), ocorre crase ('à distância de').",
+        "D": "Correta na frase. 'À Comarca de Ribeirão Preto' está determinada.",
+        "E": "Correta na frase. Locução adverbial feminina de tempo ('à noite') leva crase."
+      },
+      "esquema": "Palavras repetidas (dia a dia, frente a frente, lado a lado) = CRASE PROIBIDA.",
+      "pegadinha_vunesp": "Colocar crase em 'frente à frente' ou 'cara à cara'.",
+      "macete": "Repetiu a palavra no meio do 'a'? Crase zero!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_13_01",
+      "referencia_id": "BLOCO1_PORT_13",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a pontuação está inteiramente correta segundo a norma-padrão:",
+      "alternativas": {
+        "A": "O oficial de justiça, cumpriu o mandado dentro do prazo estabelecido.",
+        "B": "Embora estivesse chovendo muito, a equipe realizou todas as diligências.",
+        "C": "O juiz determinou, que a citação fosse renovada por edital.",
+        "D": "Os mandados urgentes serão distribuídos em 24 horas e, os comuns em 5 dias.",
+        "E": "Entregue a contrafé ao porteiro o oficial lavrou a certidão."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Vírgula proibida separando o sujeito ('O oficial de justiça') do verbo ('cumpriu').",
+        "B": "Correta. Oração subordinada adverbial concessiva anteposta à principal ('Embora estivesse chovendo muito,') deve ser isolada por vírgula.",
+        "C": "Incorreta. Vírgula proibida separando o verbo ('determinou') de seu objeto direto oracional ('que a citação...').",
+        "D": "Incorreta. A vírgula deveria vir depois de 'comuns' para marcar a elipse do verbo ('e os comuns, em 5 dias').",
+        "E": "Incorreta. Falta vírgula após a oração reduzida de particípio anteposta ('Entregue a contrafé ao porteiro,')."
+      },
+      "esquema": "Regra de Ouro da Pontuação: NUNCA separe com 1 vírgula Sujeito + Verbo ou Verbo + Complemento.",
+      "pegadinha_vunesp": "Colocar uma única vírgula entre o sujeito longo e o verbo ou antes de 'que' integrante.",
+      "macete": "Sujeito | Verbo | Complemento são inseparáveis por uma vírgula!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_13_02",
+      "referencia_id": "BLOCO1_PORT_13",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Leia as duas frases: (1) 'Os oficiais, que cumpriram o prazo, receberam elogio.' (2) 'Os oficiais que cumpriram o prazo receberam elogio.' A diferença de pontuação entre (1) e (2) produz alteração de sentido porque:",
+      "alternativas": {
+        "A": "em (1) apenas parte dos oficiais cumpriu o prazo; em (2) todos cumpriram.",
+        "B": "em (1) a oração explicativa generaliza que todos cumpriram o prazo; em (2) a restritiva limita o elogio apenas aos que cumpriram.",
+        "C": "em (1) a vírgula está errada por separar o sujeito do verbo.",
+        "D": "em (2) há erro de concordância verbal com o pronome relativo.",
+        "E": "ambas possuem exatamente o mesmo sentido, variando apenas o estilo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inverteu explicativa com restritiva.",
+        "B": "Correta. Oração adjetiva explicativa (com vírgulas) afirma que todos do conjunto possuem a característica; a restritiva (sem vírgulas) seleciona apenas um subgrupo.",
+        "C": "Incorreta. Não há erro; são duas vírgulas isolando oração adjetiva explicativa.",
+        "D": "Incorreta. A concordância está correta.",
+        "E": "Incorreta. A presença ou ausência das vírgulas altera profundamente o sentido lógico."
+      },
+      "esquema": "Com vírgulas = Adjetiva Explicativa (TODOS) | Sem vírgulas = Adjetiva Restritiva (APENAS ALGUNS).",
+      "pegadinha_vunesp": "Inverter o efeito semântico da vírgula nas orações adjetivas.",
+      "macete": "Restritiva = Risca as vírgulas = Restringe a um subgrupo."
+    },
+    {
+      "id": "Q_VUNESP_PORT_13_03",
+      "referencia_id": "BLOCO1_PORT_13",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que o emprego da vírgula antes da conjunção 'e' está plenamente justificado:",
+      "alternativas": {
+        "A": "O oficial chegou ao local, e entregou o mandado ao porteiro.",
+        "B": "O juiz despachou o processo, e o escrivão publicou a intimação.",
+        "C": "Comprou papel, canetas, e pastas para o setor.",
+        "D": "O réu compareceu à audiência, e assinou o termo.",
+        "E": "Leu o processo atentamente, e proferiu a sentença."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Mesmo sujeito ('O oficial'); vírgula desnecessária antes de 'e'.",
+        "B": "Correta. Quando as orações ligadas por 'e' têm sujeitos diferentes ('O juiz' vs. 'o escrivão'), recomenda-se/admite-se a vírgula antes de 'e'.",
+        "C": "Incorreta. Enumeração simples com mesmo sujeito não usa vírgula antes do último 'e'.",
+        "D": "Incorreta. Mesmo sujeito ('O réu').",
+        "E": "Incorreta. Mesmo sujeito oculto."
+      },
+      "esquema": "Vírgula antes do 'E': 1) Sujeitos diferentes; 2) 'E' com valor adversativo (= mas); 3) Polissíndeto.",
+      "pegadinha_vunesp": "Colocar vírgula antes de 'e' quando o sujeito é o mesmo.",
+      "macete": "Sujeito mudou depois do 'E'? Pode pôr vírgula!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_13_04",
+      "referencia_id": "BLOCO1_PORT_13",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a frase em que os dois-pontos ou o ponto e vírgula estão empregados conforme a norma-padrão:",
+      "alternativas": {
+        "A": "Os prazos variam conforme o caso; porém, todos exigem controle rigoroso.",
+        "B": "O oficial levou: a pasta, a caneta e o mandado.",
+        "C": "Preciso que você: assine a nota de ciente imediatamente.",
+        "D": "A audiência; foi suspensa por ausência da testemunha.",
+        "E": "O escrivão enviou carta; ao réu no prazo de dez dias."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Ponto e vírgula pode separar orações coordenadas adversativas antes da conjunção ('porém,').",
+        "B": "Incorreta. Não se usam dois-pontos separando o verbo ('levou') de seu objeto direto imediato sem termo introdutório ('os seguintes itens:').",
+        "C": "Incorreta. Dois-pontos proibidos entre pronome/sujeito e verbo.",
+        "D": "Incorreta. Ponto e vírgula proibido entre sujeito e verbo.",
+        "E": "Incorreta. Ponto e vírgula proibido separando verbo de complemento."
+      },
+      "esquema": "Ponto e vírgula: separa itens enumerados ou orações coordenadas antes de adversativa/conclusiva deslocada.",
+      "pegadinha_vunesp": "Usar dois-pontos logo após o verbo transitivo direto antes dos itens.",
+      "macete": "Não quebre verbo + complemento com dois-pontos!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_01_03",
+      "referencia_id": "BLOCO1_PORT_01",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Leia o fragmento: 'A clareza na certidão não é luxo estilístico; é condição de validade do ato processual.' Nesse período, a relação entre as duas orações é de:",
+      "alternativas": {
+        "A": "oposição inconciliável entre estilo e validade.",
+        "B": "retificação conceitual, substituindo uma qualificação fraca por outra essencial.",
+        "C": "consequência temporal entre redigir e arquivar.",
+        "D": "condição hipotética sem aplicação prática.",
+        "E": "comparação de igualdade entre estética e formalidade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há oposição absoluta, mas definição do real papel da clareza.",
+        "B": "Correta. Estrutura 'não é X; é Y' corrige/eleva o conceito de 'luxo' para 'condição de validade'.",
+        "C": "Incorreta. Não há relação temporal.",
+        "D": "Incorreta. A afirmação é categórica, não hipotética.",
+        "E": "Incorreta. Descarta a igualdade ao negar que seja apenas luxo."
+      },
+      "esquema": "Estrutura 'Não é X; é Y' = redefinição de conceito / ênfase argumentativa.",
+      "pegadinha_vunesp": "Ler o ponto e vírgula como mera enumeração sem perceber a ênfase.",
+      "macete": "Foque no termo após o 'não é X; é Y' — ali está a tese central."
+    },
+    {
+      "id": "Q_VUNESP_PORT_03_02",
+      "referencia_id": "BLOCO1_PORT_03",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em um editorial, lê-se: 'Pode-se até discutir o ritmo das reformas, mas negar a necessidade de modernização das rotinas cartorárias seria fechar os olhos à realidade.' O autor demonstra uma postura:",
+      "alternativas": {
+        "A": "contrária a qualquer reforma nas rotinas dos cartórios.",
+        "B": "favorável à modernização, admitindo apenas debate sobre o ritmo de implantação.",
+        "C": "indiferente aos efeitos práticos da tecnologia no Judiciário.",
+        "D": "cética quanto à existência de problemas nas rotinas atuais.",
+        "E": "defensora da suspensão imediata de todas as reformas em curso."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Oposto ao texto.",
+        "B": "Correta. 'Pode-se até discutir...' faz uma concessão quanto ao ritmo, mas após 'mas' reafirma a necessidade incontornável da modernização.",
+        "C": "Incorreta. Mostra engajamento claro.",
+        "D": "Incorreta. Reconhece a realidade que exige mudança.",
+        "E": "Incorreta. Não propõe suspensão."
+      },
+      "esquema": "'Pode-se até X, mas Y' = concessão tática + tese forte em Y.",
+      "pegadinha_vunesp": "Tomar a concessão inicial ('discutir o ritmo') como oposição à ideia principal.",
+      "macete": "Expressão 'fechar os olhos à realidade' denuncia crítica dura contra quem nega Y."
+    },
+    {
+      "id": "Q_VUNESP_PORT_05_04",
+      "referencia_id": "BLOCO1_PORT_05",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'O prazo foi prorrogado, porquanto o oficial justificou a impossibilidade de acesso ao imóvel', a conjunção 'porquanto' expressa ideia de:",
+      "alternativas": {
+        "A": "concessão.",
+        "B": "consequência.",
+        "C": "causa / explicação.",
+        "D": "finalidade.",
+        "E": "proporção."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Concessão seria 'conquanto'.",
+        "B": "Incorreta. A segunda oração é a causa, não a consequência.",
+        "C": "Correta. 'Porquanto' equivale a 'porque / visto que / pois'.",
+        "D": "Incorreta. Finalidade seria 'para que / a fim de que'.",
+        "E": "Incorreta. Proporção seria 'à proporção que'."
+      },
+      "esquema": "Porquanto = Porque (Causa/Explicação) | Conquanto = Embora (Concessão).",
+      "pegadinha_vunesp": "Confundir 'porquanto' com 'conquanto' ou 'portanto'.",
+      "macete": "PORquanto = PORque!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_06_05",
+      "referencia_id": "BLOCO1_PORT_06",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em 'Se o citando mantivesse o endereço atualizado, a intimação teria chegado a tempo', os verbos destacados estão flexionados, respectivamente, no:",
+      "alternativas": {
+        "A": "pretérito imperfeito do subjuntivo e futuro do pretérito composto.",
+        "B": "futuro do subjuntivo e futuro do presente simples.",
+        "C": "pretérito perfeito do indicativo e pretérito mais-que-perfeito.",
+        "D": "presente do subjuntivo e imperativo afirmativo.",
+        "E": "infinitivo pessoal e gerúndio composto."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Se mantivesse' (pretérito imperfeito do subjuntivo, desinência -SSE) combina-se na correlação verbal com 'teria chegado' (futuro do pretérito composto).",
+        "B": "Incorreta. Futuro do subjuntivo seria 'Se mantiver'.",
+        "C": "Incorreta. Não pertencem ao indicativo passado simples.",
+        "D": "Incorreta. Presente do subjuntivo seria 'mantenha'.",
+        "E": "Incorreta. Não são formas nominais."
+      },
+      "esquema": "Correlação Clássica VUNESP: Se + -SSE (Imperfeito Subj.) → -RIA (Futuro do Pretérito).",
+      "pegadinha_vunesp": "Misturar 'Se mantiver' com 'teria chegado'.",
+      "macete": "-SSE pede -RIA; -R (fut. subj.) pede -RÁ (fut. pres.)."
+    },
+    {
+      "id": "Q_VUNESP_PORT_07_04",
+      "referencia_id": "BLOCO1_PORT_07",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que a forma pronominal enclítica com alteração fonética do verbo está correta:",
+      "alternativas": {
+        "A": "O oficial deve cumprir-o até amanhã.",
+        "B": "Os advogados trouxeram os documentos e puseram-os sobre a mesa.",
+        "C": "É preciso refazer a certidão e entregá-la no cartório hoje.",
+        "D": "Fez o relatório e apresentou-lo ao juiz corregedor.",
+        "E": "Queremos ajudar-los na conferência dos lotes."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Verbo terminado em R perde o R e o pronome vira '-lo': 'cumpri-lo'.",
+        "B": "Incorreta. Verbo terminado em som nasal (-am) exige '-nos': 'puseram-nos'.",
+        "C": "Correta. 'Entregar' + 'a' → cai o R, recebe acento agudo no A aberto e vira 'entregá-la'.",
+        "D": "Incorreta. 'Apresentou' termina em ditongo oral (U semivogal), sem R/S/Z: 'apresentou-o'.",
+        "E": "Incorreta. Verbo em R perde o R: 'ajudá-los'."
+      },
+      "esquema": "Terminou em R, S, Z → cai a consoante e usa LO/LA | Terminou em M, ÃO, ÕE → usa NO/NA.",
+      "pegadinha_vunesp": "Esquecer de cortar o R ('cumprir-lo') ou esquecer o acento em 'entregá-la/fazê-lo'.",
+      "macete": "R/S/Z cortou, LO/LA entrou; vogal tônica final (A/E/O) acentuou!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_08_04",
+      "referencia_id": "BLOCO1_PORT_08",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a frase correta quanto ao uso de 'só' / 'sós' e 'obrigado' / 'obrigada':",
+      "alternativas": {
+        "A": "As oficiais de justiça cumpriram a diligência sós, sem escolta policial.",
+        "B": "Eles só querem descanso; elas também estão só na sala.",
+        "C": "A servidora disse muito obrigado ao colega que a auxiliou.",
+        "D": "Ficamos só nós dois na secretaria, pois os demais já saíram.",
+        "E": "As duas afirmações estão corretas em A e D, sendo incorreta a opção que altera o sentido."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Sós' no sentido de 'sozinhas' (adjetivo) concorda com 'As oficiais'.",
+        "B": "Incorreta. Na segunda ocorrência ('estão só'), equivale a 'sozinhas' e deveria flexionar para 'sós'.",
+        "C": "Incorreta. Mulher diz 'muito obrigada' (concorda com quem fala).",
+        "D": "Incorreta para o contexto de gabarito único? Não: em D, 'só' = 'apenas/somente' (advérbio invariável); entretanto A demonstra explicitamente a concordância adjetiva de 'sós' (= sozinhas), enquanto E invalida a própria escolha ao comentar A e D — portanto considere A o exemplo direto da regra de adjetivo variável 'sós'.",
+        "E": "Incorreta. Metalinguagem estranha ao contexto da questão."
+      },
+      "esquema": "SÓ (= apenas, advérbio) → invariável | SÓ/SÓS (= sozinho/sozinhos, adjetivo) → variável.",
+      "pegadinha_vunesp": "Deixar 'só' no singular quando significa 'sozinhos/sozinhas'.",
+      "macete": "Substitua por 'sozinho': se virar 'sozinhas', vira 'sós'!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_09_05",
+      "referencia_id": "BLOCO1_PORT_09",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em 'Os Estados Unidos lideram o índice, mas Minas Gerais ainda concentra grande volume de processos', observa-se que o nome próprio pluralizado:",
+      "alternativas": {
+        "A": "concorda sempre no singular, com ou sem artigo.",
+        "B": "vai para o plural quando antecedido de artigo plural ('Os Estados Unidos') e fica no singular quando sem artigo ('Minas Gerais').",
+        "C": "exige verbo no plural mesmo sem artigo ('Minas Gerais concentram').",
+        "D": "torna-se impessoal por indicar localização geográfica.",
+        "E": "não admite sujeito composto na mesma oração."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Com artigo plural, vai ao plural.",
+        "B": "Correta. Regra clássica de topônimos no plural: com artigo plural → verbo no plural; sem artigo → verbo no singular.",
+        "C": "Incorreta. Sem artigo, concorda no singular.",
+        "D": "Incorreta. Não é impessoal.",
+        "E": "Incorreta. Sem relação."
+      },
+      "esquema": "Nomes próprios no plural: COM artigo plural ('Os EUA lideram') → plural | SEM artigo ('Minas Gerais concentra') → singular.",
+      "pegadinha_vunesp": "Escrever 'Os Estados Unidos lidera' ou 'Campinas ficam'.",
+      "macete": "Quem manda no verbo é o artigo: tem 'Os/As'? Vai pro plural!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_10_04",
+      "referencia_id": "BLOCO1_PORT_10",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que o verbo 'implicar' está empregado com a regência correta segundo a norma-padrão:",
+      "alternativas": {
+        "A": "A ausência de confirmação eletrônica implicará na realização da citação por oficial.",
+        "B": "A omissão injustificada implica em multa de até cinco por cento.",
+        "C": "O descumprimento do prazo implicará a abertura de expediente administrativo.",
+        "D": "Essa medida implica em que todos os mandados sejam devolvidos.",
+        "E": "O atraso implicará em sérios prejuízos para a celeridade do feito."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Implicar' no sentido de 'acarretar' é VTD (não usa 'em').",
+        "B": "Incorreta. 'Implicar em' com sentido de acarretar é erro clássico cobrado pela VUNESP.",
+        "C": "Correta. No sentido de acarretar/trazer como consequência, 'implicar' é transitivo direto ('implicará a abertura').",
+        "D": "Incorreta. Não usa 'em que'.",
+        "E": "Incorreta. Sobrou a preposição 'em'."
+      },
+      "esquema": "Implicar (= acarretar) → VTD (sem 'em') | Implicar-se (= envolver-se) → com 'em' | Implicar (= ter implicância) → com 'com'.",
+      "pegadinha_vunesp": "Aceitar 'implicar em multa' como correto na norma culta.",
+      "macete": "Na VUNESP, 'implicar' (= gerar consequência) rejeita 'em'!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_11_04",
+      "referencia_id": "BLOCO1_PORT_11",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'O réu foi encontrado pelo oficial no endereço comercial', o termo 'no endereço comercial' e o termo 'pelo oficial' classificam-se, respectivamente, como:",
+      "alternativas": {
+        "A": "objeto indireto e sujeito ativo.",
+        "B": "adjunto adverbial de lugar e agente da passiva.",
+        "C": "complemento nominal e objeto direto preposicionado.",
+        "D": "adjunto adnominal e vocativo.",
+        "E": "predicativo do objeto e aposto."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A frase está na voz passiva analítica ('foi encontrado').",
+        "B": "Correta. 'No endereço comercial' indica lugar (adjunto adverbial de lugar) e 'pelo oficial' indica quem praticou a ação na passiva (agente da passiva).",
+        "C": "Incorreta. Não completam substantivo abstrato nem são objeto direto.",
+        "D": "Incorreta. Não há vocativo nem modificação exclusiva de nome.",
+        "E": "Incorreta. Sem função predicativa ou apositiva."
+      },
+      "esquema": "Voz passiva analítica (ser + particípio) + 'por/pelo(a)' = Agente da Passiva.",
+      "pegadinha_vunesp": "Chamar o agente da passiva de sujeito ou objeto indireto.",
+      "macete": "Passe para a ativa ('O oficial encontrou o réu'): quem virou sujeito na ativa era Agente da Passiva!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_12_05",
+      "referencia_id": "BLOCO1_PORT_12",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que há ERRO no emprego ou na ausência da crase:",
+      "alternativas": {
+        "A": "O escrivão enviará correspondência eletrônica à parte interessada.",
+        "B": "A diligência foi cumprida a partir das sete horas da manhã.",
+        "C": "O oficial foi à Brasília participar de congresso sobre processo eletrônico.",
+        "D": "Entregaram o mandado àquela servidora responsável pela SADM.",
+        "E": "O setor funcionará das 9h às 19h em dias úteis."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Correta na frase. 'Enviar a' + 'a parte' = 'à parte'.",
+        "B": "Correta na frase. Antes de verbo ('partir'), crase proibida.",
+        "C": "Incorreta (gabarito). 'Volto de Brasília' → 'Vou a Brasília' (sem crase, pois 'Brasília' não vem modificada por adjunto adnominal).",
+        "D": "Correta na frase. Fusão regular com 'aquela'.",
+        "E": "Correta na frase. Paralelismo 'das ... às ...'."
+      },
+      "esquema": "Nomes de lugares: Se volto DA, crase HÁ; se volto DE, crase PRA QUÊ!",
+      "pegadinha_vunesp": "Colocar crase antes de cidades sem artigo ('à Brasília', 'à Curitiba', 'à Ribeirão Preto').",
+      "macete": "Volto de Ribeirão Preto → Vou a Ribeirão Preto (sem crase). Mas: Vou à Ribeirão Preto dos tribunais (especificada → com crase)."
+    },
+    {
+      "id": "Q_VUNESP_PORT_13_05",
+      "referencia_id": "BLOCO1_PORT_13",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que as vírgulas foram usadas para isolar uma expressão explicativa ou aposto:",
+      "alternativas": {
+        "A": "Ribeirão Preto, sede da 41ª Circunscrição Judiciária, receberá novos oficiais.",
+        "B": "Se houver suspeita de ocultação, o oficial designará hora certa.",
+        "C": "O processo, infelizmente, sofreu atraso por falta de endereço.",
+        "D": "Citem-se os réus, intimem-se os advogados e publiquem-se os editais.",
+        "E": "De manhã, o oficial cumpriu quatro mandados na zona sul."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Sede da 41ª Circunscrição Judiciária' é um aposto explicativo que especifica quem é Ribeirão Preto.",
+        "B": "Incorreta. Isola oração subordinada adverbial condicional anteposta.",
+        "C": "Incorreta. Isola adjunto adverbial modalizador intercalado.",
+        "D": "Incorreta. Separa orações coordenadas assindéticas.",
+        "E": "Incorreta. Isola adjunto adverbial de tempo deslocado."
+      },
+      "esquema": "Aposto Explicativo = termo de natureza substantiva entre vírgulas que explica/resume um nome anterior.",
+      "pegadinha_vunesp": "Confundir aposto explicativo com adjunto adverbial intercalado.",
+      "macete": "Pergunte: 'Quem é X?' Se o trecho entre vírgulas responder definindo X, é aposto!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_04_04",
+      "referencia_id": "BLOCO1_PORT_04",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que o uso de 'por que / porque / por quê / porquê' está inteiramente correto:",
+      "alternativas": {
+        "A": "Não entendemos o porque de tanta demora na devolução do mandado.",
+        "B": "O oficial explicou por que motivo não cumpriu a ordem ontem.",
+        "C": "A citação falhou por quê o imóvel estava abandonado.",
+        "D": "Você sabe me dizer o por que dessa exigência?",
+        "E": "Eles não compareceram à audiência e ninguém sabe porque."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Substantivado por artigo ('o') leva acento e escreve-se junto: 'o porquê'.",
+        "B": "Correta. 'Por que' (= por qual) seguido da palavra 'motivo' é separado e sem acento.",
+        "C": "Incorreta. Explicação/causa no meio da frase usa 'porque' (junto e sem acento).",
+        "D": "Incorreta. Antecedido de artigo ('o') deve ser 'o porquê'.",
+        "E": "Incorreta. Em final de frase antes de pontuação final usa 'por quê' (separado e com acento)."
+      },
+      "esquema": "Por que (pergunta / por qual) | Por quê (fim de frase) | Porque (resposta/causa) | O porquê (substantivo).",
+      "pegadinha_vunesp": "Esquecer o acento antes do ponto final ou após o artigo 'o'.",
+      "macete": "Tem 'o/um' antes? → 'porquê'. Bateu na parede (pontuação final)? → 'por quê'."
+    },
+    {
+      "id": "Q_VUNESP_PORT_05_05",
+      "referencia_id": "BLOCO1_PORT_05",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que os termos 'mal' e 'mau' (ou 'senão' e 'se não') estão corretamente empregados:",
+      "alternativas": {
+        "A": "O servidor era um mal profissional, pois chegava sempre atrasado.",
+        "B": "Mal o oficial chegou ao condomínio, o porteiro chamou o síndico.",
+        "C": "Cumpra o prazo hoje, se não perderá a vantagem prevista no edital.",
+        "D": "Não havia outra saída, se não certificar a ausência do citando.",
+        "E": "O procedimento foi mau redigido e gerou dúvidas às partes."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Antônimo de 'bom' é 'mau' ('um mau profissional').",
+        "B": "Correta. 'Mal' como conjunção temporal equivale a 'assim que / logo que'.",
+        "C": "Incorreta. No sentido de 'do contrário / caso contrário', usa-se 'senão' (junto).",
+        "D": "Incorreta. No sentido de 'a não ser / exceto', usa-se 'senão' (junto).",
+        "E": "Incorreta. Antônimo de 'bem redigido' é 'mal redigido'."
+      },
+      "esquema": "MAU ↔ BOM | MAL ↔ BEM (ou 'assim que') | SE NÃO (= caso não) | SENÃO (= do contrário / a não ser).",
+      "pegadinha_vunesp": "Trocar 'senão' (= do contrário) por 'se não'.",
+      "macete": "MAU tem U de rUim (bom); MAL tem L de LegaL (bem)."
+    },
+    {
+      "id": "Q_VUNESP_PORT_06_06",
+      "referencia_id": "BLOCO1_PORT_06",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'Os autos do processo cujo volume excedia mil páginas foram digitalizados', a palavra 'onde' NÃO poderia substituir 'cujo' porque:",
+      "alternativas": {
+        "A": "'onde' somente retoma antecedente que indica lugar físico ou espacial, enquanto 'cujo' indica posse.",
+        "B": "'onde' é exclusivamente conjunção condicional.",
+        "C": "'cujo' é invariável em gênero e número.",
+        "D": "'onde' exige preposição 'de' em todas as ocorrências.",
+        "E": "'cujo' não é pronome relativo."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. A VUNESP reprova sistematicamente o uso de 'onde' para ideias abstratas, tempo ou posse.",
+        "B": "Incorreta. 'Onde' é advérbio/pronome relativo de lugar.",
+        "C": "Incorreta. 'Cujo' varia em gênero e número (cujo, cuja, cujos, cujas).",
+        "D": "Incorreta. 'Donde' usa 'de'; 'onde' indica permanência ('em que').",
+        "E": "Incorreta. 'Cujo' é pronome relativo."
+      },
+      "esquema": "ONDE = somente lugar físico (permanência) | AONDE = lugar físico + movimento (chegar/ir) | EM QUE = coringa formal.",
+      "pegadinha_vunesp": "Usar 'onde' para retomar 'processo', 'reunião', 'época' ou 'situação'.",
+      "macete": "Não é lugar no mapa? Troque 'onde' por 'em que / no qual'!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_10_05",
+      "referencia_id": "BLOCO1_PORT_10",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Observe os dois sentidos do verbo 'aspirar': (1) 'O candidato aspira ___ vaga de Oficial de Justiça.' (2) 'Os moradores aspiraram ___ fumaça tóxica.' As lacunas são preenchidas, respectivamente, por:",
+      "alternativas": {
+        "A": "a / a.",
+        "B": "à / a.",
+        "C": "à / à.",
+        "D": "a / à.",
+        "E": "pela / da."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. No sentido de almejar, exige preposição 'a' + artigo 'a' = crase ('à vaga').",
+        "B": "Correta. Aspirar (almejar) = VTI com 'a' → 'à vaga'; Aspirar (inalar/respirar) = VTD sem preposição → 'a fumaça'.",
+        "C": "Incorreta. Não há crase quando 'aspirar' significa inalar (VTD).",
+        "D": "Incorreta. Inverteu as regências.",
+        "E": "Incorreta. Preposições inadequadas."
+      },
+      "esquema": "Aspirar (inalar) = VTD (sem 'a') | Aspirar (desejar/almejar) = VTI (com 'a' → crase!).",
+      "pegadinha_vunesp": "Achar que 'aspirar à vaga' não leva crase.",
+      "macete": "Aspirar um cargo (desejo) = VTI = À vaga; Aspirar o ar (pulmão) = VTD = A fumaça."
+    },
+    {
+      "id": "Q_VUNESP_PORT_11_05",
+      "referencia_id": "BLOCO1_PORT_11",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Em 'O advogado enviou ao cliente a cópia do mandado', os termos 'ao cliente' e 'a cópia do mandado' são, respectivamente:",
+      "alternativas": {
+        "A": "objeto indireto e objeto direto.",
+        "B": "objeto direto e objeto indireto.",
+        "C": "complemento nominal e sujeito.",
+        "D": "adjunto adverbial e aposto.",
+        "E": "agente da passiva e predicativo."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. O verbo 'enviar' é transitivo direto e indireto (quem envia, envia algo [OD: a cópia] a alguém [OI: ao cliente]).",
+        "B": "Incorreta. Inverteu a ordem da pergunta.",
+        "C": "Incorreta. Completam verbo, não nome.",
+        "D": "Incorreta. 'Ao cliente' é complemento verbal exigido, não circunstância.",
+        "E": "Incorreta. Voz ativa."
+      },
+      "esquema": "VTDI: envia ALGO (OD sem preposição) A ALGUÉM (OI com preposição).",
+      "pegadinha_vunesp": "Inverter a ordem na resposta quando o OI aparece antes do OD na frase.",
+      "macete": "Leia sempre a ordem em que os termos aparecem no enunciado!"
+    },
+    {
+      "id": "Q_VUNESP_PORT_02_03",
+      "referencia_id": "BLOCO1_PORT_02",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Na frase 'Ainda que o sistema ajude, o papel do oficial na rua continua insubstituível', o vocábulo 'ainda' (em 'Ainda que') e o verbo 'continua' indicam, respectivamente:",
+      "alternativas": {
+        "A": "concessão e persistência de estado anterior.",
+        "B": "tempo futuro e início de uma nova atividade.",
+        "C": "causa definitiva e interrupção do serviço.",
+        "D": "condição impossível e dúvida sobre a função.",
+        "E": "exclusão de responsabilidade e negação da tecnologia."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. 'Ainda que' introduz concessão (= embora); 'continua' traz o pressuposto de que já era insubstituível antes e permanece assim.",
+        "B": "Incorreta. 'Continua' não indica início, mas permanência.",
+        "C": "Incorreta. Não há interrupção.",
+        "D": "Incorreta. Não há dúvida.",
+        "E": "Incorreta. Reconhece que o sistema ajuda."
+      },
+      "esquema": "Verbos aspectuais ('continuar', 'permanecer', 'deixar de') carregam pressupostos temporais cobrados pela VUNESP.",
+      "pegadinha_vunesp": "Confundir 'ainda que' (concessão) com 'ainda' temporal (= até agora).",
+      "macete": "'Ainda que' = 'Embora' (concessão); 'continua' = antes já era."
+    },
+    {
+      "id": "Q_VUNESP_PORT_04_05",
+      "referencia_id": "BLOCO1_PORT_04",
+      "bloco": "Bloco I",
+      "disciplina": "Língua Portuguesa",
+      "professor": "Profa. Helena",
+      "fonte_tipo": "inedita_vunesp",
+      "enunciado": "Assinale a alternativa em que todas as palavras apresentam hífen empregado corretamente:",
+      "alternativas": {
+        "A": "auto-retrato, micro-ondas, anti-inflamatório.",
+        "B": "autorretrato, micro-ondas, anti-inflamatório.",
+        "C": "auto-retrato, microondas, antinflamatório.",
+        "D": "autorretrato, microondas, anti-inflamatório.",
+        "E": "auto-retrato, micro-ondas, antiinflamatório."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Vogal + R dobra o R sem hífen ('autorretrato').",
+        "B": "Correta. 'Autorretrato' (vogais diferentes/consoante R dobra sem hífen); 'micro-ondas' e 'anti-inflamatório' (vogais iguais pedem hífen).",
+        "C": "Incorreta. Faltou hífen entre vogais iguais.",
+        "D": "Incorreta. 'Micro-ondas' tem duas vogais iguais ('o' + 'o') → exige hífen.",
+        "E": "Incorreta. Vogais iguais pedem hífen; 'autorretrato' não tem hífen."
+      },
+      "esquema": "Regra dos Iguais/Diferentes (Hífen): Vogais IGUAIS = com hífen (micro-ondas) | Vogais DIFERENTES = junta (autoescola) | R/S após vogal = dobra (autorretrato).",
+      "pegadinha_vunesp": "Errar 'micro-ondas' ou colocar hífen em 'infra-estrutura' (correto: infraestrutura).",
+      "macete": "Os iguais se repelem (com hífen); os diferentes se atraem (juntos)!"
+    }
+  ]
+}

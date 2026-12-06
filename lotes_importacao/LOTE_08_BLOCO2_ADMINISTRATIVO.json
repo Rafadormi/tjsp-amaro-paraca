@@ -1,0 +1,1468 @@
+{
+  "lote_id": "LOTE_08_BLOCO2_ADMINISTRATIVO",
+  "titulo": "Direito Administrativo — Estatuto SP (Lei 10.261/68) e Improbidade (Lei 8.429/92)",
+  "disciplina": "Direito Administrativo",
+  "bloco": "Bloco II",
+  "candidata": "Cristina Amaro Begosso",
+  "orgao": "TJSP — Oficial de Justiça (Edital 01/2026)",
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_ADM_L10261_01",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_1",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos literais do art. 1º, caput e parágrafo único, da Lei Estadual nº 10.261/1968 (Estatuto dos Funcionários Públicos Civis do Estado de São Paulo), as disposições dessa lei aplicam-se, exceto no que colidirem com a legislação especial:",
+      "alternativas": {
+        "A": "exclusivamente aos servidores do Poder Executivo estadual, excluídos os demais Poderes e os órgãos auxiliares.",
+        "B": "aos funcionários dos 3 Poderes do Estado e aos do Tribunal de Contas do Estado.",
+        "C": "apenas aos funcionários dos Poderes Executivo e Legislativo, não alcançando o Poder Judiciário nem o Ministério Público.",
+        "D": "aos funcionários dos 3 Poderes do Estado, excluindo expressamente o Tribunal de Contas do Estado por possuir estatuto próprio.",
+        "E": "aos empregados públicos celetistas de empresas públicas e sociedades de economia mista estaduais, em caráter subsidiário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não se restringe ao Executivo; o parágrafo único estende aos 3 Poderes e ao TCE.",
+        "B": "Correta. Literalidade exata do art. 1º, parágrafo único, da Lei nº 10.261/1968.",
+        "C": "Incorreta. Alcança os 3 Poderes (inclusive Judiciário) e o Tribunal de Contas.",
+        "D": "Incorreta. O art. 1º, parágrafo único, inclui expressamente o Tribunal de Contas do Estado.",
+        "E": "Incorreta. O art. 1º trata dos funcionários públicos civis (regime estatutário), não de empregados celetistas."
+      },
+      "esquema": "Art. 1º -> Regime estatutário civil de SP -> Aplica-se aos 3 Poderes + Tribunal de Contas (salvo colisão com lei especial).",
+      "pegadinha_vunesp": "A banca costuma omitir o Tribunal de Contas do Estado ou restringir a aplicação apenas ao Poder Executivo.",
+      "macete": "Estatuto SP = 3 Poderes + TCE (1 + 3 + TCE).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_02",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_3",
+      "banca": "VUNESP",
+      "enunciado": "Para os fins específicos da Lei Estadual nº 10.261/1968 (art. 3º e art. 4º), assinale a alternativa que apresenta corretamente as definições legais de funcionário público e de cargo público.",
+      "alternativas": {
+        "A": "Funcionário público é o cidadão nomeado em comissão ou contratado temporariamente; cargo público é a função gratificada sem vencimento.",
+        "B": "Funcionário público é a pessoa legalmente investida em cargo público; cargo público é o conjunto de atribuições e responsabilidades cometidas a um funcionário.",
+        "C": "Funcionário público é todo agente político ou empregado estatal; cargo público é a unidade orçamentária vinculada à Secretaria da Fazenda.",
+        "D": "Funcionário público é a pessoa aprovada em concurso antes da posse; cargo público é a lotação territorial em comarca específica.",
+        "E": "Funcionário público é apenas o titular de cargo vitalício; cargo público é o conjunto de atribuições cometidas a qualquer contratado eventual."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Contraria os arts. 3º e 4º do Estatuto.",
+        "B": "Correta. Reprodução literal do art. 3º ('pessoa legalmente investida em cargo público') e do art. 4º ('conjunto de atribuições e responsabilidades cometidas a um funcionário').",
+        "C": "Incorreta. Definição inventada de cargo público e alargamento indevido de funcionário público.",
+        "D": "Incorreta. Aprovado antes da posse ainda não foi investido (art. 46: posse é o ato de investidura).",
+        "E": "Incorreta. Abrange efetivos, em comissão e vitalícios legalmente investidos."
+      },
+      "esquema": "Art. 3º: Funcionário = pessoa legalmente investida em cargo | Art. 4º: Cargo = conjunto de atribuições e responsabilidades.",
+      "pegadinha_vunesp": "Trocar 'investida' por 'aprovada em concurso' ou inverter o conceito de cargo público com função pública.",
+      "macete": "Art. 3º = Pessoa investida; Art. 4º = Conjunto de atribuições.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_03",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_13_A",
+      "banca": "VUNESP",
+      "enunciado": "Segundo a letra expressa da Lei Estadual nº 10.261/1968 (art. 13), as nomeações para cargos públicos serão feitas:",
+      "alternativas": {
+        "A": "exclusivamente em caráter efetivo ou em comissão, vedada a nomeação em caráter vitalício no âmbito estadual.",
+        "B": "em caráter vitalício, nos casos expressamente previstos na Constituição do Brasil; em comissão, quando se tratar de cargo que em virtude de lei assim deva ser provido; e em caráter efetivo, quando se tratar de cargo de provimento dessa natureza.",
+        "C": "em caráter temporário por excepcional interesse público, em caráter efetivo após estágio probatório e em comissão por decreto livre.",
+        "D": "em caráter vitalício por decreto do Governador, em caráter efetivo sem concurso nos cargos técnicos e em comissão por eleição.",
+        "E": "em caráter efetivo, em caráter temporário emergencial e em caráter de confiança exclusiva de servidores inativos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O inciso I prevê expressamente a nomeação em caráter vitalício nos casos da Constituição.",
+        "B": "Correta. Literalidade dos incisos I, II e III do artigo sobre espécies de nomeação.",
+        "C": "Incorreta. Contratação temporária não integra a lista desse dispositivo de nomeação em cargo.",
+        "D": "Incorreta. Vitalício depende de previsão expressa na Constituição; efetivo exige concurso.",
+        "E": "Incorreta. Enumeração estranha ao texto legal."
+      },
+      "esquema": "Nomeações: I- Vitalício (CF) | II- Em comissão (lei assim dispuser) | III- Caráter efetivo.",
+      "pegadinha_vunesp": "Excluir a modalidade 'vitalício' ou confundir cargo em comissão com contratação temporária.",
+      "macete": "V-C-E: Vitalício, Comissão, Efetivo.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_04",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_14_A",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o dispositivo estatutário sobre concurso público (Lei nº 10.261/1968, art. 14 e parágrafo único), na avaliação de concursos de provas ou de provas e títulos:",
+      "alternativas": {
+        "A": "as provas serão avaliadas na escala de 0 a 10 pontos e aos títulos serão atribuídos, no máximo, 5 pontos.",
+        "B": "as provas serão avaliadas na escala de 0 a 100 pontos e aos títulos serão atribuídos, no máximo, 20 pontos.",
+        "C": "as provas serão avaliadas na escala de 0 a 100 pontos e aos títulos serão atribuídos, no máximo, 50 pontos.",
+        "D": "as provas serão avaliadas na escala de 0 a 100 pontos e os títulos possuem caráter eliminatório obrigatório.",
+        "E": "a nomeação para cargo de provimento efetivo pode dispensar concurso público quando houver urgência administrativa."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O texto legal fixa 0 a 100 para provas e máximo de 50 para títulos.",
+        "B": "Incorreta. Altera o limite máximo dos títulos de 50 para 20 pontos.",
+        "C": "Correta. Literalidade exata: provas de 0 a 100 pontos e títulos no máximo 50 pontos.",
+        "D": "Incorreta. O dispositivo não atribui caráter eliminatório obrigatório aos títulos.",
+        "E": "Incorreta. O caput determina que a nomeação para cargo efetivo será precedida de concurso."
+      },
+      "esquema": "Cargo Efetivo -> Concurso de provas ou provas e títulos -> Provas: 0 a 100 | Títulos: máx. 50 pontos.",
+      "pegadinha_vunesp": "Trocar '50 pontos' dos títulos por '10', '20' ou '25 pontos'.",
+      "macete": "Provas 100, Títulos metade (50).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_05",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_46_P",
+      "banca": "VUNESP",
+      "enunciado": "Conforme a Lei Estadual nº 10.261/1968, o ato que investe o cidadão em cargo público denomina-se:",
+      "alternativas": {
+        "A": "nomeação.",
+        "B": "exercício.",
+        "C": "posse.",
+        "D": "estágio probatório.",
+        "E": "homologação."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A nomeação é forma de provimento originário, anterior à investidura.",
+        "B": "Incorreta. O exercício é o efetivo desempenho das atribuições após a posse.",
+        "C": "Correta. Literalidade do art. 46: 'Posse é o ato que investe o cidadão em cargo público.'",
+        "D": "Incorreta. Estágio probatório ocorre durante o exercício.",
+        "E": "Incorreta. Homologação encerra o concurso público, sem investir o candidato."
+      },
+      "esquema": "Concurso -> Nomeação (provimento) -> POSSE (investidura) -> Exercício (desempenho).",
+      "pegadinha_vunesp": "Trocar 'posse' por 'nomeação' ou 'exercício' como o ato de investidura.",
+      "macete": "POSSE = INVE$TIDURA (lembre: entrou na posse, está investido!).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_06",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os requisitos para a posse em cargo público na Lei Estadual nº 10.261/1968 (art. 47), assinale a alternativa CORRETA quanto à comprovação de saúde física e mental.",
+      "alternativas": {
+        "A": "Tanto para cargo efetivo quanto para cargo em comissão, exige-se obrigatoriamente perícia em órgão médico oficial do Estado.",
+        "B": "Para provimento de cargo efetivo, exige-se inspeção por órgão médico oficial do Estado; para cargo em comissão, mediante apresentação de Atestado de Saúde Ocupacional expedido por médico registrado no CRM.",
+        "C": "Para cargo efetivo admite-se simples Atestado de Saúde Ocupacional particular, reservando-se a perícia oficial apenas aos cargos em comissão.",
+        "D": "A deficiência física estacionária impede a posse em qualquer cargo público estadual, salvo autorização expressa do Secretário de Saúde.",
+        "E": "A idade mínima exigida para a posse no Estatuto estadual é de 21 anos completos na data da nomeação."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Para cargo em comissão basta Atestado de Saúde Ocupacional (ASO) por médico com CRM.",
+        "B": "Correta. Literalidade exata do inciso VI do artigo de requisitos para a posse.",
+        "C": "Incorreta. Inverte a regra entre cargo efetivo e cargo em comissão.",
+        "D": "Incorreta. O parágrafo único dispõe que a deficiência física comprovadamente estacionária NÃO impede a caracterização de capacidade se não impedir o desempenho normal das funções.",
+        "E": "Incorreta. O inciso II exige ter completado 18 anos de idade."
+      },
+      "esquema": "Saúde na posse: Efetivo -> Órgão médico oficial do Estado | Comissão -> ASO por médico com CRM.",
+      "pegadinha_vunesp": "Inverter efetivo x comissão ou afirmar que deficiência estacionária impede automaticamente a posse.",
+      "macete": "Efetivo = Oficial (E-O); Comissão = ASO CRM; Idade = 18 anos.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_07",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "banca": "VUNESP",
+      "enunciado": "NÃO figura entre os requisitos literais exigidos pelo art. 47 da Lei Estadual nº 10.261/1968 para a posse em cargo público:",
+      "alternativas": {
+        "A": "ser brasileiro.",
+        "B": "ter completado 18 (dezoito) anos de idade.",
+        "C": "estar em dia com as obrigações militares e no gozo dos direitos políticos.",
+        "D": "ter boa conduta e possuir aptidão para o exercício do cargo.",
+        "E": "possuir residência fixa na comarca de lotação há, no mínimo, 2 (dois) anos."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Incorreta (é requisito previsto no inciso I).",
+        "B": "Incorreta (é requisito previsto no inciso II).",
+        "C": "Incorreta (são requisitos previstos nos incisos III e IV).",
+        "D": "Incorreta (são requisitos previstos nos incisos V e VII).",
+        "E": "Correta (não existe requisito de residência prévia de 2 anos para a posse)."
+      },
+      "esquema": "8 requisitos da posse: brasileiro, 18 anos, quitação militar, direitos políticos, boa conduta, boa saúde, aptidão, condições especiais do cargo.",
+      "pegadinha_vunesp": "Misturar o dever posterior de residir no local onde exerce o cargo (art. 241, VII) com requisito prévio temporal de posse.",
+      "macete": "Residir no local é DEVER depois da posse (241, VII), não requisito de 2 anos antes.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_08",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 241 da Lei Estadual nº 10.261/1968, em relação ao cumprimento de ordens superiores, é dever expresso do funcionário público:",
+      "alternativas": {
+        "A": "cumprir todas as ordens superiores indistintamente, sendo vedado representar contra elas sob pena de insubordinação.",
+        "B": "recusar verbalmente ordens que considere inconvenientes, ainda que legais, sem obrigação de formalizar representação.",
+        "C": "cumprir as ordens superiores, representando quando forem manifestamente ilegais.",
+        "D": "submeter previamente toda ordem superior à corregedoria antes de executá-la em campo.",
+        "E": "cumprir as ordens superiores apenas quando homologadas pelo juiz diretor do fórum."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há dever de representar quando manifestamente ilegais.",
+        "B": "Incorreta. Não há recusa por mera inconveniência; a exceção refere-se a manifesta ilegalidade com representação.",
+        "C": "Correta. Literalidade exata do inciso II do art. 241 da Lei nº 10.261/1968.",
+        "D": "Incorreta. Inexiste controle prévio obrigatório junto à corregedoria.",
+        "E": "Incorreta. Exigência inexistente no Estatuto."
+      },
+      "esquema": "Art. 241, II -> Cumprir ordens superiores -> EXCEÇÃO: representar quando MANIFESTAMENTE ILEGAIS.",
+      "pegadinha_vunesp": "Trocar 'manifestamente ilegais' por 'inconvenientes' ou suprimir a parte final da representação.",
+      "macete": "Ordem legal: cumpre. Manifestamente ilegal: representa!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_09",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o dever do funcionário de representar aos superiores sobre todas as irregularidades de que tiver conhecimento no exercício de suas funções (art. 241, inciso V e parágrafo único, da Lei nº 10.261/1968), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "O dever somente se considera cumprido se a representação for entregue pessoalmente ao superior hierárquico imediato em envelope lacrado.",
+        "B": "Será considerado cumprido esse dever quando o funcionário apresentar denúncia sobre a irregularidade diretamente à unidade de ouvidoria do órgão ou entidade a que esteja vinculado, ou a outro órgão da Administração com competência para apuração.",
+        "C": "A apresentação de denúncia à ouvidoria dispensa a representação somente se o denunciante se identificar em cartório com firma reconhecida.",
+        "D": "O funcionário não pode representar contra irregularidade praticada por superior hierárquico direto.",
+        "E": "O dever de representar restringe-se às irregularidades financeiras superiores a cem UFESPs."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O parágrafo único permite canal direto com a ouvidoria ou órgão apurador competente.",
+        "B": "Correta. Literalidade do parágrafo único do art. 241 (regra de proteção ao servidor denunciante).",
+        "C": "Incorreta. Não exige firma reconhecida em cartório.",
+        "D": "Incorreta. Justamente para proteger o servidor quando o superior está envolvido existe o canal da ouvidoria.",
+        "E": "Incorreta. Abrange todas as irregularidades de que tiver conhecimento no exercício."
+      },
+      "esquema": "Art. 241, V + Par. Único -> Dever de representar irregularidades -> Considera-se cumprido via OUVIDORIA ou órgão competente.",
+      "pegadinha_vunesp": "Afirmar que denúncia à ouvidoria não supre a representação ao superior hierárquico.",
+      "macete": "Irregularidade do chefe? Ouvidoria nele! (Art. 241, § único).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_10",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o art. 241, inciso XI, da Lei Estadual nº 10.261/1968, o funcionário deve atender prontamente, com preferência sobre qualquer outro serviço, às requisições de papéis, documentos, informações ou providências que lhe forem feitas pelas autoridades:",
+      "alternativas": {
+        "A": "exclusivamente policiais, para instauração de inquérito.",
+        "B": "exclusivamente fazendárias, para cobrança da dívida ativa.",
+        "C": "judiciárias ou administrativas, para defesa do Estado, em Juízo.",
+        "D": "legislativas, para instrução de comissões permanentes de ética.",
+        "E": "municipais e privadas, mediante pagamento prévio de emolumentos."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O dispositivo menciona autoridades judiciárias ou administrativas.",
+        "B": "Incorreta. Restringe indevidamente à autoridade fazendária.",
+        "C": "Correta. Literalidade exata do inciso XI do art. 241: 'pelas autoridades judiciárias ou administrativas, para defesa do Estado, em Juízo.'",
+        "D": "Incorreta. Não corresponde ao texto do inciso XI.",
+        "E": "Incorreta. Trata-se da defesa do Estado em Juízo, não de particulares mediante emolumentos."
+      },
+      "esquema": "Art. 241, XI -> Preferência sobre qualquer serviço -> Requisições de autoridades judiciárias ou administrativas -> Finalidade: defesa do Estado em Juízo.",
+      "pegadinha_vunesp": "Restringir apenas a autoridades judiciárias (excluindo as administrativas) ou alterar a finalidade para defesa pessoal.",
+      "macete": "Defesa do Estado em Juízo = Preferência Absoluta (Judiciárias + Administrativas).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_11",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Assinale a alternativa que contém apenas DEVERES do funcionário previstos expressamente no art. 241 da Lei Estadual nº 10.261/1968.",
+      "alternativas": {
+        "A": "Guardar sigilo sobre despachos, decisões ou providências; residir no local onde exerce o cargo ou onde autorizado; e zelar pela economia do material do Estado.",
+        "B": "Fazer contratos comerciais com o Governo em nome próprio; guardar sigilo sobre decisões; e ser assíduo e pontual.",
+        "C": "Tratar com urbanidade apenas os superiores hierárquicos; manter em ordem a declaração de família; e exercer comércio eventual na repartição.",
+        "D": "Manter espírito de solidariedade com os companheiros; residir obrigatoriamente no município limítrofe; e aceitar estipêndios de fornecedores.",
+        "E": "Aderir a greves corporativas; estar em dia com as leis e regulamentos; e desempenhar com zelo os trabalhos."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Incisos IV (sigilo), VII (residir no local ou onde autorizado) e IX (zelar pela economia do material).",
+        "B": "Incorreta. Fazer contratos comerciais com o Governo é proibição (art. 243, I).",
+        "C": "Incorreta. Urbanidade deve ser com 'as pessoas' (todos); exercer comércio na repartição é proibido (art. 242, VII).",
+        "D": "Incorreta. Receber estipêndios de fornecedores é proibido (art. 243, X); residência é no local onde exerce ou onde autorizado.",
+        "E": "Incorreta. Aderir a greve consta literalmente como proibição no texto do art. 243, VII."
+      },
+      "esquema": "Deveres (241): Sigilo (IV), Urbanidade às pessoas (VI), Residir no local/autorizado (VII), Declaração de família (VIII), Economia de material (IX), Traje (X), Solidariedade (XII), Vida pública/privada digna (XIV).",
+      "pegadinha_vunesp": "Trocar 'as pessoas' (urbanidade) por 'os superiores' ou misturar proibições dos arts. 242/243 entre os deveres.",
+      "macete": "Art. 241 é o checklist positivo (Zelo, Sigilo, Urbanidade, Economia, Família, Traje).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_12",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 242 da Lei Estadual nº 10.261/1968, ao funcionário público estadual é PROIBIDO:",
+      "alternativas": {
+        "A": "participar de cooperativa de crédito ou associação de classe como sócio ou dirigente.",
+        "B": "retirar, sem prévia permissão da autoridade competente, qualquer documento ou objeto existente na repartição.",
+        "C": "exercer a função de professor orientador de estágio em instituição de ensino pública.",
+        "D": "denunciar irregularidade diretamente à ouvidoria do órgão ao qual está vinculado.",
+        "E": "ser acionista ou quotista minoritário de sociedade anônima privada."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Cooperativas e associações de classe são expressamente permitidas pelo art. 243, parágrafo único.",
+        "B": "Correta. Literalidade do inciso II do art. 242.",
+        "C": "Incorreta. Permitido pelo art. 243-A.",
+        "D": "Incorreta. Permitido e equiparado a cumprimento de dever pelo art. 241, parágrafo único.",
+        "E": "Incorreta. Pode ser acionista, quotista ou comanditário (art. 243, VI)."
+      },
+      "esquema": "Art. 242 (Proibições cotidianas): II- retirar doc/objeto sem permissão; III- palestras/leituras no horário; IV- faltar s/ justificativa; V- interesse particular; VI- apreço/desapreço; VII- comércio/donativos; VIII- material público em serviço particular.",
+      "pegadinha_vunesp": "Omitir a expressão 'sem prévia permissão da autoridade competente' no inciso II.",
+      "macete": "Art. 242 = 'Bagunça na Repartição' (retirar coisa, ler/bater papo, faltar, comércio/vaquinha, puxar saco/desapreço, uso particular de material).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_13",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça aproveita o horário de expediente no Fórum para organizar uma lista de doações beneficentes entre colegas e vender produtos artesanais na sala dos oficiais, além de promover manifestações de desapreço contra a chefia no recinto. Diante do art. 242 da Lei nº 10.261/1968, quantas condutas proibidas distintas esse servidor praticou?",
+      "alternativas": {
+        "A": "Nenhuma, pois listas de donativos e manifestações de opinião são livres dentro da repartição.",
+        "B": "Apenas uma, pois a venda de artesanato é permitida se o valor for irrisório.",
+        "C": "Duas condutas proibidas, sendo lícita a lista de donativos por ter caráter beneficente.",
+        "D": "Três condutas proibidas: promover/subscrever listas de donativos dentro da repartição, exercer comércio entre companheiros de serviço e promover manifestações de apreço ou desapreço dentro da repartição.",
+        "E": "Apenas uma conduta proibida, relativa ao exercício do comércio, desde que haja lucro comprovado."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Todas as três são proibidas expressamente no art. 242.",
+        "B": "Incorreta. O inciso VII proíbe exercer comércio entre os companheiros de serviço sem ressalva de valor.",
+        "C": "Incorreta. O inciso VII também proíbe promover ou subscrever listas de donativos dentro da repartição.",
+        "D": "Correta. Incisos VI (apreço ou desapreço) e VII (comércio entre companheiros e listas de donativos dentro da repartição).",
+        "E": "Incorreta. Independe de apuração de lucro e atinge os dois incisos citados."
+      },
+      "esquema": "Art. 242, VI -> Manifestações de apreço OU desapreço | Art. 242, VII -> Comércio entre colegas + listas de donativos ('vaquinha').",
+      "pegadinha_vunesp": "Fazer parecer que 'apreço' (elogio/homenagem) ou 'lista de donativos beneficentes' seriam permitidos na repartição.",
+      "macete": "Na repartição não pode nem elogio (apreço) nem vaquinha (donativo) nem lojinha (comércio)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_14",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Conforme a letra do art. 243, inciso IX, da Lei Estadual nº 10.261/1968, é proibido ao funcionário constituir-se procurador de partes ou servir de intermediário perante qualquer repartição pública, EXCETO quando se tratar de interesse de:",
+      "alternativas": {
+        "A": "cônjuge ou parente até terceiro grau.",
+        "B": "cônjuge ou parente até segundo grau.",
+        "C": "exclusivamente descendentes menores de dezoito anos.",
+        "D": "qualquer pessoa assistida pela Defensoria Pública.",
+        "E": "colega de repartição vinculado ao mesmo cargo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A banca troca frequentemente 2º por 3º grau; o texto legal diz 'até segundo grau'.",
+        "B": "Correta. Literalidade do art. 243, IX: 'exceto quando se tratar de interesse de cônjuge ou parente até segundo grau.'",
+        "C": "Incorreta. Abrange cônjuge e parentes até 2º grau (ex.: pais, filhos, avós, netos, irmãos).",
+        "D": "Incorreta. Não há tal exceção no Estatuto.",
+        "E": "Incorreta. Colega de trabalho não figura na exceção."
+      },
+      "esquema": "Art. 243, IX -> Proibido ser procurador/intermediário em repartição pública -> SALVO interesse de: Cônjuge OU Parente até 2º grau.",
+      "pegadinha_vunesp": "Trocar 'segundo grau' por 'terceiro grau' ou exigir que o parente seja incapaz.",
+      "macete": "Despachante em repartição? NUNCA, salvo Cônjuge ou 2º Grau (pais, filhos, irmãos, avós, netos).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_15",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a participação societária de funcionário público estadual, de acordo com o art. 243, incisos II e VI e parágrafo único, da Lei Estadual nº 10.261/1968, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "É proibido ao funcionário ser acionista, quotista ou comanditário de qualquer sociedade comercial privada.",
+        "B": "É proibido ao funcionário participar da direção ou gerência de cooperativas e associações de classe.",
+        "C": "É proibido participar da gerência ou administração de empresas bancárias ou industriais, ou de sociedades comerciais com relações com o Governo, salvo podendo ser acionista, quotista ou comanditário, e permitida a participação em sociedades em que o Estado seja acionista, bem como na direção ou gerência de cooperativas e associações de classe.",
+        "D": "O funcionário pode gerenciar sociedade comercial fornecedora do Estado desde que o faça fora do horário normal de expediente.",
+        "E": "É permitida a gerência de instituições bancárias privadas se houver autorização prévia do Presidente da República."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O inciso VI ressalva expressamente: 'podendo, em qualquer caso, ser acionista, quotista ou comanditário'.",
+        "B": "Incorreta. O parágrafo único exclui expressamente da proibição a direção ou gerência de cooperativas e associações de classe.",
+        "C": "Correta. Combinação literal exata dos incisos II, VI e do parágrafo único do art. 243.",
+        "D": "Incorreta. O inciso II proíbe a gerência independentemente do horário.",
+        "E": "Incorreta. A autorização do Presidente da República refere-se ao inciso V (aceitar representação de Estado estrangeiro)."
+      },
+      "esquema": "PROIBIDO: gerência/administração de bancos, indústrias ou comerciais ligadas ao Governo | PERMITIDO: ser acionista/quotista/comanditário; dirigir cooperativas/associações de classe; sociedade com Estado acionista.",
+      "pegadinha_vunesp": "Dizer que é proibido ser acionista/quotista ou dirigir cooperativa/associação de classe.",
+      "macete": "Gerente de empresa: NÃO! Acionista/Quotista/Cooperativa/Associação: SIM!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_16",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 243, incisos III e V, da Lei Estadual nº 10.261/1968, analise as duas situações: I - requerer ou promover a concessão de privilégios ou garantias de juros; II - aceitar representação de Estado estrangeiro. Assinale a alternativa correta quanto às ressalvas legais literais.",
+      "alternativas": {
+        "A": "Na situação I, excetua-se o privilégio de invenção própria; na situação II, excetua-se com autorização do Presidente da República.",
+        "B": "Na situação I, excetua-se com autorização do Governador; na situação II, a proibição é absoluta sem exceção.",
+        "C": "Na situação I, excetua-se o privilégio de invenção de parente até 2º grau; na situação II, excetua-se com autorização do Senado Federal.",
+        "D": "Ambas as condutas admitem exceção mediante simples comunicação à ouvidoria do órgão estadual.",
+        "E": "Na situação I, não há exceção; na situação II, exige-se autorização do Governador do Estado de São Paulo."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade do inciso III ('exceto privilégio de invenção própria') e do inciso V ('sem autorização do Presidente da República').",
+        "B": "Incorreta. Inverte e inventa competência do Governador.",
+        "C": "Incorreta. Invenção deve ser 'própria' (não de parente), e Estado estrangeiro pede autorização do Presidente da República (não Senado neste texto).",
+        "D": "Incorreta. Ouvidoria se aplica ao art. 241, parágrafo único (denúncia de irregularidades).",
+        "E": "Incorreta. O inciso III prevê invenção própria e o inciso V cita Presidente da República."
+      },
+      "esquema": "Art. 243, III -> Privilégios: proibido, SALVO invenção própria | Art. 243, V -> Representar Estado estrangeiro: proibido SEM autorização do Presidente da República.",
+      "pegadinha_vunesp": "Trocar 'Presidente da República' por 'Governador do Estado' no inciso V.",
+      "macete": "Invenção é PRÓPRIA; Estrangeiro é com o PRESIDENTE.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_17",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Considerando estritamente a LITERALIDADE do texto do art. 243 da Lei Estadual nº 10.261/1968 (redação original de 1968), assinale a alternativa que lista condutas expressamente enumeradas como proibições no referido artigo (independentemente da recepção constitucional posterior).",
+      "alternativas": {
+        "A": "Praticar a usura; receber estipêndios de firmas fornecedoras; incitar greves ou a elas aderir; e fundar sindicato de funcionários ou deles fazer parte.",
+        "B": "Praticar a usura; participar de cooperativa de consumo; e trabalhar em instituição bancária sem remuneração.",
+        "C": "Aceitar função de professor orientador de estágio; praticar atos de sabotagem; e exercer comércio fora do horário de trabalho.",
+        "D": "Requerer privilégio de invenção própria; aderir a greve; e ser quotista de sociedade comercial.",
+        "E": "Receber remuneração de empresa fornecedora; atuar como procurador de cônjuge; e integrar associação de classe."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Constam literalmente no art. 243: inciso VII (incitar greves/aderir/sabotagem), VIII (usura), X (estipêndios de fornecedoras) e XII (fundar sindicato ou dele fazer parte) — atenção: sempre distinguir letra literal da lei de 1968 da CF/88 art. 37, VI e VII!",
+        "B": "Incorreta. Cooperativa é expressamente permitida pelo parágrafo único.",
+        "C": "Incorreta. Professor orientador de estágio é permitido pelo art. 243-A.",
+        "D": "Incorreta. Privilégio de invenção própria e ser quotista são ressalvas permitidas.",
+        "E": "Incorreta. Procurador de cônjuge e associação de classe são permitidos."
+      },
+      "esquema": "LETRA DA LEI 10.261/68 (Art. 243): VII- greve/sabotagem; VIII- usura; X- estipêndios; XII- sindicato. | ATENÇÃO CF/88 art. 37 VI e VII: garante livre associação sindical e direito de greve nos termos de lei específica!",
+      "pegadinha_vunesp": "Cobrar a literalidade do Estatuto (que ainda traz 'greve' e 'sindicato' no texto) e testar se o candidato conhece o texto literal x CF/88.",
+      "macete": "Se o enunciado pedir LITERALIDADE do art. 243 da L. 10.261/68: usura, greve e sindicato estão lá escritos!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_18",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243_A",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o art. 243-A da Lei Estadual nº 10.261/1968, o funcionário de órgão ou entidade concedente de estágio que atuar como professor orientador NÃO incide na proibição de exercer emprego ou função em instituição que tenha relação com o Governo, mas fica sujeito aos deveres específicos de:",
+      "alternativas": {
+        "A": "solicitar licença não remunerada integral e transferir sua lotação para outra Secretaria.",
+        "B": "comunicar ao superior hierárquico qualquer circunstância, suspeição ou fato impeditivo de sua participação em decisão administrativa e abster-se de atuar nos processos ou procedimentos em que houver interesse da instituição de ensino.",
+        "C": "repassar integralmente à Fazenda estadual eventual bolsa paga pela instituição de ensino.",
+        "D": "comunicar exclusivamente à ouvidoria estadual no prazo de 48 horas após a conclusão do estágio.",
+        "E": "vedar a assinatura de termos de compromisso de estágio em sua repartição por cinco anos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há exigência de licença nem de relotação.",
+        "B": "Correta. Literalidade exata dos itens 1 e 2 do parágrafo único do art. 243-A.",
+        "C": "Incorreta. Inexiste previsão de repasse de bolsa no dispositivo.",
+        "D": "Incorreta. A comunicação é ao superior hierárquico (item 1).",
+        "E": "Incorreta. Previsão estranha ao texto legal."
+      },
+      "esquema": "Art. 243-A -> Professor orientador de estágio (exceção ao 243, IV) -> Deveres: 1) Comunicar suspeição/impedimento ao superior; 2) Abster-se de atuar quando houver interesse da instituição de ensino.",
+      "pegadinha_vunesp": "Afirmar que o professor orientador pode decidir processos envolvendo a instituição de ensino desde que comunique depois.",
+      "macete": "Professor de estágio: Comunica suspeição + Abstem-se de atuar!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_19",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 243, inciso IV, da Lei Estadual nº 10.261/1968, é proibido ao funcionário exercer, mesmo fora das horas de trabalho, emprego ou função em empresas, estabelecimentos ou instituições que:",
+      "alternativas": {
+        "A": "tenham fins lucrativos, independentemente de qualquer relação com o Poder Público.",
+        "B": "tenham relações com o Governo, em matéria que se relacione com a finalidade da repartição ou serviço em que esteja lotado.",
+        "C": "prestem serviços educacionais sem vínculo contratual com o Estado.",
+        "D": "estejam sediadas fora do território do Estado de São Paulo.",
+        "E": "tenham mais de cinquenta empregados registrados no regime celetista."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A proibição exige relação com o Governo na matéria ligada à finalidade da repartição de lotação.",
+        "B": "Correta. Literalidade do art. 243, IV.",
+        "C": "Incorreta. Contraria o requisito de relação com o Governo e pertinência temática.",
+        "D": "Incorreta. O critério não é geográfico, mas de conflito com a finalidade da repartição.",
+        "E": "Incorreta. Não há critério de número de empregados."
+      },
+      "esquema": "Art. 243, IV -> Mesmo fora do expediente -> Proibido emprego/função em empresa com relação ao Governo + matéria ligada à finalidade da repartição.",
+      "pegadinha_vunesp": "Dizer 'desde que fora das horas de trabalho é permitido' — a lei proíbe MESMO fora das horas de trabalho!",
+      "macete": "Mesmo fora do expediente = Conflito de finalidade com a repartição é PROIBIDO.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_20",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a vida funcional e pessoal do servidor segundo o art. 241 da Lei Estadual nº 10.261/1968, é dever expresso:",
+      "alternativas": {
+        "A": "proceder na vida pública, exclusivamente, na forma que dignifique a função pública, sendo irrelevante a vida privada.",
+        "B": "proceder na vida pública e privada na forma que dignifique a função pública.",
+        "C": "informar mensalmente suas movimentações bancárias no assentamento individual.",
+        "D": "residir obrigatoriamente no mesmo bairro do prédio da repartição.",
+        "E": "comparecer de terno e gravata mesmo quando dispensado por regulamento de uniforme."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O inciso XIV abrange expressamente a vida pública E privada.",
+        "B": "Correta. Literalidade exata do inciso XIV do art. 241.",
+        "C": "Incorreta. No assentamento individual deve estar em ordem a declaração de família (inciso VIII).",
+        "D": "Incorreta. O dever é residir no local onde exerce o cargo ou onde autorizado (inciso VII).",
+        "E": "Incorreta. O inciso X determina apresentar-se convenientemente trajado ou com uniforme determinado, quando for o caso."
+      },
+      "esquema": "Art. 241, XIV -> Dignificar a função na vida PÚBLICA e PRIVADA | Art. 241, VIII -> Declaração de família em ordem.",
+      "pegadinha_vunesp": "Excluir 'vida privada' do inciso XIV ou trocar 'declaração de família' por 'declaração de bens' no art. 241, VIII.",
+      "macete": "Dignidade: Pública + Privada (241, XIV). Assentamento individual (241, VIII): Declaração de FAMÍLIA!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_01",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com a redação atual do art. 9º, caput, da Lei nº 8.429/1992 (dada pela Lei nº 14.230/2021), constitui ato de improbidade administrativa importando em enriquecimento ilícito:",
+      "alternativas": {
+        "A": "auferir, mediante ação culposa ou dolosa, vantagem patrimonial indevida em razão do exercício de cargo público.",
+        "B": "auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no art. 1º da lei.",
+        "C": "causar exclusivamente lesão ao erário por negligência administrativa grave, ainda que sem vantagem patrimonial própria.",
+        "D": "receber remuneração de magistério compatível em horário livre, desde que sem prévio registro em cartório.",
+        "E": "auferir vantagem patrimonial lícita decorrente de herança familiar durante o exercício do mandato."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A Lei 14.230/2021 passou a exigir expressamente a prática de ato DOLOSO (excluiu a modalidade culposa).",
+        "B": "Correta. Literalidade exata do art. 9º, caput, da Lei nº 8.429/1992.",
+        "C": "Incorreta. Negligência não configura improbidade e lesão ao erário sem vantagem própria não é art. 9º.",
+        "D": "Incorreta. Não configura vantagem patrimonial indevida ilícita.",
+        "E": "Incorreta. Vantagem lícita por herança não caracteriza enriquecimento ilícito funcional."
+      },
+      "esquema": "Art. 9º LIA (pós-Lei 14.230/21) -> Enriquecimento Ilícito -> Exige ATO DOLOSO + vantagem patrimonial indevida em razão do cargo/função.",
+      "pegadinha_vunesp": "Inserir 'ato culposo' ou 'dolo ou culpa' na definição do art. 9º — após a Lei 14.230/2021, improbidade exige DOLO.",
+      "macete": "Improbidade pós-14.230 = SEM CULPA, SÓ DOLO! Art. 9º = Botou no bolso (vantagem patrimonial indevida).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_02",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Segundo o art. 9º, inciso II e III, da Lei nº 8.429/1992, configura ato de improbidade administrativa que importa enriquecimento ilícito perceber vantagem econômica, direta ou indireta, para facilitar:",
+      "alternativas": {
+        "A": "a aquisição, permuta ou locação de bem pelo ente estatal por preço inferior ao valor de mercado, ou a alienação por preço superior ao de mercado.",
+        "B": "a aquisição, permuta ou locação de bem móvel ou imóvel, ou contratação de serviços pelo ente estatal por preço superior ao valor de mercado; e a alienação, permuta, locação de bem público ou fornecimento de serviço por preço inferior ao valor de mercado.",
+        "C": "apenas a alienação de bens imóveis públicos por preço inferior ao mercado, não se aplicando a bens móveis nem a serviços.",
+        "D": "a contratação de serviços pelo Estado por preço igual ao de mercado, ainda que sem recebimento de vantagem econômica.",
+        "E": "somente a permuta de bens imóveis urbanos, excluídos os bens móveis e as locações."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inverteu 'superior' e 'inferior'!",
+        "B": "Correta. Inciso II: Estado paga caro (preço superior) na aquisição/locação/serviço; Inciso III: Estado vende barato (preço inferior) na alienação/locação/serviço.",
+        "C": "Incorreta. Abrange bens móveis, imóveis e serviços.",
+        "D": "Incorreta. O art. 9º exige auferir vantagem patrimonial indevida (e preço superfaturado/subfaturado).",
+        "E": "Incorreta. Aplica-se a móveis, imóveis, locações e serviços."
+      },
+      "esquema": "Art. 9º, II (Estado COMPRA/CONTRATA) -> Preço SUPERIOR ao de mercado | Art. 9º, III (Estado VENDE/FORNECE) -> Preço INFERIOR ao de mercado.",
+      "pegadinha_vunesp": "Inverter 'superior' com 'inferior' entre compra e venda do poder público.",
+      "macete": "Estado compra CARO (superior); Estado vende BARATO (inferior) -> Agente ganha propina = Art. 9º, II e III!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_03",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça determina que dois servidores públicos estaduais e um estagiário terceirizado contratado pelo Tribunal façam a pintura e reforma de sua residência particular durante o expediente, utilizando também veículo oficial da comarca para o transporte de materiais. Conforme o art. 9º, inciso IV, da Lei nº 8.429/1992, essa conduta:",
+      "alternativas": {
+        "A": "constitui apenas falta disciplinar leve, pois o art. 9º, IV, aplica-se somente a imóveis públicos.",
+        "B": "constitui ato de improbidade administrativa importando em enriquecimento ilícito (art. 9º, IV), por utilizar, em obra ou serviço particular, bem móvel do ente público, bem como o trabalho de servidores, empregados ou terceiros contratados.",
+        "C": "não configura improbidade quanto ao terceirizado, pois a lei abrange apenas servidores efetivos.",
+        "D": "configura improbidade somente se o veículo oficial for utilizado por mais de trinta dias consecutivos.",
+        "E": "configura exclusivamente infração de trânsito e abuso de autoridade."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 9º, IV, trata expressamente de 'qualquer bem móvel' e trabalho em obra ou serviço particular.",
+        "B": "Correta. Literalidade do art. 9º, inciso IV (redação da Lei nº 14.230/2021).",
+        "C": "Incorreta. A norma cita expressamente 'servidores, de empregados ou de terceiros contratados por essas entidades'.",
+        "D": "Incorreta. Não há requisito temporal mínimo.",
+        "E": "Incorreta. É hipótese clássica de enriquecimento ilícito do art. 9º, IV."
+      },
+      "esquema": "Art. 9º, IV -> Obra/serviço PARTICULAR usando: qualquer bem MÓVEL + trabalho de servidores, empregados ou terceiros contratados.",
+      "pegadinha_vunesp": "Dizer que o art. 9º, IV exige uso de 'bem imóvel' ou que exclui terceirizados contratados.",
+      "macete": "Obra particular + carro oficial + mão de obra pública/terceirizada = Art. 9º, IV (Enriquecimento Ilícito).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_04",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a aquisição de bens desproporcional à renda do agente público prevista no art. 9º, inciso VII, da Lei nº 8.429/1992 (com a redação da Lei nº 14.230/2021), assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Há presunção absoluta de enriquecimento ilícito, vedada ao agente a prova da licitude da origem dos recursos.",
+        "B": "Abrange apenas imóveis urbanos adquiridos em nome próprio, não alcançando bens móveis nem aquisições para outrem.",
+        "C": "Configura enriquecimento ilícito adquirir, para si ou para outrem, no exercício do cargo e em razão dele, bens decorrentes dos atos descritos no caput cujo valor seja desproporcional à evolução patrimonial ou à renda, assegurada a demonstração pelo agente da licitude da origem dessa evolução.",
+        "D": "Basta a variação patrimonial positiva em ano eleitoral, ainda que totalmente incompatível com o exercício funcional.",
+        "E": "O inciso VII foi integralmente revogado pela Lei nº 14.230/2021."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. A Lei 14.230/2021 assegurou expressamente ao agente a demonstração da licitude da origem dessa evolução.",
+        "B": "Incorreta. Refere-se a 'bens de qualquer natureza', 'para si ou para outrem'.",
+        "C": "Correta. Literalidade do art. 9º, inciso VII, após a reforma de 2021.",
+        "D": "Incorreta. Exige nexo ('em razão deles, decorrentes dos atos descritos no caput').",
+        "E": "Incorreta. O inciso VII não foi revogado; foi alterado para exigir nexo e assegurar prova da licitude."
+      },
+      "esquema": "Art. 9º, VII -> Bens desproporcionais (para si ou outrem) + decorrentes dos atos dolosos do caput -> Assegurada prova da licitude da origem.",
+      "pegadinha_vunesp": "Afirmar que não se admite prova da origem lícita ou que basta a desproporção isolada sem vínculo com os atos do caput.",
+      "macete": "Evolução patrimonial desproporcional (9º, VII) = admite defesa da origem lícita!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_05",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 9º, inciso V e VIII, da Lei nº 8.429/1992, configura ato de improbidade administrativa importando em enriquecimento ilícito:",
+      "alternativas": {
+        "A": "aceitar emprego, comissão ou exercer consultoria para pessoa física ou jurídica sem interesse atingível pela função pública, após a aposentadoria.",
+        "B": "receber vantagem econômica para tolerar a exploração ou prática de jogos de azar, lenocínio, narcotráfico, contrabando, usura ou qualquer outra atividade ilícita, ou aceitar promessa de tal vantagem; bem como aceitar emprego, comissão ou consultoria para pessoa física ou jurídica com interesse suscetível de ser atingido ou amparado por ação ou omissão funcional, durante a atividade.",
+        "C": "apenas receber efetivamente dinheiro em espécie, não se configurando se houve mera aceitação de promessa de vantagem futura.",
+        "D": "prestar consultoria gratuita a entidade filantrópica em final de semana, mesmo sem interesse atingido pelo cargo.",
+        "E": "aceitar emprego privado dois anos após a exoneração definitiva do cargo público."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O inciso VIII exige pessoa com interesse suscetível de ser atingido/amparado E 'durante a atividade'.",
+        "B": "Correta. Literalidade combinada dos incisos V e VIII do art. 9º da Lei nº 8.429/1992.",
+        "C": "Incorreta. O inciso V inclui expressamente 'ou aceitar promessa de tal vantagem'.",
+        "D": "Incorreta. Não há vantagem econômica nem interesse atingível.",
+        "E": "Incorreta. O inciso VIII exige que seja 'durante a atividade'."
+      },
+      "esquema": "Art. 9º, V: Vantagem ou PROMESSA para tolerar ilícitos | Art. 9º, VIII: Consultoria/emprego para interessado DURANTE a atividade.",
+      "pegadinha_vunesp": "Omitir 'ou aceitar promessa' no inciso V ou trocar 'durante a atividade' por 'após a aposentadoria' no inciso VIII.",
+      "macete": "Inciso V pune até a PROMESSA; Inciso VIII vale DURANTE a atividade.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_06",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça aceita vantagem econômica de um executado para deixar de cumprir mandado de penhora e certificar falsamente que o devedor não foi encontrado, omitindo ato de ofício a que estava obrigado. Segundo o art. 9º da Lei nº 8.429/1992, essa conduta amolda-se literalmente ao:",
+      "alternativas": {
+        "A": "inciso I somente se o valor superar dez salários mínimos.",
+        "B": "inciso X: receber vantagem econômica de qualquer natureza, direta ou indiretamente, para omitir ato de ofício, providência ou declaração a que esteja obrigado.",
+        "C": "inciso IX: intermediar a liberação de verba pública orçamentária.",
+        "D": "inciso VI: declaração falsa sobre peso ou medida de mercadorias em obras públicas.",
+        "E": "não se enquadra no art. 9º porque houve omissão e não ação comissiva de recebimento."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não existe piso mínimo de dez salários mínimos.",
+        "B": "Correta. Literalidade exata do art. 9º, inciso X.",
+        "C": "Incorreta. Inciso IX trata de intermediação de liberação/aplicação de verba pública.",
+        "D": "Incorreta. Inciso VI trata de dados técnicos de obras públicas ou quantidade/peso/qualidade de mercadorias.",
+        "E": "Incorreta. Receber vantagem para omitir ato de ofício está expressamente no inciso X."
+      },
+      "esquema": "Art. 9º, X -> Receber vantagem econômica (direta ou indireta) -> Para OMITIR ato de ofício, providência ou declaração obrigatória.",
+      "pegadinha_vunesp": "Confundir o inciso X (omitir ato de ofício/declaração obrigatória) com o inciso VI (declaração falsa sobre obra/mercadoria).",
+      "macete": "Omitir ato de ofício ou certidão por propina = Art. 9º, X (X de Xô cumprimento!).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_07",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_13",
+      "banca": "VUNESP",
+      "enunciado": "Conforme a redação vigente do art. 13, caput e § 2º, da Lei nº 8.429/1992 (alterada pela Lei nº 14.230/2021), a posse e o exercício de agente público ficam condicionados à apresentação de:",
+      "alternativas": {
+        "A": "certidão de registro imobiliário de todos os parentes até terceiro grau, renovada bienalmente.",
+        "B": "declaração de imposto de renda e proventos de qualquer natureza, que tenha sido apresentada à Secretaria Especial da Receita Federal do Brasil, atualizada anualmente e na data em que deixar o cargo, mandato, emprego ou função.",
+        "C": "lista particular de bens elaborada em cartório, dispensando a entrega da declaração entregue à Receita Federal.",
+        "D": "declaração de imposto de renda apresentada apenas uma única vez na posse, sendo vedada a exigência de atualização anual.",
+        "E": "balanço patrimonial assinado por contador independente somente ao final do mandato eletivo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não abrange bens de parentes até 3º grau nem periodicidade bienal.",
+        "B": "Correta. Literalidade do art. 13, caput e § 2º, após a Lei nº 14.230/2021 (unificou na DIRPF enviada à Receita Federal).",
+        "C": "Incorreta. A antiga opção de declaração privada substitutiva (§ 4º) foi revogada pela Lei nº 14.230/2021.",
+        "D": "Incorreta. O § 2º exige atualização anual e na saída do cargo/mandato/função.",
+        "E": "Incorreta. Aplica-se a todo agente público na posse, anualmente e na saída."
+      },
+      "esquema": "Art. 13 LIA (pós-14.230/21): Posse e exercício -> Declaração de IR entregue à Receita Federal | Atualização: ANUAL + na SAÍDA.",
+      "pegadinha_vunesp": "Cobrar o texto revogado dos §§ 1º e 4º (lista própria de bens ou inclusão de bens do cônjuge em formulário separado).",
+      "macete": "Art. 13 = IR da Receita Federal na posse, todo ano e na saída!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_08",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_13",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 13, § 3º, da Lei nº 8.429/1992, o agente público que se recusar a prestar a declaração dos bens (declaração de imposto de renda) dentro do prazo determinado ou que prestar declaração falsa será apenado, sem prejuízo de outras sanções cabíveis, com a pena de:",
+      "alternativas": {
+        "A": "repreensão escrita.",
+        "B": "suspensão de 15 a 30 dias.",
+        "C": "multa simples de dez por cento dos vencimentos.",
+        "D": "demissão.",
+        "E": "disponibilidade compulsória com proventos proporcionais."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não é repreensão.",
+        "B": "Incorreta. Não é suspensão (muito usada como distrator pela VUNESP).",
+        "C": "Incorreta. A penalidade expressa no § 3º é demissão.",
+        "D": "Correta. Literalidade exata do art. 13, § 3º, da Lei nº 8.429/1992.",
+        "E": "Incorreta. Disponibilidade não é sanção prevista neste dispositivo."
+      },
+      "esquema": "Art. 13, § 3º -> Recusa no prazo OU Declaração falsa de IR -> Pena: DEMISSÃO (sem prejuízo de outras sanções).",
+      "pegadinha_vunesp": "Trocar 'demissão' por 'suspensão até entrega da declaração' ou 'multa civil'.",
+      "macete": "Sonegou ou falsificou IR na repartição? DEMISSÃO na hora (13, § 3º)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_09",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Consoante o art. 9º, incisos I, XI e XII, da Lei nº 8.429/1992, configura enriquecimento ilícito:",
+      "alternativas": {
+        "A": "apenas incorporar bens públicos ao patrimônio particular, não abrangendo o mero uso temporário em proveito próprio.",
+        "B": "receber comissão, percentagem, gratificação ou presente de quem tenha interesse atingível pelo cargo; incorporar ao seu patrimônio bens, rendas, verbas ou valores do acervo patrimonial público; e usar, em proveito próprio, esses mesmos bens, rendas, verbas ou valores.",
+        "C": "receber presente de baixo valor econômico, ainda que de pessoa interessada no resultado de diligência judicial.",
+        "D": "usar verba pública apenas se houver comprovação de prejuízo definitivo irreversível.",
+        "E": "receber gratificação prevista em lei estadual para deslocamento de diligência oficial."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O inciso XII pune também 'usar, em proveito próprio'.",
+        "B": "Correta. Síntese literal exata dos incisos I, XI e XII do art. 9º.",
+        "C": "Incorreta. O inciso I abrange dinheiro, bem móvel/imóvel ou qualquer outra vantagem econômica a título de presente de quem tenha interesse.",
+        "D": "Incorreta. Usar em proveito próprio já consuma o tipo do inciso XII.",
+        "E": "Incorreta. Verba prevista em lei não é vantagem indevida."
+      },
+      "esquema": "Art. 9º: Inc. I (presente/comissão de interessado) | Inc. XI (incorporar bens/verbas) | Inc. XII (usar em proveito próprio).",
+      "pegadinha_vunesp": "Dizer que 'usar' sem transferir a propriedade (incorporar) não configura o art. 9º.",
+      "macete": "I = Presente/Comissão | XI = Incorporar | XII = Usar.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_21",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Consoante os incisos I, III, IV e VI do art. 241 da Lei Estadual nº 10.261/1968, constituem deveres do funcionário público:",
+      "alternativas": {
+        "A": "ser assíduo e pontual; desempenhar com zelo e presteza os trabalhos de que for incumbido; guardar sigilo sobre os assuntos da repartição e sobre despachos, decisões ou providências; e tratar com urbanidade as pessoas.",
+        "B": "ser assíduo apenas nos dias de plantão; divulgar despachos administrativos internos à imprensa; e tratar com urbanidade exclusivamente as partes com advogado.",
+        "C": "desempenhar suas funções com lentidão cautelosa e guardar sigilo somente sobre processos secretos.",
+        "D": "tratar com urbanidade apenas autoridades judiciárias e membros do Ministério Público.",
+        "E": "guardar sigilo somente após a aposentadoria, mantendo livre acesso público durante a atividade."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Reproduz literalmente os incisos I, III, IV e VI do art. 241.",
+        "B": "Incorreta. Fere o sigilo e restringe indevidamente a urbanidade.",
+        "C": "Incorreta. Exige zelo e presteza; sigilo abrange assuntos da repartição, despachos, decisões e providências.",
+        "D": "Incorreta. O inciso VI (com redação atual) determina tratar com urbanidade 'as pessoas'.",
+        "E": "Incorreta. O dever de sigilo vige imediatamente na atividade funcional."
+      },
+      "esquema": "Art. 241: I (assíduo e pontual) | III (zelo e presteza) | IV (sigilo sobre assuntos/despachos/decisões/providências) | VI (urbanidade com as pessoas).",
+      "pegadinha_vunesp": "Trocar 'as pessoas' por 'as partes e colegas' ou restringir sigilo a processos sob segredo de justiça.",
+      "macete": "Zelo + Presteza + Sigilo + Urbanidade às PESSOAS.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_22",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "banca": "VUNESP",
+      "enunciado": "Um servidor público estadual utiliza a impressora e o papel oficial da unidade cartorária para imprimir cinquenta cópias da apostila particular de sua filha estudante, e, durante o expediente, passa duas horas lendo romance literário sem relação com o serviço. Nos termos do art. 242 da Lei nº 10.261/1968, ele infringiu as proibições de:",
+      "alternativas": {
+        "A": "apenas faltar ao serviço sem causa justificada.",
+        "B": "retirar documento sem permissão e praticar usura.",
+        "C": "empregar material do serviço público em serviço particular (inciso VIII) e entreter-se, durante as horas de trabalho, em palestras, leituras ou outras atividades estranhas ao serviço (inciso III).",
+        "D": "valer-se da qualidade de funcionário e fazer contratos com o Governo.",
+        "E": "nenhuma, pois o custo das cópias foi inferior a um por cento do salário."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ele compareceu ao serviço, não faltou.",
+        "B": "Incorreta. Não houve usura nem retirada de documento oficial.",
+        "C": "Correta. Inciso III (palestras, leituras ou atividades estranhas durante o trabalho) e Inciso VIII (empregar material do serviço público em serviço particular).",
+        "D": "Incorreta. Não houve contrato com o Governo.",
+        "E": "Incorreta. O art. 242 não prevê princípio da insignificância para uso particular de material."
+      },
+      "esquema": "Art. 242, III -> Palestras, leituras, atividades estranhas NO HORÁRIO | Art. 242, VIII -> Material público em serviço particular.",
+      "pegadinha_vunesp": "Classificar condutas cotidianas do art. 242 como condutas graves do art. 243 ou isentar pelo valor ínfimo.",
+      "macete": "Leitura/papo no trabalho (III) e xerox particular (VIII) = Art. 242!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_23",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Consoante o art. 243, incisos I e X, da Lei Estadual nº 10.261/1968, é proibido ao funcionário:",
+      "alternativas": {
+        "A": "fazer contratos de natureza comercial e industrial com o Governo, salvo como representante de outrem; e receber estipêndios de firmas fornecedoras somente no exterior.",
+        "B": "fazer contratos de natureza comercial e industrial com o Governo, por si ou como representante de outrem; e receber estipêndios de firmas fornecedoras ou de entidades fiscalizadas, no País ou no estrangeiro, mesmo em missão referente à compra de material ou fiscalização de qualquer natureza.",
+        "C": "celebrar contrato civil de locação residencial com particular; e receber diárias oficiais pagas pelo Tribunal.",
+        "D": "representar sociedade beneficente sem contratos com o Estado.",
+        "E": "receber estipêndios de entidades fiscalizadas quando autorizado pelo superior imediato."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. É proibido também como representante de outrem, e tanto no País quanto no estrangeiro.",
+        "B": "Correta. Literalidade dos incisos I e X do art. 243.",
+        "C": "Incorreta. Locação privada entre particulares e diárias legais não são proibidas.",
+        "D": "Incorreta. Associação sem contratos estatais e sem conflito não incide no inciso I.",
+        "E": "Incorreta. O inciso X não admite autorização do superior para receber de fiscalizada/fornecedora."
+      },
+      "esquema": "Art. 243, I -> Contratos comerciais/industriais com o Governo (por si OU representante) | Art. 243, X -> Estipêndios de fornecedoras/fiscalizadas (País OU exterior, mesmo em missão).",
+      "pegadinha_vunesp": "Excluir a expressão 'ou como representante de outrem' ou permitir recebimento de estipêndio em missão no exterior.",
+      "macete": "Contrato com Governo (nem por si nem por procuração) + Estipêndio de fornecedor (nem aqui nem fora).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_24",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o art. 243, inciso XI, da Lei Estadual nº 10.261/1968, é vedado ao funcionário público estadual:",
+      "alternativas": {
+        "A": "utilizar o seu cargo funcional exclusivamente para cobrar taxas previstas em lei.",
+        "B": "valer-se de sua qualidade de funcionário para desempenhar atividade estranha às funções ou para lograr, direta ou indiretamente, qualquer proveito.",
+        "C": "apresentar sua carteira funcional ao porteiro de condomínio fechado durante o cumprimento de mandado de citação.",
+        "D": "cooperar e manter espírito de solidariedade com os companheiros de trabalho.",
+        "E": "atuar como professor orientador de estagiários na repartição."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Cobrar custas/taxas previstas em lei é dever funcional.",
+        "B": "Correta. Literalidade exata do inciso XI do art. 243 ('carteirada' ou uso da função para proveito ou atividade estranha).",
+        "C": "Incorreta. Identificar-se em diligência oficial é dever funcional.",
+        "D": "Incorreta. Solidariedade é dever expresso no art. 241, XII.",
+        "E": "Incorreta. Permitido pelo art. 243-A."
+      },
+      "esquema": "Art. 243, XI -> 'Carteirada' -> Valer-se da qualidade de funcionário para atividade estranha OU lograr proveito (direto ou indireto).",
+      "pegadinha_vunesp": "Restringir a proibição apenas ao proveito econômico direto, omitindo 'indiretamente' e 'atividade estranha'.",
+      "macete": "Art. 243, XI = PROIBIDA A CARTEIRADA (direta ou indireta).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_25",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "banca": "VUNESP",
+      "enunciado": "Um candidato aprovado em concurso público para cargo efetivo de Oficial de Justiça apresenta deficiência física comprovadamente estacionária, compatível com o desempenho normal das atribuições do cargo. Nos termos do art. 47, parágrafo único, da Lei Estadual nº 10.261/1968, essa condição:",
+      "alternativas": {
+        "A": "impede a posse até que sobrevenha laudo médico federal de reversão completa.",
+        "B": "não será considerada impedimento para a caracterização da capacidade psíquica e somática exigida para a posse.",
+        "C": "obriga o candidato a tomar posse em caráter estritamente em comissão pelo prazo de dois anos.",
+        "D": "dispensa o requisito da idade mínima de 18 anos e da boa conduta.",
+        "E": "impede o provimento efetivo caso a perícia seja feita por órgão médico oficial do Estado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não impede a posse quando compatível com o desempenho normal.",
+        "B": "Correta. Literalidade do parágrafo único do art. 47.",
+        "C": "Incorreta. Toma posse normalmente no cargo efetivo para o qual foi aprovado.",
+        "D": "Incorreta. Os demais requisitos dos incisos I a V, VII e VIII permanecem exigíveis.",
+        "E": "Incorreta. Para cargo efetivo a inspeção é feita justamente por órgão médico oficial do Estado (inciso VI)."
+      },
+      "esquema": "Art. 47, Par. único -> Deficiência física estacionária + não impede desempenho normal das funções -> NÃO impede capacidade psíquica e somática!",
+      "pegadinha_vunesp": "Omitir a palavra 'estacionária' ou dizer que deficiência física afasta a capacidade somática automaticamente.",
+      "macete": "Deficiência ESTACIONÁRIA compatível = POSSE GARANTIDA (art. 47, § único).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_26",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os deveres de pontualidade, aparência no serviço e atualização normativa previstos no art. 241 da Lei Estadual nº 10.261/1968, é dever do funcionário:",
+      "alternativas": {
+        "A": "estar em dia com as leis, regulamentos, regimentos, instruções e ordens de serviço que digam respeito às suas funções; e apresentar-se convenientemente trajado em serviço ou com uniforme determinado, quando for o caso.",
+        "B": "conhecer exclusivamente a Constituição Estadual, dispensada a leitura de instruções e ordens de serviço internas.",
+        "C": "comparecer em serviço apenas nos dias de plantão judiciário, sem sujeição a ponto.",
+        "D": "trajar uniforme padrão mesmo quando não houver determinação normativa para o cargo.",
+        "E": "providenciar sua declaração de família apenas por ocasião da aposentadoria."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Literalidade dos incisos X e XIII do art. 241.",
+        "B": "Incorreta. O inciso XIII inclui leis, regulamentos, regimentos, instruções e ordens de serviço.",
+        "C": "Incorreta. O inciso I exige assiduidade e pontualidade.",
+        "D": "Incorreta. O inciso X diz 'convenientemente trajado em serviço ou com uniforme determinado, quando for o caso'.",
+        "E": "Incorreta. O inciso VIII exige que esteja 'sempre em ordem, no assentamento individual'."
+      },
+      "esquema": "Art. 241: X (traje conveniente ou uniforme determinado) | XIII (em dia com leis, regulamentos, regimentos, instruções e ordens de serviço).",
+      "pegadinha_vunesp": "Excluir 'instruções e ordens de serviço' do dever de atualização funcional do inciso XIII.",
+      "macete": "Traje conveniente (X) + Em dia com normas e ordens de serviço (XIII).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_27",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "banca": "VUNESP",
+      "enunciado": "Nos termos do art. 242 da Lei Estadual nº 10.261/1968, NÃO configura proibição prevista expressamente nesse artigo:",
+      "alternativas": {
+        "A": "deixar de comparecer ao serviço sem causa justificada.",
+        "B": "tratar de interesses particulares na repartição.",
+        "C": "promover ou subscrever listas de donativos dentro da repartição.",
+        "D": "retirar documento da repartição, ainda que com prévia permissão da autoridade competente.",
+        "E": "empregar material do serviço público em serviço particular."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta (é proibição do inciso IV).",
+        "B": "Incorreta (é proibição do inciso V).",
+        "C": "Incorreta (é proibição do inciso VII).",
+        "D": "Correta (NÃO é proibido se houver PRÉVIA PERMISSÃO da autoridade competente — o inciso II proíbe retirar 'sem prévia permissão').",
+        "E": "Incorreta (é proibição do inciso VIII)."
+      },
+      "esquema": "Art. 242, II -> Proibido retirar documento/objeto SEM prévia permissão -> COM prévia permissão é PERMITIDO.",
+      "pegadinha_vunesp": "Trocar 'sem prévia permissão' por 'ainda que com prévia permissão' ou 'salvo autorização posterior'.",
+      "macete": "Com autorização PRÉVIA da autoridade competente, pode retirar!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_28",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243_A",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça lotado no TJSP atua fora do expediente como professor orientador em universidade privada que mantém convênio de estágio com o Tribunal. De acordo com o art. 243-A da Lei nº 10.261/1968, diante de procedimento administrativo no seu órgão em que a referida universidade possua interesse direto, esse servidor:",
+      "alternativas": {
+        "A": "pode atuar normalmente, pois o caput do art. 243-A afastou qualquer impedimento ético ou funcional.",
+        "B": "deve comunicar a circunstância, suspeição ou fato impeditivo ao superior hierárquico e abster-se de atuar no processo ou procedimento.",
+        "C": "deve ser demitido de ofício por acumulação ilícita prevista no art. 243, IV.",
+        "D": "pode decidir o procedimento desde que profira parecer favorável à Fazenda Estadual.",
+        "E": "deve comunicar apenas à instituição de ensino para que esta indique outro servidor."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Embora não incida na proibição do art. 243, IV, fica sujeito aos deveres dos itens 1 e 2 do parágrafo único do art. 243-A.",
+        "B": "Correta. Literalidade do art. 243-A, parágrafo único, itens 1 e 2.",
+        "C": "Incorreta. O caput afasta expressamente a aplicação do art. 243, IV ao professor orientador de estágio.",
+        "D": "Incorreta. Há dever explícito de abster-se de atuar.",
+        "E": "Incorreta. A comunicação deve ser feita ao superior hierárquico."
+      },
+      "esquema": "Art. 243-A: Caput libera professor orientador de estágio -> Par. Único obriga: 1) Comunicar ao superior; 2) Abster-se quando houver interesse da instituição.",
+      "pegadinha_vunesp": "Afirmar que ou o professor está proibido de orientar (errado) ou que pode atuar em processos da sua instituição (errado).",
+      "macete": "Pode orientar estágio, mas se tiver processo da faculdade na mesa: COMUNICA + ABSTÉM-SE!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_10",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 9º, inciso VI, da Lei nº 8.429/1992 (redação dada pela Lei nº 14.230/2021), configura enriquecimento ilícito receber vantagem econômica de qualquer natureza, direta ou indireta, para:",
+      "alternativas": {
+        "A": "emitir certidão verdadeira sobre o paradeiro de bem penhorado.",
+        "B": "fazer declaração falsa sobre qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, qualidade ou característica de mercadorias ou bens fornecidos às entidades públicas referidas no art. 1º.",
+        "C": "elaborar parecer jurídico divergente da jurisprudência dominante, ainda que sem vantagem econômica.",
+        "D": "realizar laudo técnico verdadeiro após o prazo estipulado por força maior.",
+        "E": "reavaliar imóvel penhorado por valor superior ao da primeira avaliação, mediante decisão judicial fundamentada."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Declaração verdadeira não caracteriza o inciso VI.",
+        "B": "Correta. Literalidade exata do art. 9º, inciso VI, atualizado pela Lei nº 14.230/2021.",
+        "C": "Incorreta. Divergência jurídica sem vantagem econômica dolosa não configura improbidade.",
+        "D": "Incorreta. Laudo verdadeiro sem vantagem indevida não constitui o tipo.",
+        "E": "Incorreta. Reavaliação judicial fundamentada é ato regular."
+      },
+      "esquema": "Art. 9º, VI -> Vantagem econômica para fazer DECLARAÇÃO FALSA sobre: dado técnico (obra/serviço) OU quantidade/peso/medida/qualidade/característica de bens fornecidos.",
+      "pegadinha_vunesp": "Limitar o inciso VI apenas a 'obras públicas', omitindo 'qualquer outro serviço' e 'mercadorias ou bens fornecidos'.",
+      "macete": "Propina para fraudar medição, peso ou dado técnico de obra/serviço/compra = Art. 9º, VI.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_11",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a intermediação de verbas públicas prevista no art. 9º, inciso IX, da Lei nº 8.429/1992, configura improbidade administrativa importando em enriquecimento ilícito:",
+      "alternativas": {
+        "A": "autorizar pagamento contratual regular de fornecedor após liquidação da despesa, sem recebimento de vantagem.",
+        "B": "perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza.",
+        "C": "encaminhar ofício orçamentário dentro do fluxo regular do tribunal, mediante gratificação legal de função.",
+        "D": "somente desviar verba federal, não alcançando verbas estaduais ou municipais.",
+        "E": "receber vantagem econômica apenas se a verba pública não vier a ser liberada."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ato regular sem vantagem ilícita não é improbidade.",
+        "B": "Correta. Literalidade exata do art. 9º, inciso IX.",
+        "C": "Incorreta. Gratificação legal por função regular não é vantagem patrimonial indevida.",
+        "D": "Incorreta. Refere-se a 'verba pública de qualquer natureza' nas entidades do art. 1º.",
+        "E": "Incorreta. A percepção da vantagem para intermediar a liberação/aplicação já se amolda ao inciso IX."
+      },
+      "esquema": "Art. 9º, IX -> Perceber vantagem econômica para INTERMEDIAR liberação ou aplicação de verba pública de qualquer natureza.",
+      "pegadinha_vunesp": "Restringir a verbas de convênio federal ou exigir desvio material efetivo da verba para consumar o art. 9º, IX.",
+      "macete": "'Pedágio' para liberar/aplicar verba pública = Art. 9º, IX.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_29",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_14_A",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o concurso público disciplinado na Lei Estadual nº 10.261/1968, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "A nomeação para cargo de provimento em comissão deve ser sempre precedida de concurso de provas e títulos.",
+        "B": "A nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
+        "C": "Em concursos de provas e títulos, os títulos podem valer até 100 pontos, igualando-se às provas.",
+        "D": "O concurso público estadual não admite modalidade exclusiva de provas, exigindo sempre prova de títulos.",
+        "E": "As provas serão avaliadas na escala de 0 a 50 pontos e os títulos na escala de 0 a 100 pontos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Concurso precede a nomeação para cargo de provimento EFETIVO (cargo em comissão prescinde de concurso).",
+        "B": "Correta. Literalidade exata do caput do art. 14.",
+        "C": "Incorreta. Aos títulos serão atribuídos, no máximo, 50 pontos (parágrafo único).",
+        "D": "Incorreta. O texto diz 'de provas OU de provas e títulos'.",
+        "E": "Incorreta. Inverteu as pontuações (provas 0–100; títulos máx. 50)."
+      },
+      "esquema": "Efetivo -> Concurso de PROVAS ou PROVAS E TÍTULOS | Escala: Provas 0–100; Títulos até 50.",
+      "pegadinha_vunesp": "Trocar 'provas ou provas e títulos' por 'obrigatoriamente provas e títulos' ou inverter 100 com 50.",
+      "macete": "Concurso = Provas OU Provas+Títulos; Provas 100 / Títulos máx. 50.",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_30",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Considerando os deveres do funcionário público previstos no art. 241 da Lei Estadual nº 10.261/1968, qual conduta abaixo está em DESACORDO com esse artigo?",
+      "alternativas": {
+        "A": "Manter em ordem, no assentamento individual, sua declaração de família.",
+        "B": "Zelar pela economia do material do Estado e pela conservação do que for confiado à sua guarda ou utilização.",
+        "C": "Cooperar e manter espírito de solidariedade com os companheiros de trabalho.",
+        "D": "Mudar sua residência para município diverso sem autorização quando a lei exige residir no local onde exerce o cargo ou onde autorizado.",
+        "E": "Representar aos superiores ou denunciar diretamente à ouvidoria sobre irregularidades de que tiver conhecimento no exercício."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta (é dever expresso no inciso VIII).",
+        "B": "Incorreta (é dever expresso no inciso IX).",
+        "C": "Incorreta (é dever expresso no inciso XII).",
+        "D": "Correta (viola o inciso VII: residir no local onde exerce o cargo ou onde autorizado).",
+        "E": "Incorreta (é dever expresso no inciso V + parágrafo único)."
+      },
+      "esquema": "Art. 241, VII -> Residir no local onde exerce o cargo OU onde autorizado.",
+      "pegadinha_vunesp": "Omitir a alternativa 'ou onde autorizado' no dever de residência.",
+      "macete": "Mora no local da lotação ou onde autorizado (241, VII).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_31",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "banca": "VUNESP",
+      "enunciado": "Assinale a alternativa que apresenta APENAS proibições previstas no art. 242 da Lei Estadual nº 10.261/1968.",
+      "alternativas": {
+        "A": "Fazer contratos comerciais com o Governo; praticar a usura; e ser procurador de partes.",
+        "B": "Deixar de comparecer ao serviço sem causa justificada; tratar de interesses particulares na repartição; e promover manifestações de apreço ou desapreço dentro da repartição.",
+        "C": "Receber estipêndios de firmas fornecedoras; retirar documento sem permissão; e exercer gerência de banco.",
+        "D": "Aceitar representação de Estado estrangeiro; faltar ao serviço sem justificativa; e fundar sindicato.",
+        "E": "Empregar material público em serviço particular; incitar sabotagem; e atuar como professor orientador."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Todas pertencem ao art. 243, não ao art. 242.",
+        "B": "Correta. Incisos IV, V e VI do art. 242.",
+        "C": "Incorreta. Estipêndios e gerência de banco são do art. 243.",
+        "D": "Incorreta. Estado estrangeiro e sindicato são do art. 243.",
+        "E": "Incorreta. Sabotagem é do art. 243 e professor orientador é permissão do art. 243-A."
+      },
+      "esquema": "Art. 242 (internas/rotina): II (retirar doc), III (palestras/leituras), IV (falta injustificada), V (interesse particular), VI (apreço/desapreço), VII (comércio/donativos), VIII (material em serviço particular).",
+      "pegadinha_vunesp": "Misturar incisos do art. 242 com incisos mais graves do art. 243 quando pergunta especificamente o artigo.",
+      "macete": "242 = dentro da repartição (doc, leitura, falta, interesse, elogio, lojinha, xerox).",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_32",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Segundo o art. 243, incisos VI e XII e parágrafo único, da Lei Estadual nº 10.261/1968, o funcionário público estadual NÃO está proibido de:",
+      "alternativas": {
+        "A": "comerciar como sócio-gerente administrador de sociedade comercial fornecedora do Estado.",
+        "B": "participar de sociedade em que o Estado seja acionista, participar da direção ou gerência de cooperativas e associações de classe, ou ser acionista, quotista ou comanditário.",
+        "C": "praticar a usura em financiamentos privados entre colegas de repartição.",
+        "D": "receber presente ou estipêndio de firma fiscalizada durante missão oficial.",
+        "E": "servir de intermediário perante repartição pública em interesse de primo em quarto grau."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Proibido pelos incisos II e VI.",
+        "B": "Correta. Literalidade das ressalvas do inciso VI ('podendo, em qualquer caso, ser acionista, quotista ou comanditário') e do parágrafo único do art. 243.",
+        "C": "Incorreta. Usura é proibida pelo inciso VIII.",
+        "D": "Incorreta. Estipêndio de fiscalizada é proibido pelo inciso X.",
+        "E": "Incorreta. Primo (4º grau) excede o limite 'até segundo grau' do inciso IX."
+      },
+      "esquema": "Permitido expressamente no art. 243: 1) Acionista/quotista/comanditário; 2) Sociedade onde Estado é acionista; 3) Direção/gerência/sócio de cooperativas e associações de classe; 4) Privilégio de invenção própria; 5) Procurador de cônjuge ou parente até 2º grau.",
+      "pegadinha_vunesp": "Incluir primo (4º grau) ou tio/sobrinho (3º grau) na exceção do inciso IX, ou proibir direção de cooperativa.",
+      "macete": "Cooperativa e Associação de Classe: pode até DIRIGIR! Empresa comum: só acionista/quotista!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_12",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_13",
+      "banca": "VUNESP",
+      "enunciado": "Com a alteração promovida pela Lei nº 14.230/2021 no art. 13 da Lei nº 8.429/1992 (Lei de Improbidade Administrativa), é CORRETO afirmar que:",
+      "alternativas": {
+        "A": "permanece obrigatório que a declaração compreenda expressamente bens e valores de filhos, netos e ascendentes.",
+        "B": "a declaração de imposto de renda e proventos de qualquer natureza apresentada à Secretaria Especial da Receita Federal do Brasil substituiu as antigas listas alternativas, devendo ser arquivada no serviço de pessoal competente.",
+        "C": "somente a posse — e não o exercício — fica condicionada à apresentação da declaração de imposto de renda.",
+        "D": "a atualização da declaração de bens ocorre apenas a cada cinco anos.",
+        "E": "a recusa na entrega dentro do prazo acarreta apenas multa administrativa de 10% do subsídio."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O § 1º (que listava cônjuge, companheiro, filhos etc.) foi revogado pela Lei 14.230/2021.",
+        "B": "Correta. Literalidade do art. 13, caput, da Lei nº 8.429/1992.",
+        "C": "Incorreta. O caput condiciona expressamente 'A posse e o exercício'.",
+        "D": "Incorreta. O § 2º determina atualização anual e na data de saída.",
+        "E": "Incorreta. O § 3º comina pena de demissão."
+      },
+      "esquema": "Art. 13 LIA -> Posse E exercício condicionados ao IR entregue à Receita Federal (arquivado no pessoal) | §§ 1º e 4º REVOGADOS.",
+      "pegadinha_vunesp": "Citar o § 1º revogado (bens de cônjuge e dependentes em lista apartada) como se ainda estivesse vigente no art. 13.",
+      "macete": "Art. 13 novo: só o IRPF da Receita! Posse + Exercício + Anual + Saída = senão DEMISSÃO!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_33",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "banca": "VUNESP",
+      "enunciado": "De acordo com o art. 47, incisos I a VIII, da Lei Estadual nº 10.261/1968, são exigências para a posse em cargo público estadual:",
+      "alternativas": {
+        "A": "estar no gozo dos direitos políticos; estar em dia com as obrigações militares; ter boa conduta; possuir aptidão para o exercício do cargo; e ter atendido às condições especiais prescritas para o cargo.",
+        "B": "ter idade mínima de 16 anos emancipado e comprovar aprovação em exame psicotécnico privado mesmo sem previsão legal.",
+        "C": "apresentar certidão negativa de protesto em cartório e comprovação de residência própria no Estado há cinco anos.",
+        "D": "possuir diploma de nível superior para qualquer cargo público estadual, independentemente da lei de criação.",
+        "E": "ter nacionalidade brasileira nata exclusivamente, vedado o acesso a brasileiros naturalizados em qualquer hipótese."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Incisos III, IV, V, VII e VIII do art. 47 da Lei nº 10.261/1968.",
+        "B": "Incorreta. A idade mínima exigida no inciso II é ter completado 18 anos.",
+        "C": "Incorreta. Não há exigência de certidão de protesto nem de residência por 5 anos.",
+        "D": "Incorreta. A escolaridade segue as condições especiais prescritas para cada cargo.",
+        "E": "Incorreta. O inciso I exige 'ser brasileiro' (natos e naturalizados, nos limites da CF)."
+      },
+      "esquema": "Art. 47 (Posse): I- brasileiro; II- 18 anos; III- obrigações militares; IV- direitos políticos; V- boa conduta; VI- boa saúde; VII- aptidão; VIII- condições especiais.",
+      "pegadinha_vunesp": "Inserir 'brasileiro nato' no lugar de 'brasileiro' ou exigir idade de 21/16 anos.",
+      "macete": "Art. 47 diz apenas 'ser brasileiro' e '18 anos'!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_13",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "Considere as seguintes condutas praticadas dolosamente em razão do cargo público, nos termos do art. 9º da Lei nº 8.429/1992: I. Incorporar ao patrimônio pessoal verba integrante do acervo público; II. Usar, em proveito próprio, bem móvel integrante do acervo público, sem incorporação definitiva; III. Receber vantagem econômica de terceiro interessado para agilizar certidão devida de ofício. Configuram enriquecimento ilícito segundo o art. 9º:",
+      "alternativas": {
+        "A": "apenas I.",
+        "B": "apenas I e II.",
+        "C": "apenas II e III.",
+        "D": "apenas I e III.",
+        "E": "I, II e III."
+      },
+      "gabarito": "E",
+      "comentarios_alternativas": {
+        "A": "Incorreta. II e III também integram o rol exemplificativo do art. 9º.",
+        "B": "Incorreta. III configura o inciso I (receber vantagem econômica/gratificação/presente de quem tenha interesse).",
+        "C": "Incorreta. I configura o inciso XI.",
+        "D": "Incorreta. II configura o inciso XII.",
+        "E": "Correta. I = inciso XI; II = inciso XII; III = inciso I/caput (receber vantagem indevida para cumprir ato funcional de interessado)."
+      },
+      "esquema": "Rol exemplificativo do art. 9º ('e notadamente'): I (vantagem de interessado) + XI (incorporar) + XII (usar em proveito próprio).",
+      "pegadinha_vunesp": "Afirmar que receber propina para praticar ato lícito/devido não seria improbidade (é vantagem patrimonial indevida do mesmo jeito!).",
+      "macete": "Propina para fazer ou deixar de fazer ato do cargo = Art. 9º LIA!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_34",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Conforme a Lei Estadual nº 10.261/1968, qual dos seguintes parentes está abrangido pela exceção do art. 243, inciso IX, permitindo que o funcionário sirva de procurador ou intermediário perante repartição pública em seu interesse?",
+      "alternativas": {
+        "A": "Tio materno (parente em terceiro grau).",
+        "B": "Sobrinho (parente em terceiro grau).",
+        "C": "Primo (parente em quarto grau).",
+        "D": "Irmão ou avô (parente em segundo grau).",
+        "E": "Cunhado em terceiro grau por afinidade."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Tio é parente colateral de 3º grau — ultrapassa o limite 'até segundo grau'.",
+        "B": "Incorreta. Sobrinho é parente colateral de 3º grau.",
+        "C": "Incorreta. Primo é parente colateral de 4º grau.",
+        "D": "Correta. Irmão (2º grau colateral) e avô (2º grau linha reta) estão dentro do limite 'até segundo grau' do inciso IX.",
+        "E": "Incorreta. Terceiro grau ultrapassa o limite legal."
+      },
+      "esquema": "Art. 243, IX -> Exceção: Cônjuge ou parente até 2º grau (1º: pais/filhos; 2º: avós/netos/irmãos) -> Tio/sobrinho (3º) e primo (4º) estão FORA!",
+      "pegadinha_vunesp": "Colocar 'tio', 'sobrinho' ou 'primo' em questão prática para testar a contagem de graus junto com o art. 243, IX.",
+      "macete": "Até 2º grau: Pai/Filho (1º), Avô/Neto/Irmão (2º). Tio e Sobrinho (3º) NÃO PODE!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_35",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_1",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o âmbito de incidência da Lei Estadual nº 10.261/1968 e os conceitos básicos previstos em seus primeiros artigos, é correto afirmar que:",
+      "alternativas": {
+        "A": "suas normas prevalecem sempre sobre qualquer legislação especial preexistente, ainda que colidentes.",
+        "B": "suas disposições aplicam-se aos funcionários dos 3 Poderes do Estado e aos do Tribunal de Contas do Estado, exceto no que colidirem com a legislação especial.",
+        "C": "cargo público é a pessoa legalmente investida na atribuição estatal.",
+        "D": "funcionário público é o conjunto de atribuições e responsabilidades cometidas ao Estado.",
+        "E": "aplica-se igualmente aos funcionários municipais de todas as prefeituras paulistas por simetria obrigatória."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O art. 1º, parágrafo único, ressalva expressamente: 'exceto no que colidirem com a legislação especial'.",
+        "B": "Correta. Literalidade do art. 1º, parágrafo único.",
+        "C": "Incorreta. Inverteu os conceitos dos arts. 3º e 4º.",
+        "D": "Incorreta. Inverteu os conceitos dos arts. 3º e 4º.",
+        "E": "Incorreta. Trata-se do Estatuto dos Funcionários Públicos Civis do Estado (não dos municípios)."
+      },
+      "esquema": "Art. 1º, § único -> 3 Poderes + TCE -> Exceto no que colidir com legislação especial (ex.: LOMAN, LC MP, etc.).",
+      "pegadinha_vunesp": "Suprimir o 'exceto no que colidirem com a legislação especial' ou estender aos municípios.",
+      "macete": "Lei especial ganha na colisão (art. 1º, § único); Estatuto é estadual!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_36",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "banca": "VUNESP",
+      "enunciado": "Um escrevente técnico judiciário vende perfumes durante o intervalo ou expediente para os demais servidores dentro do cartório, e outro colega solicita que todos assinem uma lista de donativos dentro da repartição para comprar um aparelho de ar-condicionado. À luz do art. 242, inciso VII, da Lei Estadual nº 10.261/1968:",
+      "alternativas": {
+        "A": "ambas as condutas são expressamente proibidas pelo art. 242, inciso VII.",
+        "B": "apenas a venda de perfumes é proibida; a lista de donativos para melhoria da repartição é permitida.",
+        "C": "nenhuma das condutas é proibida se houver concordância dos companheiros de serviço.",
+        "D": "apenas a lista de donativos é proibida; o comércio entre colegas fora da fila de atendimento é permitido.",
+        "E": "a proibição aplica-se apenas a gêneros alimentícios."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. O inciso VII proíbe literalmente: 'exercer comércio entre os companheiros de serviço, promover ou subscrever listas de donativos dentro da repartição'.",
+        "B": "Incorreta. O texto legal não abre exceção para melhoria da repartição nem diferencia a finalidade da lista.",
+        "C": "Incorreta. A anuência dos colegas não afasta a proibição legal (inclusive 'subscrever' também é proibido!).",
+        "D": "Incorreta. Ambas são proibidas no mesmo inciso VII.",
+        "E": "Incorreta. Abrange qualquer comércio."
+      },
+      "esquema": "Art. 242, VII -> Proibido: 1) Exercer comércio entre companheiros; 2) Promover OU subscrever listas de donativos dentro da repartição.",
+      "pegadinha_vunesp": "Esquecer que tanto PROMOVER quanto SUBSCREVER (assinar/contribuir) lista de donativos na repartição estão no inciso VII!",
+      "macete": "Nem vende (comércio), nem organiza nem assina vaquinha (promove ou subscreve)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_14",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_9",
+      "banca": "VUNESP",
+      "enunciado": "A respeito do art. 9º da Lei nº 8.429/1992 (Enriquecimento Ilícito), assinale a alternativa INCORRETA conforme o texto legal vigente:",
+      "alternativas": {
+        "A": "Exige-se a prática de ato doloso para configuração do enriquecimento ilícito.",
+        "B": "Constitui enriquecimento ilícito receber vantagem econômica para tolerar jogos de azar, lenocínio, narcotráfico, contrabando ou usura.",
+        "C": "Constitui enriquecimento ilícito incorporar ao próprio patrimônio rendas ou verbas públicas.",
+        "D": "Constitui enriquecimento ilícito auferir vantagem patrimonial indevida mesmo por culpa grave sem intenção dolosa, quando o dano ao erário for elevado.",
+        "E": "Constitui enriquecimento ilícito utilizar trabalho de terceiros contratados pela entidade pública em obra ou serviço particular."
+      },
+      "gabarito": "D",
+      "comentarios_alternativas": {
+        "A": "Incorreta (a assertiva é verdadeira, nos termos do caput pós-Lei 14.230/21).",
+        "B": "Incorreta (a assertiva é verdadeira — inciso V).",
+        "C": "Incorreta (a assertiva é verdadeira — inciso XI).",
+        "D": "Correta (assertiva INCORRETA, pois a Lei 14.230/2021 exige ato DOLOSO no art. 9º, não bastando culpa grave).",
+        "E": "Incorreta (a assertiva é verdadeira — inciso IV)."
+      },
+      "esquema": "Regra de Ouro LIA: Improbidade administrativa = SEMPRE DOLO (culpa grave NÃO basta!).",
+      "pegadinha_vunesp": "Tentar convencer o candidato com 'culpa grave' ou 'negligência grosseira' — após a Lei 14.230/21, só existe improbidade dolosa.",
+      "macete": "LIA pós-2021: Culpa grave = zero improbidade! Só DOLO!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_37",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "banca": "VUNESP",
+      "enunciado": "Conforme o art. 241, incisos II, V e parágrafo único, da Lei Estadual nº 10.261/1968, diante de uma ordem manifestamente ilegal e do conhecimento de uma irregularidade administrativa na repartição, o funcionário deve, respectivamente:",
+      "alternativas": {
+        "A": "cumprir a ordem sem questionar e manter sigilo absoluto sobre a irregularidade.",
+        "B": "representar quando a ordem for manifestamente ilegal; e representar aos superiores sobre todas as irregularidades de que tiver conhecimento no exercício, considerando-se cumprido esse dever quando denunciar diretamente à unidade de ouvidoria do órgão ou outro órgão competente.",
+        "C": "executar a ordem manifestamente ilegal por escrito e notificar o Ministério Público em 24 horas.",
+        "D": "recusar qualquer ordem verbal mesmo quando legal e comunicar irregularidades apenas se envolverem desvio superior a 50 UFESPs.",
+        "E": "substituir o superior hierárquico na apuração da irregularidade mediante sindicância própria."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Sigilo do inciso IV não serve para acobertar irregularidades sujeitas ao dever de representação do inciso V.",
+        "B": "Correta. Combinação exata dos incisos II, V e parágrafo único do art. 241.",
+        "C": "Incorreta. Prazo de 24h ao MP não consta no art. 241.",
+        "D": "Incorreta. Não há limite de valor nem direito de recusa contra ordem legal.",
+        "E": "Incorreta. Competência apuratória não pertence automaticamente ao subordinado."
+      },
+      "esquema": "Art. 241, II (ordem manifestamente ilegal -> representar) + V e § único (irregularidade -> representar aos superiores OU denunciar à ouvidoria/órgão competente).",
+      "pegadinha_vunesp": "Confundir o dever de sigilo sobre assuntos da repartição (inc. IV) com omissão diante de irregularidades (inc. V).",
+      "macete": "Sigilo não encobre irregularidade! Denunciou na Ouvidoria = Dever cumprido!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_38",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_46_P",
+      "banca": "VUNESP",
+      "enunciado": "A sequência lógica dos institutos previstos nos arts. 13, 14, 46 e 47 da Lei Estadual nº 10.261/1968 para ingresso em cargo público de provimento efetivo estabelece que:",
+      "alternativas": {
+        "A": "a posse precede a nomeação e o concurso público é dispensado quando o candidato comprova experiência privada.",
+        "B": "a nomeação em caráter efetivo é precedida de concurso público de provas ou de provas e títulos (provas de 0 a 100 pontos e títulos até 50 pontos), seguindo-se a posse como ato de investidura, condicionada aos requisitos legais, dentre eles inspeção por órgão médico oficial do Estado.",
+        "C": "a inspeção de saúde para cargo efetivo faz-se mediante simples atestado de saúde ocupacional de médico particular, dispensada a perícia oficial.",
+        "D": "a nomeação investe imediatamente o cidadão no cargo público independentemente de posse.",
+        "E": "a idade mínima de 18 anos é exigida apenas para cargos em comissão, não se aplicando aos efetivos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Nomeação precede a posse; concurso é obrigatório para efetivo.",
+        "B": "Correta. Síntese fiel dos arts. 13, 14, 46 e 47 da Lei nº 10.261/1968.",
+        "C": "Incorreta. Atestado de saúde ocupacional (ASO) é para cargo em comissão; para efetivo exige órgão médico oficial.",
+        "D": "Incorreta. Quem investe no cargo é a posse (art. 46), não a nomeação.",
+        "E": "Incorreta. Os requisitos do art. 47 valem para posse em cargo público."
+      },
+      "esquema": "Fluxo POP: Concurso (0–100 provas / máx. 50 títulos) -> Nomeação efetiva -> Requisitos (art. 47: 18 anos, brasileiro, perícia médica oficial) -> POSSE (investidura).",
+      "pegadinha_vunesp": "Atribuir a investidura à nomeação ou aplicar o ASO de médico CRM ao cargo efetivo.",
+      "macete": "Concurso -> Nomeação -> Perícia Oficial -> POSSE (investidura)!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L10261_39",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_SP_10261_1968_243",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a proibição do art. 243, inciso VII, e dos incisos II e VI da Lei Estadual nº 10.261/1968, analise as afirmativas e assinale a CORRETA.",
+      "alternativas": {
+        "A": "O funcionário não pode ser sócio de cooperativa habitacional nem de associação de classe dos Oficiais de Justiça.",
+        "B": "O texto literal do art. 243 proíbe praticar atos de sabotagem contra o serviço público, bem como participar da gerência de empresas bancárias ou industriais; todavia, permite ser acionista, quotista ou comanditário e dirigir cooperativas e associações de classe.",
+        "C": "É lícito ao funcionário exercer gerência de sociedade comercial que mantém contrato de prestação de serviços com o Tribunal, desde que não receba pró-labore.",
+        "D": "O parágrafo único do art. 243 proíbe a participação em sociedades de economia mista em que o Estado seja acionista.",
+        "E": "A vedação ao comércio do art. 243, VI, impede que o servidor compre ações negociadas em bolsa de valores."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Parágrafo único permite cooperativas e associações de classe.",
+        "B": "Correta. Reproduz com exatidão os incisos II, VI, VII e o parágrafo único do art. 243.",
+        "C": "Incorreta. A proibição de gerência independe de pró-labore.",
+        "D": "Incorreta. O parágrafo único EXCLUI da proibição as sociedades em que o Estado seja acionista.",
+        "E": "Incorreta. Ser acionista é expressamente permitido em qualquer caso no inciso VI."
+      },
+      "esquema": "Art. 243: Proíbe GERIR bancos/indústrias/comerciais c/ Estado + SABOTAGEM | Permite: ações/quotas + cooperativas + associações de classe + sociedades com Estado acionista.",
+      "pegadinha_vunesp": "Afirmar que servidor estadual não pode comprar ações em bolsa (ser acionista) nem dirigir associação de classe.",
+      "macete": "Pode ser SÓCIO/ACIONISTA e dirigir ASSOCIAÇÃO/COOPERATIVA; não pode GERIR empresa!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    },
+    {
+      "id": "Q_VUNESP_ADM_L8429_15",
+      "disciplina": "Direito Administrativo",
+      "referencia_id": "LEI_8429_1992_13",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça recém-empossado recusa-se reiteradamente a entregar ao setor de recursos humanos do TJSP sua declaração de imposto de renda apresentada à Receita Federal, ultrapassando o prazo determinado. Segundo o art. 13, caput e §§ 2º e 3º, da Lei nº 8.429/1992, qual a consequência jurídica literal prevista nesse artigo?",
+      "alternativas": {
+        "A": "Apenas bloqueio temporário do auxílio-transporte até a entrega espontânea.",
+        "B": "Condicionamento do exercício à entrega do documento e aplicação da pena de demissão, sem prejuízo de outras sanções cabíveis.",
+        "C": "Aplicação exclusiva de advertência escrita na primeira ocorrência e suspensão na reincidência.",
+        "D": "Inscrição do servidor na dívida ativa estadual, vedada a perda do cargo.",
+        "E": "Substituição da declaração de IRPF por autodeclaração patrimonial assinada por duas testemunhas."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Não há mera retenção de auxílio-transporte.",
+        "B": "Correta. Literalidade do art. 13, caput (posse e exercício condicionados) e § 3º (pena de demissão por recusa dentro do prazo ou declaração falsa).",
+        "C": "Incorreta. Não há gradação de advertência/suspensão no § 3º — a pena cominada é demissão.",
+        "D": "Incorreta. A consequência literal é a pena de demissão.",
+        "E": "Incorreta. O antigo § 4º (substituição) foi revogado pela Lei 14.230/2021."
+      },
+      "esquema": "Art. 13, caput + § 3º -> IRPF entregue à RFB condiciona posse e exercício -> Recusa no prazo ou falsidade = PENA DE DEMISSÃO.",
+      "pegadinha_vunesp": "Suavizar a penalidade do art. 13, § 3º para 'advertência' ou 'suspensão' por ser primeira infração.",
+      "macete": "Recusou ou mentiu no IR (art. 13, § 3º)? É DEMISSÃO direta!",
+      "bloco": "Bloco II",
+      "professor": "Prof. de Administrativo"
+    }
+  ]
+}

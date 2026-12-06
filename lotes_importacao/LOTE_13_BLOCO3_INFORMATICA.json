@@ -1,0 +1,1090 @@
+{
+  "lote_id": "LOTE_13_BLOCO3_INFORMATICA",
+  "titulo": "Informática VUNESP — Windows, Word, Teams, OneDrive, E-mail e Internet",
+  "disciplina": "Informática",
+  "bloco": "Bloco III",
+  "candidata": "Cristina Amaro Begosso",
+  "orgao": "TJSP — Oficial de Justiça (Edital 01/2026)",
+  "questoes_objetivas": [
+    {
+      "id": "Q_VUNESP_INFO_01",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "No Explorador de Arquivos do MS-Windows 10/11, ao arrastar com o botão esquerdo do mouse (sem pressionar nenhuma tecla modificadora) um arquivo chamado 'certidao.pdf' da pasta C:\\Mandados para a pasta C:\\Cumpridos (MESMA unidade de disco C:), e depois arrastá-lo para um pendrive na unidade D:\\Backup (UNIDADES diferentes), ocorrem respectivamente as ações de:",
+      "alternativas": {
+        "A": "copiar e mover.",
+        "B": "mover e copiar.",
+        "C": "copiar e copiar.",
+        "D": "mover e mover.",
+        "E": "criar atalho e excluir."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Inverteu a regra clássica da VUNESP.",
+        "B": "Correta. Arrastar na MESMA unidade = MOVER; arrastar entre unidades DIFERENTES = COPIAR! (Ctrl força copiar; Shift força mover).",
+        "C": "Incorreta. Na mesma unidade o padrão do mouse é mover.",
+        "D": "Incorreta. Entre unidades diferentes o padrão é copiar.",
+        "E": "Incorreta. Atalho cria-se mantendo Alt (ou Ctrl+Shift) pressionado."
+      },
+      "esquema": "Windows Arrastar (botão esquerdo): Mesma unidade = MOVER | Unidades diferentes = COPIAR | Teclas: Shift = sempre Move; Ctrl = sempre Copia; Alt = sempre Atalho.",
+      "pegadinha_vunesp": "Inverter mesma unidade (move) com unidades diferentes (copia).",
+      "macete": "Mesma letra (C: -> C:) = Move ('MM') | Letras Diferentes (C: -> D:) = Copia!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_02",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Windows 10 ou 11, qual atalho de teclado abre o HISTÓRICO DA ÁREA DE TRANSFERÊNCIA (permitindo escolher entre os últimos itens copiados e fixar textos frequentes) e qual atalho realiza captura de recorte de tela?",
+      "alternativas": {
+        "A": "Ctrl + V e Alt + PrtScn.",
+        "B": "Win + V e Win + Shift + S.",
+        "C": "Win + C e Ctrl + Shift + Esc.",
+        "D": "Alt + V e Win + D.",
+        "E": "Win + E e Win + L."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ctrl + V cola apenas o último item copiado.",
+        "B": "Correta. Win + V abre o Histórico da Área de Transferência; Win + Shift + S abre a Ferramenta de Captura de recorte de tela!",
+        "C": "Incorreta. Ctrl + Shift + Esc abre o Gerenciador de Tarefas.",
+        "D": "Incorreta. Win + D minimiza/exibe a Área de Trabalho.",
+        "E": "Incorreta. Win + E abre o Explorador de Arquivos e Win + L bloqueia a sessão."
+      },
+      "esquema": "Atalhos Windows 10/11: Win+V (Histórico Área de Transferência) | Win+Shift+S (Recorte de tela) | Win+E (Explorador) | Win+D (Desktop) | Win+L (Lock/Bloquear) | Ctrl+Shift+Esc (Gerenciador de Tarefas).",
+      "pegadinha_vunesp": "Trocar Win + V por Ctrl + Shift + V ou confundir Ctrl + Shift + Esc com Gerenciador de Tarefas.",
+      "macete": "Win + V = Várias cópias (histórico)! Win + Shift + S = Snap (recorte)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_03",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "Ao selecionar um arquivo no disco rígido local C:\\ do Windows 10/11 e pressionar Shift + Delete, bem como ao excluir um arquivo em um pendrive removível usando apenas a tecla Delete:",
+      "alternativas": {
+        "A": "em ambos os casos o arquivo vai obrigatoriamente para a Lixeira do Windows.",
+        "B": "em ambos os casos o arquivo é excluído permanentemente sem passar pela Lixeira do Windows.",
+        "C": "apenas no pendrive vai para a Lixeira.",
+        "D": "no disco local vai para a Lixeira com Shift + Delete e no pendrive não exclui.",
+        "E": "Shift + Delete apenas oculta o arquivo na pasta original."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Shift + Delete no HD e Delete comum em unidade removível (pendrive) pulam a Lixeira!",
+        "B": "Correta. No disco rígido local, Shift+Del exclui sem enviar à Lixeira; em mídias removíveis/pendrives ou pastas de rede, até o Delete simples exclui sem ir à Lixeira local.",
+        "C": "Incorreta. Pendrives não possuem Lixeira padrão do sistema local.",
+        "D": "Incorreta. Invertido.",
+        "E": "Incorreta. Exclui definitivamente."
+      },
+      "esquema": "Exclusão Windows: HD local + Del = Lixeira | HD local + Shift+Del = Permanente | Pendrive/Rede + Del = Permanente (sem Lixeira)!",
+      "pegadinha_vunesp": "Afirmar que arquivos apagados de pendrive ou unidade de rede ficam recuperáveis na Lixeira do Windows.",
+      "macete": "Pendrive e Shift+Del = NUNCA passam pela Lixeira!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_04",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "Sobre atalhos (.lnk) no MS-Windows 10/11, se um Oficial de Justiça cria na Área de Trabalho um atalho apontando para o arquivo C:\\Modelos\\Certidao.docx e posteriormente exclui apenas o ATALHO (levando-o à Lixeira):",
+      "alternativas": {
+        "A": "o arquivo original C:\\Modelos\\Certidao.docx também é apagado automaticamente.",
+        "B": "o arquivo original C:\\Modelos\\Certidao.docx permanece intacto em sua pasta de origem.",
+        "C": "o arquivo original é movido para a Área de Trabalho com extensão .bak.",
+        "D": "todos os documentos do Microsoft 365 são desconectados do OneDrive.",
+        "E": "o sistema operacional bloqueia a exclusão de atalhos com a tecla Delete."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Apagar um atalho (.lnk) não exclui o arquivo de destino.",
+        "B": "Correta. O atalho é apenas um ponteiro (.lnk); excluí-lo mantém o arquivo original intocado (o inverso — apagar o original — torna o atalho inválido!).",
+        "C": "Incorreta. Não há conversão para .bak nem movimentação.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Atalhos são excluídos normalmente."
+      },
+      "esquema": "Atalho (.lnk) = Ponteiro: Apagou o atalho -> original fica intacto | Apagou o original -> atalho quebra!",
+      "pegadinha_vunesp": "Dizer que deletar o atalho apaga o programa ou documento vinculado.",
+      "macete": "Atalho é só placa de trânsito: tirou a placa, a cidade continua lá!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_05",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "Ao selecionar um arquivo na pasta 'Documentos' no Explorador de Arquivos do Windows 11 e pressionar F2 (ou clicar em Renomear), qual o comportamento padrão quanto ao nome e à extensão do arquivo?",
+      "alternativas": {
+        "A": "Seleciona exclusivamente a extensão (ex.: .docx), mantendo o nome bloqueado.",
+        "B": "Seleciona apenas o nome principal antes do ponto, preservando a extensão do arquivo sem seleção para evitar alteração acidental do tipo.",
+        "C": "Abre imediatamente as propriedades avançadas de segurança NTFS.",
+        "D": "Copia o arquivo automaticamente para a Área de Transferência.",
+        "E": "Converte o arquivo para formato PDF somente leitura."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Protege a extensão deixando selecionado apenas o nome-base.",
+        "B": "Correta. Comportamento clássico do F2 (Renomear) no Windows 10/11.",
+        "C": "Incorreta. Propriedades abrem com Alt + Enter.",
+        "D": "Incorreta. Copiar é Ctrl + C.",
+        "E": "Incorreta. Não altera formato."
+      },
+      "esquema": "Windows Explorer: F2 = Renomear (seleciona só nome, preserva extensão) | Alt+Enter = Propriedades | Ctrl+Shift+N = Nova Pasta.",
+      "pegadinha_vunesp": "Afirmar que F2 seleciona também a extensão ou abre barra de pesquisa (F3).",
+      "macete": "F2 = Renomear | Alt+Enter = Propriedades | Ctrl+Shift+N = Nova pasta!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_06",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "Em relação à integração do Windows 10/11 com o conjunto de aplicativos do Microsoft 365 e o recurso 'Salvamento Automático' (AutoSave) no Word/Excel:",
+      "alternativas": {
+        "A": "o Salvamento Automático funciona somente quando o arquivo está salvo no pendrive local.",
+        "B": "o Salvamento Automático é habilitado quando o arquivo está armazenado na nuvem do Microsoft 365 (OneDrive ou SharePoint).",
+        "C": "a tecla Win + Alt + S ativa a formatação automática de sistemas operacionais.",
+        "D": "documentos salvos localmente na Área de Trabalho possuem coautoria simultânea em tempo real ativada por padrão.",
+        "E": "o Windows 11 impede o uso simultâneo de contas locais e Microsoft 365."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Em pendrive/disco local isolado não há AutoSave na nuvem nem histórico online.",
+        "B": "Correta. No Microsoft 365, o Salvamento Automático (AutoSave) salva continuamente alterações quando o arquivo reside no OneDrive ou SharePoint.",
+        "C": "Incorreta. Invenção de atalho.",
+        "D": "Incorreta. Coautoria em tempo real exige armazenamento em nuvem (OneDrive/SharePoint).",
+        "E": "Incorreta. Permite vinculação normal."
+      },
+      "esquema": "AutoSave + Coautoria (MS-365) = Exigem arquivo salvo no ONEDRIVE ou SHAREPOINT!",
+      "pegadinha_vunesp": "Dizer que AutoSave em tempo real e coautoria funcionam normalmente em arquivo salvo apenas em C:\\Temp.",
+      "macete": "Salvamento Automático + Coautoria MS-365 = Só na NUVEM (OneDrive / SharePoint)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_07",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "A VUNESP frequentemente cobra FÓRMULAS EM TABELAS DO MS-WORD! Suponha uma tabela de 3 colunas e 4 linhas no MS-Word contendo valores numéricos nas linhas 1, 2 e 3 da primeira coluna. Ao posicionar o cursor na última célula (linha 4, coluna 1), acessar 'Layout da Tabela > Dados > Fórmula' e inserir '=SUM(ABOVE)', qual será o resultado?",
+      "alternativas": {
+        "A": "Retornará erro de sintaxe porque o Word não aceita fórmulas em tabelas.",
+        "B": "Somará todos os valores numéricos das células situadas acima da célula atual naquela coluna.",
+        "C": "Multiplicará os valores à esquerda da célula atual.",
+        "D": "Somará apenas os textos convertidos em ordem alfabética.",
+        "E": "Calculará a média aritmética da linha inteira."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O MS-Word suporta sim fórmulas em tabelas (Layout da Tabela > Dados > Fórmula) usando argumentos posicionais como ABOVE, BELOW, LEFT e RIGHT, além de referências tipo A1!",
+        "B": "Correta. =SUM(ABOVE) soma as células numéricas acima; =AVERAGE(LEFT) calcula média à esquerda, etc.",
+        "C": "Incorreta. Multiplicação à esquerda seria =PRODUCT(LEFT).",
+        "D": "Incorreta. SUM opera sobre valores numéricos.",
+        "E": "Incorreta. Média seria AVERAGE."
+      },
+      "esquema": "Fórmulas em Tabelas no MS-Word (Layout da Tabela > Dados > Fórmula): Funções em inglês (=SUM, =AVERAGE, =COUNT, =MIN, =MAX, =PRODUCT) + Argumentos posicionais (ABOVE, BELOW, LEFT, RIGHT).",
+      "pegadinha_vunesp": "Afirmar que somente o Excel aceita fórmulas e que =SUM(ABOVE) dá erro no Word.",
+      "macete": "Word TAMBÉM calcula em tabela! =SUM(ABOVE) = soma acima | =AVERAGE(LEFT) = média à esquerda!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_08",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "Um Oficial de Justiça precisa redigir um relatório longo no MS-Word (versão em português do Microsoft 365) no qual a página 1 tenha orientação Retrato (sem número de página no cabeçalho) e apenas a página 2 tenha orientação Paisagem para caber uma tabela larga, mantendo a página 3 em Retrato. Qual recurso deve ser utilizado?",
+      "alternativas": {
+        "A": "Apenas Ctrl + Enter (Quebra de Página simples) entre as páginas 1, 2 e 3.",
+        "B": "Quebras de Seção (Próxima Página) combinadas com desativação de 'Vincular ao Anterior' no cabeçalho e rodapé quando necessário, além da opção 'Primeira Página Diferente'.",
+        "C": "Alterar a fonte do parágrafo para Negrito e aplicar recuo deslocado.",
+        "D": "Usar somente marcadores numéricos multinível na página 2.",
+        "E": "Inserir quebra automática de linha (Shift + Enter) até mudar de página."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Quebra de Página simples (Ctrl+Enter) NÃO permite mudar orientação (Retrato/Paisagem) ou margens de forma independente!",
+        "B": "Correta. Mudar orientação, margens ou independência de cabeçalho exige QUEBRA DE SEÇÃO (guia Layout > Quebras > Quebras de Seção).",
+        "C": "Incorreta. Não altera orientação da página.",
+        "D": "Incorreta. Não altera layout da folha.",
+        "E": "Incorreta. Shift+Enter apenas quebra linha mantendo o mesmo parágrafo e a mesma seção."
+      },
+      "esquema": "MS-Word Quebras: Quebra de Página (Ctrl+Enter) = apenas salta folha, mesma formatação | Quebra de SEÇÃO = permite mudar Orientação (Retrato/Paisagem), Margens, Colunas e Cabeçalho independente (desmarcando 'Vincular ao Anterior').",
+      "pegadinha_vunesp": "Dizer que Ctrl + Enter (Quebra de Página) permite colocar uma única página no meio do documento em modo Paisagem.",
+      "macete": "Mudar folha p/ Paisagem no meio do texto? Só com QUEBRA DE SEÇÃO!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_09",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Word em português, qual guia da Faixa de Opções contém os comandos para inserir 'Sumário', 'Notas de Rodapé' e 'Citações e Bibliografia', e em qual guia estão localizados 'Margens', 'Orientação', 'Colunas' e 'Recuo/Espaçamento'?",
+      "alternativas": {
+        "A": "Inserir e Página Inicial, respectivamente.",
+        "B": "Referências e Layout, respectivamente.",
+        "C": "Revisão e Exibir, respectivamente.",
+        "D": "Página Inicial e Referências, respectivamente.",
+        "E": "Correspondências e Design, respectivamente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Sumário/Notas de Rodapé ficam em Referências (não em Inserir!); Margens/Colunas ficam em Layout.",
+        "B": "Correta. Guia Referências = Sumário, Notas de Rodapé, Citações/Bibliografia, Legendas | Guia Layout = Configurar Página (Margens, Orientação, Tamanho, Colunas, Quebras) e Parágrafo (Recuo, Espaçamento).",
+        "C": "Incorreta. Revisão contém Ortografia, Controlar Alterações e Comentários.",
+        "D": "Incorreta. Invertida e imprecisa.",
+        "E": "Incorreta. Correspondências trata de Mala Direta."
+      },
+      "esquema": "Guias MS-Word: Página Inicial (Fonte/Parágrafo/Estilos) | Inserir (Tabela/Imagens/Cabeçalho/Número de página) | Layout (Margens/Orientação/Colunas/Quebras) | Referências (Sumário/Nota de Rodapé/Bibliografia) | Revisão (Ortografia/Controlar Alterações).",
+      "pegadinha_vunesp": "Colocar 'Sumário' e 'Nota de Rodapé' na guia 'Inserir' — na faixa do Word eles ficam na guia REFERÊNCIAS!",
+      "macete": "Sumário e Nota de Rodapé = guia REFERÊNCIAS (não Inserir)! Cabeçalho/Rodapé = guia INSERIR!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_10",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Word, sobre os tipos de recuo de parágrafo na régua horizontal e na caixa de diálogo Parágrafo, o recuo em que a PRIMEIRA linha do parágrafo fica alinhada à margem esquerda e TODAS as demais linhas subsequentes do mesmo parágrafo são empurradas para a direita chama-se:",
+      "alternativas": {
+        "A": "Recuo de Primeira Linha.",
+        "B": "Recuo Deslocado (ou Pendente).",
+        "C": "Recuo Direito.",
+        "D": "Alinhamento Justificado.",
+        "E": "Espaçamento Antes e Depois."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. No Recuo de Primeira Linha apenas a 1ª linha avança para a direita e as demais voltam à margem.",
+        "B": "Correta. No Recuo Deslocado (comum em referências ABNT e listas numeradas), a 1ª linha fica à esquerda e as linhas seguintes avançam para a direita!",
+        "C": "Incorreta. Recuo Direito afasta o texto da margem direita.",
+        "D": "Incorreta. Alinhamento distribui o texto entre as margens esquerda e direita.",
+        "E": "Incorreta. Espaçamento controla distância vertical acima/abaixo do parágrafo."
+      },
+      "esquema": "Recuos no Word: Primeira Linha (só a 1ª entra) | Deslocado (a 1ª fica e da 2ª em diante entram) | Esquerdo (todas entram juntas).",
+      "pegadinha_vunesp": "Trocar Recuo de Primeira Linha por Recuo Deslocado.",
+      "macete": "Primeira linha entra = Primeira Linha. Corpo entra e 1ª fica = DESLOCADO!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_11",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "Em edição de textos em português no MS-Word, qual combinação de atalhos aplica respectivamente: Negrito, Sublinhado, Alinhar à Esquerda e Centralizar?",
+      "alternativas": {
+        "A": "Ctrl+B, Ctrl+U, Ctrl+L e Ctrl+C.",
+        "B": "Ctrl+N, Ctrl+S, Ctrl+Q e Ctrl+E.",
+        "C": "Ctrl+N, Ctrl+U, Ctrl+E e Ctrl+J.",
+        "D": "Ctrl+B, Ctrl+S, Ctrl+Q e Ctrl+G.",
+        "E": "Ctrl+N, Ctrl+I, Ctrl+J e Ctrl+E."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Esses são atalhos do Word em INGLÊS (Bold, Underline, Left) + Ctrl+C é Copiar!",
+        "B": "Correta. No MS-Word em PORTUGUÊS: Ctrl+N (Negrito), Ctrl+S (Sublinhado — atenção: NÃO é Salvar, que é Ctrl+B!), Ctrl+Q (alinhar à esQuerda), Ctrl+E (cEntralizar), Ctrl+G (alinha à direita), Ctrl+J (Justificar)!",
+        "C": "Incorreta. Ctrl+U em PT substitui texto (Localizar e Substituir? Ctrl+U = Substituir!).",
+        "D": "Incorreta. Ctrl+B salva o documento em português.",
+        "E": "Incorreta. Ctrl+I aplica Itálico."
+      },
+      "esquema": "Word PT-BR Atalhos campeões da VUNESP: Ctrl+N (Negrito) | Ctrl+I (Itálico) | Ctrl+S (Sublinhado) | Ctrl+B (Salvar!) | Ctrl+Q (esQuerda) | Ctrl+E (cEntralizar) | Ctrl+G (direita) | Ctrl+J (Justificar) | Ctrl+U (Substituir).",
+      "pegadinha_vunesp": "Achar que Ctrl + S salva no Word em português (em PT-BR, Ctrl+S é SUBLINHADO e Ctrl+B é SALVAR!).",
+      "macete": "Word PT-BR: Ctrl+B = Botar salvo (Salvar) | Ctrl+S = Sublinhado | Ctrl+Q = esQuerda | Ctrl+E = cEntralizar!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_12",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_03",
+      "banca": "VUNESP",
+      "enunciado": "No ecossistema do Microsoft Teams integrado ao Microsoft 365, onde ficam armazenados por padrão: (1) os arquivos compartilhados na aba Arquivos de um CANAL de Equipe, e (2) os arquivos enviados em um CHAT individual ou em grupo (fora de canais)?",
+      "alternativas": {
+        "A": "(1) No disco rígido local C:\\ de quem enviou e (2) na caixa de entrada do Outlook.",
+        "B": "(1) No SharePoint da equipe e (2) no OneDrive for Business do usuário que compartilhou o arquivo.",
+        "C": "(1) No OneDrive pessoal do administrador e (2) exclusivamente no SharePoint público.",
+        "D": "(1) Ambos ficam exclusivamente no servidor local do Windows Explorer.",
+        "E": "(1) No OneNote e (2) no bloco de rascunhos da área de transferência."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O Teams usa armazenamento em nuvem corporativa do Microsoft 365.",
+        "B": "Correta. Regra arquitetural clássica do Microsoft Teams muito cobrada: arquivos de CANAIS vão para o SHAREPOINT da equipe; arquivos enviados em CHATS vão para o ONEDRIVE de quem compartilhou!",
+        "C": "Incorreta. Inverteu SharePoint (canais) e OneDrive (chats).",
+        "D": "Incorreta. Ficam na nuvem do Microsoft 365.",
+        "E": "Incorreta. OneNote é caderno de anotações, não repositório de arquivos do Teams."
+      },
+      "esquema": "MS-Teams Armazenamento: CANAL de Equipe -> SHAREPOINT | CHAT (1:1 ou grupo) -> ONEDRIVE de quem enviou!",
+      "pegadinha_vunesp": "Inverter SharePoint com OneDrive entre canais de equipe e chats privados.",
+      "macete": "Teams: Canal = SharePoint (equipe inteira) | Chat = OneDrive (meu arquivo privado compartilhado)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_13",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_03",
+      "banca": "VUNESP",
+      "enunciado": "Sobre os tipos de canais dentro de uma Equipe no Microsoft Teams, qual alternativa descreve corretamente o CANAL PRIVADO?",
+      "alternativas": {
+        "A": "É aberto automaticamente para todos os membros atuais e futuros da equipe sem restrição.",
+        "B": "Restringe o acesso a um subconjunto específico de usuários que já sejam membros daquela equipe principal, exibindo um ícone de cadeado ao lado do nome.",
+        "C": "Permite convidar livremente usuários externos que não pertencem à equipe principal sem que façam parte da equipe (isso é Canal Compartilhado).",
+        "D": "Impede totalmente o compartilhamento de arquivos do Word ou Excel dentro dele.",
+        "E": "Não possui aba de Postagens nem de Arquivos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Isso descreve o Canal Padrão.",
+        "B": "Correta. O Canal Privado limita a visibilidade apenas a um subgrupo de membros da própria equipe (exibe cadeado e possui seu próprio site SharePoint isolado).",
+        "C": "Incorreta. Colaborar com pessoas de fora da equipe (ou de outras organizações) sem adicioná-las à equipe inteira é função do Canal Compartilhado.",
+        "D": "Incorreta. Suporta compartilhamento e coautoria normalmente.",
+        "E": "Incorreta. Possui Postagens, Arquivos e Anotações."
+      },
+      "esquema": "Canais Teams: Padrão (todos da equipe) | Privado (cadeado -> subgrupo da mesma equipe) | Compartilhado (pessoas de fora da equipe ou externas sem entrar na equipe toda).",
+      "pegadinha_vunesp": "Confundir Canal Privado (só membros da própria equipe) com Canal Compartilhado (pessoas fora da equipe).",
+      "macete": "Canal Privado (cadeado) = VIPs de DENTRO da equipe! Compartilhado = traz gente de FORA da equipe!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_14",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_03",
+      "banca": "VUNESP",
+      "enunciado": "Durante uma reunião agendada no Microsoft Teams envolvendo trabalho colaborativo com Word, Excel, PowerPoint e OneNote, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Para editar um arquivo do Word dentro do Teams, o documento precisa ser baixado, bloqueando os demais colegas até o fechamento.",
+        "B": "Vários integrantes podem realizar coautoria em tempo real no mesmo documento Word, Excel ou PowerPoint diretamente dentro da interface do Teams; e reuniões gravadas ficam armazenadas na nuvem (OneDrive do organizador/gravador para reuniões individuais ou SharePoint do canal para reuniões de canal).",
+        "C": "O organizador da reunião nunca pode configurar um lobby (sala de espera) para participantes externos.",
+        "D": "O OneNote não pode ser adicionado como guia para anotações colaborativas de uma equipe no Teams.",
+        "E": "Ao encerrar uma chamada gravada no Teams, o arquivo de vídeo é enviado automaticamente por fax."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O Teams permite coautoria simultânea em tempo real na nuvem.",
+        "B": "Correta. Descreve fielmente a coautoria integrada e o armazenamento atual das gravações de reunião no OneDrive/SharePoint.",
+        "C": "Incorreta. As opções de reunião permitem configurar quem pode ignorar o lobby (sala de espera).",
+        "D": "Incorreta. O OneNote integra-se nativamente às equipes e anotações de reunião.",
+        "E": "Incorreta. Absurdo técnico."
+      },
+      "esquema": "Teams + M365: Coautoria simultânea (Word/Excel/PPT/OneNote) | Reunião: link, lobby (opções de reunião) e gravação salva no OneDrive (chat/calendário) ou SharePoint (canal).",
+      "pegadinha_vunesp": "Afirmar que arquivos abertos no Teams travam para leitura de outros colegas durante a edição simultânea.",
+      "macete": "Teams = Coautoria ao vivo + Gravação automática na nuvem (OneDrive/SharePoint)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_15",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_04",
+      "banca": "VUNESP",
+      "enunciado": "No recurso 'Arquivos sob Demanda' (Files On-Demand) do Microsoft OneDrive sincronizado no Windows 10/11, três ícones de status aparecem no Explorador de Arquivos. O que representam, respectivamente: (1) ícone de Nuvem Azul; (2) círculo branco com contorno verde e visto; (3) círculo verde sólido preenchido com visto branco?",
+      "alternativas": {
+        "A": "(1) Arquivo bloqueado por vírus; (2) arquivo corrompido; (3) arquivo excluído.",
+        "B": "(1) Arquivo disponível apenas online (não ocupa espaço no disco local); (2) arquivo disponível localmente no dispositivo (aberto/baixado recentemente); (3) arquivo 'Sempre manter neste dispositivo' (permanece offline mesmo sem internet).",
+        "C": "(1) Compartilhado publicamente; (2) somente leitura; (3) criptografado.",
+        "D": "(1) Sempre offline; (2) apenas online; (3) sincronização pausada.",
+        "E": "(1) Pasta compactada .zip; (2) atalho .lnk; (3) arquivo oculto."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Significados inventados.",
+        "B": "Correta. Significado oficial exato dos três ícones do Files On-Demand do OneDrive!",
+        "C": "Incorreta. Não indicam permissões de compartilhamento nem criptografia.",
+        "D": "Incorreta. Inverteu os três estados.",
+        "E": "Incorreta. Não representa tipos de arquivo."
+      },
+      "esquema": "OneDrive ícones (Arquivos sob Demanda): Nuvem azul = Só online (0 espaço em disco) | Visto verde fundo branco = Baixado localmente (pode liberar espaço) | Círculo verde sólido c/ visto branco = SEMPRE manter neste dispositivo!",
+      "pegadinha_vunesp": "Trocar o ícone de nuvem azul (só online) pelo círculo verde sólido (sempre offline no dispositivo).",
+      "macete": "Nuvem azul = na nuvem (precisa internet) | Verde vazado = baixou agora | Verde cheio = fixado sempre no PC!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_16",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_04",
+      "banca": "VUNESP",
+      "enunciado": "Ao compartilhar uma pasta do OneDrive com colegas de trabalho usando a opção de link 'Pessoas específicas' com a permissão marcada como 'Pode exibir' (somente leitura) e opção 'Bloquear download' ativada:",
+      "alternativas": {
+        "A": "qualquer usuário na internet com o link poderá editar e apagar os arquivos originais.",
+        "B": "apenas as pessoas especificadas autenticadas terão acesso para visualizar o arquivo online no navegador, sem poder editar nem baixar uma cópia local.",
+        "C": "os destinatários poderão alterar fórmulas mas não poderão salvar comentários.",
+        "D": "o arquivo será apagado da nuvem do proprietário após o primeiro acesso.",
+        "E": "o histórico de versões do OneDrive é desativado permanentemente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Pessoas específicas' exige autenticação do destinatário indicado, diferentemente de 'Qualquer pessoa com o link'.",
+        "B": "Correta. Descreve exatamente o efeito combinado de 'Pessoas específicas' + 'Pode exibir' + 'Bloquear download'.",
+        "C": "Incorreta. Com 'Pode exibir' não é possível editar.",
+        "D": "Incorreta. Compartilhamento não remove o arquivo do proprietário.",
+        "E": "Incorreta. O histórico de versões continua ativo para restauração."
+      },
+      "esquema": "Compartilhamento OneDrive: Escopo ('Qualquer pessoa' / 'Pessoas da organização' / 'Pessoas específicas') + Nível ('Pode editar' vs. 'Pode exibir' + 'Bloquear download').",
+      "pegadinha_vunesp": "Confundir 'Qualquer pessoa com o link' (anônimo) com 'Pessoas específicas' (exige login/código do destinatário).",
+      "macete": "Pode exibir + Bloquear download = só olha na tela, não edita e não baixa!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_17",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_04",
+      "banca": "VUNESP",
+      "enunciado": "Um servidor excluiu acidentalmente uma planilha importante sincronizada no OneDrive e também salvou alterações indesejadas em um parecer na semana anterior. Quais recursos nativos do OneDrive permitem reverter esses dois problemas?",
+      "alternativas": {
+        "A": "Desfragmentador de Disco e Painel de Controle local.",
+        "B": "Lixeira do OneDrive (na web, para restaurar arquivos excluídos) e Histórico de Versões (para restaurar uma versão anterior de um arquivo modificado).",
+        "C": "Apenas a formatação completa do disco C:\\.",
+        "D": "Gerenciador de Tarefas e Registro do Windows (regedit).",
+        "E": "Navegação InPrivate do navegador Edge."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ferramentas de sistema local que não recuperam versões ou exclusões na nuvem.",
+        "B": "Correta. O OneDrive mantém Lixeira própria online (com retenção padrão de dias configuráveis) e Histórico de Versões automático por arquivo.",
+        "C": "Incorreta. Destruiria dados locais.",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Modo anônimo não recupera versões."
+      },
+      "esquema": "Recuperação no OneDrive: Excluiu arquivo -> Lixeira do OneDrive | Sobrescreveu/errou edição -> Histórico de Versões!",
+      "pegadinha_vunesp": "Dizer que uma vez salvo em cima de arquivo na nuvem com AutoSave é impossível voltar à versão anterior.",
+      "macete": "AutoSave salvou besteira? Botão direito > Histórico de Versões!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_18",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_05",
+      "banca": "VUNESP",
+      "enunciado": "Ao enviar um e-mail institucional no Microsoft Outlook (ou webmail), Cristina coloca o Juiz Diretor no campo 'Para', o Coordenador da Central no campo 'Cc' (Cópia Carbono) e dois Oficiais colegas no campo 'Cco' (Cópia Carbono Oculta). Quem consegue visualizar quem recebeu a mensagem?",
+      "alternativas": {
+        "A": "Todos veem todos os destinatários, inclusive os listados em Cco.",
+        "B": "O Juiz Diretor e o Coordenador veem os endereços de 'Para' e 'Cc', mas NÃO veem os dois Oficiais colocados em 'Cco'; já os destinatários em 'Cco' veem quem está em 'Para' e 'Cc', mas NÃO veem uns aos outros em 'Cco'.",
+        "C": "Os destinatários em 'Cco' também não veem quem está em 'Para' e 'Cc'.",
+        "D": "Os anexos do e-mail não são entregues aos destinatários listados em 'Cco'.",
+        "E": "O campo 'Cc' oculta automaticamente todos os endereços de e-mail para o campo 'Para'."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O campo Cco (Bcc) oculta seus próprios endereços de todos os demais destinatários!",
+        "B": "Correta. Regra clássica e absoluta do protocolo de e-mail cobrada pela VUNESP!",
+        "C": "Incorreta. Quem está em Cco vê normalmente os campos Para e Cc (só não vê os outros colegas em Cco!).",
+        "D": "Incorreta. Todos os destinatários (Para, Cc e Cco) recebem corpo e anexos.",
+        "E": "Incorreta. Cc é Cópia Carbono VISÍVEL."
+      },
+      "esquema": "E-mail (Para / Cc / Cco): Para e Cc -> visíveis a TODOS (incl. Cco) | Cco -> INVISÍVEL para todos (inclusive entre vários destinatários em Cco!).",
+      "pegadinha_vunesp": "Afirmar que dois destinatários colocados juntos no campo Cco conseguem enxergar um ao outro!",
+      "macete": "Cco = Invisível até pros vizinhos de Cco! Mas quem tá em Cco enxerga Para e Cc!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_19",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_05",
+      "banca": "VUNESP",
+      "enunciado": "Você recebeu um e-mail com o arquivo 'mandado.pdf' anexado, endereçado a você (Para), com mais três pessoas em 'Cc' e uma pessoa em 'Cco'. Ao clicar respectivamente em (1) 'Responder', (2) 'Responder a Todos' e (3) 'Encaminhar', qual é o comportamento padrão quanto aos destinatários e ao anexo original?",
+      "alternativas": {
+        "A": "Em todos os três comandos, o anexo original é mantido e todos os destinatários (inclusive Cco) são copiados.",
+        "B": "(1) 'Responder' envia só ao remetente sem o anexo; (2) 'Responder a Todos' envia ao remetente + Para/Cc visíveis (nunca aos destinatários originais de Cco!) sem o anexo; (3) 'Encaminhar' permite escolher novos destinatários e MANTÉM o anexo original.",
+        "C": "'Responder a Todos' envia cópia inclusive para quem recebeu oculto em 'Cco'.",
+        "D": "'Encaminhar' remove obrigatoriamente todos os anexos da mensagem original.",
+        "E": "'Responder' mantém automaticamente todos os anexos pesados para devolução ao remetente."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Responder/Responder a Todos NÃO reenviam os anexos originais de volta por padrão, e nunca expõem quem estava em Cco.",
+        "B": "Correta. Regra padrão dos clientes de e-mail (Outlook, Gmail, Thunderbird) exaustivamente cobrada pela VUNESP!",
+        "C": "Incorreta. Quem estava em Cco não fica visível ao destinatário comum, logo não recebe o Responder a Todos (exceto o próprio Cco se responder a todos, que ainda assim só responde a Para/Cc visíveis).",
+        "D": "Incorreta. O único botão que preserva os anexos originais por padrão é ENCAMINHAR (Forward)!",
+        "E": "Incorreta. Responder não reanexa os arquivos recebidos."
+      },
+      "esquema": "Botões de E-mail: Responder (só remetente; SEM anexo) | Responder a Todos (remetente + Para/Cc visíveis; SEM Cco; SEM anexo) | Encaminhar (escolhe destinatário; COM anexo original!).",
+      "pegadinha_vunesp": "Afirmar que 'Responder a Todos' inclui anexos originais ou alcança quem estava em Cco.",
+      "macete": "Só ENCAMINHAR leva o anexo junto! Responder/Responder a Todos não levam anexo nem enxergam Cco!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_20",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_05",
+      "banca": "VUNESP",
+      "enunciado": "Sobre pastas padrão e boas práticas no envio de arquivos pesados por correio eletrônico corporativo (Outlook / Microsoft 365):",
+      "alternativas": {
+        "A": "mensagens começadas a redigir e fechadas sem envio ficam armazenadas na pasta 'Itens Enviados'.",
+        "B": "mensagens redigidas ainda não enviadas ficam em 'Rascunhos'; ao ultrapassar o limite de tamanho de anexo do servidor de e-mail, recomenda-se enviar um link de compartilhamento do arquivo armazenado no OneDrive.",
+        "C": "a pasta 'Lixo Eletrônico' armazena exclusivamente e-mails com anexo PDF assinado digitalmente.",
+        "D": "arquivos de vídeo de 2 GB devem ser anexados diretamente sem compactação nem link de nuvem.",
+        "E": "o protocolo POP3 mantém obrigatoriamente pastas sincronizadas em tempo real entre todos os dispositivos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Mensagens não enviadas em edição ficam em 'Rascunhos'; enquanto aguardam conexão para envio imediato ficam em 'Caixa de Saída'.",
+        "B": "Correta. Descreve corretamente Rascunhos e a integração prática com links do OneDrive para contornar limites de anexo (típico 20–25 MB em e-mails).",
+        "C": "Incorreta. Lixo Eletrônico (Spam) recebe mensagens classificadas como indesejadas/suspeitas.",
+        "D": "Incorreta. Servidores SMTP recusam anexos gigantes.",
+        "E": "Incorreta. Sincronização bidirecional de pastas em múltiplos dispositivos é característica do protocolo IMAP (POP3 baixa mensagens localmente por padrão)."
+      },
+      "esquema": "Pastas E-mail: Caixa de Entrada (recebidos) | Rascunhos (não enviados ainda) | Caixa de Saída (na fila p/ sair) | Itens Enviados (já saíram) | Lixo Eletrônico (Spam) | Anexo grande -> Link OneDrive!",
+      "pegadinha_vunesp": "Trocar 'Rascunhos' por 'Caixa de Saída' ou confundir IMAP (sincroniza pastas no servidor) com POP3 (baixa para o computador).",
+      "macete": "Escrevendo ainda = Rascunho | Enviando na fila = Caixa de Saída | IMAP = sincroniza tudo; POP3 = baixa pro PC!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_21",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_06",
+      "banca": "VUNESP",
+      "enunciado": "Analise a URL hipotética de consulta processual: 'https://esaj.tjsp.jus.br/cpopg/open.do?curso=2026'. Sobre os componentes dessa URL, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "'https' indica o nome do domínio principal e 'br' indica o protocolo de segurança.",
+        "B": "'https' é o protocolo de transferência segura (criptografado via TLS/SSL); 'tjsp.jus.br' é o domínio institucional ('esaj' é subdomínio); '/cpopg/open.do' é o caminho (path) do recurso; e '?curso=2026' traz parâmetros de consulta (query string).",
+        "C": "'esaj' é o protocolo criptográfico e '?curso=2026' é o certificado digital.",
+        "D": "O protocolo HTTPS trafega dados sempre em texto claro sem criptografia.",
+        "E": "Todo endereço que começa com 'https://' dispensa a existência de servidor DNS na internet."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'https' é o protocolo; '.br' é o domínio de topo de código de país (ccTLD).",
+        "B": "Correta. Disseca com exatidão protocolo, subdomínio, domínio, caminho e query string.",
+        "C": "Incorreta. Confunde subdomínio e query string.",
+        "D": "Incorreta. HTTP trafega em texto claro; HTTPS usa camada criptográfica TLS/SSL.",
+        "E": "Incorreta. O DNS traduz o nome de domínio (esaj.tjsp.jus.br) para o endereço IP do servidor."
+      },
+      "esquema": "Anatomia da URL: [protocolo]://[subdomínio].[domínio]/[caminho]?[parâmetros] | HTTPS = HTTP + TLS/SSL (criptografia) | DNS = traduz nome para IP.",
+      "pegadinha_vunesp": "Trocar subdomínio ('esaj') por domínio principal ou afirmar que HTTPS impede qualquer ataque de phishing em site falso com cadeado.",
+      "macete": "HTTPS tem cadeado (criptografia no caminho), mas não garante que o dono do site é honesto!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_22",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_06",
+      "banca": "VUNESP",
+      "enunciado": "Ao navegar na internet utilizando uma janela de Navegação Anônima (Google Chrome) ou janela InPrivate (Microsoft Edge), assinale a alternativa CORRETA sobre o que REALMENTE fica oculto e o que continua visível.",
+      "alternativas": {
+        "A": "O computador torna-se completamente invisível para o provedor de internet (ISP), para a rede corporativa do tribunal e para os sites visitados.",
+        "B": "O navegador não salva localmente (após fechar todas as janelas anônimas) o histórico de navegação, cookies, dados de sites e informações preenchidas em formulários; contudo, a atividade CONTINUA visível para os sites visitados, para o provedor de internet e para o administrador da rede.",
+        "C": "Os arquivos baixados (Downloads) durante a sessão anônima são apagados automaticamente do disco rígido ao fechar a janela.",
+        "D": "Os favoritos adicionados durante a sessão anônima nunca são salvos no navegador.",
+        "E": "A navegação anônima substitui integralmente o uso de antivírus e impede qualquer infecção por malware."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Modo anônimo/InPrivate NÃO oculta o IP do usuário nem mascara tráfego na rede!",
+        "B": "Correta. Regra clássica dos navegadores modernos exaustivamente cobrada pela VUNESP!",
+        "C": "Incorreta. Atenção: arquivos baixados (Downloads) e Favoritos criados PERMANECEM salvos após fechar a janela anônima!",
+        "D": "Incorreta. Favoritos salvos pelo usuário continuam guardados.",
+        "E": "Incorreta. Não bloqueia malwares nem ataques."
+      },
+      "esquema": "Modo Anônimo / InPrivate: NÃO salva no PC (histórico, cookies, formulários) | MANTÉM no PC (Downloads e Favoritos!) | CONTINUA VISÍVEL para (Sites visitados, Provedor ISP, Administrador de rede/empresa).",
+      "pegadinha_vunesp": "Dizer que o modo anônimo esconde sua navegação do chefe/provedor ou que apaga os arquivos que você baixou em Downloads.",
+      "macete": "Anônimo só esconde de quem senta no SEU PC depois! Provedor, empresa e sites VEEM TUDO + Downloads ficam!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_23",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_06",
+      "banca": "VUNESP",
+      "enunciado": "Em buscadores da web (como Google e Bing), Cristina digita exatamente a consulta: \"Oficial de Justiça\" -estagiario site:tjsp.jus.br filetype:pdf. Qual será o efeito dessa pesquisa?",
+      "alternativas": {
+        "A": "Buscará apenas imagens contendo a palavra estagiario fora do site do TJSP.",
+        "B": "Buscará exclusivamente arquivos no formato PDF dentro do domínio tjsp.jus.br que contenham a expressão exata 'Oficial de Justiça' e NÃO contenham a palavra 'estagiario'.",
+        "C": "Buscará páginas que contenham obrigatoriamente a palavra 'estagiario' e qualquer formato exceto PDF.",
+        "D": "Proibirá resultados provenientes do domínio tjsp.jus.br.",
+        "E": "Retornará apenas e-mails privados da caixa de entrada do usuário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O sinal de menos (-) EXCLUI o termo.",
+        "B": "Correta. Combina perfeitamente os quatro operadores clássicos de busca cobrados pela VUNESP: aspas \"\" (frase exata), menos - (exclusão), site: (domínio específico) e filetype: (extensão do arquivo).",
+        "C": "Incorreta. Inverteu menos (-) e filetype.",
+        "D": "Incorreta. site: restringe os resultados AQUELE site.",
+        "E": "Incorreta. Buscadores indexam páginas públicas, não e-mails privados."
+      },
+      "esquema": "Operadores de Busca: \"frase exata\" | -termo (exclui palavra) | site:domínio (só nesse site) | filetype:extensão (ex.: pdf, docx).",
+      "pegadinha_vunesp": "Dizer que o hífen '-' une palavras obrigatórias em vez de excluir resultados.",
+      "macete": "Aspas = exato | Menos (-) = tira fora | site: = só ali | filetype: = só esse formato!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_24",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_06",
+      "banca": "VUNESP",
+      "enunciado": "Nos navegadores web modernos (Google Chrome e Microsoft Edge no Windows), qual conjunto de atalhos executa respectivamente: (1) reabrir a última guia fechada; (2) abrir histórico; (3) abrir downloads; e (4) adicionar página atual aos favoritos?",
+      "alternativas": {
+        "A": "Ctrl+T, Ctrl+H, Ctrl+J e Ctrl+F.",
+        "B": "Ctrl+Shift+T, Ctrl+H, Ctrl+J e Ctrl+D.",
+        "C": "Ctrl+W, Ctrl+D, Ctrl+P e Ctrl+N.",
+        "D": "Ctrl+Shift+N, Ctrl+R, Ctrl+J e Ctrl+S.",
+        "E": "Ctrl+Tab, Ctrl+H, Ctrl+D e Ctrl+L."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Ctrl+T abre NOVA guia (não reabre a fechada), e Ctrl+F localiza texto na página.",
+        "B": "Correta. Atalhos oficiais do Chrome/Edge: Ctrl+Shift+T (reabrir guia fechada), Ctrl+H (Histórico), Ctrl+J (Downloads), Ctrl+D (Favoritos), Ctrl+P (Imprimir).",
+        "C": "Incorreta. Ctrl+W fecha a guia atual e Ctrl+P imprime.",
+        "D": "Incorreta. Ctrl+Shift+N abre janela anônima (Chrome) e Ctrl+R recarrega.",
+        "E": "Incorreta. Ctrl+L foca a barra de endereços."
+      },
+      "esquema": "Atalhos Navegador (Chrome/Edge): Ctrl+T (nova guia) | Ctrl+W (fecha guia) | Ctrl+Shift+T (reabre guia fechada!) | Ctrl+H (Histórico) | Ctrl+J (Downloads) | Ctrl+D (Favoritos) | Ctrl+Shift+N (Anônima Chrome; Edge usa Ctrl+Shift+N também!) | Ctrl+P (Imprimir).",
+      "pegadinha_vunesp": "Confundir Ctrl+T (nova guia) com Ctrl+Shift+T (reabrir última guia fechada) e achar que Ctrl+D faz download (quem abre Downloads é Ctrl+J!).",
+      "macete": "Ctrl+D = Dá nos Favoritos! Ctrl+J = Joga nos Downloads! Ctrl+Shift+T = Traz a aba de volta!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_25",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Windows 10/11, qual é a utilidade da combinação de teclas Win + D, Win + L e Alt + Tab?",
+      "alternativas": {
+        "A": "Win + D deleta arquivos; Win + L limpa a lixeira; Alt + Tab fecha o computador.",
+        "B": "Win + D exibe ou oculta a Área de Trabalho; Win + L bloqueia o computador (ou troca de usuário); e Alt + Tab alterna entre janelas/aplicativos abertos.",
+        "C": "Win + D abre os downloads; Win + L abre a lupa; Alt + Tab abre nova guia no Edge.",
+        "D": "Win + D duplica a janela atual; Win + L abre o bloco de notas; Alt + Tab tira print.",
+        "E": "Todas executam a mesma função de abrir o Explorador de Arquivos."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Win+D não deleta nada!",
+        "B": "Correta. Funções oficiais exatas do Windows 10/11.",
+        "C": "Incorreta. A Lupa do Windows abre com Win + sinal de mais (+).",
+        "D": "Incorreta. Sem relação.",
+        "E": "Incorreta. Explorador de Arquivos abre com Win + E."
+      },
+      "esquema": "Win+D = Desktop (Área de trabalho) | Win+L = Lock (Bloquear tela) | Alt+Tab = Alternar janelas.",
+      "pegadinha_vunesp": "Confundir Win + D (Área de trabalho) com Ctrl + D (Favoritos/Excluir no Excel) ou Win + L com Lixeira.",
+      "macete": "Win+D = Desktop | Win+L = Lock (Tranca o PC quando sai da mesa no Fórum)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_26",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Word, qual é a diferença prática entre pressionar a tecla Enter e pressionar a combinação Shift + Enter durante a digitação de um texto?",
+      "alternativas": {
+        "A": "Não existe diferença: ambas inserem um novo parágrafo e reiniciam listas numeradas.",
+        "B": "Enter inicia um novo parágrafo (aplicando espaçamento entre parágrafos e avançando numeração/marcadores); Shift + Enter insere apenas uma quebra manual de linha dentro do MESMO parágrafo.",
+        "C": "Shift + Enter insere uma quebra de seção para a próxima página.",
+        "D": "Enter apaga o caractere anterior e Shift + Enter exclui a palavra inteira.",
+        "E": "Shift + Enter converte o parágrafo inteiro em caixa alta."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Apenas Enter cria novo parágrafo.",
+        "B": "Correta. Diferença clássica cobrada em provas VUNESP de edição no MS-Word.",
+        "C": "Incorreta. Quebra de página é Ctrl + Enter; quebra de seção é via guia Layout > Quebras.",
+        "D": "Incorreta. Apagar caractere anterior é Backspace.",
+        "E": "Incorreta. Alternar maiúsculas/minúsculas é Shift + F3."
+      },
+      "esquema": "Word Quebras de texto: Enter = Novo Parágrafo (¶) | Shift+Enter = Quebra de Linha no mesmo parágrafo (↵) | Ctrl+Enter = Quebra de Página!",
+      "pegadinha_vunesp": "Trocar Shift + Enter (quebra de linha) por Ctrl + Enter (quebra de página).",
+      "macete": "Enter = Novo Parágrafo | Shift+Enter = Só pula linha | Ctrl+Enter = Pula página!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_27",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "Sobre cabeçalhos e rodapés no MS-Word (guia Cabeçalho e Rodapé que surge ao dar duplo clique na margem superior/inferior), qual é a finalidade da caixa de seleção 'Primeira Página Diferente'?",
+      "alternativas": {
+        "A": "Excluir todo o texto do corpo da primeira página ao imprimir.",
+        "B": "Permitir que o cabeçalho e o rodapé da primeira página da seção tenham conteúdo distinto (ou fiquem em branco, como em capas e ofícios) em relação às demais páginas.",
+        "C": "Alterar automaticamente a orientação apenas da primeira página para Paisagem.",
+        "D": "Numerar apenas as páginas pares e suprimir todas as ímpares.",
+        "E": "Impedir a edição de tabelas na segunda página."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Afeta apenas cabeçalho e rodapé.",
+        "B": "Correta. Recurso padrão muito utilizado em petições, relatórios e capas no Word.",
+        "C": "Incorreta. Orientação por página depende de Quebra de Seção.",
+        "D": "Incorreta. Para distinguir pares e ímpares existe a opção específica 'Páginas Ímpares e Pares Diferentes'.",
+        "E": "Incorreta. Sem relação com tabelas."
+      },
+      "esquema": "Cabeçalho e Rodapé Word: 'Primeira Página Diferente' (pág. 1 distinta/sem número) | 'Páginas Ímpares e Pares Diferentes' (livro frente e verso) | 'Vincular ao Anterior' (desmarcar p/ desligar da seção anterior).",
+      "pegadinha_vunesp": "Confundir 'Primeira Página Diferente' com 'Páginas Ímpares e Pares Diferentes'.",
+      "macete": "Capa sem número de página = 'Primeira Página Diferente'!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_28",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Word, ao selecionar um texto que contém recuo, fonte Verdana 11, cor azul e itálico, clicar UMA vez no botão 'Pincel de Formatação' (guia Página Inicial > Área de Transferência) e depois arrastar sobre outro parágrafo:",
+      "alternativas": {
+        "A": "o texto original é recortado e colado sem formatação no destino.",
+        "B": "aplica-se a mesma formatação (fonte, cor, itálico, recuo) ao parágrafo de destino sem alterar as palavras escritas nele, desativando-se o pincel após esse único uso.",
+        "C": "o pincel permanece permanentemente ativado para sempre mesmo após um clique simples.",
+        "D": "apaga toda a formatação do documento inteiro deixando-o em texto puro.",
+        "E": "corrige automaticamente erros ortográficos do parágrafo selecionado."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. O Pincel copia apenas FORMATAÇÃO, nunca o conteúdo textual.",
+        "B": "Correta. Com 1 clique, aplica uma vez e desativa; com DUPLO CLIQUE, o Pincel fica travado para aplicar em vários trechos até pressionar Esc ou clicar nele novamente!",
+        "C": "Incorreta. Permanecer ativo para múltiplos usos exige DUPLO CLIQUE no Pincel.",
+        "D": "Incorreta. Limpar formatação é o ícone 'A' com borracha (Ctrl + Barra de Espaço para fonte).",
+        "E": "Incorreta. Ortografia fica na guia Revisão (F7)."
+      },
+      "esquema": "Pincel de Formatação: 1 clique = aplica 1 vez | Duplo clique = aplica várias vezes (sai com Esc) | Atalhos: Ctrl+Shift+C (copia formato) / Ctrl+Shift+V (cola formato).",
+      "pegadinha_vunesp": "Dizer que o Pincel copia texto ou que 1 clique já permite aplicar infinitas vezes sem duplo clique.",
+      "macete": "Pincel = copia ESTILO (não texto!) | 1 clique = 1 uso | 2 cliques = vários usos!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_29",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "Considere uma tabela no MS-Word com a seguinte disposição na linha 1: A1 = 10, B1 = 20, C1 = 30 e a célula D1 vazia. Na célula D1, é inserida a fórmula '=AVERAGE(LEFT)' por meio de Layout da Tabela > Dados > Fórmula. O valor exibido em D1 será:",
+      "alternativas": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "60",
+        "E": "Erro #NOME?"
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 10 seria =MIN(LEFT).",
+        "B": "Correta. AVERAGE calcula a média aritmética das células numéricas à esquerda (LEFT): (10 + 20 + 30) / 3 = 60 / 3 = 20.",
+        "C": "Incorreta. 30 seria =MAX(LEFT).",
+        "D": "Incorreta. 60 seria =SUM(LEFT).",
+        "E": "Incorreta. A sintaxe =AVERAGE(LEFT) é válida no MS-Word."
+      },
+      "esquema": "Tabela MS-Word: =SUM(LEFT)=60 | =AVERAGE(LEFT)=20 | =COUNT(LEFT)=3 | =MIN(LEFT)=10 | =MAX(LEFT)=30.",
+      "pegadinha_vunesp": "Confundir AVERAGE (média = 20) com SUM (soma = 60) ou achar que o Word usa nomes de funções em português (=MÉDIA).",
+      "macete": "Mesmo no Word em português, funções em tabelas usam nomes em INGLÊS: SUM, AVERAGE, COUNT, MIN, MAX!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_30",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_03",
+      "banca": "VUNESP",
+      "enunciado": "No Microsoft Teams, ao agendar uma reunião pelo Calendário e ativar as 'Opções de reunião' configurando 'Quem pode ignorar o lobby?' como 'Apenas eu (Organizador)':",
+      "alternativas": {
+        "A": "ninguém conseguirá entrar na sala virtual em nenhum momento.",
+        "B": "todos os demais participantes convidados ou externos aguardarão na sala de espera (lobby) até serem admitidos pelo organizador (ou apresentadores autorizados).",
+        "C": "a reunião é automaticamente cancelada cinco minutos após o início.",
+        "D": "todos os participantes entram diretamente na sala com áudio aberto sem autorização.",
+        "E": "o link de convite passa a exigir conta paga individual de cada convidado externo."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Eles aguardam no lobby para admissão.",
+        "B": "Correta. O lobby funciona como antecâmara de controle de acesso antes da entrada efetiva na videoconferência.",
+        "C": "Incorreta. Não há cancelamento.",
+        "D": "Incorreta. Isso ocorreria se configurado 'Todos' para ignorar o lobby.",
+        "E": "Incorreta. Convidados externos podem ingressar via navegador gratuitamente pelo link."
+      },
+      "esquema": "Lobby no MS-Teams: Organizador controla quem entra direto e quem espera na sala de espera antes da admissão (essencial em audiências e reuniões restritas!).",
+      "pegadinha_vunesp": "Dizer que o participante externo precisa necessariamente comprar licença paga do Teams para entrar como convidado via link.",
+      "macete": "Lobby no Teams = Sala de espera controlada pelo organizador!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_31",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_03",
+      "banca": "VUNESP",
+      "enunciado": "Sobre a criação e gerenciamento de Equipes (Teams) no Microsoft Teams, qual a diferença entre os papéis de 'Proprietário' (Owner) e 'Membro' (Member)?",
+      "alternativas": {
+        "A": "Não existe diferença de permissões entre Proprietário e Membro.",
+        "B": "O Proprietário gerencia configurações da equipe, adiciona/remove membros, pode criar/excluir canais e promover outros membros a proprietários; o Membro participa das conversas, reuniões e arquivos dos canais em que está inserido conforme as permissões definidas.",
+        "C": "O Membro tem permissão irrestrita para excluir definitivamente toda a Equipe e o site SharePoint associado.",
+        "D": "O Proprietário não consegue visualizar canais privados criados por outros proprietários se não for incluído neles.",
+        "E": "Apenas Membros podem realizar chamadas de vídeo individuais."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Há clara hierarquia de permissões.",
+        "B": "Correta. Descreve com precisão os papéis de Proprietário vs. Membro no MS-Teams (curiosidade importante: até em canal privado, quem cria é proprietário do canal privado!).",
+        "C": "Incorreta. Excluir a equipe cabe ao Proprietário.",
+        "D": "Incorreta como alternativa preferida porque B define exatamente a distinção geral solicitada entre Proprietário e Membro.",
+        "E": "Incorreta. Ambos fazem chamadas normalmente."
+      },
+      "esquema": "Papéis no Teams: Proprietário (administra equipe, membros, permissões, canais) | Membro (colabora dentro da equipe) | Convidado/Guest (usuário externo à organização).",
+      "pegadinha_vunesp": "Atribuir ao Membro comum o poder de excluir a Equipe inteira ou gerenciar permissões globais.",
+      "macete": "Teams: Proprietário = Admin da equipe | Membro = Colaborador interno | Convidado = Externo.",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_32",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_04",
+      "banca": "VUNESP",
+      "enunciado": "No OneDrive integrado ao Explorador de Arquivos do Windows 10/11, você tem um arquivo de 500 MB sincronizado com o ícone de 'círculo branco com visto verde' (ocupando espaço no HD local), mas precisa liberar espaço no seu notebook sem apagar o arquivo da nuvem. Qual ação correta do menu de contexto deve executar?",
+      "alternativas": {
+        "A": "Clicar em 'Excluir' e esvaziar a Lixeira do Windows.",
+        "B": "Clicar com o botão direito no arquivo e selecionar 'Liberar espaço' — o arquivo volta ao estado de nuvem azul (apenas online) sem ser excluído do OneDrive.",
+        "C": "Clicar em 'Sempre manter neste dispositivo'.",
+        "D": "Desinstalar o OneDrive do sistema operacional.",
+        "E": "Arrastar o arquivo para a pasta C:\\Windows\\System32."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta! Excluir no OneDrive sincronizado apaga também da nuvem (envia para a Lixeira do OneDrive)!",
+        "B": "Correta. 'Liberar espaço' remove apenas a cópia em cache local e transforma o ícone em nuvem azul (disponível online), liberando o disco sem perder o arquivo!",
+        "C": "Incorreta. Isso faria o oposto: fixaria a cópia offline permanentemente no HD.",
+        "D": "Incorreta. Medida inadequada.",
+        "E": "Incorreta. Pasta crítica do sistema."
+      },
+      "esquema": "OneDrive Local -> Quer liberar HD sem apagar da nuvem? Botão direito > LIBERAR ESPAÇO (vira nuvem azul)! | ATENÇÃO: 'Excluir' apaga da nuvem também!",
+      "pegadinha_vunesp": "Mandar excluir o arquivo da pasta sincronizada do OneDrive achando que apaga 'só do PC e fica na nuvem' — na verdade sincroniza a exclusão!",
+      "macete": "OneDrive é espelho! Se deletar no PC, deleta na nuvem! Para tirar só do HD, use 'Liberar espaço'!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_33",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_05",
+      "banca": "VUNESP",
+      "enunciado": "Na preparação de uma mensagem de correio eletrônico no Microsoft Outlook, sobre os campos de endereçamento e envio de mensagens sem assunto ou com anexos:",
+      "alternativas": {
+        "A": "o campo 'Assunto' é tecnicamente impossível de deixar em branco, travando o servidor SMTP com erro fatal definitivo.",
+        "B": "o usuário pode inserir múltiplos destinatários em qualquer dos campos ('Para', 'Cc' e 'Cco') separados por ponto e vírgula (;) ou vírgula conforme o cliente, e anexar múltiplos arquivos desde que a soma respeite o limite máximo configurado pelo provedor/servidor.",
+        "C": "cada e-mail admite no máximo um único arquivo anexo por mensagem.",
+        "D": "o campo 'Cc' significa 'Correio Criptografado'.",
+        "E": "ao apagar um e-mail recebido da Caixa de Entrada, ele nunca passa pela pasta Itens Excluídos / Lixeira."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Embora má prática, clientes apenas alertam ou permitem enviar sem assunto.",
+        "B": "Correta. Regra operacional exata do correio eletrônico.",
+        "C": "Incorreta. Permite múltiplos anexos até o limite total de megabytes.",
+        "D": "Incorreta. Cc = Cópia Carbono (Carbon Copy); Cco = Cópia Carbono Oculta (Blind Carbon Copy / Bcc).",
+        "E": "Incorreta. Vai primeiro para Itens Excluídos / Lixeira (salvo Shift+Delete na web/cliente ou esvaziamento)."
+      },
+      "esquema": "E-mail prática: Múltiplos destinatários e múltiplos anexos (respeitando teto de MB) | Cc = Cópia Carbono | Cco = Cópia Carbono Oculta | Exclusão vai p/ Itens Excluídos.",
+      "pegadinha_vunesp": "Traduzir 'Cc' como 'Comunicação Confidencial' ou limitar a um anexo por mensagem.",
+      "macete": "Cc = Cópia Carbono (todos veem) | Cco = Cópia Carbono Oculta (ninguém vê).",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_34",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_06",
+      "banca": "VUNESP",
+      "enunciado": "Qual atalho de teclado no Google Chrome e no Microsoft Edge abre diretamente a caixa de diálogo de IMPRESSÃO da página atual, e qual atalho foca e seleciona imediatamente toda a BARRA DE ENDEREÇOS (URL)?",
+      "alternativas": {
+        "A": "Ctrl + I e Ctrl + B.",
+        "B": "Ctrl + P e Ctrl + L (ou F6 / Alt + D).",
+        "C": "Ctrl + S e Ctrl + U.",
+        "D": "Ctrl + M e Ctrl + K.",
+        "E": "F1 e F5."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta.",
+        "B": "Correta. Ctrl+P abre Imprimir (Print); Ctrl+L (assim como Alt+D ou F6) seleciona a barra de endereços!",
+        "C": "Incorreta. Ctrl+S salva a página HTML; Ctrl+U exibe o código-fonte da página.",
+        "D": "Incorreta.",
+        "E": "Incorreta. F1 abre Ajuda e F5 recarrega a página (Ctrl+F5 recarrega ignorando cache)."
+      },
+      "esquema": "Navegador Atalhos extras: Ctrl+P (Imprimir) | Ctrl+L / Alt+D / F6 (Barra de endereços) | F5 (Atualizar) | Ctrl+U (Código-fonte) | Ctrl+F (Localizar na página).",
+      "pegadinha_vunesp": "Confundir Ctrl+S (Salvar página no navegador) com Imprimir ou Ctrl+U (código-fonte) com Sublinhado.",
+      "macete": "Ctrl+P = Print (Imprimir)! Ctrl+L = Link (barra de endereço)! F5 = Atualiza!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_35",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_01",
+      "banca": "VUNESP",
+      "enunciado": "Sobre pastas, diretórios e nomes de arquivos no sistema de arquivos NTFS do MS-Windows 10/11, assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "É permitido criar dois arquivos com o nome idêntico 'Mandado.pdf' e 'mandado.pdf' dentro da mesma pasta, pois o Windows diferencia maiúsculas de minúsculas por padrão.",
+        "B": "Os caracteres barra (/), barra invertida (\\), dois-pontos (:), asterisco (*), ponto de interrogação (?), aspas (\"), menor (<), maior (>) e barra vertical (|) NÃO podem ser utilizados em nomes de arquivos ou pastas no Windows.",
+        "C": "O caractere asterisco (*) é obrigatório no início de toda pasta de sistema.",
+        "D": "Não é possível criar uma pasta dentro de outra pasta (subdiretório).",
+        "E": "O Windows limita o nome de arquivos a no máximo 8 caracteres."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. No Windows padrão (NTFS case-preserving, mas case-insensitive por padrão no Explorer), 'Mandado.pdf' e 'mandado.pdf' colidem como mesmo nome na mesma pasta!",
+        "B": "Correta. Regra clássica dos 9 caracteres proibidos em nomes de arquivos no Windows: \\ / : * ? \" < > |.",
+        "C": "Incorreta. Asterisco é proibido em nomes (funciona como curinga em buscas).",
+        "D": "Incorreta. Estrutura hierárquica em árvore permite múltiplas subpastas.",
+        "E": "Incorreta. Regra 8.3 é do antigo MS-DOS; Windows moderno suporta nomes longos (até ~260 caracteres no caminho padrão)."
+      },
+      "esquema": "Windows Nomes de Arquivos: 9 caracteres proibidos = \\ / : * ? \" < > | | Na mesma pasta, 'Doc.pdf' e 'doc.pdf' são tratados como IGUAIS pelo Windows!",
+      "pegadinha_vunesp": "Colocar o caractere '?' ou ':' como válido no nome de arquivo ou afirmar que maiúscula/minúscula cria dois arquivos iguais na mesma pasta do Windows.",
+      "macete": "9 proibidos no Windows: \\ / : * ? \" < > | (lembre das barras, dois pontos, coringas * ?, aspas e sinais < > |)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_36",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_02",
+      "banca": "VUNESP",
+      "enunciado": "No MS-Word, sobre colunas estilo jornalístico (Layout > Configurar Página > Colunas) e marcadores/numeração:",
+      "alternativas": {
+        "A": "ao aplicar 2 colunas em todo o documento, não é possível manter o título principal centralizado em 1 única coluna no topo da mesma página.",
+        "B": "é possível aplicar 2 ou 3 colunas apenas a um trecho selecionado do documento (o Word insere quebras de seção contínuas automaticamente antes e depois do trecho), mantendo o título acima em largura total de 1 coluna.",
+        "C": "marcadores simbólicos e listas numeradas não permitem recuo multinível.",
+        "D": "listas numeradas só podem começar obrigatoriamente pelo algarismo 1, sem possibilidade de reiniciar ou definir valor.",
+        "E": "o recurso de colunas fica localizado exclusivamente na guia Referências."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Selecionando só os parágrafos abaixo do título e aplicando colunas (ou via Mais Colunas > Aplicar a: Texto selecionado), o título fica em 1 coluna!",
+        "B": "Correta. Comportamento exato do recurso Colunas na guia Layout.",
+        "C": "Incorreta. Existe o botão específico de Lista de Vários Níveis (Multinível).",
+        "D": "Incorreta. Clique direito sobre o número permite 'Reiniciar em 1' ou 'Definir Valor de Numeração'.",
+        "E": "Incorreta. Fica na guia Layout."
+      },
+      "esquema": "MS-Word Colunas (guia Layout): Texto selecionado em 2 colunas -> Word cria quebras de seção CONTÍNUAS ao redor do trecho! | Listas: Marcadores (símbolos), Numeração e Lista de Vários Níveis (Tab avança nível, Shift+Tab recua).",
+      "pegadinha_vunesp": "Afirmar que colunas se aplicam sempre ao documento inteiro sem exceção ou situar Colunas na guia Página Inicial.",
+      "macete": "Selecionou trecho e pôs 2 colunas? O Word cria Seção Contínua só ali (guia LAYOUT)!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_37",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_03",
+      "banca": "VUNESP",
+      "enunciado": "No trabalho em equipe dentro do Microsoft Teams, um usuário deseja citar diretamente um colega ou toda a equipe em uma postagem de canal para garantir notificação prioritária, e também reagendar uma reunião recorrente. Qual recurso executa a menção direta?",
+      "alternativas": {
+        "A": "Digitar '#' seguido do e-mail completo com senha.",
+        "B": "Digitar '@' (arroba) seguido do nome da pessoa, do nome do canal ou do nome da equipe (ex.: @Cristina).",
+        "C": "Pressionar Alt + F4 na janela da conversa.",
+        "D": "Inserir a fórmula =MENTION(ABOVE) na caixa de texto.",
+        "E": "Mover o canal inteiro para a Lixeira do SharePoint."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Menções no Teams usam '@'.",
+        "B": "Correta. Usar '@' (menção) notifica especificamente a pessoa, o canal ou a equipe inteira.",
+        "C": "Incorreta. Alt + F4 fecha o programa/janela!",
+        "D": "Incorreta. Fórmula de tabela do Word.",
+        "E": "Incorreta. Absurdo operacional."
+      },
+      "esquema": "MS-Teams Notificações: '@' + pessoa/canal/equipe = envia menção destacada no feed de Atividades.",
+      "pegadinha_vunesp": "Trocar '@' por '#' ou confundir Alt+F4 (fechar aplicativo) com atalho de mensagem.",
+      "macete": "No Teams, chamar alguém ou o canal é sempre com '@Nome'!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_38",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_04",
+      "banca": "VUNESP",
+      "enunciado": "Comparando o compartilhamento de um arquivo no OneDrive com a opção 'Pode editar' versus 'Pode exibir', assinale a alternativa CORRETA.",
+      "alternativas": {
+        "A": "Na opção 'Pode exibir', o usuário convidado pode alterar o texto original do proprietário diretamente na nuvem.",
+        "B": "Na opção 'Pode editar', o convidado pode modificar o conteúdo do arquivo compartilhado (e até colaborar simultaneamente); na opção 'Pode exibir', o convidado apenas visualiza (e baixa ou copia, salvo se 'Bloquear download' estiver ativado), sem alterar o original na nuvem.",
+        "C": "Ambas as permissões impedem a abertura do arquivo pelo navegador web.",
+        "D": "'Pode editar' permite automaticamente que o convidado exclua toda a conta Microsoft do proprietário.",
+        "E": "As permissões definidas em um link de compartilhamento do OneDrive jamais podem ser alteradas ou revogadas posteriormente pelo proprietário."
+      },
+      "gabarito": "B",
+      "comentarios_alternativas": {
+        "A": "Incorreta. 'Pode exibir' é somente leitura.",
+        "B": "Correta. Descreve exatamente os dois níveis principais de permissão do OneDrive.",
+        "C": "Incorreta. Ambos funcionam perfeitamente nos aplicativos web do Microsoft 365.",
+        "D": "Incorreta. O convidado só atua sobre o item compartilhado.",
+        "E": "Incorreta. O proprietário pode gerenciar acesso, mudar de 'Pode editar' para 'Pode exibir' ou remover o link a qualquer momento!"
+      },
+      "esquema": "OneDrive Permissões: 'Pode editar' (altera/coautoria) vs. 'Pode exibir' (leitura; pode impedir download) | Gerenciar Acesso = revogável a qualquer tempo pelo dono!",
+      "pegadinha_vunesp": "Afirmar que depois de gerar o link de compartilhamento no OneDrive não dá mais para revogar o acesso.",
+      "macete": "Dono do arquivo no OneDrive manda sempre: troca permissão ou corta o link quando quiser!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_39",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_05",
+      "banca": "VUNESP",
+      "enunciado": "Sobre protocolos de correio eletrônico e segurança ao anexar arquivos no uso profissional de e-mail:",
+      "alternativas": {
+        "A": "o protocolo SMTP é utilizado para o ENVIO de mensagens de e-mail, enquanto IMAP e POP3 são protocolos de RECEBIMENTO.",
+        "B": "o protocolo POP3 serve exclusivamente para envio de e-mails com assinatura digital e o SMTP apenas para leitura offline.",
+        "C": "arquivos executáveis (como .exe) devem ser abertos imediatamente mesmo vindos de remetentes desconhecidos sem verificação.",
+        "D": "o protocolo HTTP substituiu totalmente o SMTP para envio entre servidores de e-mail corporativos.",
+        "E": "clicar em links suspeitos pedindo recadastramento de senha judicial é prática segura recomendada."
+      },
+      "gabarito": "A",
+      "comentarios_alternativas": {
+        "A": "Correta. Regra clássica dos protocolos de e-mail: SMTP (envio: 'Sua Mensagem Tá Partindo') vs. POP3/IMAP (recebimento).",
+        "B": "Incorreta. Inverteu SMTP e POP3.",
+        "C": "Incorreta. Executáveis inesperados representam risco clássico de malware/ransomware.",
+        "D": "Incorreta. SMTP continua sendo o padrão de envio entre servidores.",
+        "E": "Incorreta. Prática típica de phishing!"
+      },
+      "esquema": "Protocolos E-mail: SMTP = ENVIO | POP3 = Recebe e baixa (padrão local) | IMAP = Recebe e sincroniza pastas no servidor!",
+      "pegadinha_vunesp": "Inverter SMTP (envio) com POP3/IMAP (recebimento).",
+      "macete": "SMTP = Sua Mensagem Tá Partindo (Envio)! POP3 e IMAP = Recebimento!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    },
+    {
+      "id": "Q_VUNESP_INFO_40",
+      "disciplina": "Informática",
+      "referencia_id": "BLOCO3_INFO_06",
+      "banca": "VUNESP",
+      "enunciado": "Sobre o uso de 'Cookies', 'Cache' e 'Histórico' nos navegadores de internet (Chrome/Edge), se um usuário desejar continuar conectado em sites onde já fez login, mas liberar espaço removendo cópias temporárias de imagens e arquivos estáticos baixados de páginas visitadas, ele deve limpar:",
+      "alternativas": {
+        "A": "apenas as senhas salvas e o preenchimento automático.",
+        "B": "exclusivamente os 'Cookies e outros dados do site'.",
+        "C": "apenas 'Imagens e arquivos armazenados em cache' (mantendo os cookies desmarcados).",
+        "D": "todos os favoritos e extensões instaladas.",
+        "E": "os arquivos da pasta Downloads do Windows."
+      },
+      "gabarito": "C",
+      "comentarios_alternativas": {
+        "A": "Incorreta. Apagaria senhas salvas sem limpar cache de imagens.",
+        "B": "Incorreta. Limpar os Cookies DESCONECTARIA o usuário dos sites onde estava logado (pois cookies mantêm sessões e preferências!).",
+        "C": "Correta. Cache guarda arquivos estáticos/imagens para acelerar carregamento; Cookies guardam identificadores de sessão/preferências de login!",
+        "D": "Incorreta. Favoritos não são apagados na limpeza padrão de cache/cookies.",
+        "E": "Incorreta. Limpeza de dados de navegação não apaga os arquivos já baixados na pasta Downloads (apenas remove a lista do histórico de downloads)."
+      },
+      "esquema": "Navegador Dados: Cache = imagens/arquivos p/ carregar rápido | Cookies = sessões/login/preferências (limpou cookie = deslogou!) | Histórico de downloads = só apaga o registro da lista (arquivo baixado fica no disco!).",
+      "pegadinha_vunesp": "Achar que apagar o histórico de downloads deleta o arquivo PDF do computador, ou que limpar cache desconecta contas (quem faz login persistente são os Cookies!).",
+      "macete": "Cache = acelera imagem/página | Cookie = guarda seu login ('biscoito da sessão')!",
+      "bloco": "Bloco III",
+      "professor": "Prof. Tiago"
+    }
+  ]
+}
