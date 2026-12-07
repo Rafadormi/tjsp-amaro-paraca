@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   Filter,
   AlertCircle,
@@ -15,9 +15,19 @@ import {
 } from '../data/catalog';
 import { QuestionAttempt, QuestionCard } from './QuestionCard.tsx';
 
+export type BankFilter = 'todas' | 'pendentes' | 'acertadas' | 'caderno_erros';
+
+export interface BankPreset {
+  filter?: BankFilter;
+  bloco?: 'Todos' | BlocoId;
+  discipline?: string;
+  key: number;
+}
+
 interface VunespBankViewProps {
   questions: VunespQuestion[];
   attempts: Record<string, QuestionAttempt>;
+  preset?: BankPreset | null;
   onSelectOption: (questionId: string, letter: string) => void;
   onToggleCross: (questionId: string, letter: string) => void;
   onToggleChute: (questionId: string, chute: boolean) => void;
@@ -26,8 +36,6 @@ interface VunespBankViewProps {
   onReset: (questionId: string) => void;
   onAdvanceReviewStage: (questionId: string) => void;
 }
-
-type BankFilter = 'todas' | 'pendentes' | 'acertadas' | 'caderno_erros';
 
 const REVIEW_STAGES = [1, 3, 7, 15];
 const PAGE_SIZE = 10;
@@ -40,6 +48,7 @@ function getNextStageLabel(currentStage?: number): string {
 export function VunespBankView({
   questions,
   attempts,
+  preset,
   onSelectOption,
   onToggleCross,
   onToggleChute,
@@ -48,11 +57,24 @@ export function VunespBankView({
   onReset,
   onAdvanceReviewStage,
 }: VunespBankViewProps) {
-  const [filter, setFilter] = useState<BankFilter>('todas');
-  const [blocoFilter, setBlocoFilter] = useState<'Todos' | BlocoId>('Todos');
-  const [disciplineFilter, setDisciplineFilter] = useState<string>('Todas');
+  const [filter, setFilter] = useState<BankFilter>(preset?.filter ?? 'todas');
+  const [blocoFilter, setBlocoFilter] = useState<'Todos' | BlocoId>(
+    preset?.bloco ?? 'Todos'
+  );
+  const [disciplineFilter, setDisciplineFilter] = useState<string>(
+    preset?.discipline ?? 'Todas'
+  );
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [page, setPage] = useState<number>(1);
+
+  useEffect(() => {
+    if (!preset) return;
+    if (preset.filter !== undefined) setFilter(preset.filter);
+    if (preset.bloco !== undefined) setBlocoFilter(preset.bloco);
+    if (preset.discipline !== undefined) setDisciplineFilter(preset.discipline);
+    setSearchQuery('');
+    setPage(1);
+  }, [preset]);
 
   const blocoScopedQuestions = useMemo(() => {
     if (blocoFilter === 'Todos') return questions;

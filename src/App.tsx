@@ -19,8 +19,9 @@ import { QuestionAttempt, QuestionCard } from './components/QuestionCard.tsx';
 import { LeiSecaPanel } from './components/LeiSecaPanel';
 import { VisualStudioPanel } from './components/VisualStudioPanel';
 import { NotesDrawer } from './components/NotesDrawer';
+import { HomeView } from './components/HomeView';
 import { TelemetryView } from './components/TelemetryView';
-import { VunespBankView } from './components/VunespBankView';
+import { BankFilter, BankPreset, VunespBankView } from './components/VunespBankView';
 import { ProfileView } from './components/ProfileView';
 
 type StudyTab = 'questoes' | 'leiseca' | 'estudio';
@@ -94,12 +95,13 @@ function loadInitialState(): PersistedState {
 
 export default function App() {
   const [persisted, setPersisted] = useState<PersistedState>(loadInitialState);
-  const [activeNav, setActiveNav] = useState<NavTab>('estudo');
+  const [activeNav, setActiveNav] = useState<NavTab>('inicio');
   const [mobileTab, setMobileTab] = useState<StudyTab>('questoes');
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
   const [articleQuestionIdx, setArticleQuestionIdx] = useState<number>(0);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [onlyWithContent, setOnlyWithContent] = useState<boolean>(false);
+  const [bankPreset, setBankPreset] = useState<BankPreset | null>(null);
 
   useEffect(() => {
     try {
@@ -245,6 +247,23 @@ export default function App() {
       source.items.find((i) => refsWithContentSet.has(i.referencia_id)) ??
       source.items[0];
     handleSelectRef(preferred.referencia_id);
+  };
+
+  const handleOpenBankPreset = (preset: {
+    filter?: BankFilter;
+    bloco?: 'Todos' | BlocoId;
+    discipline?: string;
+  }) => {
+    setBankPreset({ ...preset, key: Date.now() });
+    setActiveNav('vunesp');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleStartBlocoStudy = (bloco: BlocoId, routineBlock: RoutineBlockId) => {
+    setPersisted((prev) => ({ ...prev, activeBlock: routineBlock }));
+    handleSelectBloco(bloco);
+    setActiveNav('estudo');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const currentIdxInSource = activeSource.items.findIndex(
@@ -534,6 +553,30 @@ export default function App() {
       />
 
       <main className="flex-1 w-full max-w-7xl mx-auto p-4 lg:p-6 flex flex-col gap-4 lg:gap-5">
+        {activeNav === 'inicio' && (
+          <HomeView
+            userName={persisted.userName}
+            userJurisdiction={persisted.userJurisdiction}
+            activeBlock={persisted.activeBlock}
+            blockMinutes={persisted.blockMinutes}
+            elapsedSeconds={persisted.elapsedSeconds}
+            activeItem={activeItem}
+            activeSource={activeSource}
+            questions={allQuestions}
+            materials={allMaterials}
+            attempts={persisted.attempts}
+            masteredCardIds={persisted.masteredCardIds}
+            notesByArticle={persisted.notesByArticle}
+            checklistByRef={persisted.checklistByRef}
+            onNavigate={(tab) => {
+              setActiveNav(tab);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onStartBlocoStudy={handleStartBlocoStudy}
+            onOpenBankPreset={handleOpenBankPreset}
+          />
+        )}
+
         {activeNav === 'estudo' && (
           <>
             {/* Contexto do Artigo / Tópico */}
@@ -902,11 +945,14 @@ export default function App() {
 
         {activeNav === 'telemetria' && (
           <TelemetryView
+            userName={persisted.userName}
+            userJurisdiction={persisted.userJurisdiction}
             questions={allQuestions}
             materials={allMaterials}
             attempts={persisted.attempts}
             masteredCardIds={persisted.masteredCardIds}
             notesByArticle={persisted.notesByArticle}
+            checklistByRef={persisted.checklistByRef}
             elapsedSeconds={persisted.elapsedSeconds}
             activeBlock={persisted.activeBlock}
             blockMinutes={persisted.blockMinutes}
@@ -919,6 +965,7 @@ export default function App() {
               handleSelectSource(sourceId);
               setActiveNav('estudo');
             }}
+            onOpenBankPreset={handleOpenBankPreset}
           />
         )}
 
@@ -926,6 +973,7 @@ export default function App() {
           <VunespBankView
             questions={allQuestions}
             attempts={persisted.attempts}
+            preset={bankPreset}
             onSelectOption={handleSelectOption}
             onToggleCross={handleToggleCross}
             onToggleChute={handleToggleChute}

@@ -6,7 +6,7 @@ import {
   RoutineBlockId,
 } from '../data/catalog';
 
-export type NavTab = 'estudo' | 'telemetria' | 'vunesp' | 'perfil';
+export type NavTab = 'inicio' | 'estudo' | 'telemetria' | 'vunesp' | 'perfil';
 
 interface HeaderProps {
   activeNav: NavTab;
@@ -43,6 +43,7 @@ export function Header({
   const [logoError, setLogoError] = useState(false);
 
   const navItems: { id: NavTab; label: string }[] = [
+    { id: 'inicio', label: 'Início' },
     { id: 'estudo', label: 'Estudo' },
     { id: 'telemetria', label: 'Telemetria' },
     { id: 'vunesp', label: 'VUNESP' },
@@ -53,7 +54,11 @@ export function Header({
     <header className="sticky top-0 z-30 bg-forest-deep text-on-forest-deep border-b border-sage-border">
       <div className="max-w-7xl mx-auto px-4 lg:px-6 py-2.5 flex items-center justify-between gap-3">
         {/* Brand & User Identity */}
-        <div className="flex items-center gap-2.5 min-w-0">
+        <button
+          type="button"
+          onClick={() => onSelectNav('inicio')}
+          className="flex items-center gap-2.5 min-w-0 text-left cursor-pointer"
+        >
           <div className="bg-light-surface-container-lowest rounded-sm px-2 py-1 shrink-0 flex items-center justify-center">
             {!logoError ? (
               <img
@@ -77,12 +82,12 @@ export function Header({
               {userName} • {userJurisdiction}
             </p>
           </div>
-        </div>
+        </button>
 
         {/* Desktop Nav Links */}
         <nav
           aria-label="Navegação principal"
-          className="hidden lg:flex items-center gap-6 text-[13px] font-bold"
+          className="hidden lg:flex items-center gap-5 text-[13px] font-bold"
         >
           {navItems.map((item) => {
             const active = activeNav === item.id;
