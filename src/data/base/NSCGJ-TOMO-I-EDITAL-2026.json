@@ -438,10 +438,10 @@
       "subsecao": null,
       "capitulo_secao": "CAPÍTULO III - DOS OFÍCIOS DE JUSTIÇA EM GERAL / Seção XI - Dos Mandados",
       "recorte": "artigo integral",
-      "caput": "Os mandados de citação, intimação e demais atos a serem cumpridos pelos Oficiais de Justiça submetem-se às regras previstas no",
+      "caput": "Os mandados de citação, intimação e demais atos a serem cumpridos pelos Oficiais de Justiça submetem-se às regras previstas no Capítulo VII destas Normas de Serviço.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 105. Os mandados de citação, intimação e demais atos a serem cumpridos pelos Oficiais de Justiça submetem-se às regras previstas no"
+        "Art. 105. Os mandados de citação, intimação e demais atos a serem cumpridos pelos Oficiais de Justiça submetem-se às regras previstas no Capítulo VII destas Normas de Serviço."
       ]
     },
     {
@@ -1346,10 +1346,25 @@
       "subsecao": "Subseção I - Dos Deveres dos Oficiais de Justiça",
       "capitulo_secao": "CAPÍTULO VII - DOS OFICIAIS DE JUSTIÇA / Seção I - Disposições Gerais / Subseção I - Dos Deveres dos Oficiais de Justiça",
       "recorte": "artigo integral",
-      "caput": "Sem prejuízo das modalidades de plantão previstas no",
-      "dispositivos": [],
+      "caput": "Sem prejuízo das modalidades de plantão previstas no Capítulo X destas Normas de Serviço (plantões judiciários ordinários, especiais e extraordinários), que observarão o quanto nele disposto, o Oficial de Justiça cumprirá:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "plantão regular, destinado ao cumprimento de medidas urgentes em dias que houver expediente forense;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "plantão de Júri: destinado ao cumprimento de medidas que se fizerem necessárias em Plenários de Júri.",
+          "vinculado_a": null
+        }
+      ],
       "texto_integral_linhas": [
-        "Art. 998. Sem prejuízo das modalidades de plantão previstas no"
+        "Art. 998. Sem prejuízo das modalidades de plantão previstas no Capítulo X destas Normas de Serviço (plantões judiciários ordinários, especiais e extraordinários), que observarão o quanto nele disposto, o Oficial de Justiça cumprirá:",
+        "I – plantão regular, destinado ao cumprimento de medidas urgentes em dias que houver expediente forense;",
+        "II – plantão de Júri: destinado ao cumprimento de medidas que se fizerem necessárias em Plenários de Júri."
       ]
     },
     {
@@ -3048,10 +3063,10 @@
       "subsecao": null,
       "capitulo_secao": "CAPÍTULO VII - DOS OFICIAIS DE JUSTIÇA / Seção III - Do Processamento dos Mandados nas SADMs",
       "recorte": "artigo integral",
-      "caput": "O funcionário responsável pela SADM fará a cobrança de mandados com prazos excedidos para cumprimento a cada 30 (trinta) dias, ressalvado prazo menor genérico por determinação do Juiz Corregedor Permanente da SADM ou, onde não houver, do Ofício de Justiça. Seção IV 14 Do cumprimento dos mandados pelos Oficiais de Justiça 1",
+      "caput": "O funcionário responsável pela SADM fará a cobrança de mandados com prazos excedidos para cumprimento a cada 30 (trinta) dias, ressalvado prazo menor genérico por determinação do Juiz Corregedor Permanente da SADM ou, onde não houver, do Ofício de Justiça.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 1.022. O funcionário responsável pela SADM fará a cobrança de mandados com prazos excedidos para cumprimento a cada 30 (trinta) dias, ressalvado prazo menor genérico por determinação do Juiz Corregedor Permanente da SADM ou, onde não houver, do Ofício de Justiça. Seção IV 14 Do cumprimento dos mandados pelos Oficiais de Justiça 1"
+        "Art. 1.022. O funcionário responsável pela SADM fará a cobrança de mandados com prazos excedidos para cumprimento a cada 30 (trinta) dias, ressalvado prazo menor genérico por determinação do Juiz Corregedor Permanente da SADM ou, onde não houver, do Ofício de Justiça."
       ]
     },
     {
@@ -3335,8 +3350,14 @@
       "subsecao": null,
       "capitulo_secao": "CAPÍTULO VII - DOS OFICIAIS DE JUSTIÇA / Seção IV - Do Cumprimento dos Mandados pelos Oficiais de Justiça",
       "recorte": "artigo integral",
-      "caput": "O cumprimento de atos no território das Comarcas localizadas 13 § 1º O Oficial de Justiça, munido de um ofício de apresentação, dirigir-se-á ao Fórum local, onde os funcionários do Ofício de Justiça subordinados ao Juiz Diretor do Fórum lhe fornecerão todas as informações solicitadas, especialmente a respeito da localização e dos meios de acesso ao local designado para cumprimento do ato.",
+      "caput": "O cumprimento de atos no território das Comarcas localizadas nos Estados vizinhos observará o disposto no \"Protocolo de Cooperação\" celebrado.",
       "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O Oficial de Justiça, munido de um ofício de apresentação, dirigir-se-á ao Fórum local, onde os funcionários do Ofício de Justiça subordinados ao Juiz Diretor do Fórum lhe fornecerão todas as informações solicitadas, especialmente a respeito da localização e dos meios de acesso ao local designado para cumprimento do ato.",
+          "vinculado_a": null
+        },
         {
           "tipo": "paragrafo",
           "rotulo": "§ 2º",
@@ -3345,7 +3366,8 @@
         }
       ],
       "texto_integral_linhas": [
-        "Art. 1.028. O cumprimento de atos no território das Comarcas localizadas 13 § 1º O Oficial de Justiça, munido de um ofício de apresentação, dirigir-se-á ao Fórum local, onde os funcionários do Ofício de Justiça subordinados ao Juiz Diretor do Fórum lhe fornecerão todas as informações solicitadas, especialmente a respeito da localização e dos meios de acesso ao local designado para cumprimento do ato.",
+        "Art. 1.028. O cumprimento de atos no território das Comarcas localizadas nos Estados vizinhos observará o disposto no \"Protocolo de Cooperação\" celebrado.",
+        "§ 1º O Oficial de Justiça, munido de um ofício de apresentação, dirigir-se-á ao Fórum local, onde os funcionários do Ofício de Justiça subordinados ao Juiz Diretor do Fórum lhe fornecerão todas as informações solicitadas, especialmente a respeito da localização e dos meios de acesso ao local designado para cumprimento do ato.",
         "§ 2º O reembolso das despesas de condução dos atos cumpridos na forma deste artigo observará as mesmas regras dos demais atos praticados nas Comarcas e Foros do Estado de São Paulo."
       ]
     },
@@ -4047,10 +4069,10 @@
       "subsecao": null,
       "capitulo_secao": "CAPÍTULO VII - DOS OFICIAIS DE JUSTIÇA / Seção VI - Do Ressarcimento nos Mandados",
       "recorte": "artigo integral",
-      "caput": "As diligências praticadas em cumprimento de mandados da Justiça Eleitoral serão reembolsadas pelo Tribunal Regional Eleitoral, não podendo ser incluídas nos mapas mensais de ressarcimento de diligências gratuitas da Justiça Estadual (Comunicado CG nº 753/2009). Subseção I 12 Dos mandados pagos 13",
+      "caput": "As diligências praticadas em cumprimento de mandados da Justiça Eleitoral serão reembolsadas pelo Tribunal Regional Eleitoral, não podendo ser incluídas nos mapas mensais de ressarcimento de diligências gratuitas da Justiça Estadual (Comunicado CG nº 753/2009).",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 1.039. As diligências praticadas em cumprimento de mandados da Justiça Eleitoral serão reembolsadas pelo Tribunal Regional Eleitoral, não podendo ser incluídas nos mapas mensais de ressarcimento de diligências gratuitas da Justiça Estadual (Comunicado CG nº 753/2009). Subseção I 12 Dos mandados pagos 13"
+        "Art. 1.039. As diligências praticadas em cumprimento de mandados da Justiça Eleitoral serão reembolsadas pelo Tribunal Regional Eleitoral, não podendo ser incluídas nos mapas mensais de ressarcimento de diligências gratuitas da Justiça Estadual (Comunicado CG nº 753/2009)."
       ]
     },
     {
@@ -4866,10 +4888,10 @@
       "subsecao": "Subseção III - Do Regime Facultativo dos Mandados das Fazendas",
       "capitulo_secao": "CAPÍTULO VII - DOS OFICIAIS DE JUSTIÇA / Seção VI - Do Ressarcimento nos Mandados / Subseção III - Do Regime Facultativo dos Mandados das Fazendas",
       "recorte": "artigo integral",
-      "caput": "Em caso de mandado de interesse das Fazendas de outros Estados e de Municípios não localizados na Comarca em que tramitar o processo, será observado, exclusivamente, o disposto nos art. 1.040 a 1.043. Subseção IV 4 Do ressarcimento adicional 5",
+      "caput": "Em caso de mandado de interesse das Fazendas de outros Estados e de Municípios não localizados na Comarca em que tramitar o processo, será observado, exclusivamente, o disposto nos art. 1.040 a 1.043.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 1.051. Em caso de mandado de interesse das Fazendas de outros Estados e de Municípios não localizados na Comarca em que tramitar o processo, será observado, exclusivamente, o disposto nos art. 1.040 a 1.043. Subseção IV 4 Do ressarcimento adicional 5"
+        "Art. 1.051. Em caso de mandado de interesse das Fazendas de outros Estados e de Municípios não localizados na Comarca em que tramitar o processo, será observado, exclusivamente, o disposto nos art. 1.040 a 1.043."
       ]
     },
     {
@@ -6002,10 +6024,10 @@
       "subsecao": "Subseção IV - Do Ressarcimento Adicional",
       "capitulo_secao": "CAPÍTULO VII - DOS OFICIAIS DE JUSTIÇA / Seção VI - Do Ressarcimento nos Mandados / Subseção IV - Do Ressarcimento Adicional",
       "recorte": "artigo integral",
-      "caput": "Revogado. Seção IV 6 Do Compartilhamento de Mandados Eletrônicos",
+      "caput": "Revogado.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 1.091. Revogado. Seção IV 6 Do Compartilhamento de Mandados Eletrônicos"
+        "Art. 1.091. Revogado."
       ]
     },
     {

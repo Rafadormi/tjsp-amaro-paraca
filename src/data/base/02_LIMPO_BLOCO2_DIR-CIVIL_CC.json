@@ -7,7 +7,7 @@
   "professor_titular": "Prof. de Civil",
   "fonte_arquivo": "01_ORIGINAL_TJSP_DIR-CIVIL_CC.pdf",
   "sha256_fonte": "b3cd20b4bb492bb5c5a821b6b49cbed97f1262bae8df9f6097ef75ab6e0170f1",
-  "total_artigos": 189,
+  "total_artigos": 188,
   "artigos": [
     {
       "artigo_id": "LEI_10406_2002_1",
@@ -18,13 +18,13 @@
       "artigo": "1",
       "rotulo": "Art. 1º",
       "paginas_pdf": [
-        131
+        1
       ],
-      "hierarquia": "PARTE ESPECIAL - LIVRO I / LIVRO III - DO DIREITO DAS COISAS / TÍTULO X - DO PENHOR, DA HIPOTECA E DA ANTICRESE / CAPÍTULO III - DA HIPOTECA / SEÇÃO I - Disposições Gerais",
-      "caput": "430, salvo anuência do credor.",
+      "hierarquia": "LIVRO I - DAS PESSOAS / TÍTULO I - DAS PESSOAS NATURAIS / CAPÍTULO I - DA PERSONALIDADE E DA CAPACIDADE",
+      "caput": "Toda pessoa é capaz de direitos e deveres na ordem civil.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 1º. 430, salvo anuência do credor."
+        "Art. 1º. Toda pessoa é capaz de direitos e deveres na ordem civil."
       ]
     },
     {
@@ -75,25 +75,46 @@
         1
       ],
       "hierarquia": "LIVRO I - DAS PESSOAS / TÍTULO I - DAS PESSOAS NATURAIS / CAPÍTULO I - DA PERSONALIDADE E DA CAPACIDADE",
-      "caput": "São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 2015) (Vigência) I - os maiores de dezesseis e menores de dezoito anos;",
+      "caput": "São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 2015)",
       "dispositivos": [
         {
           "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "os maiores de dezesseis e menores de dezoito anos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
           "rotulo": "II –",
-          "texto": "os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) IV - os pródigos.",
+          "texto": "os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela Lei nº 13.146, de 2015)",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "os pródigos.",
           "vinculado_a": null
         },
         {
           "tipo": "paragrafo",
           "rotulo": "Parágrafo único.",
-          "texto": "A capacidade dos indígenas será regulada por legislação especial. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)",
+          "texto": "A capacidade dos indígenas será regulada por legislação especial. (Redação dada pela Lei nº 13.146, de 2015)",
           "vinculado_a": null
         }
       ],
       "texto_integral_linhas": [
-        "Art. 4º. São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 2015) (Vigência) I - os maiores de dezesseis e menores de dezoito anos;",
-        "II – os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela Lei nº 13.146, de 2015) (Vigência) IV - os pródigos.",
-        "Parágrafo único. A capacidade dos indígenas será regulada por legislação especial. (Redação dada pela Lei nº 13.146, de 2015) (Vigência)"
+        "Art. 4º. São incapazes, relativamente a certos atos ou à maneira de os exercer: (Redação dada pela Lei nº 13.146, de 2015)",
+        "I – os maiores de dezesseis e menores de dezoito anos;",
+        "II – os ébrios habituais e os viciados em tóxico; (Redação dada pela Lei nº 13.146, de 2015)",
+        "III – aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade; (Redação dada pela Lei nº 13.146, de 2015)",
+        "IV – os pródigos.",
+        "Parágrafo único. A capacidade dos indígenas será regulada por legislação especial. (Redação dada pela Lei nº 13.146, de 2015)"
       ]
     },
     {
@@ -105,12 +126,57 @@
       "artigo": "5",
       "rotulo": "Art. 5º",
       "paginas_pdf": [
-        160
+        1
       ],
-      "hierarquia": "PARTE ESPECIAL - LIVRO I / LIVRO IV - DO DIREITO DE FAMÍLIA / TÍTULO IV - Da Tutela, da Curatela e da Tomada de Decisão Apoiada / CAPÍTULO II - DA CURATELA / SEÇÃO I - dos Interditos",
-      "caput": "",
-      "dispositivos": [],
-      "texto_integral_linhas": []
+      "hierarquia": "LIVRO I - DAS PESSOAS / TÍTULO I - DAS PESSOAS NATURAIS / CAPÍTULO I - DA PERSONALIDADE E DA CAPACIDADE",
+      "caput": "A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Cessará, para os menores, a incapacidade:",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "pelo casamento;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "pelo exercício de emprego público efetivo;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "pela colação de grau em curso de ensino superior;",
+          "vinculado_a": "Parágrafo único."
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria.",
+          "vinculado_a": "Parágrafo único."
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 5º. A menoridade cessa aos dezoito anos completos, quando a pessoa fica habilitada à prática de todos os atos da vida civil.",
+        "Parágrafo único. Cessará, para os menores, a incapacidade:",
+        "I – pela concessão dos pais, ou de um deles na falta do outro, mediante instrumento público, independentemente de homologação judicial, ou por sentença do juiz, ouvido o tutor, se o menor tiver dezesseis anos completos;",
+        "II – pelo casamento;",
+        "III – pelo exercício de emprego público efetivo;",
+        "IV – pela colação de grau em curso de ensino superior;",
+        "V – pelo estabelecimento civil ou comercial, ou pela existência de relação de emprego, desde que, em função deles, o menor com dezesseis anos completos tenha economia própria."
+      ]
     },
     {
       "artigo_id": "LEI_10406_2002_6",
@@ -442,32 +508,6 @@
       "dispositivos": [],
       "texto_integral_linhas": [
         "Art. 18. Sem autorização, não se pode usar o nome alheio em propaganda comercial."
-      ]
-    },
-    {
-      "artigo_id": "LEI_10406_2002_18_A",
-      "norma_id": "LEI_10406_2002",
-      "bloco": "Bloco II",
-      "disciplina": "Direito Civil",
-      "professor": "Prof. de Civil",
-      "artigo": "18-A",
-      "rotulo": "Art. 18-A",
-      "paginas_pdf": [
-        71
-      ],
-      "hierarquia": "PARTE ESPECIAL - LIVRO I / LIVRO II - DO DIREITO DE EMPRESA / TÍTULO I - DO EMPRESÁRIO / CAPÍTULO I - DA CARACTERIZAÇÃO E DA INSCRIÇÃO",
-      "caput": "da Lei Complementar nº 123, de 14 de dezembro de 2006, bem como qualquer exigência para o início de seu funcionamento deverão ter trâmite especial e simplificado, preferentemente eletrônico, opcional para o empreendedor, na forma a ser disciplinada pelo Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, de que trata o inciso III do art. 2º da mesma Lei. (Incluído pela Lei nº 12.470, de 2011)",
-      "dispositivos": [
-        {
-          "tipo": "paragrafo",
-          "rotulo": "§ 5º",
-          "texto": "Para fins do disposto no § 4º, poderão ser dispensados o uso da firma, com a respectiva assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações relativas à nacionalidade, estado civil e regime de bens, bem como remessa de documentos, na forma estabelecida pelo CGSIM. (Incluído pela Lei nº 12.470, de 2011)",
-          "vinculado_a": null
-        }
-      ],
-      "texto_integral_linhas": [
-        "Art. 18-A. da Lei Complementar nº 123, de 14 de dezembro de 2006, bem como qualquer exigência para o início de seu funcionamento deverão ter trâmite especial e simplificado, preferentemente eletrônico, opcional para o empreendedor, na forma a ser disciplinada pelo Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, de que trata o inciso III do art. 2º da mesma Lei. (Incluído pela Lei nº 12.470, de 2011)",
-        "§ 5º Para fins do disposto no § 4º, poderão ser dispensados o uso da firma, com a respectiva assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações relativas à nacionalidade, estado civil e regime de bens, bem como remessa de documentos, na forma estabelecida pelo CGSIM. (Incluído pela Lei nº 12.470, de 2011)"
       ]
     },
     {
@@ -4510,10 +4550,10 @@
         160
       ],
       "hierarquia": "PARTE ESPECIAL - LIVRO I / LIVRO IV - DO DIREITO DE FAMÍLIA / TÍTULO IV - Da Tutela, da Curatela e da Tomada de Decisão Apoiada / CAPÍTULO II - DA CURATELA / SEÇÃO I - dos Interditos",
-      "caput": "A autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o",
+      "caput": "A autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o art. 5º.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 1.778. A autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o"
+        "Art. 1.778. A autoridade do curador estende-se à pessoa e aos bens dos filhos do curatelado, observado o art. 5º."
       ]
     },
     {

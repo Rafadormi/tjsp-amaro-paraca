@@ -7,7 +7,7 @@
   "professor_titular": "Prof. de Administrativo",
   "fonte_arquivo": "01_ORIGINAL_TJSP_DIR-ADMIN_L10261.pdf",
   "sha256_fonte": "68d928b7429be99f752fa7285ea3cf1e8e9d86fa158878ae1474fa9229fbfd78",
-  "total_artigos": 11,
+  "total_artigos": 28,
   "artigos": [
     {
       "artigo_id": "LEI_SP_10261_1968_1",
@@ -72,18 +72,18 @@
       ]
     },
     {
-      "artigo_id": "LEI_SP_10261_1968_13_A",
+      "artigo_id": "LEI_SP_10261_1968_13",
       "norma_id": "LEI_SP_10261_1968",
       "bloco": "Bloco II",
       "disciplina": "Direito Administrativo",
       "professor": "Prof. de Administrativo",
-      "artigo": "13-A",
-      "rotulo": "Art. 13-A",
+      "artigo": "13",
+      "rotulo": "Art. 13",
       "paginas_pdf": [
         2
       ],
       "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO II - Das Nomeações / SEÇÃO I - Das Formas de Nomeação",
-      "caput": "s nomeações serão feitas:",
+      "caput": "As nomeações serão feitas:",
       "dispositivos": [
         {
           "tipo": "inciso",
@@ -105,25 +105,25 @@
         }
       ],
       "texto_integral_linhas": [
-        "Art. 13-A. s nomeações serão feitas:",
+        "Art. 13. As nomeações serão feitas:",
         "I – em caráter vitalício, nos casos expressamente previstos na Constituição do Brasil;",
         "II – em comissão, quando se tratar de cargo que em virtude de lei assim deva ser provido; e",
         "III – em caráter efetivo, quando se tratar de cargo de provimento dessa natureza."
       ]
     },
     {
-      "artigo_id": "LEI_SP_10261_1968_14_A",
+      "artigo_id": "LEI_SP_10261_1968_14",
       "norma_id": "LEI_SP_10261_1968",
       "bloco": "Bloco II",
       "disciplina": "Direito Administrativo",
       "professor": "Prof. de Administrativo",
-      "artigo": "14-A",
-      "rotulo": "Art. 14-A",
+      "artigo": "14",
+      "rotulo": "Art. 14",
       "paginas_pdf": [
         2
       ],
       "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO II - Das Nomeações / SEÇÃO II - Da Seleção de Pessoal / SUBSEÇÃO I - Do Concurso",
-      "caput": "nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
+      "caput": "A nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
       "dispositivos": [
         {
           "tipo": "paragrafo",
@@ -133,41 +133,41 @@
         }
       ],
       "texto_integral_linhas": [
-        "Art. 14-A. nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
+        "Art. 14. A nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.",
         "Parágrafo único. As provas serão avaliadas na escala de 0 (zero) a 100 (cem) pontos e aos títulos serão atribuídos, no máximo, 50 (cinqüenta) pontos."
       ]
     },
     {
-      "artigo_id": "LEI_SP_10261_1968_46_P",
+      "artigo_id": "LEI_SP_10261_1968_46",
       "norma_id": "LEI_SP_10261_1968",
       "bloco": "Bloco II",
       "disciplina": "Direito Administrativo",
       "professor": "Prof. de Administrativo",
-      "artigo": "46-P",
-      "rotulo": "Art. 46-P",
+      "artigo": "46",
+      "rotulo": "Art. 46",
       "paginas_pdf": [
         6
       ],
       "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO XII - Da Posse",
-      "caput": "sse é o ato que investe o cidadão em cargo público.",
+      "caput": "Posse é o ato que investe o cidadão em cargo público.",
       "dispositivos": [],
       "texto_integral_linhas": [
-        "Art. 46-P. sse é o ato que investe o cidadão em cargo público."
+        "Art. 46. Posse é o ato que investe o cidadão em cargo público."
       ]
     },
     {
-      "artigo_id": "LEI_SP_10261_1968_47_S",
+      "artigo_id": "LEI_SP_10261_1968_47",
       "norma_id": "LEI_SP_10261_1968",
       "bloco": "Bloco II",
       "disciplina": "Direito Administrativo",
       "professor": "Prof. de Administrativo",
-      "artigo": "47-S",
-      "rotulo": "Art. 47-S",
+      "artigo": "47",
+      "rotulo": "Art. 47",
       "paginas_pdf": [
         6
       ],
       "hierarquia": "TÍTULO II - DO PROVIMENTO, DO EXERCÍCIO E DA VACÂNCIA DOS CARGOS PÚBLICOS / CAPÍTULO XII - Da Posse",
-      "caput": "ão requisitos para a posse em cargo público:",
+      "caput": "São requisitos para a posse em cargo público:",
       "dispositivos": [
         {
           "tipo": "inciso",
@@ -225,7 +225,7 @@
         }
       ],
       "texto_integral_linhas": [
-        "Art. 47-S. ão requisitos para a posse em cargo público:",
+        "Art. 47. São requisitos para a posse em cargo público:",
         "I – ser brasileiro;",
         "II – ter completado 18 (dezoito) anos de idade;",
         "III – estar em dia com as obrigações militares;",
@@ -238,18 +238,18 @@
       ]
     },
     {
-      "artigo_id": "LEI_SP_10261_1968_241_S",
+      "artigo_id": "LEI_SP_10261_1968_241",
       "norma_id": "LEI_SP_10261_1968",
       "bloco": "Bloco II",
       "disciplina": "Direito Administrativo",
       "professor": "Prof. de Administrativo",
-      "artigo": "241-S",
-      "rotulo": "Art. 241-S",
+      "artigo": "241",
+      "rotulo": "Art. 241",
       "paginas_pdf": [
         34
       ],
       "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO I - Dos Deveres e das Proibições / SEÇÃO I - Dos Deveres",
-      "caput": "ão deveres do funcionário:",
+      "caput": "São deveres do funcionário:",
       "dispositivos": [
         {
           "tipo": "inciso",
@@ -343,7 +343,7 @@
         }
       ],
       "texto_integral_linhas": [
-        "Art. 241-S. ão deveres do funcionário:",
+        "Art. 241. São deveres do funcionário:",
         "I – ser assíduo e pontual;",
         "II – cumprir as ordens superiores, representando quando forem manifestamente ilegais;",
         "III – desempenhar com zelo e presteza os trabalhos de que for incumbido;",
@@ -362,18 +362,18 @@
       ]
     },
     {
-      "artigo_id": "LEI_SP_10261_1968_242_A",
+      "artigo_id": "LEI_SP_10261_1968_242",
       "norma_id": "LEI_SP_10261_1968",
       "bloco": "Bloco II",
       "disciplina": "Direito Administrativo",
       "professor": "Prof. de Administrativo",
-      "artigo": "242-A",
-      "rotulo": "Art. 242-A",
+      "artigo": "242",
+      "rotulo": "Art. 242",
       "paginas_pdf": [
         35
       ],
       "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO I - Dos Deveres e das Proibições / SEÇÃO II - Das Proibições",
-      "caput": "funcionário é proibido:",
+      "caput": "Ao funcionário é proibido:",
       "dispositivos": [
         {
           "tipo": "inciso",
@@ -425,7 +425,7 @@
         }
       ],
       "texto_integral_linhas": [
-        "Art. 242-A. funcionário é proibido:",
+        "Art. 242. Ao funcionário é proibido:",
         "I – Revogado.",
         "II – retirar, sem prévia permissão da autoridade competente, qualquer documento ou objeto existente na repartição;",
         "III – entreter-se, durante as horas de trabalho, em palestras, leituras ou outras atividades estranhas ao serviço;",
@@ -571,6 +571,425 @@
       "texto_integral_linhas": [
         "Art. 243-A. O disposto no artigo 243, inciso IV, desta lei, não se aplica ao funcionário de órgão ou entidade concedente de estágio que atuar como professor orientador. (NR) subsequente à data da sua publicação.",
         "Parágrafo único. O funcionário de que trata o ‘caput’ deste artigo deverá evitar qualquer conflito de interesses e estará sujeito, inclusive, aos deveres de: (NR) mês subsequente à data da sua publicação. 1 - comunicar, ao superior hierárquico, qualquer circunstância, suspeição ou fato impeditivo de sua participação em decisão a ser tomada no âmbito da unidade administrativa; (NR) subsequente à data da sua publicação. 2 - abster-se de atuar nos processos ou procedimentos em que houver interesse da instituição de ensino. (NR) subsequente à data da sua publicação."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_245",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "245",
+      "rotulo": "Art. 245",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO III - Das Responsabilidades",
+      "caput": "O funcionário é responsável por todos os prejuízos que, nessa qualidade, causar à Fazenda Estadual, por dolo ou culpa, devidamente apurados.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Caracteriza-se especialmente a responsabilidade pela sonegação de valores, não prestação de contas, falta ou erro em escrituração e danos a bens públicos sob sua guarda.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 245. O funcionário é responsável por todos os prejuízos que, nessa qualidade, causar à Fazenda Estadual, por dolo ou culpa, devidamente apurados.",
+        "Parágrafo único. Caracteriza-se especialmente a responsabilidade pela sonegação de valores, não prestação de contas, falta ou erro em escrituração e danos a bens públicos sob sua guarda."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_250",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "250",
+      "rotulo": "Art. 250",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VI - DOS DEVERES, DAS PROIBIÇÕES E DAS RESPONSABILIDADES / CAPÍTULO III - Das Responsabilidades",
+      "caput": "A responsabilidade administrativa é independente da civil e da criminal.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "Parágrafo único.",
+          "texto": "Será reintegrado ao serviço público, no cargo que ocupava e com todos os direitos e vantagens devidas, o servidor absolvido pela Justiça mediante simples comprovação do trânsito em julgado de decisão que negue a existência de sua autoria ou do fato que deu origem à sua demissão (LC nº 942/2003).",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 250. A responsabilidade administrativa é independente da civil e da criminal.",
+        "Parágrafo único. Será reintegrado ao serviço público, no cargo que ocupava e com todos os direitos e vantagens devidas, o servidor absolvido pela Justiça mediante simples comprovação do trânsito em julgado de decisão que negue a existência de sua autoria ou do fato que deu origem à sua demissão (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_251",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "251",
+      "rotulo": "Art. 251",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES, DA EXTINÇÃO DA PUNIBILIDADE E DAS PROVIDÊNCIAS PRELIMINARES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "São penas disciplinares:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "repreensão;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "suspensão;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "multa;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "demissão;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "demissão a bem do serviço público; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "VI –",
+          "texto": "cassação de aposentadoria ou disponibilidade.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 251. São penas disciplinares:",
+        "I – repreensão;",
+        "II – suspensão;",
+        "III – multa;",
+        "IV – demissão;",
+        "V – demissão a bem do serviço público; e",
+        "VI – cassação de aposentadoria ou disponibilidade."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_252",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "252",
+      "rotulo": "Art. 252",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "Na aplicação das penas disciplinares serão consideradas a natureza e a gravidade da infração e os danos que dela provierem para o serviço público.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 252. Na aplicação das penas disciplinares serão consideradas a natureza e a gravidade da infração e os danos que dela provierem para o serviço público."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_253",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "253",
+      "rotulo": "Art. 253",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "A pena de repreensão será aplicada por escrito, nos casos de indisciplina ou falta de cumprimento dos deveres.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 253. A pena de repreensão será aplicada por escrito, nos casos de indisciplina ou falta de cumprimento dos deveres."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_254",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "254",
+      "rotulo": "Art. 254",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "A pena de suspensão, que não excederá de 90 (noventa) dias, será aplicada em caso de falta grave ou de reincidência.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O funcionário suspenso perderá todas as vantagens e direitos decorrentes do exercício do cargo.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "A autoridade que aplicar a pena de suspensão poderá converter essa penalidade em multa, na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, sendo o funcionário, nesse caso, obrigado a permanecer em serviço.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 254. A pena de suspensão, que não excederá de 90 (noventa) dias, será aplicada em caso de falta grave ou de reincidência.",
+        "§ 1º O funcionário suspenso perderá todas as vantagens e direitos decorrentes do exercício do cargo.",
+        "§ 2º A autoridade que aplicar a pena de suspensão poderá converter essa penalidade em multa, na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, sendo o funcionário, nesse caso, obrigado a permanecer em serviço."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_256",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "256",
+      "rotulo": "Art. 256",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "Será aplicada a pena de demissão nos casos de:",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "Revogado (Lei Complementar nº 1.361/2021);",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "procedimento irregular, de natureza grave;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "ineficiência no serviço;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "IV –",
+          "texto": "aplicação indevida de dinheiros públicos; e",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "V –",
+          "texto": "ausência ao serviço, sem causa justificável, por mais de 45 (quarenta e cinco) dias, interpoladamente, durante 1 (um) ano.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 256. Será aplicada a pena de demissão nos casos de:",
+        "I – Revogado (Lei Complementar nº 1.361/2021);",
+        "II – procedimento irregular, de natureza grave;",
+        "III – ineficiência no serviço;",
+        "IV – aplicação indevida de dinheiros públicos; e",
+        "V – ausência ao serviço, sem causa justificável, por mais de 45 (quarenta e cinco) dias, interpoladamente, durante 1 (um) ano."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_257",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "257",
+      "rotulo": "Art. 257",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "Será aplicada a pena de demissão a bem do serviço público ao funcionário que praticar infrações gravíssimas previstas nos incisos I a XIII, tais como incontinência pública e escandalosa, crime contra a administração pública, revelação de segredo de que tenha ciência em razão do cargo, lesão ao patrimônio estadual, recebimento de propinas/vantagens indevidas, advocacia administrativa e uso indevido de cargo para lograr proveito ilícito.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 257. Será aplicada a pena de demissão a bem do serviço público ao funcionário que praticar infrações gravíssimas previstas nos incisos I a XIII, tais como incontinência pública e escandalosa, crime contra a administração pública, revelação de segredo de que tenha ciência em razão do cargo, lesão ao patrimônio estadual, recebimento de propinas/vantagens indevidas, advocacia administrativa e uso indevido de cargo para lograr proveito ilícito."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_259",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "259",
+      "rotulo": "Art. 259",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO I - Das Penalidades e de sua Aplicação",
+      "caput": "Será aplicada a pena de cassação de aposentadoria ou disponibilidade se ficar provado que o inativo praticou, quando em atividade, falta grave para a qual seja cominada a pena de demissão ou de demissão a bem do serviço público, ou aceitou ilegalmente cargo ou função pública, ou perdeu a nacionalidade brasileira.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 259. Será aplicada a pena de cassação de aposentadoria ou disponibilidade se ficar provado que o inativo praticou, quando em atividade, falta grave para a qual seja cominada a pena de demissão ou de demissão a bem do serviço público, ou aceitou ilegalmente cargo ou função pública, ou perdeu a nacionalidade brasileira."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_261",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "261",
+      "rotulo": "Art. 261",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII - DAS PENALIDADES / CAPÍTULO II - Da Extinção da Punibilidade",
+      "caput": "Extingue-se a punibilidade pela prescrição (LC nº 942/2003):",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "da falta sujeita à pena de repreensão, suspensão ou multa, em 2 (dois) anos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "da falta sujeita à pena de demissão, de demissão a bem do serviço público e de cassação da aposentadoria ou disponibilidade, em 5 (cinco) anos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "da falta prevista em lei como infração penal, no prazo de prescrição em abstrato da pena criminal, se for superior a 5 (cinco) anos.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 261. Extingue-se a punibilidade pela prescrição (LC nº 942/2003):",
+        "I – da falta sujeita à pena de repreensão, suspensão ou multa, em 2 (dois) anos;",
+        "II – da falta sujeita à pena de demissão, de demissão a bem do serviço público e de cassação da aposentadoria ou disponibilidade, em 5 (cinco) anos;",
+        "III – da falta prevista em lei como infração penal, no prazo de prescrição em abstrato da pena criminal, se for superior a 5 (cinco) anos."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_264",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "264",
+      "rotulo": "Art. 264",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VII / CAPÍTULO III - Das Providências Preliminares",
+      "caput": "A autoridade que, por qualquer meio, tiver conhecimento de irregularidade praticada por servidor é obrigada a adotar medidas visando à sua imediata apuração, sem prejuízo das medidas urgentes que o caso exigir (LC nº 942/2003).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 264. A autoridade que, por qualquer meio, tiver conhecimento de irregularidade praticada por servidor é obrigada a adotar medidas visando à sua imediata apuração, sem prejuízo das medidas urgentes que o caso exigir (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_268",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "268",
+      "rotulo": "Art. 268",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VIII - DO PROCEDIMENTO DISCIPLINAR / CAPÍTULO I - Das Disposições Gerais",
+      "caput": "A apuração das infrações será feita mediante sindicância ou processo administrativo, assegurados o contraditório e a ampla defesa (LC nº 942/2003).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 268. A apuração das infrações será feita mediante sindicância ou processo administrativo, assegurados o contraditório e a ampla defesa (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_269",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "269",
+      "rotulo": "Art. 269",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VIII - DO PROCEDIMENTO DISCIPLINAR / CAPÍTULO I - Das Disposições Gerais",
+      "caput": "Será instaurada sindicância quando a falta disciplinar, por sua natureza, possa determinar as penas de repreensão, suspensão ou multa (LC nº 942/2003).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 269. Será instaurada sindicância quando a falta disciplinar, por sua natureza, possa determinar as penas de repreensão, suspensão ou multa (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_270",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "270",
+      "rotulo": "Art. 270",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VIII - DO PROCEDIMENTO DISCIPLINAR / CAPÍTULO I - Das Disposições Gerais",
+      "caput": "Será obrigatório o processo administrativo quando a falta disciplinar, por sua natureza, possa determinar as penas de demissão, de demissão a bem do serviço público e de cassação de aposentadoria ou disponibilidade (LC nº 942/2003).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 270. Será obrigatório o processo administrativo quando a falta disciplinar, por sua natureza, possa determinar as penas de demissão, de demissão a bem do serviço público e de cassação de aposentadoria ou disponibilidade (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_273",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "273",
+      "rotulo": "Art. 273",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VIII - DO PROCEDIMENTO DISCIPLINAR / CAPÍTULO II - Da Sindicância",
+      "caput": "Aplicam-se à sindicância as regras previstas nesta lei complementar para o processo administrativo, com modificações próprias (como o limite de até 3 testemunhas por parte da autoridade sindicante e de cada acusado), devendo estar concluída no prazo de 60 (sessenta) dias (LC nº 942/2003).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 273. Aplicam-se à sindicância as regras previstas nesta lei complementar para o processo administrativo, com modificações próprias (como o limite de até 3 testemunhas por parte da autoridade sindicante e de cada acusado), devendo estar concluída no prazo de 60 (sessenta) dias (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_277",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "277",
+      "rotulo": "Art. 277",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VIII - DO PROCEDIMENTO DISCIPLINAR / CAPÍTULO III - Do Processo Administrativo",
+      "caput": "O processo administrativo deverá ser instaurado por portaria, no prazo improrrogável de 8 (oito) dias do recebimento da determinação, e concluído no prazo de 90 (noventa) dias da citação do acusado (LC nº 942/2003).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 277. O processo administrativo deverá ser instaurado por portaria, no prazo improrrogável de 8 (oito) dias do recebimento da determinação, e concluído no prazo de 90 (noventa) dias da citação do acusado (LC nº 942/2003)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_SP_10261_1968_312",
+      "norma_id": "LEI_SP_10261_1968",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "312",
+      "rotulo": "Art. 312",
+      "paginas_pdf": [],
+      "hierarquia": "TÍTULO VIII - DO PROCEDIMENTO DISCIPLINAR / CAPÍTULO V - Dos Recursos",
+      "caput": "Caberá recurso, por uma única vez, da decisão que aplicar penalidade (LC nº 942/2003).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "O prazo para recorrer é de 30 (trinta) dias, contados da publicação da decisão impugnada no Diário Oficial do Estado ou da intimação pessoal do servidor, quando for o caso.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Do recurso deverá constar, além do nome e qualificação do recorrente, a exposição das razões de inconformismo.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 312. Caberá recurso, por uma única vez, da decisão que aplicar penalidade (LC nº 942/2003).",
+        "§ 1º O prazo para recorrer é de 30 (trinta) dias, contados da publicação da decisão impugnada no Diário Oficial do Estado ou da intimação pessoal do servidor, quando for o caso.",
+        "§ 2º Do recurso deverá constar, além do nome e qualificação do recorrente, a exposição das razões de inconformismo."
       ]
     }
   ]

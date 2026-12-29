@@ -63,7 +63,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_03",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_13_A",
+      "referencia_id": "LEI_SP_10261_1968_13",
       "banca": "VUNESP",
       "enunciado": "Segundo a letra expressa da Lei Estadual nº 10.261/1968 (art. 13), as nomeações para cargos públicos serão feitas:",
       "alternativas": {
@@ -90,7 +90,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_04",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_14_A",
+      "referencia_id": "LEI_SP_10261_1968_14",
       "banca": "VUNESP",
       "enunciado": "De acordo com o dispositivo estatutário sobre concurso público (Lei nº 10.261/1968, art. 14 e parágrafo único), na avaliação de concursos de provas ou de provas e títulos:",
       "alternativas": {
@@ -117,7 +117,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_05",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_46_P",
+      "referencia_id": "LEI_SP_10261_1968_46",
       "banca": "VUNESP",
       "enunciado": "Conforme a Lei Estadual nº 10.261/1968, o ato que investe o cidadão em cargo público denomina-se:",
       "alternativas": {
@@ -144,7 +144,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_06",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "referencia_id": "LEI_SP_10261_1968_47",
       "banca": "VUNESP",
       "enunciado": "Sobre os requisitos para a posse em cargo público na Lei Estadual nº 10.261/1968 (art. 47), assinale a alternativa CORRETA quanto à comprovação de saúde física e mental.",
       "alternativas": {
@@ -171,7 +171,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_07",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "referencia_id": "LEI_SP_10261_1968_47",
       "banca": "VUNESP",
       "enunciado": "NÃO figura entre os requisitos literais exigidos pelo art. 47 da Lei Estadual nº 10.261/1968 para a posse em cargo público:",
       "alternativas": {
@@ -198,7 +198,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_08",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Conforme o art. 241 da Lei Estadual nº 10.261/1968, em relação ao cumprimento de ordens superiores, é dever expresso do funcionário público:",
       "alternativas": {
@@ -225,7 +225,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_09",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Sobre o dever do funcionário de representar aos superiores sobre todas as irregularidades de que tiver conhecimento no exercício de suas funções (art. 241, inciso V e parágrafo único, da Lei nº 10.261/1968), assinale a alternativa CORRETA.",
       "alternativas": {
@@ -252,7 +252,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_10",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "De acordo com o art. 241, inciso XI, da Lei Estadual nº 10.261/1968, o funcionário deve atender prontamente, com preferência sobre qualquer outro serviço, às requisições de papéis, documentos, informações ou providências que lhe forem feitas pelas autoridades:",
       "alternativas": {
@@ -279,7 +279,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_11",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Assinale a alternativa que contém apenas DEVERES do funcionário previstos expressamente no art. 241 da Lei Estadual nº 10.261/1968.",
       "alternativas": {
@@ -306,7 +306,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_12",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "referencia_id": "LEI_SP_10261_1968_242",
       "banca": "VUNESP",
       "enunciado": "Nos termos do art. 242 da Lei Estadual nº 10.261/1968, ao funcionário público estadual é PROIBIDO:",
       "alternativas": {
@@ -333,7 +333,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_13",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "referencia_id": "LEI_SP_10261_1968_242",
       "banca": "VUNESP",
       "enunciado": "Um Oficial de Justiça aproveita o horário de expediente no Fórum para organizar uma lista de doações beneficentes entre colegas e vender produtos artesanais na sala dos oficiais, além de promover manifestações de desapreço contra a chefia no recinto. Diante do art. 242 da Lei nº 10.261/1968, quantas condutas proibidas distintas esse servidor praticou?",
       "alternativas": {
@@ -522,7 +522,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_20",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Sobre a vida funcional e pessoal do servidor segundo o art. 241 da Lei Estadual nº 10.261/1968, é dever expresso:",
       "alternativas": {
@@ -792,7 +792,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_21",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Consoante os incisos I, III, IV e VI do art. 241 da Lei Estadual nº 10.261/1968, constituem deveres do funcionário público:",
       "alternativas": {
@@ -819,7 +819,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_22",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "referencia_id": "LEI_SP_10261_1968_242",
       "banca": "VUNESP",
       "enunciado": "Um servidor público estadual utiliza a impressora e o papel oficial da unidade cartorária para imprimir cinquenta cópias da apostila particular de sua filha estudante, e, durante o expediente, passa duas horas lendo romance literário sem relação com o serviço. Nos termos do art. 242 da Lei nº 10.261/1968, ele infringiu as proibições de:",
       "alternativas": {
@@ -900,7 +900,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_25",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "referencia_id": "LEI_SP_10261_1968_47",
       "banca": "VUNESP",
       "enunciado": "Um candidato aprovado em concurso público para cargo efetivo de Oficial de Justiça apresenta deficiência física comprovadamente estacionária, compatível com o desempenho normal das atribuições do cargo. Nos termos do art. 47, parágrafo único, da Lei Estadual nº 10.261/1968, essa condição:",
       "alternativas": {
@@ -927,7 +927,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_26",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Sobre os deveres de pontualidade, aparência no serviço e atualização normativa previstos no art. 241 da Lei Estadual nº 10.261/1968, é dever do funcionário:",
       "alternativas": {
@@ -954,7 +954,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_27",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "referencia_id": "LEI_SP_10261_1968_242",
       "banca": "VUNESP",
       "enunciado": "Nos termos do art. 242 da Lei Estadual nº 10.261/1968, NÃO configura proibição prevista expressamente nesse artigo:",
       "alternativas": {
@@ -1062,7 +1062,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_29",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_14_A",
+      "referencia_id": "LEI_SP_10261_1968_14",
       "banca": "VUNESP",
       "enunciado": "Sobre o concurso público disciplinado na Lei Estadual nº 10.261/1968, assinale a alternativa CORRETA.",
       "alternativas": {
@@ -1089,7 +1089,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_30",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Considerando os deveres do funcionário público previstos no art. 241 da Lei Estadual nº 10.261/1968, qual conduta abaixo está em DESACORDO com esse artigo?",
       "alternativas": {
@@ -1116,7 +1116,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_31",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "referencia_id": "LEI_SP_10261_1968_242",
       "banca": "VUNESP",
       "enunciado": "Assinale a alternativa que apresenta APENAS proibições previstas no art. 242 da Lei Estadual nº 10.261/1968.",
       "alternativas": {
@@ -1197,7 +1197,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_33",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_47_S",
+      "referencia_id": "LEI_SP_10261_1968_47",
       "banca": "VUNESP",
       "enunciado": "De acordo com o art. 47, incisos I a VIII, da Lei Estadual nº 10.261/1968, são exigências para a posse em cargo público estadual:",
       "alternativas": {
@@ -1305,7 +1305,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_36",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_242_A",
+      "referencia_id": "LEI_SP_10261_1968_242",
       "banca": "VUNESP",
       "enunciado": "Um escrevente técnico judiciário vende perfumes durante o intervalo ou expediente para os demais servidores dentro do cartório, e outro colega solicita que todos assinem uma lista de donativos dentro da repartição para comprar um aparelho de ar-condicionado. À luz do art. 242, inciso VII, da Lei Estadual nº 10.261/1968:",
       "alternativas": {
@@ -1359,7 +1359,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_37",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_241_S",
+      "referencia_id": "LEI_SP_10261_1968_241",
       "banca": "VUNESP",
       "enunciado": "Conforme o art. 241, incisos II, V e parágrafo único, da Lei Estadual nº 10.261/1968, diante de uma ordem manifestamente ilegal e do conhecimento de uma irregularidade administrativa na repartição, o funcionário deve, respectivamente:",
       "alternativas": {
@@ -1386,7 +1386,7 @@
     {
       "id": "Q_VUNESP_ADM_L10261_38",
       "disciplina": "Direito Administrativo",
-      "referencia_id": "LEI_SP_10261_1968_46_P",
+      "referencia_id": "LEI_SP_10261_1968_46",
       "banca": "VUNESP",
       "enunciado": "A sequência lógica dos institutos previstos nos arts. 13, 14, 46 e 47 da Lei Estadual nº 10.261/1968 para ingresso em cargo público de provimento efetivo estabelece que:",
       "alternativas": {

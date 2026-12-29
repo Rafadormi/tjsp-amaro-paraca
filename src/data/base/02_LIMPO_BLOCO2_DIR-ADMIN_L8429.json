@@ -7,8 +7,110 @@
   "professor_titular": "Prof. de Administrativo",
   "fonte_arquivo": "01_ORIGINAL_TJSP_DIR-ADMIN_L8429.pdf",
   "sha256_fonte": "ec84f96bb2a4c3ac0154bb9d606a7309a54058a8959db567cd75963fa3ccdec4",
-  "total_artigos": 2,
+  "total_artigos": 17,
   "artigos": [
+    {
+      "artigo_id": "LEI_8429_1992_1",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "1",
+      "rotulo": "Art. 1º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Das Disposições Gerais",
+      "caput": "O sistema de responsabilização por atos de improbidade administrativa tutelará a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a integridade do patrimônio público e social, nos termos desta Lei (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente.",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 3º",
+          "texto": "O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 1º. O sistema de responsabilização por atos de improbidade administrativa tutelará a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a integridade do patrimônio público e social, nos termos desta Lei (Redação dada pela Lei nº 14.230/2021).",
+        "§ 1º Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.",
+        "§ 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente.",
+        "§ 3º O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_2",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "2",
+      "rotulo": "Art. 2º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Das Disposições Gerais",
+      "caput": "Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º desta Lei (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 2º. Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º desta Lei (Redação dada pela Lei nº 14.230/2021)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_3",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "3",
+      "rotulo": "Art. 3º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Das Disposições Gerais",
+      "caput": "As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 3º. As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade (Redação dada pela Lei nº 14.230/2021)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_7",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "7",
+      "rotulo": "Art. 7º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Das Disposições Gerais",
+      "caput": "Se houver indícios de ato de improbidade, a autoridade que conhecer dos fatos representará ao Ministério Público competente, para as providências necessárias (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 7º. Se houver indícios de ato de improbidade, a autoridade que conhecer dos fatos representará ao Ministério Público competente, para as providências necessárias (Redação dada pela Lei nº 14.230/2021)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_8",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "8",
+      "rotulo": "Art. 8º",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO I - Das Disposições Gerais",
+      "caput": "O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 8º. O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido (Redação dada pela Lei nº 14.230/2021)."
+      ]
+    },
     {
       "artigo_id": "LEI_8429_1992_9",
       "norma_id": "LEI_8429_1992",
@@ -114,6 +216,84 @@
       ]
     },
     {
+      "artigo_id": "LEI_8429_1992_10",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "10",
+      "rotulo": "Art. 10",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO II / Seção II - Dos Atos de Improbidade Administrativa que Causam Prejuízo ao Erário",
+      "caput": "Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no art. 1º desta Lei (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 10. Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no art. 1º desta Lei (Redação dada pela Lei nº 14.230/2021)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_11",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "11",
+      "rotulo": "Art. 11",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO II / Seção III - Dos Atos de Improbidade Administrativa que Atentam Contra os Princípios da Administração Pública",
+      "caput": "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das condutas previstas em rol taxativo nos incisos do art. 11 (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "Os atos de improbidade de que trata este artigo exigem lesividade relevante ao bem jurídico tutelado para serem passíveis de sancionamento e independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das condutas previstas em rol taxativo nos incisos do art. 11 (Redação dada pela Lei nº 14.230/2021).",
+        "§ 4º Os atos de improbidade de que trata este artigo exigem lesividade relevante ao bem jurídico tutelado para serem passíveis de sancionamento e independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_12",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "12",
+      "rotulo": "Art. 12",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO III - Das Penas",
+      "caput": "Independentemente do ressarcimento integral do dano patrimonial, se efetivo, e das sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato (Redação dada pela Lei nº 14.230/2021):",
+      "dispositivos": [
+        {
+          "tipo": "inciso",
+          "rotulo": "I –",
+          "texto": "na hipótese do art. 9º (enriquecimento ilícito): perda dos bens ou valores acrescidos ilicitamente, perda da função pública, suspensão dos direitos políticos até 14 (catorze) anos, multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou receber benefícios/incentivos por prazo não superior a 14 (catorze) anos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "II –",
+          "texto": "na hipótese do art. 10 (dano ao erário): perda dos bens ou valores acrescidos ilicitamente (se concorrer), perda da função pública, suspensão dos direitos políticos até 12 (doze) anos, multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou receber benefícios/incentivos por prazo não superior a 12 (doze) anos;",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "inciso",
+          "rotulo": "III –",
+          "texto": "na hipótese do art. 11 (princípios): pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou receber benefícios/incentivos por prazo não superior a 4 (quatro) anos (não prevê perda da função nem suspensão de direitos políticos).",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 12. Independentemente do ressarcimento integral do dano patrimonial, se efetivo, e das sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato (Redação dada pela Lei nº 14.230/2021):",
+        "I – na hipótese do art. 9º (enriquecimento ilícito): perda dos bens ou valores acrescidos ilicitamente, perda da função pública, suspensão dos direitos políticos até 14 (catorze) anos, multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou receber benefícios/incentivos por prazo não superior a 14 (catorze) anos;",
+        "II – na hipótese do art. 10 (dano ao erário): perda dos bens ou valores acrescidos ilicitamente (se concorrer), perda da função pública, suspensão dos direitos políticos até 12 (doze) anos, multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou receber benefícios/incentivos por prazo não superior a 12 (doze) anos;",
+        "III – na hipótese do art. 11 (princípios): pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou receber benefícios/incentivos por prazo não superior a 4 (quatro) anos (não prevê perda da função nem suspensão de direitos políticos)."
+      ]
+    },
+    {
       "artigo_id": "LEI_8429_1992_13",
       "norma_id": "LEI_8429_1992",
       "bloco": "Bloco II",
@@ -158,6 +338,157 @@
         "§ 2º A declaração de bens a que se refere o caput deste artigo será atualizada anualmente e na data em que o agente público deixar o exercício do mandato, do cargo, do emprego ou da função. (Redação dada pela Lei nº 14.230, de 2021)",
         "§ 3º Será apenado com a pena de demissão, sem prejuízo de outras sanções cabíveis, o agente público que se recusar a prestar a declaração dos bens a que se refere o caput deste artigo dentro do prazo determinado ou que prestar declaração falsa. (Redação dada pela Lei nº 14.230, de 2021)",
         "§ 4º (Revogado). (Redação dada pela Lei nº 14.230, de 2021)"
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_14",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "14",
+      "rotulo": "Art. 14",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Do Procedimento Administrativo e do Processo Judicial",
+      "caput": "Qualquer pessoa poderá representar à autoridade administrativa competente para que seja instaurada investigação destinada a apurar a prática de ato de improbidade.",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 14. Qualquer pessoa poderá representar à autoridade administrativa competente para que seja instaurada investigação destinada a apurar a prática de ato de improbidade."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_16",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "16",
+      "rotulo": "Art. 16",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Do Procedimento Administrativo e do Processo Judicial",
+      "caput": "Na ação por improbidade administrativa poderá ser formulado, em caráter antecedente ou incidente, pedido de indisponibilidade de bens dos réus, a fim de garantir a integral recomposição do erário ou do acréscimo patrimonial resultante de enriquecimento ilícito (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 10.",
+          "texto": "A indisponibilidade recairá sobre bens que assegurem exclusivamente o integral ressarcimento do dano ao erário, sem incidir sobre os valores a serem eventualmente aplicados a título de multa civil ou sobre acréscimo patrimonial decorrente de atividade lícita.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 16. Na ação por improbidade administrativa poderá ser formulado, em caráter antecedente ou incidente, pedido de indisponibilidade de bens dos réus, a fim de garantir a integral recomposição do erário ou do acréscimo patrimonial resultante de enriquecimento ilícito (Redação dada pela Lei nº 14.230/2021).",
+        "§ 10. A indisponibilidade recairá sobre bens que assegurem exclusivamente o integral ressarcimento do dano ao erário, sem incidir sobre os valores a serem eventualmente aplicados a título de multa civil ou sobre acréscimo patrimonial decorrente de atividade lícita."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_17",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "17",
+      "rotulo": "Art. 17",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Do Procedimento Administrativo e do Processo Judicial",
+      "caput": "A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público (e, conforme ADI 7042/7043 STF, também legitimidade concorrente da pessoa jurídica interessada) e seguirá o procedimento comum previsto no CPC (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 17. A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público (e, conforme ADI 7042/7043 STF, também legitimidade concorrente da pessoa jurídica interessada) e seguirá o procedimento comum previsto no CPC (Redação dada pela Lei nº 14.230/2021)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_17_B",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "17-B",
+      "rotulo": "Art. 17-B",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO V - Do Procedimento Administrativo e do Processo Judicial",
+      "caput": "O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não persecução civil (ANPC), desde que dele advenham, ao menos, o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida (Incluído pela Lei nº 14.230/2021).",
+      "dispositivos": [],
+      "texto_integral_linhas": [
+        "Art. 17-B. O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não persecução civil (ANPC), desde que dele advenham, ao menos, o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida (Incluído pela Lei nº 14.230/2021)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_20",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "20",
+      "rotulo": "Art. 20",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO VI - Das Disposições Penais",
+      "caput": "A perda da função pública e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado da sentença condenatória.",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 1º",
+          "texto": "A autoridade judicial competente poderá determinar o afastamento do agente público do exercício do cargo, do emprego ou da função, sem prejuízo da remuneração, quando a medida for necessária à instrução processual ou para evitar a iminente prática de novos ilícitos (Lei nº 14.230/2021).",
+          "vinculado_a": null
+        },
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 2º",
+          "texto": "O afastamento previsto no § 1º será de até 90 (noventa) dias, prorrogáveis uma única vez por igual prazo, mediante decisão motivada.",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 20. A perda da função pública e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado da sentença condenatória.",
+        "§ 1º A autoridade judicial competente poderá determinar o afastamento do agente público do exercício do cargo, do emprego ou da função, sem prejuízo da remuneração, quando a medida for necessária à instrução processual ou para evitar a iminente prática de novos ilícitos (Lei nº 14.230/2021).",
+        "§ 2º O afastamento previsto no § 1º será de até 90 (noventa) dias, prorrogáveis uma única vez por igual prazo, mediante decisão motivada."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_21",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "21",
+      "rotulo": "Art. 21",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO VI - Das Disposições Penais",
+      "caput": "A aplicação das sanções previstas nesta Lei independe da efetiva ocorrência de dano ao patrimônio público (salvo quanto à pena de ressarcimento e às condutas do art. 10) e da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal de Contas (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 4º",
+          "texto": "A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do CPP (observada a interpretação conforme na ADI 7236 STF).",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 21. A aplicação das sanções previstas nesta Lei independe da efetiva ocorrência de dano ao patrimônio público (salvo quanto à pena de ressarcimento e às condutas do art. 10) e da aprovação ou rejeição das contas pelo órgão de controle interno ou pelo Tribunal de Contas (Redação dada pela Lei nº 14.230/2021).",
+        "§ 4º A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do CPP (observada a interpretação conforme na ADI 7236 STF)."
+      ]
+    },
+    {
+      "artigo_id": "LEI_8429_1992_23",
+      "norma_id": "LEI_8429_1992",
+      "bloco": "Bloco II",
+      "disciplina": "Direito Administrativo",
+      "professor": "Prof. de Administrativo",
+      "artigo": "23",
+      "rotulo": "Art. 23",
+      "paginas_pdf": [],
+      "hierarquia": "CAPÍTULO VII - Da Prescrição",
+      "caput": "A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência (Redação dada pela Lei nº 14.230/2021).",
+      "dispositivos": [
+        {
+          "tipo": "paragrafo",
+          "rotulo": "§ 5º",
+          "texto": "Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo (4 anos).",
+          "vinculado_a": null
+        }
+      ],
+      "texto_integral_linhas": [
+        "Art. 23. A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência (Redação dada pela Lei nº 14.230/2021).",
+        "§ 5º Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo (4 anos)."
       ]
     }
   ]
